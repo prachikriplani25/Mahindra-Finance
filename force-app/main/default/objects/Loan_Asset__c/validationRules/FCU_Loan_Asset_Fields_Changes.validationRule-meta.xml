@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Loan_Asset_Fields_Changes</fullName>
+    <active>true</active>
+    <description>This Validation rule is to block Update in required fields in FCU.</description>
+    <errorConditionFormula>IF( AND(RecordType.DeveloperName==&apos;FCU_Loan_Asset&apos;, NOT( $Setup.Bypass_Validation_Rules__c.FCU_Loan_Asset_Validation_Rules__c ), OR($Profile.Name ==&apos;FCU OneApp Salesforce User&apos;, $Profile.Name ==&apos;FCU Portal User&apos;) ),OR(ISCHANGED( Name ), ISCHANGED( Variant__c ),ISCHANGED( Asset_Cost__c ), ISCHANGED( Loan__c )  ), false)</errorConditionFormula>
+    <errorMessage>APP-ERR01-FCU: Loan Asset Name, Variant, Asset Cost(ex Showroom) and Loan Application fields are not allowed to be edited.</errorMessage>
+</ValidationRule>

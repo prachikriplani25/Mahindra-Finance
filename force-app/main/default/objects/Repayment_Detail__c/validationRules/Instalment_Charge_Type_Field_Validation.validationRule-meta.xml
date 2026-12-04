@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Instalment_Charge_Type_Field_Validation</fullName>
+    <active>false</active>
+    <description>To validate the Instalment Charge Type field</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Repayment_Detail_Validation_Rules__c),
+OR(
+AND(NOT(ISPICKVAL( Interest_Charge_Type__c,&apos;Charge separately&apos;)), ISPICKVAL( Installment_Mode__c,&apos;Advance&apos;)),
+AND(NOT(ISPICKVAL( Interest_Charge_Type__c,&apos;Adjust in first installment/rental&apos;)), ISPICKVAL( Installment_Mode__c,&apos;Arrear&apos;))
+)
+)</errorConditionFormula>
+    <errorMessage>RD-ERR-02 : Interest Charge Type should be Charge separately if Installment Mode is Advance or Interest Charge Type should be Adjust in first installment/rental if Installment Mode is Arrear</errorMessage>
+</ValidationRule>

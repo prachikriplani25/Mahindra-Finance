@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Object</fullName>
+                <default>true</default>
+                <label>Object</label>
+            </value>
+            <value>
+                <fullName>Array</fullName>
+                <default>false</default>
+                <label>Array</label>
+            </value>
+            <value>
+                <fullName>Key-Value Pair</fullName>
+                <default>false</default>
+                <label>Key-Value Pair</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

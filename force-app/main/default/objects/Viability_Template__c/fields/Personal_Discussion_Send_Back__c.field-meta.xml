@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Personal_Discussion_Send_Back__c</fullName>
+    <description>This field is created to hold Send Back fields for Personal Discussion details</description>
+    <label>Personal Discussion Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>PD_Outcome__c</fullName>
+                <default>false</default>
+                <label>PD Outcome</label>
+            </value>
+            <value>
+                <fullName>Reason_for_PD_Outcome__c</fullName>
+                <default>false</default>
+                <label>Reason for PD outcome</label>
+            </value>
+            <value>
+                <fullName>Date_of_PD_Submission__c</fullName>
+                <default>false</default>
+                <label>Date  of PD Submission</label>
+            </value>
+            <value>
+                <fullName>PD_Done_by_Name__c</fullName>
+                <default>false</default>
+                <label>PD Done by Name</label>
+            </value>
+            <value>
+                <fullName>Number_of_family_members__c</fullName>
+                <default>false</default>
+                <label>Number of family Members</label>
+            </value>
+            <value>
+                <fullName>Number_of_earning_family_members__c</fullName>
+                <default>false</default>
+                <label>Number of Earning Family Members</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

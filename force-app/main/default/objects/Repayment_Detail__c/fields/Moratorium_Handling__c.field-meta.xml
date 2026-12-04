@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Moratorium_Handling__c</fullName>
+    <description>This field is created as a part of MT-274. This field is only enabled when Moratorium is set to Yes.
+As per current MMFSL policy across all verticals and contract types , Exclusive Moratorium handling is applicable.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <externalId>false</externalId>
+    <label>Moratorium Handling</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

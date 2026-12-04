@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Withdraw_Rejection_Reason__c</fullName>
+    <label>Withdraw/Rejection Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Lost to competition</fullName>
+                <default>false</default>
+                <label>Lost to competition</label>
+            </value>
+            <value>
+                <fullName>Not satisfied with ROI</fullName>
+                <default>false</default>
+                <label>Not satisfied with ROI</label>
+            </value>
+            <value>
+                <fullName>Need Higher Loan Amount</fullName>
+                <default>false</default>
+                <label>Need Higher Loan Amount</label>
+            </value>
+            <value>
+                <fullName>Change of Business Unit</fullName>
+                <default>false</default>
+                <label>Change of Business Unit</label>
+            </value>
+            <value>
+                <fullName>Bureau norms not met</fullName>
+                <default>false</default>
+                <label>Bureau norms not met</label>
+            </value>
+            <value>
+                <fullName>Repayment norms not met</fullName>
+                <default>false</default>
+                <label>Repayment norms not met</label>
+            </value>
+            <value>
+                <fullName>Stability norms not met</fullName>
+                <default>false</default>
+                <label>Stability norms not met</label>
+            </value>
+            <value>
+                <fullName>Age norms not met</fullName>
+                <default>false</default>
+                <label>Age norms not met</label>
+            </value>
+            <value>
+                <fullName>Asset norms not met</fullName>
+                <default>false</default>
+                <label>Asset norms not met</label>
+            </value>
+            <value>
+                <fullName>Income norms not met</fullName>
+                <default>false</default>
+                <label>Income norms not met</label>
+            </value>
+            <value>
+                <fullName>Banking norms not met</fullName>
+                <default>false</default>
+                <label>Banking norms not met</label>
+            </value>
+            <value>
+                <fullName>LTV norms not met</fullName>
+                <default>false</default>
+                <label>LTV norms not met</label>
+            </value>
+            <value>
+                <fullName>Eligibility norm not met</fullName>
+                <default>false</default>
+                <label>Eligibility norm not met</label>
+            </value>
+            <value>
+                <fullName>FI negative</fullName>
+                <default>false</default>
+                <label>FI negative</label>
+            </value>
+            <value>
+                <fullName>Customer not interested</fullName>
+                <default>false</default>
+                <label>Customer not interested</label>
+            </value>
+            <value>
+                <fullName>Interest rate is high</fullName>
+                <default>false</default>
+                <label>Interest rate is high</label>
+            </value>
+            <value>
+                <fullName>Postpone the plan</fullName>
+                <default>false</default>
+                <label>Postpone the plan</label>
+            </value>
+            <value>
+                <fullName>Credit score norms not met</fullName>
+                <default>false</default>
+                <label>Credit score norms not met</label>
+            </value>
+            <value>
+                <fullName>Fraud/fake Documents</fullName>
+                <default>false</default>
+                <label>Fraud/fake Documents</label>
+            </value>
+            <value>
+                <fullName>Suspicious Profile</fullName>
+                <default>false</default>
+                <label>Suspicious Profile</label>
+            </value>
+            <value>
+                <fullName>Manipulated KYC documents</fullName>
+                <default>false</default>
+                <label>Manipulated KYC documents</label>
+            </value>
+            <value>
+                <fullName>Manipulated Income documents</fullName>
+                <default>false</default>
+                <label>Manipulated Income documents</label>
+            </value>
+            <value>
+                <fullName>Manipulated property documents</fullName>
+                <default>false</default>
+                <label>Manipulated property documents</label>
+            </value>
+            <value>
+                <fullName>Manipulated business documents</fullName>
+                <default>false</default>
+                <label>Manipulated business documents</label>
+            </value>
+            <value>
+                <fullName>Manipulated Asset documents</fullName>
+                <default>false</default>
+                <label>Manipulated Asset documents</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Third party usage confirmed in verification/TVR</fullName>
+                <default>false</default>
+                <label>Third party usage confirmed in verification/TVR</label>
+            </value>
+            <value>
+                <fullName>TVR Negative</fullName>
+                <default>false</default>
+                <label>TVR Negative</label>
+            </value>
+            <value>
+                <fullName>Asset in Poor Condition</fullName>
+                <default>false</default>
+                <label>Asset in Poor Condition</label>
+            </value>
+            <value>
+                <fullName>Negative Area</fullName>
+                <default>false</default>
+                <label>Negative Area</label>
+            </value>
+            <value>
+                <fullName>Internal Loan Written off / Settled</fullName>
+                <default>false</default>
+                <label>Internal Loan Written off / Settled</label>
+            </value>
+            <value>
+                <fullName>Dedupe match negative</fullName>
+                <default>false</default>
+                <label>Dedupe match negative</label>
+            </value>
+            <value>
+                <fullName>Policy Norms not met</fullName>
+                <default>false</default>
+                <label>Policy Norms not met</label>
+            </value>
+            <value>
+                <fullName>AML Match found</fullName>
+                <default>false</default>
+                <label>AML Match found</label>
+            </value>
+            <value>
+                <fullName>Case withdrawn due to negative cluster</fullName>
+                <default>false</default>
+                <label>Case withdrawn due to negative cluster</label>
+            </value>
+            <value>
+                <fullName>Process with market Place platform</fullName>
+                <default>false</default>
+                <label>Process with market Place platform</label>
+            </value>
+            <value>
+                <fullName>Vehicle delivery Postponed/Cancelled</fullName>
+                <default>false</default>
+                <label>Vehicle delivery Postponed/Cancelled</label>
+            </value>
+            <value>
+                <fullName>Down payment/Margin Money Issue</fullName>
+                <default>false</default>
+                <label>Down payment/Margin Money Issue</label>
+            </value>
+            <value>
+                <fullName>Not eligible/poor bureau track</fullName>
+                <default>false</default>
+                <label>Not eligible/poor bureau track</label>
+            </value>
+            <value>
+                <fullName>Not doable (negative area/ unserviceable area)</fullName>
+                <default>false</default>
+                <label>Not doable (negative area/ unserviceable area)</label>
+            </value>
+            <value>
+                <fullName>Duplicate lead</fullName>
+                <default>false</default>
+                <label>Duplicate lead</label>
+            </value>
+            <value>
+                <fullName>Vehicle availability issue</fullName>
+                <default>false</default>
+                <label>Vehicle availability issue</label>
+            </value>
+            <value>
+                <fullName>Already Finance by other Bank/NBFC/FI</fullName>
+                <default>false</default>
+                <label>Already Finance by other Bank/NBFC/FI</label>
+            </value>
+            <value>
+                <fullName>Customer not available for tele PD</fullName>
+                <default>false</default>
+                <label>Customer not available for tele PD</label>
+            </value>
+            <value>
+                <fullName>Current salary statement</fullName>
+                <default>false</default>
+                <label>Current salary statement</label>
+            </value>
+            <value>
+                <fullName>Change in address</fullName>
+                <default>false</default>
+                <label>Change in address</label>
+            </value>
+            <value>
+                <fullName>ABB norms not met</fullName>
+                <default>false</default>
+                <label>ABB norms not met</label>
+            </value>
+            <value>
+                <fullName>Age less than min criteria</fullName>
+                <default>false</default>
+                <label>Age less than min criteria</label>
+            </value>
+            <value>
+                <fullName>Age more than max criteria</fullName>
+                <default>false</default>
+                <label>Age more than max criteria</label>
+            </value>
+            <value>
+                <fullName>Any active parallel loan from MMFSL</fullName>
+                <default>false</default>
+                <label>Any active parallel loan from MMFSL</label>
+            </value>
+            <value>
+                <fullName>Any DPD &gt; 15 on existing MMFSL loan</fullName>
+                <default>false</default>
+                <label>Any DPD &gt; 15 on existing MMFSL loan</label>
+            </value>
+            <value>
+                <fullName>Any DPD &gt; 30 on existing MMFSL loan</fullName>
+                <default>false</default>
+                <label>Any DPD &gt; 30 on existing MMFSL loan</label>
+            </value>
+            <value>
+                <fullName>Any other reason</fullName>
+                <default>false</default>
+                <label>Any other reason</label>
+            </value>
+            <value>
+                <fullName>Any overdue should not be more than 5000</fullName>
+                <default>false</default>
+                <label>Any overdue should not be more than 5000</label>
+            </value>
+            <value>
+                <fullName>Borrower is Non Individual entity</fullName>
+                <default>false</default>
+                <label>Borrower is Non Individual entity</label>
+            </value>
+            <value>
+                <fullName>Borrower is under Notice Period/PIP</fullName>
+                <default>false</default>
+                <label>Borrower is under Notice Period/PIP</label>
+            </value>
+            <value>
+                <fullName>Bureau Enquiries more than norms</fullName>
+                <default>false</default>
+                <label>Bureau Enquiries more than norms</label>
+            </value>
+            <value>
+                <fullName>Bureau profile with more than 4 enquires</fullName>
+                <default>false</default>
+                <label>Bureau profile with more than 4 enquires</label>
+            </value>
+            <value>
+                <fullName>Bureau Vintage less than 12 months</fullName>
+                <default>false</default>
+                <label>Bureau Vintage less than 12 months</label>
+            </value>
+            <value>
+                <fullName>CC overdue should not be more than 5000</fullName>
+                <default>false</default>
+                <label>CC overdue should not be more than 5000</label>
+            </value>
+            <value>
+                <fullName>Contract Employees not allowed</fullName>
+                <default>false</default>
+                <label>Contract Employees not allowed</label>
+            </value>
+            <value>
+                <fullName>CPV Negative</fullName>
+                <default>false</default>
+                <label>CPV Negative</label>
+            </value>
+            <value>
+                <fullName>Credit card overdue should not be more than 5000</fullName>
+                <default>false</default>
+                <label>Credit card overdue should not be more than 5000</label>
+            </value>
+            <value>
+                <fullName>Current FOIR is more than limit assigned as per policy</fullName>
+                <default>false</default>
+                <label>Current FOIR is more than limit assigned as per policy</label>
+            </value>
+            <value>
+                <fullName>Dedupe NPA matched</fullName>
+                <default>false</default>
+                <label>Dedupe NPA matched</label>
+            </value>
+            <value>
+                <fullName>If loan offer amount is less than 50000</fullName>
+                <default>false</default>
+                <label>If loan offer amount is less than 50000</label>
+            </value>
+            <value>
+                <fullName>Inward, outward and EMI bounce in the latest  one months</fullName>
+                <default>false</default>
+                <label>Inward, outward and EMI bounce in the latest  one months</label>
+            </value>
+            <value>
+                <fullName>Last loan taken should not be between 0 &amp; 90 days &gt; 20000</fullName>
+                <default>false</default>
+                <label>Last loan taken should not be between 0 &amp; 90 days &gt; 20000</label>
+            </value>
+            <value>
+                <fullName>Live loan DPD greater than 15 or 60 in last 6 or 12 months respective then reject</fullName>
+                <default>false</default>
+                <label>Live loan DPD greater than 15 or 60 in last 6 or 12 months respective then reject</label>
+            </value>
+            <value>
+                <fullName>Loan having dpd greater than 0 in last 12 months</fullName>
+                <default>false</default>
+                <label>Loan having dpd greater than 0 in last 12 months</label>
+            </value>
+            <value>
+                <fullName>Loan having dpd greater than 90 in last 24 months off us</fullName>
+                <default>false</default>
+                <label>Loan having dpd greater than 90 in last 24 months off us</label>
+            </value>
+            <value>
+                <fullName>Loans having RST/WO/SETTLED/SOLD/PURCHASED in last 12 months</fullName>
+                <default>false</default>
+                <label>Loans having RST/WO/SETTLED/SOLD/PURCHASED in last 12 months</label>
+            </value>
+            <value>
+                <fullName>Loans having RST/WO/SETTLED/SOLD/PURCHASED in last 24 months</fullName>
+                <default>false</default>
+                <label>Loans having RST/WO/SETTLED/SOLD/PURCHASED in last 24 months</label>
+            </value>
+            <value>
+                <fullName>Loans having SMA/SUB/DBT/LSS in last 12 months</fullName>
+                <default>false</default>
+                <label>Loans having SMA/SUB/DBT/LSS in last 12 months</label>
+            </value>
+            <value>
+                <fullName>Loans having SMA/SUB/DBT/LSS in last 24 months</fullName>
+                <default>false</default>
+                <label>Loans having SMA/SUB/DBT/LSS in last 24 months</label>
+            </value>
+            <value>
+                <fullName>Max DPD for Active loans should not be more than 0</fullName>
+                <default>false</default>
+                <label>Max DPD for Active loans should not be more than 0</label>
+            </value>
+            <value>
+                <fullName>Max DPD for Active loans should not be more than 1</fullName>
+                <default>false</default>
+                <label>Max DPD for Active loans should not be more than 1</label>
+            </value>
+            <value>
+                <fullName>Max DPD for Credit Card should not be &gt; 15</fullName>
+                <default>false</default>
+                <label>Max DPD for Credit Card should not be &gt; 15</label>
+            </value>
+            <value>
+                <fullName>Max DPD for Credit Card should not be &gt; 30</fullName>
+                <default>false</default>
+                <label>Max DPD for Credit Card should not be &gt; 30</label>
+            </value>
+            <value>
+                <fullName>Minimum Bureau Score</fullName>
+                <default>false</default>
+                <label>Minimum Bureau Score</label>
+            </value>
+            <value>
+                <fullName>Minimum Income &lt; than 20000</fullName>
+                <default>false</default>
+                <label>Minimum Income &lt; than 20000</label>
+            </value>
+            <value>
+                <fullName>MMFSL Repayment norms not met</fullName>
+                <default>false</default>
+                <label>MMFSL Repayment norms not met</label>
+            </value>
+            <value>
+                <fullName>Monthly Income should be more than 20000</fullName>
+                <default>false</default>
+                <label>Monthly Income should be more than 20000</label>
+            </value>
+            <value>
+                <fullName>More than 2 instances of DPD &gt; 7 and &lt; 15 on existing MMFSL loan</fullName>
+                <default>false</default>
+                <label>More than 2 instances of DPD &gt; 7 and &lt; 15 on existing MMFSL loan</label>
+            </value>
+            <value>
+                <fullName>Name mismatch in HRMS and Application</fullName>
+                <default>false</default>
+                <label>Name mismatch in HRMS and Application</label>
+            </value>
+            <value>
+                <fullName>Negative pin codes</fullName>
+                <default>false</default>
+                <label>Negative pin codes</label>
+            </value>
+            <value>
+                <fullName>No eligibility in any program</fullName>
+                <default>false</default>
+                <label>No eligibility in any program</label>
+            </value>
+            <value>
+                <fullName>No Offer found</fullName>
+                <default>false</default>
+                <label>No Offer found</label>
+            </value>
+            <value>
+                <fullName>No Tradelines data present with bureau when cust is ETC</fullName>
+                <default>false</default>
+                <label>No Tradelines data present with bureau when cust is ETC</label>
+            </value>
+            <value>
+                <fullName>Not more than 3 loans taken in last 12 months</fullName>
+                <default>false</default>
+                <label>Not more than 3 loans taken in last 12 months</label>
+            </value>
+            <value>
+                <fullName>Not posted in India Employees not allowed</fullName>
+                <default>false</default>
+                <label>Not posted in India Employees not allowed</label>
+            </value>
+            <value>
+                <fullName>NTC Customers not allowed</fullName>
+                <default>false</default>
+                <label>NTC Customers not allowed</label>
+            </value>
+            <value>
+                <fullName>PIP Flag Employees not allowed</fullName>
+                <default>false</default>
+                <label>PIP Flag Employees not allowed</label>
+            </value>
+            <value>
+                <fullName>RCU Negative/ Hunter/Sherlock Negative match</fullName>
+                <default>false</default>
+                <label>RCU Negative/ Hunter/Sherlock Negative match</label>
+            </value>
+            <value>
+                <fullName>Salary data for permanent employee is less than 6 months</fullName>
+                <default>false</default>
+                <label>Salary data for permanent employee is less than 6 months</label>
+            </value>
+            <value>
+                <fullName>Salary data for probation employee is less than 3 months</fullName>
+                <default>false</default>
+                <label>Salary data for probation employee is less than 3 months</label>
+            </value>
+            <value>
+                <fullName>Suit Filed or wilfil default should not be more than 0</fullName>
+                <default>false</default>
+                <label>Suit Filed or wilfil default should not be more than 0</label>
+            </value>
+            <value>
+                <fullName>Tele PD / Agency PD Negative</fullName>
+                <default>false</default>
+                <label>Tele PD / Agency PD Negative</label>
+            </value>
+            <value>
+                <fullName>Automatically withdrawn after 60 days</fullName>
+                <default>false</default>
+                <label>Automatically withdrawn after 60 days</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

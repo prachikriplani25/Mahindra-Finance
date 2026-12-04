@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Segment_Type__c</fullName>
+    <description>This field is used to capture the Income source</description>
+    <label>Customer Segment/Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Salaried</fullName>
+                <default>false</default>
+                <label>Salaried</label>
+            </value>
+            <value>
+                <fullName>SelfEmployedProfessional</fullName>
+                <default>false</default>
+                <label>Self Employed - Professional</label>
+            </value>
+            <value>
+                <fullName>SelfEmployedBusiness</fullName>
+                <default>false</default>
+                <label>Self Employed - Business</label>
+            </value>
+            <value>
+                <fullName>Agriculture</fullName>
+                <default>false</default>
+                <label>Agriculture</label>
+            </value>
+            <value>
+                <fullName>Non-Individual Corporate</fullName>
+                <default>false</default>
+                <label>Non-Individual Corporate</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Business</fullName>
+                <default>false</default>
+                <label>Business</label>
+            </value>
+            <value>
+                <fullName>Non Individual/Corporate</fullName>
+                <default>false</default>
+                <label>Non Individual/Corporate</label>
+            </value>
+            <value>
+                <fullName>Other Profile</fullName>
+                <default>false</default>
+                <label>Other Profile</label>
+            </value>
+            <value>
+                <fullName>EarnAndPay</fullName>
+                <default>false</default>
+                <label>Earn &amp; Pay</label>
+            </value>
+            <value>
+                <fullName>Self Employed Professional</fullName>
+                <default>false</default>
+                <label>Self Employed Professional</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

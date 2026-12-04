@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_NOC_Status_API__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field will disable NOC Status API</description>
+    <label>Disable NOC Status API</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

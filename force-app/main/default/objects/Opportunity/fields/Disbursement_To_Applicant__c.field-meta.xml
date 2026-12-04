@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disbursement_To_Applicant__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>UDBTEY-12364: In case of disbursement to co applicant this field will show which co- applicant.</description>
+    <label>Disbursement to Applicant</label>
+    <referenceTo>Applicant__c</referenceTo>
+    <relationshipLabel>Loan Applications (Disbursement to Co-Applicant)</relationshipLabel>
+    <relationshipName>Loan_Applications</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

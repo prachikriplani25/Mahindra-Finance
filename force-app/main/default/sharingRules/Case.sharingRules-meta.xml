@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>HelpDesk_Executive_Sharing</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>HelpDesk Executive Sharing</label>
+        <sharedTo>
+            <role>HelpDesk_Executive</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>CPC Activity</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>QC_User_Access</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>QC User Access</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>QC_Team_Leaders_Manager</roleAndSubordinatesInternal>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>CPC Activity</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

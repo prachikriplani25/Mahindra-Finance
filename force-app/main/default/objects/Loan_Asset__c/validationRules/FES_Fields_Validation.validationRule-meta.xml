@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FES_Fields_Validation</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Loan_Asset_Validation_Rules__c),
+$CustomMetadata.App_Constants__mdt.FES_Opportunity_Record_Types.Value__c =  Loan__r.RecordType.DeveloperName,
+OR(
+ ISNULL( TEXT(Asset_Delivered__c)),
+ ISNULL( TEXT(Subsidy_Approved__c )),
+ ISNULL( TEXT(Tractor_ownership__c )), 
+ ISNULL( TEXT(Add_on_Asset_Requirement__c)),
+ IF( TEXT(Subsidy_Approved__c) =&apos;Yes&apos;, 
+  OR(ISNULL( Subsidy_Eligibile_Amount__c ), 
+     ISNULL(  Subsidy_Scheme_Name__c  )), 
+ false) 
+ 
+)
+)</errorConditionFormula>
+    <errorMessage>The following fields are required: Asset Delivered, Subsidy Approved, Subsidy Eligible Amount, Subsidy Scheme Name, Add on Asset Requirement, Tractor ownership</errorMessage>
+</ValidationRule>

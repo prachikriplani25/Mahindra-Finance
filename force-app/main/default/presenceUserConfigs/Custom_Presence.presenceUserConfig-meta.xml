@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PresenceUserConfig xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assignments>
+        <profiles>
+            <profile>CPC User</profile>
+        </profiles>
+        <users>
+            <user>testcpcuser2@mmfsl.com</user>
+            <user>testcpcuser3@mmfsl.com</user>
+            <user>testcpcuser4@mmfsl.com</user>
+            <user>testcpcuser5@mmfsl.com</user>
+            <user>sgwheels@mahfin.abc</user>
+        </users>
+    </assignments>
+    <capacity>300</capacity>
+    <enableAutoAccept>true</enableAutoAccept>
+    <enableDecline>false</enableDecline>
+    <enableDeclineReason>false</enableDeclineReason>
+    <enableDisconnectSound>true</enableDisconnectSound>
+    <enableRequestSound>true</enableRequestSound>
+    <hasAfterConvoWorkTimer>false</hasAfterConvoWorkTimer>
+    <label>Custom Presence</label>
+</PresenceUserConfig>

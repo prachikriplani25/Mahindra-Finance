@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan__c</fullName>
+    <description>Loan these conditions/deviations apply to</description>
+    <label>Loan Application</label>
+    <referenceTo>Opportunity</referenceTo>
+    <relationshipLabel>Deviations &amp; Conditions</relationshipLabel>
+    <relationshipName>Deviations_Conditions</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

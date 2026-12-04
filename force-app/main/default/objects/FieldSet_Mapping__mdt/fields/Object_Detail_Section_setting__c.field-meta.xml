@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Object_Detail_Section_setting__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Object Detail Section setting</label>
+    <referenceTo>Object_Detail_Section_setting__mdt</referenceTo>
+    <relationshipLabel>Field Sets</relationshipLabel>
+    <relationshipName>Field_Sets</relationshipName>
+    <required>false</required>
+    <type>MetadataRelationship</type>
+    <unique>false</unique>
+</CustomField>

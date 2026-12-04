@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>UW_Asset_and_Loan_Details_Remarks__c</fullName>
+    <description>This field is created as part of MT -14404. This field will capture and store remarks by underwritter for Asset and Loan Details.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>UW Asset and Loan Details Remarks</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>User_Name__c</fullName>
+    <description>This field is used to form the user name.</description>
+    <externalId>false</externalId>
+    <formula>User__r.FirstName &amp; 
+IF(ISBLANK(User__r.MiddleName), &quot; &quot;, &quot; &quot; &amp; User__r.MiddleName &amp; &quot; &quot;) &amp; User__r.LastName</formula>
+    <label>User Name</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

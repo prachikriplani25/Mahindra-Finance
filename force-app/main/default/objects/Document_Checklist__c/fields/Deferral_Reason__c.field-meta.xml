@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Deferral_Reason__c</fullName>
+    <description>This field it to store Deferral Reason for Deferral Flow</description>
+    <label>Deferral Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Present Documents are expired</fullName>
+                <default>false</default>
+                <label>Present Documents are expired</label>
+            </value>
+            <value>
+                <fullName>Documents awaited from issuing authority</fullName>
+                <default>false</default>
+                <label>Documents awaited from issuing authority</label>
+            </value>
+            <value>
+                <fullName>Customer will apply for document &amp; provide</fullName>
+                <default>false</default>
+                <label>Customer will apply for document &amp; provide</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

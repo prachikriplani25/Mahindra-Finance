@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Percentage_Or_Amount</fullName>
+    <active>true</active>
+    <description>either percentage or amount should be present</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Installment_Payment_Validation_Rules__c),
+AND(ISNULL( Amount__c ),
+ISNULL( Percentage__c )))</errorConditionFormula>
+    <errorMessage>either percentage or amount should be present</errorMessage>
+</ValidationRule>

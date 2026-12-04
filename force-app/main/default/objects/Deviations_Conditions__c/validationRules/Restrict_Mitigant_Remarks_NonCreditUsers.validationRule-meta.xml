@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Mitigant_Remarks_NonCreditUsers</fullName>
+    <active>true</active>
+    <description>To allow the entry of mitigant remarks only for Credit users</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.DeviationsConditions_Validation_Rules__c),
+    ISCHANGED(Mitigant_Remarks__c),
+    NOT(CONTAINS($Label.Credit_Hirarchy_Roles, $UserRole.Name)),
+    NOT(TEXT(Loan__r.Credit_Approval_Status__c) = &apos;Assigned&apos;)
+)</errorConditionFormula>
+    <errorMessage>DC-ERR-4: Only Credit users are permitted to add Mitigant remarks when approval is Pending.</errorMessage>
+</ValidationRule>

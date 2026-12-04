@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>First_Credit_UW_Finish_Timestamp__c</fullName>
+    <description>the time stamp when the final credit is Approved for the first time.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>First Credit UW Finish Timestamp</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

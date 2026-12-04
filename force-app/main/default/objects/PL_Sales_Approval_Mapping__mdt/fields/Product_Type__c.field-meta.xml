@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Type__c</fullName>
+    <description>Exact Opportunity.PL_Product_Type__c value, All for every BPL product type, or Default for a fallback at the same approval level.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Applies to all BPL product types. Priority at the same approval level: exact Product Type, then All, then Default. No separate product allowlist is required.</inlineHelpText>
+    <label>Product Type</label>
+    <length>255</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

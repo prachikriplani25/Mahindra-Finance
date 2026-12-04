@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CPC1_Exit_Timestamp__c</fullName>
+    <description>This field is created as part of MT-8156. This field will be populated when FOS notification will be sent after CPC Tasks are completed at Post Sanction Stage.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>CPC1 Exit Timestamp</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

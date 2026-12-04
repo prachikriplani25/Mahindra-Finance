@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LMS_Process_Started__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This is created to store the LMS Status if started or not started</description>
+    <label>LMS Process Started</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

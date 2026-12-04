@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cumulative_Net_Disbursement_Amount__c</fullName>
+    <description>This field is a part for DN-422 user story. This field will be calculated in the case of multi asset and it will store Cumulative Net Disbursement Amount for all asset to be disbursed.</description>
+    <externalId>false</externalId>
+    <formula>If(NOT(ISBLANK(Assets_to_be_Disbursed__c)), 
+Assets_to_be_Disbursed__c *  Net_Disbursement_Amount__c ,
+Total_No_of_Units__c * Net_Disbursement_Amount__c )</formula>
+    <label>Cumulative Net Disbursement Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

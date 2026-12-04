@@ -1,0 +1,116 @@
+<apex:page controller="UndertakinCumDeclarationFormController" action="{!getWrapperData}" showHeader="false" renderAs="pdf" applyHtmlTag="false">
+    <apex:stylesheet value="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/Style.css')}"/>
+    <head>
+        <style>
+            @page {
+            margin-right:0.0in;
+            margin-top:0.0in;
+            margin-left:0.0in;
+            padding-right:0.0in;
+            padding-left:0.0in;
+            padding-top:0.0in;        
+            @bottom-left {
+            content: element(footer);
+            }
+            }
+            
+            div.footer {
+            display : block;
+            background-color : #E1E0E0;
+            height:100%;
+            position: running(footer);
+            }
+                         
+        </style>
+    </head>
+    
+    <body style="margin:40px; font-family:sans-serif; font-size:15px;">
+        <img src="https://mahindrafinservices--mflosdev--c.sandbox.vf.force.com/resource/1685453951000/Group9" width="100%" height="100%" 
+             style="position: fixed;background-repeat:repeat;left: 0in; top:0in; z-index:0"/>
+        
+        <div class="footer" style="text-align:center;">
+            <div style="Border:2px #D6002B solid; width:100%">
+            </div>
+            <apex:image url="{!$Resource.LocationImage}"/> &nbsp; Branch Address: {!undertakinCumDetails.branchAddress}
+            <br/>
+            <apex:image url="{!$Resource.PhoneImage}"/> Toll Free Number: 1800 233 1234 &nbsp; &nbsp; <apex:image url="{!$Resource.WebsiteImage}"/> Website: www.mahindraﬁnance.com
+            <br/>
+            <br/>
+        </div>
+        <div style="float:right;">
+            <apex:image url="{!$Resource.PdfMahindraLogo}"/>
+        </div>
+        <br/>
+        <br/>
+        <div>
+            <apex:image url="{!$Resource.redPath}" style="position:fixed; background-repeat:repeat; left: 0in; z-index:0"/>
+        </div>
+        <br/>
+        <br/>
+        <br/>
+        <div align="center" style="color:#D80028; font-weight:Bold; font-size:20px;">
+            Declaration cum Undertaking
+        </div>
+        <br/>
+        <br/>
+        <div style="text-align:justify;">
+            <div>
+            I/We Mr./Mrs./Ms.&nbsp;<u>{!undertakinCumDetails.applicantName}</u> &nbsp; age &nbsp;<u>{!undertakinCumDetails.applicantAge}</u> &nbsp; years, residing at &nbsp;<u>{!undertakinCumDetails.applicantAddress}</u> do
+            hereby state on solemn affirmation as under.
+        </div>
+        <br/>
+        <div>
+            I/We state that I/We have applied for a Loan from Mahindra And Mahindra Financial Services
+            Limited (MMFSL) and have submitted the following KYC documents to evaluate our
+            credentials and further state that there is a discrepancy/omission/addition/interchange in
+            styling my/our name in the respective KYC documents when compared with my/our Aadhar
+            document wherein my/our name has been recorded as &nbsp;<u>{!undertakinCumDetails.nameAadhaar}</u>
+        </div>
+         <br/>
+         <div>
+             I/We further state that my name in other KYC documents as detailed below are not matching
+             completely with my/our name as reﬂected in the Aadhar card due to the surname/middle
+             name/ﬁrst name getting interchanged.
+         </div>
+            <br/>
+            <div style="Border:0.5px #D80028 solid; padding:1%">
+                Name as per POI (Proof Of Identity) &nbsp;<u>{!undertakinCumDetails.namePOI}</u>
+            </div>
+            <div style="Border:0.5px #D80028 solid; padding:1%">
+                Name as per POA (Proof Of Address) &nbsp;<u>{!undertakinCumDetails.namePOA}</u>
+            </div>
+            <br/>
+            <div>
+                
+                I/We state that all the names reflected in the KYC documents are mine/ours notwithstanding
+                the discrepancy, I/We confirm that my/our name is &nbsp;<u>{!undertakinCumDetails.applicantName}</u>&nbsp; which
+                is reflected in Aadhar Card and other KYC documents also represents me/us or belongs to me.
+                There is no impersonation/duplication/forgery of any documents and I/We am/are under
+                obligation to honour all my/obligations and the dissimilarity of the names in the KYC
+                documents does not absolve me/us &nbsp;<u>{!undertakinCumDetails.nameAadhaar}</u>&nbsp;
+                (name as per Aadhar Card) S/O, D/O, W/O &nbsp;<u>{!undertakinCumDetails.applicantFatherSpouseName}</u> &nbsp;from any
+                contractual obligations irrespective of me /us executing the document in either of names as
+                per KYC document.
+                
+            </div>
+            <br/>
+            <div>
+                I hereby state that, the information furnished hereinabove is true and correct and I undertake
+                to indemnify and keep indemniﬁed <b>Mahindra &amp; Mahindra Financial Services Limited (MMFSL)</b>
+                in the event of loss, harm, charges, costs, expenses or damages that may incur on account of
+                non-availability of the foresaid identiﬁcation, age and address proofs as also if the aforesaid
+                declaration/information found to be false.
+            </div>
+            <br/>
+            <br/>
+            <div>
+                Date: &nbsp;<u>{!undertakinCumDetails.applicantCreatedDate}</u> &nbsp;
+            </div>
+            <br/>
+            <br/>
+            <div>
+                Signature:_________________
+            </div>
+        </div>
+    </body>
+</apex:page>

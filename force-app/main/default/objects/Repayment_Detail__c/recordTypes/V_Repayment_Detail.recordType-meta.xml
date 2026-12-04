@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>V_Repayment_Detail</fullName>
+    <active>true</active>
+    <description>This record type is used for udaan application</description>
+    <label>Repayment Detail</label>
+    <picklistValues>
+        <picklist>Broken_Period_Adjustment__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Graded_Based_On__c</picklist>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installment amount</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installment percentage recovery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Principal percentage recovery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step-up%2FStep-down percentage based</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Installment_Based_On__c</picklist>
+        <values>
+            <fullName>REPAYMENT_INSTALLMENT_BASED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>REPAYMENT_PER_MONTH_BASED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>REPAYMENT_RATE_BASED</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Installment_Mode__c</picklist>
+        <values>
+            <fullName>Advance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Arrear</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Installment_Type__c</picklist>
+        <values>
+            <fullName>Balloon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bullet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customized</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Equated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Equated installment%2FRentals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Graded installment%2FRental</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Equated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Structured</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Interest_Charge_Type__c</picklist>
+        <values>
+            <fullName>Adjust in first installment%2Frental</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Adjust in schedule</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Charge separately</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Moratorium_Type__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1-Days Based</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2-Moratorium in Principal Payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3-Adjust in First Installment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4-Adjust in Schedule</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5-Interest Capitalization</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6-Token Money</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Moratorium__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Non_Equated_Based_On__c</picklist>
+        <values>
+            <fullName>Instalment Amount Based</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instalment Percentage Based</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Principal Percentage Based</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step Up Percentage Based</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Repayment_Frequency__c</picklist>
+        <values>
+            <fullName>Half Yearly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Half-yearly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monthly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quarterly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quaterly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yearly</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

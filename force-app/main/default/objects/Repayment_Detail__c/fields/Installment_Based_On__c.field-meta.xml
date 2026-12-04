@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Installment_Based_On__c</fullName>
+    <label>Installment Based On</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>REPAYMENT_RATE_BASED</fullName>
+                <default>false</default>
+                <label>Rate based</label>
+            </value>
+            <value>
+                <fullName>REPAYMENT_INSTALLMENT_BASED</fullName>
+                <default>false</default>
+                <label>Installment/ Rental based</label>
+            </value>
+            <value>
+                <fullName>REPAYMENT_PER_MONTH_BASED</fullName>
+                <default>false</default>
+                <label>Per Month</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This Button is used to validate the QC fields and update the QC Approval status</description>
+    <flowDefinition>QC_Proceed</flowDefinition>
+    <label>Proceed</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

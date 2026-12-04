@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Requested_Loan_Amount_Field_Validation</fullName>
+    <active>true</active>
+    <description>To validate Requested Loan Amount field value</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Loan_Application_Validation_Rules__c),
+CONTAINS($CustomMetadata.App_Constants__mdt.Opportunity_Record_Types.Value__c, RecordType.DeveloperName),
+Requested_Loan_Amount__c &lt;= 0
+)</errorConditionFormula>
+    <errorMessage>LA-ERR-02 : Requested Loan Amount cannot be less than 0</errorMessage>
+</ValidationRule>

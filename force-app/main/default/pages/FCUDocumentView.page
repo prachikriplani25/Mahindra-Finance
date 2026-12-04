@@ -1,0 +1,163 @@
+<!--
+@description       : This VF Page is created to show base 64 string recieved as pdf using standard Object tag in HTML. We are showing spinner on load of page and once the javascript remoting
+gets the result from apex controller we are disabling it.
+@author            : Rohit Goel
+@group             : 
+@last modified on  : 26-09-2023
+@last modified by  : Rohit Goel
+-->
+<apex:page lightningStylesheets="true" id="PDFPage" controller="FCUDocumentViewController" showHeader="false" sideBar="false" >
+    <apex:slds ></apex:slds>
+    <style>
+        img{
+        margin: auto !important;
+        }
+        .formatpage {
+        display: inline-block;
+        width: 100vw;
+        height: 100vh;
+        }
+        #closeMsg {
+        margin-top: 50px;
+        text-align: center;
+        font-size: 16px;
+        }
+        .closeBtn {
+        background: rgb(181 28 44);
+        border: none;
+        color: #fff !important;
+        padding: 10px;
+        margin-top: 20px !important; 
+        }
+    </style>
+    
+    <div id="spinner" class="slds-hidden slds-spinner_container">
+        <div class="demo-only demo--inverse " style="height:30%;position:relative ">
+            <div role="status " class="slds-spinner slds-spinner_medium slds-spinner_brand ">
+                <span class="slds-assistive-text ">Loading</span>
+                <div class="slds-spinner__dot-a "></div>
+                <div class="slds-spinner__dot-b "></div>
+            </div>
+        </div>
+    </div>
+    <a href="" id="downloadFile" class="slds-hidden">download file</a>
+    <div id="closeMsg" class="close-content slds-hidden">
+        <p id="msg">{!$Label.FCU_IMG_DOWNLOAD_SUCCESS_MSG}</p>
+        <button class="closeBtn" onclick="window.close();">Close</button>
+    </div>
+    <body id="pdf">
+        <div id="errorMessage" style="font-size: 30px; text-align: center;padding-top: 10px;color: red;">
+        </div>        
+        <object id="objId" style="height:100vh;width:100vw">  
+        </object> 
+    </body>
+    
+    <script type="text/javascript">
+    
+    window.onload = function () {
+        var html1 = '';
+        // Getting the url from browser
+        var url_string = window.location.href;
+        // using URL object of javascript to get parameters passed to VF Page as we cant use getParameters function of Apex class when VF is embedded inside LWC
+        var url = new URL(url_string);
+        var recordId = url.searchParams.get("recordId");
+        var downloadURL = url.searchParams.get("downloadURL");
+        var JWTToken;
+        
+        document.getElementById("spinner").classList.remove('slds-hidden');
+        Visualforce.remoting.Manager.invokeAction(
+            '{!$RemoteAction.FCUDocumentViewController.getJWTToken}',recordId,
+            function (result, event) {
+                if (event.status) {
+                    JWTToken = result;
+                    document.getElementById("downloadFile").href = downloadURL + '&jwt=' + JWTToken; 
+                    document.getElementById("downloadFile").click();
+                    setTimeout(function () {
+                        document.getElementById("closeMsg").classList.remove('slds-hidden');
+                        document.getElementById("spinner").classList.add('slds-hidden');
+                    }, 5000);
+                }else{
+                    if(event.statusCode!=200){
+                        document.getElementById("spinner").classList.add('slds-hidden');
+                        document.getElementById("closeMsg").classList.remove('slds-hidden');
+                        document.getElementById("msg").innerHTML="{!$Label.FCU_IMG_DOWNLOAD_ERROR_MSG}";
+                    }
+                }}
+        )
+        
+    }
+    
+    function downloadFile(base64String) {
+        const fileExtension = getFileExtension(base64String);
+        
+        if (fileExtension === 'unknown') {
+            document.getElementById("msg").innerHTML = "{!$Label.FCU_Image_Download_Error_Msg}";
+            return;
+        }
+        
+        // Remove data URI scheme if present
+        const base64Data = base64String.replace(/^data:image\/\w+;base64,/, '');
+        
+        // Decode base64 string
+        const binaryData = atob(base64Data);
+        
+        // Create a Uint8Array from binary data
+        const uint8Array = new Uint8Array(binaryData.length);
+        for (let i = 0; i < binaryData.length; i++) {
+            uint8Array[i] = binaryData.charCodeAt(i);
+        }
+        
+        // Create a Blob from Uint8Array
+        const blob = new Blob([uint8Array], { type: `image/${fileExtension}` });
+        
+        // Create a download link
+        const downloadLink = document.createElement('a');
+        downloadLink.href = URL.createObjectURL(blob);
+        
+        const currentDate = new Date();
+
+        // Get a string representation in the user's local time zone
+        const dateTimeString = currentDate.toLocaleString();
+        const regex = /[,\s!@#$%^&*()_+{}\[\]:;<>,.?~\\/-]/g;
+
+        // Format the date/time as a string (adjust the format as needed)
+        const formattedDate = dateTimeString.replace(regex, '_');
+
+        downloadLink.download = `Document_Checklist_${formattedDate}.${fileExtension}`;
+        
+        // Append the link to the document and trigger the download
+        document.body.appendChild(downloadLink);
+        downloadLink.click();
+        
+        // Clean up
+        document.body.removeChild(downloadLink);
+        URL.revokeObjectURL(downloadLink.href);
+    }
+
+    function getFileExtension(base64String) {
+        // Remove data URI scheme if present
+        const base64Data = base64String.replace(/^data:image\/\w+;base64,/, '');
+        
+        // Decode base64 string
+        const binaryData = atob(base64Data);
+        
+        // Get the first two bytes (magic number) to identify the image format
+        const magicNumber = binaryData.charCodeAt(0).toString(16) + binaryData.charCodeAt(1).toString(16);
+        
+        // Map common magic numbers to image formats
+        const magicNumberMap = {
+            '8950': 'png',
+            'ffd8': 'jpg',
+            '4749': 'gif',
+            '424d': 'bmp',
+            '2550': 'pdf'
+            // Add more magic numbers as needed
+        };
+        
+        // Determine file format
+        const fileFormat = magicNumberMap[magicNumber];
+        
+        return fileFormat || 'unknown';
+    }
+    </script>
+</apex:page>

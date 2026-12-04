@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tab_Name__c</fullName>
+    <description>Enter the Tab Name on which this metadata should render and same should be the Design Attribute of the component on Record Page.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Enter the Tab Name on which this metadata should render and same should be the Design Attribute of the component on Record Page.</inlineHelpText>
+    <label>Tab Name</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

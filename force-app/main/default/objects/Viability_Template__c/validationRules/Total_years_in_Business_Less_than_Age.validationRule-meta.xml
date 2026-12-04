@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_years_in_Business_Less_than_Age</fullName>
+    <active>false</active>
+    <description>To validate if the total years in business/profession is less than Age</description>
+    <errorConditionFormula>AND(
+ISPICKVAL(Customer_Segment_Type__c, &apos;SelfEmployedBusiness&apos;),
+
+OR(
+VALUE(TEXT(Total_years_in_Profession__c))  &gt;  Applicant__r.Age__c ,
+VALUE(TEXT(Total_years_in_Profession__c)) &lt; 0
+),
+
+NOT( $Setup.Bypass_Validation_Rules__c.Viability_Template_Validation_Rules__c
+)
+
+)</errorConditionFormula>
+    <errorMessage>VT-ERR-05 : Total years in Business/Profession should be greater than 0 and less than Applicant&apos;s age</errorMessage>
+</ValidationRule>

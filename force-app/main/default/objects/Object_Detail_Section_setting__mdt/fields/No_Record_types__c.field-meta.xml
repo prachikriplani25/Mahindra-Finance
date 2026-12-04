@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Record_types__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>this will be marked true if there are no record types in Object</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Mark true if no record types in object.</inlineHelpText>
+    <label>No Record Types</label>
+    <type>Checkbox</type>
+</CustomField>

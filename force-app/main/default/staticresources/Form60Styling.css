@@ -1,0 +1,71 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  table, th, td {
+    border: 1px solid black;
+    padding: 5px;
+    
+  }
+    .blank_row
+{
+  height: 20px !important; /* overwrites any other rules */
+  
+}
+  .center {
+    text-align: center;
+  }
+      .fontStyle {
+          color: #313133;
+          font-size : 12px;
+          font-family: sans-serif;
+          letter-spacing: 0px;            
+          }
+          
+          .fontColor{
+          color: #313133;
+          }
+          
+          .fontSize{
+          font-size : 12px;             
+          }
+          .page3fontSize{
+          font-size : 10px;             
+          }
+          
+          .fontFamily{
+          font-family:sans-serif;
+          }
+          
+          .fontBold {
+          font-weight :bold;
+          }
+        .square-icon {
+          width: 7px;
+          height: 7px;
+          background-color: transparent;
+          border: 1px solid black;
+    display: inline-block;
+      }
+      .checkbox-container {
+          display: inline-block;
+          align-items: center;
+      }
+
+      .checkbox-icon {
+          width: 16px;
+          height: 10px;
+          background-color: transparent;
+          margin-right: 5px;
+    display: inline-block;
+      }
+    .text {
+font-size: 12px;
+padding-left: 20px;
+}
+
+.custom-background {
+    background-color: #FFFDD0;
+ 
+}

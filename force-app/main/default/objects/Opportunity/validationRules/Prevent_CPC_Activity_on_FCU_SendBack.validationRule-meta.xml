@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_CPC_Activity_on_FCU_SendBack</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+NOT(  $Setup.Bypass_Validation_Rules__c.Loan_Application_Validation_Rules__c 
+),
+    ISPICKVAL(StageName, &apos;Post Sanction&apos;),
+    ISPICKVAL(FCU_Status__c, &apos;FCU Send Back&apos;),
+    ISPICKVAL(Sub_Stage__c, &apos;CPC Verification&apos;),
+    OR(
+$Profile.Name = $CustomMetadata.App_Constants__mdt.Activity_History_CPC_Profile.Value__c ,
+$Profile.Name = $CustomMetadata.App_Constants__mdt.Quality_Control_User.Value__c
+),
+    OR(
+        ISCHANGED(Documents_CPCRemarks__c),
+        ISCHANGED(Cash_Flow_Details_CPCRemarks__c),
+        ISCHANGED(Margin_Amount_Details_CPCRemarks__c),
+        ISCHANGED(Post_Sanction_Validation_CPC_Remarks__c),
+        ISCHANGED(Cash_Flow_Details_QCRemarks__c),
+        ISCHANGED(Documents_QCRemarks__c),
+        ISCHANGED(Margin_Amount_Details_QC_Remarks__c),
+        ISCHANGED(Documents_SendBack__c),
+        ISCHANGED(Cash_Flow_Details_SendBack__c),
+        ISCHANGED(Margin_Amount_Details_SendBack__c),
+        ISCHANGED(Post_Sanction_Additional_Send_Back__c),
+        ISCHANGED(Cash_Flow_Details_QC_SendBack__c),
+        ISCHANGED(Documents_QC_SendBack__c),
+        ISCHANGED(Margin_Amount_Details_QC_SendBack__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>This case has been sent back by RCU, please stop processing of this application</errorMessage>
+</ValidationRule>

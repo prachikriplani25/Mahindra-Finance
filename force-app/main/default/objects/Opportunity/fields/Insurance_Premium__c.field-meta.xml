@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insurance_Premium__c</fullName>
+    <description>This field sum up the premium of insurance product where add to loan is yes</description>
+    <inlineHelpText>This is sum of insurance add on where Add to Loan is Yes</inlineHelpText>
+    <label>Total Add-On Insurance Finance Amount</label>
+    <summarizedField>Add_On_Product__c.Premium__c</summarizedField>
+    <summaryFilterItems>
+        <field>Add_On_Product__c.Add_to_Loan__c</field>
+        <operation>equals</operation>
+        <value>Yes</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>Add_On_Product__c.Is_Active__c</field>
+        <operation>equals</operation>
+        <value>True</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>Add_On_Product__c.Add_On_Product_Type__c</field>
+        <operation>equals</operation>
+        <value>Insurance</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Add_On_Product__c.Loan__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

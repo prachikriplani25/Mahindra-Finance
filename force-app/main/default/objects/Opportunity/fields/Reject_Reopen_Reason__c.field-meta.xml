@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reject_Reopen_Reason__c</fullName>
+    <description>Reason for reopening a rejected application.</description>
+    <label>Reject Reopen Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Changes in Asset , Loan or Tenure details</fullName>
+                <default>false</default>
+                <label>Changes in Asset , Loan or Tenure details</label>
+            </value>
+            <value>
+                <fullName>Addition of Co Borrower</fullName>
+                <default>false</default>
+                <label>Addition of Co Borrower</label>
+            </value>
+            <value>
+                <fullName>Additional income proof provided</fullName>
+                <default>false</default>
+                <label>Additional income proof provided</label>
+            </value>
+            <value>
+                <fullName>Additional Banking provided</fullName>
+                <default>false</default>
+                <label>Additional Banking provided</label>
+            </value>
+            <value>
+                <fullName>Recommendation by Business</fullName>
+                <default>false</default>
+                <label>Recommendation by Business</label>
+            </value>
+            <value>
+                <fullName>Justification / documentation provided for Bureau match</fullName>
+                <default>false</default>
+                <label>Justification / documentation provided for Bureau match</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

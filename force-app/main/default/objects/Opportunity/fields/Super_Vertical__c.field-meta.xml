@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Super_Vertical__c</fullName>
+    <description>This field is created as part of MT-12700. This field will be synced by FOS along with Sector in case of DMT Cases.</description>
+    <label>Super Vertical</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BLM</fullName>
+                <default>false</default>
+                <label>BLM</label>
+            </value>
+            <value>
+                <fullName>BAU</fullName>
+                <default>false</default>
+                <label>BAU</label>
+            </value>
+            <value>
+                <fullName>BFE</fullName>
+                <default>false</default>
+                <label>BFE</label>
+            </value>
+            <value>
+                <fullName>BRE</fullName>
+                <default>false</default>
+                <label>BRE</label>
+            </value>
+            <value>
+                <fullName>BDM</fullName>
+                <default>false</default>
+                <label>BDM</label>
+            </value>
+            <value>
+                <fullName>BSO</fullName>
+                <default>false</default>
+                <label>BSO</label>
+            </value>
+            <value>
+                <fullName>BCV</fullName>
+                <default>false</default>
+                <label>BCV</label>
+            </value>
+            <value>
+                <fullName>BPL</fullName>
+                <default>false</default>
+                <label>BPL</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

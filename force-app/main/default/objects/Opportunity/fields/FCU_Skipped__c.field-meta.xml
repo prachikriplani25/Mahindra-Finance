@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Skipped__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field will be marked as TRUE, if there are no managers available for the FCU Branch.</description>
+    <label>RCU Skipped?</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

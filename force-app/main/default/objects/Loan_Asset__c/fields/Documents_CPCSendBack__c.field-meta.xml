@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Documents_CPCSendBack__c</fullName>
+    <description>This field is created as part of MT-11430. This field will hold Loan Asset Related Document which CPC will verify and may send back</description>
+    <label>Documents Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>Work order document</fullName>
+                <default>false</default>
+                <label>Work order document</label>
+            </value>
+            <value>
+                <fullName>DL mandatory</fullName>
+                <default>false</default>
+                <label>DL mandatory</label>
+            </value>
+            <value>
+                <fullName>RC/mParivahan/Form6B</fullName>
+                <default>false</default>
+                <label>RC/mParivahan/Form6B</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ReferenceMobileNumber1_Field_Validation</fullName>
+    <active>true</active>
+    <description>To validate  Reference Mobile Number 1 Field</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Query_Verification_Validation_Rules__c),
+NOT(ISBLANK(Reference_Mobile_Number_1__c)),
+NOT (
+AND(
+LEN(Reference_Mobile_Number_1__c)=10,
+OR(
+BEGINS(Reference_Mobile_Number_1__c,&apos;6&apos;),
+BEGINS(Reference_Mobile_Number_1__c,&apos;7&apos;),
+BEGINS(Reference_Mobile_Number_1__c,&apos;8&apos;),
+BEGINS(Reference_Mobile_Number_1__c,&apos;9&apos;)
+)
+)
+)
+)</errorConditionFormula>
+    <errorMessage>QV-ERR-02 : Reference Mobile Number 1 should be 10 digit and can only starts with 6/7/8/9</errorMessage>
+</ValidationRule>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document_Checklist__c</fullName>
+    <description>MT-924: Relation between Document Checklist</description>
+    <label>Document Checklist</label>
+    <referenceTo>Document_Checklist__c</referenceTo>
+    <relationshipLabel>Signer Status</relationshipLabel>
+    <relationshipName>Signer_Status</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

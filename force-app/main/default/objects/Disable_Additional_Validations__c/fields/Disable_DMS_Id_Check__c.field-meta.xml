@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_DMS_Id_Check__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This is added as part of MT-17383, This is to control the validation for DMS id check</description>
+    <label>Disable DMS Id Check</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

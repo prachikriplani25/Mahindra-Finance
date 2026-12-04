@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_No_of_Years_in_Residence__c</fullName>
+    <description>This field is created to capture the No of Years in Residence from FCU</description>
+    <label>No of Years in Residence</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>less then 6 months</fullName>
+                <default>false</default>
+                <label>less then 6 months</label>
+            </value>
+            <value>
+                <fullName>6 months to 12 months</fullName>
+                <default>false</default>
+                <label>6 months to 12 months</label>
+            </value>
+            <value>
+                <fullName>1 year to 2 years</fullName>
+                <default>false</default>
+                <label>1 year to 2 years</label>
+            </value>
+            <value>
+                <fullName>2 years to 3 years</fullName>
+                <default>false</default>
+                <label>2 years to 3 years</label>
+            </value>
+            <value>
+                <fullName>3years to 5 years</fullName>
+                <default>false</default>
+                <label>3years to 5 years</label>
+            </value>
+            <value>
+                <fullName>above 5 years</fullName>
+                <default>false</default>
+                <label>above 5 years</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

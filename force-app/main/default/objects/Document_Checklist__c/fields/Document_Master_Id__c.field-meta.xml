@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document_Master_Id__c</fullName>
+    <description>This field is used to send in response to FOS</description>
+    <externalId>false</externalId>
+    <formula>Document_Master__r.Document_ID__c</formula>
+    <label>Document Master Id</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

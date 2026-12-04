@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Asset_Uneditable_Fields_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Loan_Asset_Validation_Rules__c), Not( $Profile.Name == &apos;Salesforce API Only System Integrations&apos;),
+OR(
+AND( ISCHANGED( Variant__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( Asset_Cost__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( Loan__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( Name ) == TRUE, ISNEW() == FALSE)
+)
+)</errorConditionFormula>
+    <errorMessage>LA-ERR-3 : These Fields are uneditable Loan Asset Name, Loan Application, Variant, Asset Cost</errorMessage>
+</ValidationRule>

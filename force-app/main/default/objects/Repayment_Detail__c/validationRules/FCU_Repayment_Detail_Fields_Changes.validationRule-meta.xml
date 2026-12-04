@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Repayment_Detail_Fields_Changes</fullName>
+    <active>true</active>
+    <description>This Validation rule is to block Update in required fields in FCU</description>
+    <errorConditionFormula>IF( AND(RecordType.DeveloperName==&apos;FCU_Repayment_Detail&apos;, NOT( $Setup.Bypass_Validation_Rules__c.FCU_Repayment_Detail_Validation_Rules__c ), OR($Profile.Name ==&apos;FCU OneApp Salesforce User&apos;, $Profile.Name ==&apos;FCU Portal User&apos;) ),OR(ISCHANGED( Loan_Application__c ), ISCHANGED( Finance_Amount__c), ISCHANGED(  Tenure_in_months__c  ), ISCHANGED(  Repayment_Frequency__c ), ISCHANGED( Rate__c ), ISCHANGED( Installment_Mode__c ), ISCHANGED(  Moratorium__c ), ISCHANGED( Broken_Period_Adjustment__c ), ISCHANGED( First_Installment_Month__c ), ISCHANGED( Finance_Charges__c ), ISCHANGED( Installment_Type__c )), false)</errorConditionFormula>
+    <errorMessage>APP-ERR01-FCU: Loan Application, Finance Amount, Repayment Frequency, Tenure(in months), Rate %, Installment Mode, Broken Period Adjustment, Moratorium, First Installment Month, Finance Charges, and Installment Type fields are not allowed to be edited.</errorMessage>
+</ValidationRule>

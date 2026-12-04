@@ -1,0 +1,658 @@
+<apex:page controller="SanctionLetterController" action="{!getWrapperData}" applyHtmlTag="false" showHeader="false" renderAs="pdf">
+    <apex:stylesheet value="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/Style.css')}"/>
+    <apex:stylesheet value="https://fonts.googleapis.com/css2?family=Georama:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"/>
+    <head>
+        <style>
+            @page {
+            margin-right:0.0in;
+            margin-top:0.0in;
+            margin-left:0.0in;
+            padding-right:0.0in;
+            padding-left:0.0in;
+            padding-top:0.0in;        
+            @bottom-left {
+            content: element(footer);
+            }
+            }
+            
+            div.footer {
+            display : block;
+            background-color : #E1E0E0;
+            height:100%;
+            position: running(footer);
+            }
+            
+            #content{
+            text-align:justify;
+            font-size:13px; 
+            font-family:Arial Unicode MS;
+            }
+            
+            .hstyle{
+            margin:0px; 
+            padding:0px;
+            }
+            
+            .ulstyle{
+            list-style:none;
+            }
+            
+            .tdstyle{
+            font-weight:500;
+            }
+            
+            .divstyle{
+            
+            Border : 0.5px #D6002B solid;
+            text-align:Left;
+            margin-bottom:5px;
+            padding:5px;
+            
+            }
+            .letterLowerList{
+            list-style-type: lower-alpha;
+            line-height:18px;
+            }
+            .letterUpperList{
+            list-style-type: upper-alpha;
+            }
+        </style>
+    </head>
+    
+    <body style="margin:40px; font-family:GeoramaRegular; font-size:13px;">
+        <img src="https://mahindrafinservices--mflosdev--c.sandbox.vf.force.com/resource/1685453951000/Group9" width="100%" height="100%" 
+             style="position: fixed;background-repeat:repeat;left: 0in; top:0in; z-index:0"/>
+        
+        <div class="footer" style="text-align:center;">
+            <div style="Border:2px #D6002B solid; width:100%">
+            </div>
+            <apex:image url="{!$Resource.LocationImage}"/> &nbsp; Branch Address: {!sanctionLetterDetails.branchAddress}
+            <br/>
+            <!-- Website: www.mahindrafinance.com its removed fetching it from metadata -->
+            <apex:image url="{!$Resource.PhoneImage}"/> Toll Free Number: {!sanctionLetterDetails.tollFreeNumber} &nbsp; &nbsp; <apex:image url="{!$Resource.WebsiteImage}"/> {!sanctionLetterDetails.website} 
+            <br/>
+            <br/>
+        </div>
+        <div style="float:right;">
+            <apex:image url="{!$Resource.PdfMahindraLogo}"/>
+        </div>
+        <br/>
+        <br/>
+        <div>
+            <apex:image url="{!$Resource.redPath}" style="position:fixed; background-repeat:repeat; left: 0in; z-index:0"/>
+        </div>
+        <div align="center" style="color:#D80028; font-weight:Bold; font-size:20px; font: Georama; letter-spacing: 0.22px;">
+            Sanction Letter/Key Fact Sheet (KFS)
+        </div>
+        <br/>
+        <br/>
+        <br/>
+        <div>
+            Applicant <span style="margin-right: 450px;"></span> Date:&nbsp;<u>{!sanctionLetterDetails.applicationDate}</u><br/>
+            To,
+        </div> 
+        <div>
+            <table style="max-width:40%;">
+                <tr>
+                    <td style="border:none"> <div style="padding-top:20px;border-bottom: 1px solid black !important; ">{!sanctionLetterDetails.applicantName}</div>
+                    </td>
+                </tr> 
+                <tr>
+                    <td style="border:none">
+                    <div  style="padding-top:20px;border-bottom: 1px solid black !important; "/>
+                    </td>
+                </tr>  
+            </table>  
+        </div>
+        <br/>
+        <div style="font-size:13px;">
+            Dear Sir/Madam,   
+        </div>
+        <br/>
+        <div id="content">
+            With reference to your Application Reference Number {!sanctionLetterDetails.loanReferenceNumber} dated {!sanctionLetterDetails.applicationDate}, 
+            we are glad to inform you that the loan application with the below details is approved. Please convey
+            your acceptance of this sanction letter within 30 days, failing which this sanction letter shall stand
+            withdrawn unless otherwise extended by Mahindra &amp; Mahindra Financial Services Ltd (MMFSL).
+        </div>
+        <br/>
+        <div style="Border:0.5px #D80028 solid; padding:10px; font-size:13px;">
+            <div>
+                Applicant Name &amp; Address:     <u><span style="width:100px;">{!sanctionLetterDetails.applicantName},{!sanctionLetterDetails.applicantAddress}</span></u>
+            </div> 
+            <br/>
+            <div>
+                Co Applicant Name &amp; Address:    <u>{!sanctionLetterDetails.coApplicantName},{!sanctionLetterDetails.coApplicantAddress}</u>
+            </div>
+            <br/>
+            <div>
+                Guarantor Name &amp; Address:     <u>{!sanctionLetterDetails.guarantorName},{!sanctionLetterDetails.guarantorAddress}</u>
+            </div>
+            <br/>
+        </div>
+        <br/>
+        <div style="font-weight:900; color:#1A1818;">
+            <h3 class="hstyle" >Sanction Terms:</h3>
+        </div>
+        <div style="page-break-after:always;">
+            <table style="color:#1A1818; font-size:13px; width:100%">
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">
+                            Loan Application (Reference Number)
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.loanReferenceNumber}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">
+                            Registered Place of Business for GST
+                        </h4> 
+                    </td>
+                    <td>
+                         {!sanctionLetterDetails.registeredPlaceOfBusinessForGst}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">
+                            Dealer Name &amp; Code
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.dealerNameandCode}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Seller Name and Address
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.sellerNameAndAddress} 
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">
+                            Description of Product Financed Make
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.loanAsset}
+                        
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">
+                            Invoice Value (in <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>) of product financed
+                        </h4>
+                    </td>
+                    <td>
+                        	{!sanctionLetterDetails.loanAssetCost}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Down payment/Margin Amount (in <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>)
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.downPaymentOrMarginAmount}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Net Finance Amount on product financed
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.netFinanceAmountOnProductFinanced}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Add on Details
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.addOn}
+                    </td >
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Add on - 1 ____________________<apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.addOns[0]}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Add on - 2 ____________________<apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.addOns[1]}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Add on - 3 ____________________<apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.addOns[2]}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Gross Finance Amount (in &nbsp;<apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>)
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.grossFinanceAmount}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Upfront non-refundable Charges (in &nbsp; <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>)
+                        </h4>
+                    </td>
+                    <td>
+                        <!-- its a header We dont need to add anything here-->
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Processing Charges
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.processingCharges}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Document Charges
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.documentCharges}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Stamp Duty Charges
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.stampDutyCharges}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Other Charges – Details to be provided
+                            <!-- Total Interest charged during the entire tenor of loan (in rupees):--> </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.otherCharges}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Vehicle Insurance (in &nbsp; <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>)
+                        </h4>
+                    </td>
+                    <td>
+                        <!--The Vehicle Insurance details are not captired as part of the journey  -->
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">MLS Premium (in &nbsp; <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>)
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.mlsPremium}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">MAS Premium (in &nbsp; <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>)
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.masPremium}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Advance EMI Amount (in &nbsp; <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>)
+                        </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.advanceEmiAmount} 
+                    </td>
+                </tr>
+            </table>
+        </div>    
+        <div style="margin-top:10%;page-break-after:always;">
+            <div>
+                <apex:image url="{!$Resource.redPath}" style="position:fixed; background-repeat:repeat; left: 0in; z-index:0"/>
+            </div>
+            <br/>       
+            <table style="color:#1A1818; font-size:13px; width:100%">
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Net Disbursement </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.netDisbursement}  
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Annualised Interest Rate (% p.a.) </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.rate}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Repayment Frequency </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.repaymentFrequency} 
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">No of Instalments for Repayment </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.noOfInstalmentsForRepayment} 
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Amount of each Instalment of (EMI) <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>
+                            If structured - Refer Annexure 1 </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.installmentAmount}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Total amount to be repaid by the borrower (in &nbsp; <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>) </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.totalAmounttobePaidbyBorrower}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdstyle">
+                        <h4 style="margin:0px; padding:0px;">Total interest to be charged during the tenure
+                            of the loan (in &nbsp; <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>) </h4>
+                    </td>
+                    <td>
+                        {!sanctionLetterDetails.totalInterestToBePaidByBorrower} 
+                    </td>
+                </tr>
+                
+            </table>
+            
+            <div style='margin-top:15px;'>
+                <h3 class="hstyle" >General terms and conditions:</h3>
+            </div>
+            <br/>
+            <div style='margin-left:4%;margin-right:4%;margin-top:-5px!important;'>
+                <ul class="letterLowerList">
+                    <li style='margin-left:-4%;margin-right:-4%'>Rate of Additional Interest in case of delayed payments : {!sanctionLetterDetails.rateOfAdditionalInterest}% p.m. on the default amount for the period of default.</li>
+                    <li style='margin-left:-4%;margin-right:-4%'>Details of other contingent charges:</li>
+                    <li style="list-Style:none; margin-left:-65px;">
+                        <div style="padding-bottom:2px;">
+                            <table style="font-size:13px; width:100%">
+                                <tr>
+                                    <td>Fess Charges</td>
+                                    <td>Amount(in &nbsp; <apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/>)</td>
+                                </tr>
+                                <tr>
+                                    <td>Cheque/ECS/NACH Bounce Charges.</td>
+                                    <td><apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/> {!sanctionLetterDetails.chequeEcsNachBounceCharges}/- per instance</td> 
+                                    <!-- <td>₹500/- per instance</td> -->
+                                </tr>
+                                <tr>
+                                    <td>Pre-closure Charges</td>
+                                    <td>
+                                        a. No foreclosure allowed within 6 months from the date Agreement
+                                        <br/>
+                                        b. 6% of Principal Outstanding for preclosure within 24 months
+                                        <br/>
+                                        c. 3% of principal outstanding for pre-closure post 24 months                                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Repayment Instrument Swap Charges</td>
+                                    <td><apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/> {!sanctionLetterDetails.repaymentInstrumentSwapCharges}/-per Swap</td>
+                                    <!--- <td>₹1000/-per Swap</td> -->
+                                </tr>
+                                <tr>
+                                    <td>Statement of Accounts (SOA)</td>
+                                    <td><apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/> {!sanctionLetterDetails.statementOfAccount}/-</td>
+                                    <!-- <td>₹250/-</td> -->
+                                </tr>
+                                <tr>
+                                    <td>Collection Visit</td>
+                                    <td><apex:image url="{!URLFOR($Resource.ZipMahindra, 'ZipMahindra/rupee.png')}" width="8px" height="8px"/> {!sanctionLetterDetails.collectionVisit}/- per transaction</td>
+                                    <!-- <td>₹200/- per transaction</td> -->
+                                </tr>
+                            </table>
+                        </div>
+                        <div style="margin-top:15px">
+                            All above charges are exclusive of GST and any other Government Tax as applicable. Further, the
+                            above-mentioned charges are not exhaustive, and the borrower is required to refer to the company’s
+                            website www.mahindrafinance.com for a list of applicable charges and fees and also for any
+                            changes/revisions/modifications done from time to time. The company also undertakes to
+                            communicate to the borrower of any revision by way of SMS or Email or through WhatsApp
+                            Messaging and such revision would be always on a prospective basis unless the charges are
+                            prescribed by Regulation and are required to be recovered instantaneously.
+                        </div>
+                        
+                        <div style="margin-top:15px">
+                            Borrowers agrees, accepts and acknowledges that lender shall be within its legal right and liberty to
+                            levy interest from the date of disbursement of the loan and also to ensure instalment cycles and
+                            dates have a fixed schedule, shall calculate interest for the period between the disbursement date
+                            and the first instalment date and charge interest at the 
+                            <span style='color:red;'>annualized interest</span>
+                            rate, which is to be paid
+                            <span style='color:red;'> along with the first instalment</span> 
+                            or could be adjusted from the amount to be paid to the dealer and for
+                            this purpose, the disbursement of the loan date shall be the date of issue of delivery order to the
+                            Dealer/Seller of the Vehicle.                        
+                        </div> 
+                    </li>       
+                </ul>
+            </div>
+            <br/>   
+            <div>
+                <h3 class="hstyle" > General Disclosures:</h3>
+            </div>
+            <ul class="letterLowerList" style="text-align:justify; margin-bottom:2px">
+                <li>
+                    Cooling Off Period: Borrower shall have the right to terminate the loan agreement, without
+                    quoting any reason/explanation within 5 working days from the date of agreement (hereinafter
+                    referred to as Cooling Off Period). However, in case the borrower exercises the right of the above
+                    termination, the borrower shall be charged a rate of interest at the Annualised Interest Rate
+                    specified above from the date of disbursement till the date of termination. The borrower should
+                    note that non-refundable processing fees and other non-refundable charges shall be retained by
+                    the company.
+                </li>
+                <li >
+                    Authorised Recovery Agent/Agency: For an updated list of authorized Agent/Agency to be used
+                    by the company for assistance in the loan recovery process – please refer website of the company –
+                    www.mahindrafinance.com
+                </li>
+            </ul>
+        </div>
+        
+        <div style="margin-top:10%; page-break-after:always;">
+            <div>
+                <apex:image url="{!$Resource.redPath}" style="position:fixed; background-repeat:repeat; left: 0in; z-index:0"/>
+            </div>
+            <br/>  
+            <div style="margin:0px;">
+                <ul class="letterLowerList" style="text-align:justify; margin-bottom:2px">
+                    <li>
+                        In respect of cash deposit of repayment, either to the recovery agent or through any company
+                        official, borrowers are required to insist for the issuance of cash receipt.
+                    </li>
+                    <li>
+                        Upon payment of all stipulated installments and charges and closure of the facility with MMFSL
+                        and there being no dues to Mahindra group, MMFSL undertakes to issue NOC towards the
+                        release of charges on the vehicle within 30 days from such closure.
+                    </li>
+                    <li>
+                        For any grievances, the borrower may write to: Grievance Redressal Officer, Mahindra &amp; Mahindra
+                        Financial Services Ltd, 3rd floor, Agastya Corporate Park, Piramal Amity Building, Kurla (W),
+                        Mumbai - 400022, Email ID grievanceredressal_mmfsl@mahindra.com
+                    </li>
+                </ul>
+            </div>
+            <br/>
+            <div>
+                <div>
+                    <h3 class="hstyle" >Other Disclosures:</h3>
+                </div>
+                <ul style="list-style:none; margin-left:3%; text-align:justify">
+                    <ul class="letterLowerList">
+                        <li>
+                            The annualized rate of interest has been arrived at based on the weighted average cost of funds,
+                            administrative costs, risk premium and profit margin.
+                        </li>
+                        <li>
+                            The decision to give loan and the interest rate applicable to each loan account is assessed on a
+                            case to case basis, based on multiple parameters such as the type of the asset (product financed),
+                            borrower profile and repayment capacity, borrower’s other financial commitments, past repayment
+                            track record, if any, the security for the loan as represented by the underlying assets, loan to
+                            value ratio, mode of repayment, tenure of the loan, geography (location) of the borrower, end use
+                            of Product Financed etc.
+                        </li>
+                        <li>
+                            Borrower agrees that, in case of equated monthly instalments (EMI), the breakup of the instalment
+                            into principal and interest would be provided by MMFSL as a separate communication post issuance
+                            of Delivery Order.
+                        </li>
+                    </ul>   
+                </ul>
+            </div>
+            <br/>
+            <div style="margin-left:3%;">
+                <div>
+                    For Mahindra &amp; Mahindra Financial Services Ltd.
+                </div>
+                <br/>
+                <div>
+                    Signature: ____________
+                </div>
+                <br/>
+                <br/>
+                <div style="Border:0.5px #D80028 Solid; text-Align:center; color:#D6002A; font-weight:4px; padding:7px;">
+                    <b> Acceptance</b>
+                </div>
+                <br/>
+                <div style="text-align:justify;">
+                    I/We__________________________________________________________________hereby confirm that
+                </div>
+                <div style="margin-top:1%;">
+                    I/We understand all the above terms and accept this offer.
+                </div>
+                <div style="margin-top:5%;" >                    
+                    <div>
+                        Signature of Borrower: __________________
+                    </div>
+                    <br/>
+                    <div>
+                        Signature of Co-Borrower: __________________
+                    </div>
+                    <br/>
+                    <div>
+                        Signature of Guarantor: __________________
+                    </div>
+                    <br/>
+                </div>   
+            </div>
+        </div>
+        <div style="margin-top:10%; page-break-after:always;">
+            <div style="float:right;">
+                <apex:image url="{!$Resource.PdfMahindraLogo}"/>
+            </div>
+            <br/>    
+            <div style="padding:0px; margin:0px">
+                <apex:image url="{!$Resource.redPath}" style="position:fixed; background-repeat:repeat; left: 0in; z-index:0"/>
+            </div>
+            <div style="color:#D80028; font-size:17px; text-align:center; padding-top:2%; font-weight:Bold;">
+                Annexure 1 – (applicable only for structured cases)
+            </div>
+            <div align="center" style="color:#3B3C3E; font-weight:Bold; font-size:15px;">
+                Installment Structure
+            </div>
+            <br/>   
+            <div style="width:100%;" >
+                <table style="width:100%; padding-left:5%; padding-right:5%; line-height:22px;">
+                    <tr>
+                        <td style="width:25%">
+                            Loan Application No.
+                        </td>
+                        <td colspan="3" style="width:75%">
+                            {!sanctionLetterDetails.loanReferenceNumber}
+                        </td>
+                    </tr>
+                </table>
+                <br/>
+                <div style='margin-top:5%;'>
+                    <div style="float:left; width:50%;">
+                        <apex:repeat value="{!mapOfRepaymentSchedulelistforsecondaryrecords}" var="key">
+                            <table style="margin-top:10%; padding-left:10%; line-height:22px;">
+                                <tr>
+                                    <td style="width:25%">Installment Number</td>
+                                    <td style="width:25%">Installment Amount</td>
+                                </tr>
+                                <apex:repeat value="{!mapOfRepaymentSchedulelistforsecondaryrecords[key]}" var="repaySchdule">
+                                    <tr>
+                                        <td style="width:25%">{!repaySchdule.Installment_Number__c}</td>
+                                        <td style="width:25%">{!repaySchdule.Amount__c}</td>
+                                    </tr>
+                                </apex:repeat>
+                            </table>
+                        </apex:repeat>
+                    </div>
+                    <div style="float:left; width:50%;">
+                        <apex:repeat value="{!mapOfRepaymentSchedulelist}" var="key">
+                            <table style="margin-top:10%; padding-right:10%;line-height:22px; ">
+                                <tr>
+                                    <td style="width:25%">Installment Number</td>
+                                    <td style="width:25%">Installment Amount</td>
+                                </tr>
+                                
+                                <apex:repeat value="{!mapOfRepaymentSchedulelist[key]}" var="repaySchdule">
+                                    <tr>
+                                        <td style="width:25%">{!repaySchdule.Installment_Number__c}</td>
+                                        <td style="width:25%">{!repaySchdule.Amount__c}</td>
+                                    </tr>
+                                </apex:repeat>
+                            </table>
+                        </apex:repeat>
+                    </div>   
+                </div>
+            </div>
+        </div>
+    </body>
+</apex:page>

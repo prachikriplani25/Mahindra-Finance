@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stage__c</fullName>
+    <label>Stage</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Login</fullName>
+                <default>false</default>
+                <label>Login</label>
+            </value>
+            <value>
+                <fullName>KYC</fullName>
+                <default>false</default>
+                <label>KYC</label>
+            </value>
+            <value>
+                <fullName>Quick Data entry 1</fullName>
+                <default>false</default>
+                <label>Quick Data entry 1</label>
+            </value>
+            <value>
+                <fullName>Sanction 1</fullName>
+                <default>false</default>
+                <label>Sanction 1</label>
+            </value>
+            <value>
+                <fullName>Income Verification</fullName>
+                <default>false</default>
+                <label>Income Verification</label>
+            </value>
+            <value>
+                <fullName>Sanction 2</fullName>
+                <default>false</default>
+                <label>Sanction 2</label>
+            </value>
+            <value>
+                <fullName>Income Assesment</fullName>
+                <default>false</default>
+                <label>Income Assesment</label>
+            </value>
+            <value>
+                <fullName>Sanction 3</fullName>
+                <default>false</default>
+                <label>Sanction 3</label>
+            </value>
+            <value>
+                <fullName>Underwriting</fullName>
+                <default>false</default>
+                <label>Underwriting</label>
+            </value>
+            <value>
+                <fullName>Post Sanction</fullName>
+                <default>false</default>
+                <label>Post Sanction</label>
+            </value>
+            <value>
+                <fullName>Disbursement</fullName>
+                <default>false</default>
+                <label>Disbursement</label>
+            </value>
+            <value>
+                <fullName>Withdrawn</fullName>
+                <default>false</default>
+                <label>Withdrawn</label>
+            </value>
+            <value>
+                <fullName>Rejected</fullName>
+                <default>false</default>
+                <label>Rejected</label>
+            </value>
+            <value>
+                <fullName>Cancelled</fullName>
+                <default>false</default>
+                <label>Cancelled</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

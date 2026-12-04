@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valuation_Insurance_QCRemarks__c</fullName>
+    <description>This field will hold QC Remarks for Valuation &amp; Insurance Details Section.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Valuation &amp; Insurance QC Remarks</label>
+    <length>5000</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

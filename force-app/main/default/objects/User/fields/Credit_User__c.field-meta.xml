@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Credit_User__c</fullName>
+    <formula>IF(
+    CONTAINS(
+        &quot;,Apex Credit Committee,Head Underwriting – Core Business,Head Underwriting – Vehicle Loans,National Credit Manager,Regional Credit Manager,Area Credit Manager,Credit Manager,Credit Underwriter,FCU Regional Credit Manager,&quot;,
+        &quot;,&quot; &amp;  UserRole.Name  &amp; &quot;,&quot;
+    ),
+    TRUE,
+    FALSE
+)</formula>
+    <label>Credit User</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

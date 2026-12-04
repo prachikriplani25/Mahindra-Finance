@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_Hold_Disbursement_Validation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This Setting is used to Enable/Disable Hold Disbursement Validation.</description>
+    <label>Disable Hold Disbursement Validation</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

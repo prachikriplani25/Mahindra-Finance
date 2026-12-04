@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Moratorium_Type__c</fullName>
+    <description>This field is created as a part of MT-274.This field shall be populated only if Moratorium is set to Yes.</description>
+    <label>Moratorium Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1-Days Based</fullName>
+                <default>false</default>
+                <label>1-Days Based</label>
+            </value>
+            <value>
+                <fullName>2-Moratorium in Principal Payment</fullName>
+                <default>false</default>
+                <label>2-Moratorium in Principal Payment</label>
+            </value>
+            <value>
+                <fullName>3-Adjust in First Installment</fullName>
+                <default>false</default>
+                <label>3-Adjust in First Installment</label>
+            </value>
+            <value>
+                <fullName>4-Adjust in Schedule</fullName>
+                <default>false</default>
+                <label>4-Adjust in Schedule</label>
+            </value>
+            <value>
+                <fullName>5-Interest Capitalization</fullName>
+                <default>false</default>
+                <label>5-Interest Capitalization</label>
+            </value>
+            <value>
+                <fullName>6-Token Money</fullName>
+                <default>false</default>
+                <label>6-Token Money</label>
+            </value>
+            <value>
+                <fullName>1</fullName>
+                <default>false</default>
+                <label>Days Based</label>
+            </value>
+            <value>
+                <fullName>2</fullName>
+                <default>false</default>
+                <label>Moratorium in Principal Payment</label>
+            </value>
+            <value>
+                <fullName>3</fullName>
+                <default>false</default>
+                <label>Adjust in First Installment</label>
+            </value>
+            <value>
+                <fullName>4</fullName>
+                <default>false</default>
+                <label>Adjust in Schedule</label>
+            </value>
+            <value>
+                <fullName>5</fullName>
+                <default>false</default>
+                <label>Interest Capitalization</label>
+            </value>
+            <value>
+                <fullName>6</fullName>
+                <default>false</default>
+                <label>Token Money</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

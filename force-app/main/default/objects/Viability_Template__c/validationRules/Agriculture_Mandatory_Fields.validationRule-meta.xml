@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agriculture_Mandatory_Fields</fullName>
+    <active>false</active>
+    <description>To validate if all the mandatory fields are populated if Customer Segment is Agriculture</description>
+    <errorConditionFormula>AND(
+        NOT( $Setup.Bypass_Validation_Rules__c.Viability_Template_Validation_Rules__c
+        ),
+        ISPICKVAL(Customer_Segment_Type__c, &apos;Agriculture&apos;),
+        OR(
+       
+       
+      
+        ISNULL(Land_Holding_In_Applicant_Name__c),
+        ISNULL(Land_Holding_in_Family_Name_Acres__c),
+        ISNULL(Irrigated_Land__c),
+        ISNULL(No_of_Crops_cultivated_in_a_year__c),
+        ISNULL(Area_under_crop__c),
+        ISNULL(Estimated_Yield_quintals_per_acre__c),
+        ISNULL(Expected_Rate_per_Quintal__c),
+        ISNULL(Total_Estimated_Expenses__c),
+        LEN(PD_Outcome__c) &lt;= 0,
+        ISBLANK(TEXT(Number_of_family_members__c)),
+        ISBLANK(TEXT(Number_of_earning_family_members__c)),
+        Total_Estimated_Expenses__c &lt; 0
+)
+
+
+
+        )</errorConditionFormula>
+    <errorMessage>VT-ERR-06:Land Hold.In Applicant name,Land Hold. in Family Name,Irrigated Land,No Of crops cultivated yearly,Area under Crop,Est. Yield,Expected Rate,Estimated Expenses,Personal Discussion Fields is mandatory</errorMessage>
+</ValidationRule>

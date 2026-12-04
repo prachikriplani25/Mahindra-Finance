@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Sampler_Remarks__c</fullName>
+    <description>This field is created to add Sampler Remarks</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>RCU Sampler Remarks</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>TextArea</type>
+</CustomField>

@@ -1,0 +1,364 @@
+<apex:page sidebar="false" controller="DealerLoanApprovalLetterController" action="{!getWrapperData}" showHeader="false" renderAs="pdf" standardStylesheets="false" applyBodyTag="false" applyHtmlTag="false">
+    <head> 
+        <style>
+            table {
+                page-break-inside: avoid;
+            }
+            thead {
+                display: table-header-group;
+            }
+            @page {
+                margin-right:0.0in;
+                margin-top:0.0in;
+                margin-left:0.0in;
+                padding-right:0.0in;
+                padding-left:0.0in;
+                padding-top:0.0in;        
+                @bottom-left {
+                    content: element(footer);
+                }           
+            }
+            
+            div.footer {
+                display : block;
+                background-color : #E1E0E0;
+                height:100%;
+                position: running(footer);
+            }
+            
+            .fontStyle {
+                color: #313133;
+                font-size : 12px;
+                font-family: sans-serif;
+                letter-spacing: 0px;            
+            }
+            
+            .fontColor{
+                color: #313133;
+            }
+            
+            .fontSize{
+                font-size : 12px;             
+            }
+            .page3fontSize{
+                font-size : 10px;             
+            }
+            
+            .fontFamily{
+                font-family:sans-serif;
+            }
+            
+            .fontBold {
+                font-weight :bold;
+            }
+            
+            .instructionsfontStyle{
+                font-size : 8px;
+                font-family: sans-serif;
+                color: #313133;
+            }
+            .footerStyle{
+                font-size : 10px;
+                font-family:sans-serif;
+                color: #313133;
+            }
+            .cellStyle {
+                border-bottom: 0.25px solid #5A5B5E !important; 
+                display: inline-table;
+                overflow-wrap: anywhere;
+            }
+            
+            .formHeaderStyle{
+                margin-top: -1.5%;
+                color: #D80028;
+                font-weight:Bold; 
+                font-size:18px;
+                font: normal normal 500 25px/30px Quantum Rise;
+                height : 25px !important;
+            }
+            
+            .tableBorder td {
+                border: 1px solid black;
+                border-collapse: collapse;
+            }
+            .tableCellPadding td{
+                padding-top:3px;
+            }
+            
+            .tableStyle {
+                text-align: left;
+                width:100%;
+                table-layout: fixed;          
+            }
+            
+            .instructionsFont{
+                font-size:10px;
+            }
+            
+            .docListHeader {
+                font-size :10px;
+            }
+            
+            .sectionMargin{
+                margin-top:0.25%;
+            }
+            
+            .sectionHeaderStyle{
+                font-weight:Bold;
+                text-align: left;
+                color: #1A1818;
+                padding-left:10px !important;
+            }
+            
+            .docListStyle{
+                text-align:justify;
+                margin:0px;
+                padding-left:12px !important;
+                padding:2px;
+            }
+            
+            /* --- NEW REFACTORED CSS CLASSES --- */
+            .bodyMargin { margin: 50px; }
+            .pageBreak { page-break-after: always; }
+            .footerContainer { text-align: center; height: 50px; }
+            .redLine { border: 2px #D6002B solid; width: 100%; }
+            .headerRightText { float: right; overflow-wrap: break-word; margin-top: 7%; width: 37%; }
+            .negativeMarginTop { margin-top: -10px; }
+            .redPathContainer { margin-top: 17%; }
+            .redPathImg { position: fixed; background-repeat: repeat; left: 0in; z-index: 0; }
+            .topRightAppDetails { margin-top: 4%; width: 100%; text-align: left; }
+            .topLeftDealerDetails { margin-top: 2%; width: 100%; text-align: left; border: none; border-collapse: collapse; }
+            .fullWidth { width: 100%; }
+            .marginTop1 { margin-top: 1%; }
+            .tableHeaderRow { font-weight: bold; text-align: left; background-color: #CC0029; color: white; }
+            .col35Center { width: 35%; text-align: center; }
+            .col30Center { width: 30%; text-align: center; }
+            .textCenter { text-align: center; }
+            .textLeftIndent { text-align: left; padding-left: 5px; }
+            .textLeftIndentBold { text-align: left; padding-left: 5px; font-weight: bold; }
+            .textCenterBold { text-align: center; font-weight: bold; }
+            .marginTop50 { margin-top: 50px; }
+            .marginTop5 { margin-top: 5%; }
+            
+        </style>
+    </head> 
+    <body class="bodyMargin fontSize fontFamily">
+        <!-- Page 1-->
+        <div class="pageBreak">
+            <div class="footer footerContainer">
+                <div class="redLine"></div>
+                <div>
+                    Regd. office: Gateway building, Apollo Bunder, Mumbai 400 001, India | Tel: +91 22 68975500  <br/> 
+                    Website: www.mahindrafinance.com | Email: service@mahindrafinance.com | CIN:L65921MH1991PLC059642   
+                </div>
+            </div>
+            <div class="header">
+                <apex:image url="{!$Resource.PdfMahindraLogo}" width="70%" height="70%"/>
+                <div class="headerRightText">
+                    <p class="fontBold">Mahindra &amp; Mahindra Financial Services Ltd.</p>
+                    <p class="negativeMarginTop">
+                        Mahindra Towers, 3rd Floor, <br/>
+                        Dr. G. M. Bhosale Marg, Worli, <br/>
+                        Mumbai-400018
+                        <br/>
+                        Tel: +91 22 66526000 
+                        <br/>
+                        Direct: +91 22 66526057 
+                        <br/><br/>
+                    </p>
+                </div>
+                <div class="redPathContainer">
+                    <apex:image url="{!$Resource.redPath}" styleClass="redPathImg"/>
+                </div>
+            </div>
+            <!-- Form name -->
+            <div class="formHeaderStyle textCenter" style="margin-top: 8%;">
+                In Principle Loan Approval Letter  
+            </div>
+            <!-- Application Details (Top Right) -->
+            <table class="topRightAppDetails">
+                <tr>
+                    <td style="width: 71%; border: none;"></td>
+                    <td style="width: 29%; border: none;">
+                        Date: {!ApprovalLetterWrapper.approvalDate}
+                        <br/>
+                        Application No: {!ApprovalLetterWrapper.applicationNo}
+                    </td>
+                </tr>
+            
+            </table>
+            
+            <!-- Dealer Details (Next Row, Left) -->
+            <table class="topLeftDealerDetails">
+                <tr>
+                    <td style="width: 55%; border: none;">
+                        To,
+                        <br/>
+                        {!ApprovalLetterWrapper.dealerNameCode}
+                        <br/>
+                        {!ApprovalLetterWrapper.dealerAddress}
+                        <br/>
+                        GSTINNO: {!ApprovalLetterWrapper.dealerGSTNo}
+                    </td>
+                    <!-- Invisible 40% bumper to force the first column to stay at 60% -->
+                    <td style="width: 45%; border: none;"></td>
+                </tr>
+            </table>
+            
+            <br/><br/>
+            <div class="fullWidth">
+                Dear Sir/Madam,  
+                <br/>
+                We are pleased to inform in principle approval of proposed loan for {!ApprovalLetterWrapper.numberOfUnits} numbers of
+                {!ApprovalLetterWrapper.assetName} as per details mentioned below for  {!ApprovalLetterWrapper.applicantName}   
+                basis on documents, declarations and information provided by Customer :  
+            </div>
+            <div class="marginTop1">
+                <table class="tableBorder fullWidth">
+                    <tr class="tableHeaderRow nbackground">
+                        <td class="col35Center">
+                            Asset Model &amp; Variant:
+                        </td>
+                        <td class="col35Center">
+                            {!ApprovalLetterWrapper.assetName}
+                        </td>
+                        <td class="col30Center">
+                           No. of Units: {!ApprovalLetterWrapper.numberOfUnits}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="textCenter"></td>
+                        <td class="textCenter">
+                            Amount per Unit  
+                        </td>
+                        <td class="textCenter">
+                            Total Amount  
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="textLeftIndent">
+                            Invoice Value :
+                        </td>
+                        <td class="textCenter">
+                            {!ApprovalLetterWrapper.perUnitInvoiceValue}
+                        </td>
+                        <td class="textCenter">
+                            {!ApprovalLetterWrapper.totalInvoiceValue}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="textLeftIndent">
+                            Finance Amount on Asset :  
+                        </td>
+                        <td class="textCenter">
+                            {!ApprovalLetterWrapper.perUnitFinanceAmountOnAsset}
+                        </td>
+                        <td class="textCenter">
+                            {!ApprovalLetterWrapper.totalFinanceAmountOnAsset}
+                        </td>
+                    </tr>
+                    
+                    <!-- Initialize the counter variable before the first Add-On -->
+                    <apex:variable var="rowNum" value="{!1}" />
+                    <!-- Dynamic Add-Ons Rendered Here -->
+                    <apex:repeat value="{!ApprovalLetterWrapper.addOns}" var="addon">
+                        <tr>
+                            <td class="textLeftIndent">
+                                <span style="visibility: {!IF(rowNum == 1, 'visible', 'hidden')};">Add On : </span>({!rowNum}) {!addon.addonName}  
+                            </td>
+                            <td class="textCenter">
+                                <apex:outputText value="{0, number, 0.00}">
+                                    <apex:param value="{!addon.perUnitCost}" />
+                                </apex:outputText>
+                            </td>
+                            <td class="textCenter">
+                                <apex:outputText value="{0, number, 0.00}">
+                                    <apex:param value="{!addon.totalCost}" />
+                                </apex:outputText>
+                            </td>
+                        </tr>
+                        <apex:variable var="rowNum" value="{!rowNum + 1}" />
+                    </apex:repeat>
+                    
+                    <!-- Gross Approved Amount (Always displays at the bottom) -->
+                    <tr>
+                        <td class="textLeftIndentBold">
+                            Gross Approved Amount :  
+                        </td>
+                        <td class="textCenterBold">
+                            <apex:outputText value="{0, number, 0.00}">
+                                <apex:param value="{!ApprovalLetterWrapper.perUnitGrossApprovedAmount}" />
+                            </apex:outputText>
+                        </td>
+                        <td class="textCenterBold">
+                            <apex:outputText value="{0, number, 0.00}">
+                                <apex:param value="{!ApprovalLetterWrapper.totalGrossApprovedAmount}" />
+                            </apex:outputText>
+                        </td>
+                    </tr>
+                </table>    
+            </div>       
+            <div class="marginTop1">
+                <ul>
+                    <li>Lead Source : {!ApprovalLetterWrapper.leadSource} </li>
+                    <!-- <li>MSSF ID – {!ApprovalLetterWrapper.MSSFID}</li> -->
+                </ul>
+                Please send the following documents to our local Branch office shortly.
+                <ol>
+                    <li>Margin Money Receipt (if any) duly signed by you and witnessed by Borrower. </li>
+                    <li>Original invoice for all the units approved.</li>
+                    <li>Copy of Comprehensive Motor Insurance Policy in the name of mentioned borrower and Hypothecation of Mahindra   
+                        &amp; Mahindra Financial Services Ltd. </li>
+                    <li>Copy of Registration Certificate with Hypothecation of Mahindra &amp; Mahindra Financial Services Ltd. with above   
+                        mentioned borrower details within 30 days from the Delivery Order.</li>
+                </ol> 
+            </div>    
+        </div>
+        
+        <!-- Page 2 -->
+        <div>
+            <div class="footer footerContainer">
+                <div class="redLine"></div>
+                <div>
+                    Regd. office: Gateway building, Apollo Bunder, Mumbai 400 001, India | Tel: +91 22 68975500  <br/> 
+                    Website: www.mahindrafinance.com | Email: service@mahindrafinance.com | CIN:L65921MH1991PLC059642   
+                </div>
+            </div>
+            <div class="header marginTop50">
+                <apex:image url="{!$Resource.PdfMahindraLogo}" width="70%" height="70%"/>
+            </div>
+            <div class="marginTop5">
+                Note:  
+                <ol>
+                    <li>This approval is only indicative and provisional in nature and 
+                        subject to satisfactory completion of MMFSL’s internal   
+                        operational, compliance and documentation requirements. 
+                        The Approval letter is only valid for the above specified <br/>
+                        a)Borrower, b) Asset Model &amp; Variant, c) No of units and 
+                        d) Invoice Value e) Finance Amount.  </li>
+                    <li>The approval letter is valid for 30 days from the date of issuance unless 
+                        earlier revoked, modified, withdrawn, extended renewed by MMFSL. 
+                        MMFSL reserves the right to revoke, modify or cancel this approval at any time prior   
+                        to issuance od Delivery order or actual delivery of the vehicle.</li>
+                    <li>This approval letter shall not be construes as confirmation or authorization 
+                        for Vehicle delivery to the Customer and you should not deliver the vehicle
+                        unless a valid Delivery Order (DO) is issued by MMFSL.</li>
+                    <li>Delivery Order (DO) shall be issued subject to satisfactory completion of all 
+                        documentation, verification, compliance requirements and other procedural requirements 
+                        as required by MMFSL. In the event any information/document submitted by the borrower, 
+                        co-borrower, guarantor and/or dealer is found to be incorrect, misleading, incomplete or   
+                        fraudulent, MMFSL shall have the right to forthwith cancel this approval without any 
+                        liability whatsoever.  Delivery Order (DO) will have the final disbursement value.  </li>
+                    <li>This letter of approval does not create any binding obligation on MMFSL to 
+                        disburse the loan and shall not be </li>
+                    <li>construed as final sanction or disbursement commitment.  </li>
+                </ol> 
+                Yours faithfully,
+                <br/>
+                For MAHINDRA &amp; MAHINDRA FINANCIAL SERVICES LTD
+                <br/> 
+                (This is a computer generated communication, it does not require signature) 
+            </div> 
+        </div>
+    </body> 
+</apex:page>

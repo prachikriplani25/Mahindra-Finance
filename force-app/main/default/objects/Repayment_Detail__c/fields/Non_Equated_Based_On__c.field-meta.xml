@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Non_Equated_Based_On__c</fullName>
+    <description>This field is created as a part of MT-274. This field is enabled only when the installment type is Non-Equated.
+This field indicates if Non-Equated installments are structured based on amount or percentage.</description>
+    <label>Non- Equated Based On</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Step Up Percentage Based</fullName>
+                <default>false</default>
+                <label>Step Up Percentage Based</label>
+            </value>
+            <value>
+                <fullName>Instalment Percentage Based</fullName>
+                <default>false</default>
+                <label>Instalment Percentage Based</label>
+            </value>
+            <value>
+                <fullName>Principal Percentage Based</fullName>
+                <default>false</default>
+                <label>Principal Percentage Based</label>
+            </value>
+            <value>
+                <fullName>Instalment Amount Based</fullName>
+                <default>false</default>
+                <label>Instalment Amount Based</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

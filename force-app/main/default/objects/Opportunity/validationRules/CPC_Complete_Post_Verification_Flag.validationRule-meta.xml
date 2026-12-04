@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CPC_Complete_Post_Verification_Flag</fullName>
+    <active>true</active>
+    <description>Case to not move forward unless this application is verified by CPC User</description>
+    <errorConditionFormula>AND(
+ISCHANGED(CPC_Post_Sanction_Task_Status__c),
+ISPICKVAL(CPC_Post_Sanction_Task_Status__c, &apos;Completed&apos;),
+Deferral_Deviation_Sanction_Verified__c = FALSE,
+
+NOT(
+AND(
+$RecordType.DeveloperName = &apos;Vehicle_Loan&apos;,
+ISPICKVAL(Contract_Type__c, &apos;Internal_BT_Refinance&apos;),
+OR(
+ISPICKVAL(WL_Product_Type__c, &apos;PAIBT&apos;),
+ISPICKVAL(WL_Product_Type__c, &apos;PAIBTWA&apos;)
+)
+)
+),
+
+OR(
+$RecordType.DeveloperName &lt;&gt; &apos;Personal_Loan&apos;,
+NOT(
+ISPICKVAL(Post_Sanction_CPC_Verification_Required__c, &apos;No&apos;)
+)
+)
+)</errorConditionFormula>
+    <errorDisplayField>Deferral_Deviation_Sanction_Verified__c</errorDisplayField>
+    <errorMessage>Please verify deviation, deferral, sanction comments and mark it as verified before completing post sanction verification</errorMessage>
+</ValidationRule>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Asset_Deployment__c</fullName>
+    <description>This field signifies the Asset Deployment.</description>
+    <label>Asset Deployment</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agriculture produce</fullName>
+                <default>false</default>
+                <label>Agriculture produce</label>
+            </value>
+            <value>
+                <fullName>Canal/Well digging</fullName>
+                <default>false</default>
+                <label>Canal/Well digging</label>
+            </value>
+            <value>
+                <fullName>Car/TW carrier</fullName>
+                <default>false</default>
+                <label>Car/TW carrier</label>
+            </value>
+            <value>
+                <fullName>Cement transportation</fullName>
+                <default>false</default>
+                <label>Cement transportation</label>
+            </value>
+            <value>
+                <fullName>Coal mining/transportation</fullName>
+                <default>false</default>
+                <label>Coal mining/transportation</label>
+            </value>
+            <value>
+                <fullName>Construction/Road/RMC</fullName>
+                <default>false</default>
+                <label>Construction/Road/RMC</label>
+            </value>
+            <value>
+                <fullName>Container movement</fullName>
+                <default>false</default>
+                <label>Container movement</label>
+            </value>
+            <value>
+                <fullName>Essential goods</fullName>
+                <default>false</default>
+                <label>Essential goods</label>
+            </value>
+            <value>
+                <fullName>Liquid cargo/Gas/Chemical tanker/ Petroleum</fullName>
+                <default>false</default>
+                <label>Liquid cargo/Gas/Chemical tanker/ Petroleum</label>
+            </value>
+            <value>
+                <fullName>Market load</fullName>
+                <default>false</default>
+                <label>Market load</label>
+            </value>
+            <value>
+                <fullName>Mining activities</fullName>
+                <default>false</default>
+                <label>Mining activities</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Route Bus transportation</fullName>
+                <default>false</default>
+                <label>Route Bus transportation</label>
+            </value>
+            <value>
+                <fullName>Staff transportation</fullName>
+                <default>false</default>
+                <label>Staff transportation</label>
+            </value>
+            <value>
+                <fullName>Railways/Metro contracts</fullName>
+                <default>false</default>
+                <label>Railways/Metro contracts</label>
+            </value>
+            <value>
+                <fullName>School Bus</fullName>
+                <default>false</default>
+                <label>School Bus</label>
+            </value>
+            <value>
+                <fullName>Stone/Sand/Steel transportation</fullName>
+                <default>false</default>
+                <label>Stone/Sand/Steel transportation</label>
+            </value>
+            <value>
+                <fullName>White goods transportation</fullName>
+                <default>false</default>
+                <label>White goods transportation</label>
+            </value>
+            <value>
+                <fullName>Port operations</fullName>
+                <default>false</default>
+                <label>Port operations</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

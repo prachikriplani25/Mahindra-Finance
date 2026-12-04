@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Status_Send_Back</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT($Setup.Bypass_Validation_Rules__c.FCU_Loan_Application_Validation_Rules__c),ISPICKVAL(FCU_Status__c,&apos;FCU Send Back&apos;),  ISNULL(FCU_Sampler_Remarks__c))</errorConditionFormula>
+    <errorMessage>FCU Sampler remark is mandatory if FCU Status is &apos;FCU Send Back&apos;</errorMessage>
+</ValidationRule>

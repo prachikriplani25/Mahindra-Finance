@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Instalment_Type_Balloon_Validation</fullName>
+    <active>true</active>
+    <description>If Instalment Type is Balloon on Repayment Detail, then either of Balloon Percentage or Balloon Amount should be mandatory</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Repayment_Detail_Validation_Rules__c),
+ISPICKVAL(Installment_Type__c,&apos;Balloon&apos;),
+ISNULL(Balloon_Amount__c),
+ISNULL(Balloon_Percentage__c)
+)</errorConditionFormula>
+    <errorMessage>RD-ERR-06 : If Instalment Type is Balloon on Repayment Detail, then either of Balloon Percentage or Balloon Amount should be mandatory</errorMessage>
+</ValidationRule>

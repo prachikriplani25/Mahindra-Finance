@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_Duplicate_Insurance_Addon__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Disables the Duplicate Insurance Add-On Product validation in AdditionalValidationService.validateLoanApplication (mirrors Prevent_Duplicate_Insurance_MLS_MAS_Charge_Creation flow)</description>
+    <label>Disable Duplicate Insurance Add-On</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

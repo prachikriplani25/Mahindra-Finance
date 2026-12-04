@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>To_Date_Validation</fullName>
+    <active>true</active>
+    <description>‘To date’ should be always equal to from date or greater than ‘From date’.</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Delegate_Approval_Validation_Rules__c),
+To_Date_Time__c &lt; From_Date_Time__c   
+)</errorConditionFormula>
+    <errorMessage>To Date Time cannot be less than From Date Time</errorMessage>
+</ValidationRule>

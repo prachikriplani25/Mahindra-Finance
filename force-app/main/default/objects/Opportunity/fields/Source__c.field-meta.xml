@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Source__c</fullName>
+    <label>Source</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Branch</fullName>
+                <default>false</default>
+                <label>Branch</label>
+            </value>
+            <value>
+                <fullName>Broker</fullName>
+                <default>false</default>
+                <label>Broker</label>
+            </value>
+            <value>
+                <fullName>Business Direct</fullName>
+                <default>false</default>
+                <label>Business Direct</label>
+            </value>
+            <value>
+                <fullName>Call Center</fullName>
+                <default>false</default>
+                <label>Call Center</label>
+            </value>
+            <value>
+                <fullName>CSC</fullName>
+                <default>false</default>
+                <label>CSC</label>
+            </value>
+            <value>
+                <fullName>Dealer</fullName>
+                <default>false</default>
+                <label>Dealer</label>
+            </value>
+            <value>
+                <fullName>IPPB</fullName>
+                <default>false</default>
+                <label>IPPB</label>
+            </value>
+            <value>
+                <fullName>Marketing Leads</fullName>
+                <default>false</default>
+                <label>Marketing Leads</label>
+            </value>
+            <value>
+                <fullName>MFCWL</fullName>
+                <default>false</default>
+                <label>MFCWL</label>
+            </value>
+            <value>
+                <fullName>Refer2Win</fullName>
+                <default>false</default>
+                <label>Refer2Win</label>
+            </value>
+            <value>
+                <fullName>Self</fullName>
+                <default>false</default>
+                <label>Self</label>
+            </value>
+            <value>
+                <fullName>DIRECT MARKETING</fullName>
+                <default>false</default>
+                <label>DIRECT MARKETING</label>
+            </value>
+            <value>
+                <fullName>SMART BRANCH</fullName>
+                <default>false</default>
+                <label>SMART BRANCH</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

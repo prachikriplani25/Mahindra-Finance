@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parent_Loan_Application__c</fullName>
+    <description>This is created as a part of MT-14123, This links the related loan application with the Main Loan Application.</description>
+    <label>Parent Loan Application</label>
+    <referenceTo>Opportunity</referenceTo>
+    <relationshipLabel>Related Loan Applications</relationshipLabel>
+    <relationshipName>Related_Loan_Applications</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

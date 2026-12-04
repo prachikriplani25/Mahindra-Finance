@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cash_Flow_Details_AI_Remarks_PreDO__c</fullName>
+    <description>This field is created as part of MT-10973. This Field will hold AI Remarks for Cash Flow Details section on Loan Application (Pre-DO)</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Cash Flow Details AI Remarks (Pre-DO)</label>
+    <length>5000</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

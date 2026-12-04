@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Instalment_Mode_Field_Validation</fullName>
+    <active>true</active>
+    <description>To validate the Instalment Mode field</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Repayment_Detail_Validation_Rules__c),
+NOT(ISPICKVAL( Installment_Mode__c,&apos;Arrear&apos;)),
+OR(
+ISPICKVAL( Installment_Type__c,&apos;Balloon&apos;),
+ISPICKVAL( Installment_Type__c,&apos;Bullet&apos;)
+)
+)</errorConditionFormula>
+    <errorMessage>RD-ERR-03 : If Installment Type is Balloon/Bullet then, Installment Mode should be Arrear.</errorMessage>
+</ValidationRule>

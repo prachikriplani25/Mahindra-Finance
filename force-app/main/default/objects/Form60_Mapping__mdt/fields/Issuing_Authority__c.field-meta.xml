@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Issuing_Authority__c</fullName>
+    <description>This field is created to store the Issuing Authority for the proof</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Issuing Authority</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>UIDAI</fullName>
+                <default>true</default>
+                <label>UIDAI</label>
+            </value>
+            <value>
+                <fullName>RTO</fullName>
+                <default>false</default>
+                <label>RTO</label>
+            </value>
+            <value>
+                <fullName>Government of India</fullName>
+                <default>false</default>
+                <label>Government of India</label>
+            </value>
+            <value>
+                <fullName>Election Commission of  India</fullName>
+                <default>false</default>
+                <label>Election Commission of  India</label>
+            </value>
+            <value>
+                <fullName>Ministry of Home Affairs</fullName>
+                <default>false</default>
+                <label>Ministry of Home Affairs</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

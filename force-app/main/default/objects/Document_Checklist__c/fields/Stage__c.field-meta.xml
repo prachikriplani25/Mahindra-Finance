@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stage__c</fullName>
+    <label>Stage</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Initiated Document Generation</fullName>
+                <default>false</default>
+                <label>Initiated Document Generation</label>
+            </value>
+            <value>
+                <fullName>Document Generated</fullName>
+                <default>false</default>
+                <label>Document Generated</label>
+            </value>
+            <value>
+                <fullName>eStamp Initiated</fullName>
+                <default>false</default>
+                <label>eStamp Initiated</label>
+            </value>
+            <value>
+                <fullName>Add eStamp to DMS</fullName>
+                <default>false</default>
+                <label>Add eStamp to DMS</label>
+            </value>
+            <value>
+                <fullName>eStamp Completed</fullName>
+                <default>false</default>
+                <label>eStamp Completed</label>
+            </value>
+            <value>
+                <fullName>eStamp Failed</fullName>
+                <default>false</default>
+                <label>eStamp Failed</label>
+            </value>
+            <value>
+                <fullName>Applicants eSign Initiated</fullName>
+                <default>false</default>
+                <label>Applicants eSign Initiated</label>
+            </value>
+            <value>
+                <fullName>Applicants eSign InProgress</fullName>
+                <default>false</default>
+                <label>Applicants eSign InProgress</label>
+            </value>
+            <value>
+                <fullName>Applicants eSign Completed</fullName>
+                <default>false</default>
+                <label>Applicants eSign Completed</label>
+            </value>
+            <value>
+                <fullName>eSign Failed</fullName>
+                <default>false</default>
+                <label>eSign Failed</label>
+            </value>
+            <value>
+                <fullName>Initiated Mahindra Representative eSign</fullName>
+                <default>false</default>
+                <label>Initiated Mahindra Representative eSign</label>
+            </value>
+            <value>
+                <fullName>Mahindra Representative eSign InProgress</fullName>
+                <default>false</default>
+                <label>Mahindra Representative eSign InProgress</label>
+            </value>
+            <value>
+                <fullName>Mahindra Representative eSign Completed</fullName>
+                <default>false</default>
+                <label>Mahindra Representative eSign Completed</label>
+            </value>
+            <value>
+                <fullName>eSign to DMS Completed</fullName>
+                <default>false</default>
+                <label>eSign to DMS Completed</label>
+            </value>
+            <value>
+                <fullName>Document Generation Failed</fullName>
+                <default>false</default>
+                <label>Document Generation Failed</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

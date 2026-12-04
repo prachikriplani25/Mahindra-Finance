@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Purpose__c</fullName>
+    <label>Loan Purpose</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Education</fullName>
+                <default>false</default>
+                <label>Education</label>
+            </value>
+            <value>
+                <fullName>Purchase of Property</fullName>
+                <default>false</default>
+                <label>Purchase of Property</label>
+            </value>
+            <value>
+                <fullName>Renovation/Repairs</fullName>
+                <default>false</default>
+                <label>Renovation/Repairs</label>
+            </value>
+            <value>
+                <fullName>Medical Treatment</fullName>
+                <default>false</default>
+                <label>Medical Treatment</label>
+            </value>
+            <value>
+                <fullName>Other Personal Need</fullName>
+                <default>false</default>
+                <label>Other Personal Need</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

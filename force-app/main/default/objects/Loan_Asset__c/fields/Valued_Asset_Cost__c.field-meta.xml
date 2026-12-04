@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valued_Asset_Cost__c</fullName>
+    <description>This field is created as part of MT-2185. This field will hold Asset Cost for Used Contract Type. It will reflect final Asset cost after Valuation is done.</description>
+    <label>Asset Cost</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

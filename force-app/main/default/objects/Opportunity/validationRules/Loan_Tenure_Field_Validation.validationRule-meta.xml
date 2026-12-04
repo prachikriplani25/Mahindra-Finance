@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Tenure_Field_Validation</fullName>
+    <active>true</active>
+    <description>To validate Loan Tenure ( in months) field value</description>
+    <errorConditionFormula>AND(
+    NOT($Setup.Bypass_Validation_Rules__c.Loan_Application_Validation_Rules__c),
+    CONTAINS($CustomMetadata.App_Constants__mdt.Opportunity_Record_Types.Value__c, RecordType.DeveloperName), 
+    OR(    
+        Tenure__c &lt; 1,
+        Tenure__c &gt; 96
+    ) 
+)</errorConditionFormula>
+    <errorMessage>LA-ERR-01 : Loan Tenure ( in months) should be between 1 to 96</errorMessage>
+</ValidationRule>

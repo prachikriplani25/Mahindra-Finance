@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Net_Disbursement_Amount__c</fullName>
+    <description>This field is used to calculate Net Disbursement Amount</description>
+    <formula>IF(
+    ISPICKVAL( Sector__c , &apos;BPL&apos;) ,
+    Gross_Amount__c  -  Total_Charges__c - Stamp_Duty__c, 
+    IF( 
+        ISPICKVAL( Cash_Flow_Collectible__c , &apos;Yes&apos;) , 
+        Gross_Amount__c  -  Dealer_Subvention__c ,
+        IF(
+            CreatedDate &lt; DATETIMEVALUE(&quot;2026-02-15 00:00:00&quot;), 
+            Gross_Amount__c  -  Total_Charges_Pre_NIMA__c  -  Dealer_Subvention__c , 
+            Gross_Amount__c  -  Total_Charges__c -  Dealer_Subvention__c
+        ) 
+    )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>a. If cashflow is not collectible
+Formula : Gross amount (Sr.No 4) - Total Cashflow (Sr.No 5) -  Dealer Subvention = Net disbursement amount
+
+b. If Cashflow is collectible
+Formula : Gross amount (Sr.No 4) -  Dealer Subvention = Net disbursement amount</inlineHelpText>
+    <label>Net Disbursement Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Deviation_Allowed__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates if the document can be skipped with an approved deviation</description>
+    <label>Deviation Allowed?</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

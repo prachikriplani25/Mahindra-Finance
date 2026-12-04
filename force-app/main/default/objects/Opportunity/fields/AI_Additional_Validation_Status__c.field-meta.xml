@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AI_Additional_Validation_Status__c</fullName>
+    <description>This is added to track the status of the validation for AI Processed Application.</description>
+    <label>AI Additional Validation Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Post Sanction Validation Failed</fullName>
+                <default>false</default>
+                <label>Post Sanction Validation Failed</label>
+            </value>
+            <value>
+                <fullName>Post Sanction Validation Success</fullName>
+                <default>false</default>
+                <label>Post Sanction Validation Success</label>
+            </value>
+            <value>
+                <fullName>Pre DO Validation Failed</fullName>
+                <default>false</default>
+                <label>Pre DO Validation Failed</label>
+            </value>
+            <value>
+                <fullName>Pre DO Validation Success</fullName>
+                <default>false</default>
+                <label>Pre DO Validation Success</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

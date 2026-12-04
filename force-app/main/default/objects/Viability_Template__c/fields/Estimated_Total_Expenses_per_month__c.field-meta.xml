@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Estimated_Total_Expenses_per_month__c</fullName>
+    <description>This field is used to capture Estimated Total Expenses per month</description>
+    <externalId>false</externalId>
+    <formula>Fuel_Expenses__c +  Driver_Staff_Expenses__c +  Motor_Tax_permit_Insurance__c  +  Tyre_and_Maintenance_Expense__c +  Other_Expenses__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Fuel Expenses + Driver/Staff Expenses + Motor Tax Permit Insurance + Tyre And Maintenance Expenses + Other Expenses</inlineHelpText>
+    <label>Estimated Total Expenses (Per Month)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

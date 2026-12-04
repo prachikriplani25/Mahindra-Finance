@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bureau_Response__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field is created to allow documents to be added under bureau response object. Hence a lookup is created.</description>
+    <label>Bureau Response</label>
+    <referenceTo>Bureau_Response__c</referenceTo>
+    <relationshipLabel>Document Checklists</relationshipLabel>
+    <relationshipName>Document_Checklists</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

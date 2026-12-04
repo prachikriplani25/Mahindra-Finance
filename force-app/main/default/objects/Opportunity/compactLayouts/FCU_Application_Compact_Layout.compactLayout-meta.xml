@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Application_Compact_Layout</fullName>
+    <fields>Application_Id__c</fields>
+    <fields>Branch__c</fields>
+    <fields>Sector__c</fields>
+    <fields>FCU_Resubmission_Flag__c</fields>
+    <fields>FCU_Negative_Pincode_Status__c</fields>
+    <fields>FCU_Skipped__c</fields>
+    <label>FCU Application Compact Layout</label>
+</CompactLayout>

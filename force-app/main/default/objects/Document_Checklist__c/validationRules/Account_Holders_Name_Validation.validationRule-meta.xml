@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Holders_Name_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Document_Checklist_Validation_Rules__c),
+NOT( 
+OR( 
+ISBLANK( SPDC_Account_Holder_Name__c ),
+REGEX( SPDC_Account_Holder_Name__c ,&quot;([a-zA-Z- ])*&quot;))))</errorConditionFormula>
+    <errorDisplayField>SPDC_Account_Holder_Name__c</errorDisplayField>
+    <errorMessage>DC-ERR-3: Only alphabetic characters (A-Z) are allowed</errorMessage>
+</ValidationRule>

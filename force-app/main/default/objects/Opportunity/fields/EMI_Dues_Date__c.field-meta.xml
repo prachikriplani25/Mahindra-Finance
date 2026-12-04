@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EMI_Dues_Date__c</fullName>
+    <description>This field is created as part of UDBTEY-3819, It is created to replace EMI_Due_Date which is a date field.</description>
+    <label>EMI Due Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>05th</fullName>
+                <default>false</default>
+                <label>05th</label>
+            </value>
+            <value>
+                <fullName>10th</fullName>
+                <default>false</default>
+                <label>10th</label>
+            </value>
+            <value>
+                <fullName>15th</fullName>
+                <default>false</default>
+                <label>15th</label>
+            </value>
+            <value>
+                <fullName>20th</fullName>
+                <default>false</default>
+                <label>20th</label>
+            </value>
+            <value>
+                <fullName>25th</fullName>
+                <default>false</default>
+                <label>25th</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_KYC_Doc__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This is created as part of MT-16376 - this gets checked when the document is created by SF as part of KYC document received from FOS under KYC Details API.</description>
+    <label>Is KYC Doc</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

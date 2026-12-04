@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parent_Display_Field__c</fullName>
+    <description>Parent Dynamic JSON Display Field record that represents the table section.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Parent Display Field</label>
+    <referenceTo>Dynamic_JSON_Display_Field__mdt</referenceTo>
+    <relationshipLabel>Dynamic JSON Table Columns</relationshipLabel>
+    <relationshipName>Dynamic_JSON_Table_Columns</relationshipName>
+    <required>true</required>
+    <type>MetadataRelationship</type>
+    <unique>false</unique>
+</CustomField>

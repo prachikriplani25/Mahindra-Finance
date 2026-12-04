@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LoanAsset_Details_CPCRemarks__c</fullName>
+    <description>This field is Created as part of UDBTEY-1874.This field will hold CPC Remarks for Loan Asset Details Section.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Loan Asset Details CPC Remarks</label>
+    <length>5000</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

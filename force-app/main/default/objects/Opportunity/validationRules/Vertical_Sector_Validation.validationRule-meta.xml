@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vertical_Sector_Validation</fullName>
+    <active>false</active>
+    <description>To validate if Contract Type is New Funding if Vertical Sector is selected as BAU , BLM , SOT</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Loan_Application_Validation_Rules__c),
+NOT(ISPICKVAL(Contract_Type__c,&apos;New Funding&apos;)),
+OR(
+ISPICKVAL(Sector__c,&apos;BAU&apos;),
+ISPICKVAL(Sector__c,&apos;BLM&apos;),
+ISPICKVAL(Sector__c,&apos;SOT&apos;)
+)
+
+  )</errorConditionFormula>
+    <errorMessage>LA-ERR-09 : Contract Type should be New Funding if Vertical Sector is BAU , BLM or SOT</errorMessage>
+</ValidationRule>

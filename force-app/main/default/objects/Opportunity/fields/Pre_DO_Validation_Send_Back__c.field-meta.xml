@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pre_DO_Validation_Send_Back__c</fullName>
+    <label>Pre-DO Validation Send Back</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>RC Limit Unavailable</fullName>
+                <default>false</default>
+                <label>RC Limit Unavailable</label>
+            </value>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>Executive and Parent Contract Branch Mismatch</fullName>
+                <default>false</default>
+                <label>Executive and Parent Contract Branch Mismatch</label>
+            </value>
+            <value>
+                <fullName>Executive and Parent Contract Vertical Mismatch</fullName>
+                <default>false</default>
+                <label>Executive and Parent Contract Vertical Mismatch</label>
+            </value>
+            <value>
+                <fullName>Contract Type Mismatch</fullName>
+                <default>false</default>
+                <label>Contract Type Mismatch</label>
+            </value>
+            <value>
+                <fullName>Eligibility Validation Failed</fullName>
+                <default>false</default>
+                <label>Eligibility Validation Failed</label>
+            </value>
+            <value>
+                <fullName>Eligibility API Error</fullName>
+                <default>false</default>
+                <label>Eligibility API Error</label>
+            </value>
+            <value>
+                <fullName>Closure Value Mismatch</fullName>
+                <default>false</default>
+                <label>Closure Value Mismatch</label>
+            </value>
+            <value>
+                <fullName>PCL API Error</fullName>
+                <default>false</default>
+                <label>PCL API Error</label>
+            </value>
+            <value>
+                <fullName>Vertical Mismatch</fullName>
+                <default>false</default>
+                <label>Vertical Mismatch</label>
+            </value>
+            <value>
+                <fullName>SOH Mismatch</fullName>
+                <default>false</default>
+                <label>SOH Mismatch</label>
+            </value>
+            <value>
+                <fullName>ECC API Error</fullName>
+                <default>false</default>
+                <label>ECC API Error</label>
+            </value>
+            <value>
+                <fullName>First EMI Invalid Date</fullName>
+                <default>false</default>
+                <label>First EMI Invalid Date</label>
+            </value>
+            <value>
+                <fullName>Group Exposure API Error</fullName>
+                <default>false</default>
+                <label>Group Exposure API Error</label>
+            </value>
+            <value>
+                <fullName>One or more CIF from the contract falls under &gt;89 days Aging, NPA, or BADDEBT bucket.</fullName>
+                <default>false</default>
+                <label>One or more CIF from the contract falls under &gt;89 days Aging, NPA, or BADDEBT bucket.</label>
+            </value>
+            <value>
+                <fullName>The date of Sanction date and contract creation date must be within 60 days of each other.</fullName>
+                <default>false</default>
+                <label>The date of Sanction date and contract creation date must be within 60 days of each other.</label>
+            </value>
+            <value>
+                <fullName>Rate Mismatch</fullName>
+                <default>false</default>
+                <label>Rate Mismatch</label>
+            </value>
+            <value>
+                <fullName>DO cannot be issued. This asset is already financed under live contract.</fullName>
+                <default>false</default>
+                <label>DO cannot be issued. This asset is already financed under live contract.</label>
+            </value>
+            <value>
+                <fullName>Customer is not Eligible to proceed ahead with this application.</fullName>
+                <default>false</default>
+                <label>Customer is not Eligible to proceed ahead with this application.</label>
+            </value>
+            <value>
+                <fullName>Installment amount cannot be lesser than Minimum Installment Amount</fullName>
+                <default>false</default>
+                <label>Installment amount cannot be lesser than Minimum Installment Amount</label>
+            </value>
+            <value>
+                <fullName>Net disbursement is lower than 25,000. Please sendback case to get revised inputs.</fullName>
+                <default>false</default>
+                <label>Net disbursement is lower than 25,000. Please sendback case to get revised inputs.</label>
+            </value>
+            <value>
+                <fullName>Unable to verify asset details at this time. Please retry or contact support.</fullName>
+                <default>false</default>
+                <label>Unable to verify asset details at this time. Please retry or contact support.</label>
+            </value>
+            <value>
+                <fullName>Repayment/Partial Update API Error</fullName>
+                <default>false</default>
+                <label>Repayment/Partial Update API Error</label>
+            </value>
+            <value>
+                <fullName>NOC already issued for the parent contract.</fullName>
+                <default>false</default>
+                <label>NOC already issued for the parent contract.</label>
+            </value>
+            <value>
+                <fullName>NOC API Error</fullName>
+                <default>false</default>
+                <label>NOC API Error</label>
+            </value>
+            <value>
+                <fullName>DO cannot be issued as RCU status is Risk Alert.</fullName>
+                <default>false</default>
+                <label>DO cannot be issued as RCU status is Risk Alert.</label>
+            </value>
+            <value>
+                <fullName>Custodian Code is missing.</fullName>
+                <default>false</default>
+                <label>Custodian Code is missing.</label>
+            </value>
+            <value>
+                <fullName>Engine number/Chassis No./Registration No. already exists in live contract.</fullName>
+                <default>false</default>
+                <label>Engine number/Chassis No./Registration No. already exists in live contract.</label>
+            </value>
+            <value>
+                <fullName>RC Limit Unavailable - Allowed Days limit exceeded</fullName>
+                <default>false</default>
+                <label>RC Limit Unavailable - Allowed Days limit exceeded</label>
+            </value>
+            <value>
+                <fullName>RC Limit Unavailable - Count limit exceeded</fullName>
+                <default>false</default>
+                <label>RC Limit Unavailable - Count limit exceeded</label>
+            </value>
+            <value>
+                <fullName>RC Limit Unavailable - Pending amount limit exceeded</fullName>
+                <default>false</default>
+                <label>RC Limit Unavailable - Pending amount limit exceeded</label>
+            </value>
+            <value>
+                <fullName>RC Limit API Error</fullName>
+                <default>false</default>
+                <label>RC Limit API Error</label>
+            </value>
+            <value>
+                <fullName>App-To-App Asset Dedupe Validation Error</fullName>
+                <default>false</default>
+                <label>App-To-App Asset Dedupe Validation Error</label>
+            </value>
+            <value>
+                <fullName>Hold Disbursement Validation Error</fullName>
+                <default>false</default>
+                <label>Hold Disbursement Validation Error</label>
+            </value>
+            <value>
+                <fullName>LDD_Applicant record is mandatory for Loan Discovery API</fullName>
+                <default>false</default>
+                <label>Applicant record is mandatory for Loan Discovery API</label>
+            </value>
+            <value>
+                <fullName>LDD_Mobile Number is mandatory for Loan Discovery API for Applicant</fullName>
+                <default>false</default>
+                <label>Mobile Number is mandatory for Loan Discovery API for Applicant</label>
+            </value>
+            <value>
+                <fullName>LDD_At least one identifier (PAN, DL, Passport, Voter ID, Cluster ID) must be provided for Applicant</fullName>
+                <default>false</default>
+                <label>At least one identifier (PAN, DL, Passport, Voter ID, Cluster ID) must be provided for Applicant</label>
+            </value>
+            <value>
+                <fullName>LDD_Unable to parse Loan Discovery API response</fullName>
+                <default>false</default>
+                <label>Unable to parse Loan Discovery API response</label>
+            </value>
+            <value>
+                <fullName>LDD_No response received from Loan Discovery API</fullName>
+                <default>false</default>
+                <label>No response received from Loan Discovery API</label>
+            </value>
+            <value>
+                <fullName>LDD_Loan Discovery API Failed</fullName>
+                <default>false</default>
+                <label>Loan Discovery API Failed</label>
+            </value>
+            <value>
+                <fullName>LDD_WARNING</fullName>
+                <default>false</default>
+                <label>LDD WARNING</label>
+            </value>
+            <value>
+                <fullName>LDD BLOCKED</fullName>
+                <default>false</default>
+                <label>LDD BLOCKED</label>
+            </value>
+            <value>
+                <fullName>Invalid Contract Status from ECC API</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Invalid Contract Status from ECC API</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

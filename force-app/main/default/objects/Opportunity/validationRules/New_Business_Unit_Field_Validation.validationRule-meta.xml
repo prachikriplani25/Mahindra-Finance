@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Business_Unit_Field_Validation</fullName>
+    <active>true</active>
+    <description>To validate if Business Unit Name is populated if Withdraw Reason is Change of Business Unit</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Loan_Application_Validation_Rules__c),
+CONTAINS($CustomMetadata.App_Constants__mdt.Opportunity_Record_Types.Value__c, RecordType.DeveloperName),
+ISPICKVAL(Withdraw_Rejection_Reason__c,&apos;Change of Business Unit&apos;),
+ISPICKVAL(StageName ,&apos;Withdrawn&apos;),
+ISBLANK(TEXT( New_Business_Unit_Name__c ))
+
+  
+)</errorConditionFormula>
+    <errorMessage>LA-ERR-09 : New Business Unit Name is mandatory if withdrawal reason is &quot;Change of Business Unit&quot;</errorMessage>
+</ValidationRule>

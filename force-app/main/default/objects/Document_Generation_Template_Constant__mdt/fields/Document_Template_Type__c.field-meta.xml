@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document_Template_Type__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Document Template Type</label>
+    <required>true</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>DO Generation</fullName>
+                <default>true</default>
+                <label>DO Generation</label>
+            </value>
+            <value>
+                <fullName>Loan Agreement</fullName>
+                <default>false</default>
+                <label>Loan Agreement</label>
+            </value>
+            <value>
+                <fullName>Combined Document</fullName>
+                <default>false</default>
+                <label>Combined Document</label>
+            </value>
+            <value>
+                <fullName>Loan Application Form</fullName>
+                <default>false</default>
+                <label>Loan Application Form</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

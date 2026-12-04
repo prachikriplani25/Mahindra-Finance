@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SV1_Resubmission_Date_Time__c</fullName>
+    <description>Capture Resubmission Time stamp for Pre sanction AL SV1</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>SV1 Resubmission Date/Time</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

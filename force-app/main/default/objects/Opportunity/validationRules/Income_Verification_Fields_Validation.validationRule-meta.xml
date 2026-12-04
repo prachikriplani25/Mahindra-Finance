@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Income_Verification_Fields_Validation</fullName>
+    <active>false</active>
+    <description>To validate the Income Verification fields</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Loan_Application_Validation_Rules__c),
+NOT(
+OR(
+ISPICKVAL( StageName ,&apos;Login&apos;),
+ISPICKVAL( StageName ,&apos;KYC&apos;),
+ISPICKVAL( StageName ,&apos;Quick Data entry 1&apos;),
+ISPICKVAL( StageName ,&apos;Sanction&apos;),
+AND(
+IsWon=FALSE,
+IsClosed=TRUE)
+)
+),
+OR(
+  ISBLANK(TEXT(Repayment_Mode__c))
+)
+)</errorConditionFormula>
+    <errorMessage>LA-ERR-04 : Repayment Type, Repayment Mode, Moratorium Days fields cannot be blank at this stage</errorMessage>
+</ValidationRule>

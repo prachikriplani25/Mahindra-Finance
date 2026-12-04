@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Resubmission_Flag__c</fullName>
+    <description>This field is used to display in the FCU Portal for FCU Users. It will be true or false based on the FCU_Resubmission_Date_Time field of the Loan Application</description>
+    <formula>NOT(ISNULL(FCU_Resubmission_Date_Time__c))</formula>
+    <label>RCU Resubmission Flag</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

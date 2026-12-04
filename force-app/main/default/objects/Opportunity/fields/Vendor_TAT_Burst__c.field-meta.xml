@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vendor_TAT_Burst__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This will be marked as true if it breaches 8 PM on T+1 for non profile check cases and 8 PM T+2 for profile check cases.</description>
+    <label>RCU Vendor TAT Burst</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

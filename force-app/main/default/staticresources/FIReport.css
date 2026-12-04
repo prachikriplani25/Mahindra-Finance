@@ -1,0 +1,20 @@
+@media only screen and (max-width: 560px) {
+    .slds-modal {
+        width: 92vw;
+        overflow: hidden;
+    }
+
+    .slds-modal c-f-i-report > .outerDiv {
+        width: 75vw;
+    }
+
+    .slds-modal c-f-i-report > .lastDiv {
+        width: 83vw;
+    }
+
+
+}
+.sendBack button {
+    padding-left: 6px;
+    padding-right: 6px;
+}

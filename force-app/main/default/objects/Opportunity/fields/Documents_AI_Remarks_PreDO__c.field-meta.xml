@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Documents_AI_Remarks_PreDO__c</fullName>
+    <description>This is created as part of MT-10973, to hold AI Remarks for Loan Application related Document at PreDO stage</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Documents AI Remarks (Pre-DO)</label>
+    <length>5000</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Remarks_Source__c</fullName>
+    <description>Controls where AcceptanceOrRejectionRemarks is sourced at runtime. FCU_Remark = use the hardcoded FCU status map in PosidexStatusPushIntegrationHandler to resolve the correct Opportunity remarks field or Loan_Approval_Comments__c. Reject_Reason = use Withdraw_Rejection_Reason__c. Leave blank for no remarks.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Remarks Source</label>
+    <length>50</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

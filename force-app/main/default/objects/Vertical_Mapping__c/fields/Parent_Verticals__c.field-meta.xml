@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parent_Verticals__c</fullName>
+    <description>Store the Corresponding Parent Vertical to Loan Application. In case of multiple values add ; (Semi-Colon) after each value.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <externalId>false</externalId>
+    <inlineHelpText>In case of multiple values add ; (Semi-Colon) after each value.</inlineHelpText>
+    <label>Parent Verticals</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

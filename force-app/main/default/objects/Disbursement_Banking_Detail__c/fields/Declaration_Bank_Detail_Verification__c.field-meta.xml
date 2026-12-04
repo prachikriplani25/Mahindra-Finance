@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Declaration_Bank_Detail_Verification__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is created as part of MT-208. This field will represent BE&apos;s Declaration mentioning that - I hereby declare that I have verified the above mentioned bank account details as per name entered</description>
+    <label>Declaration Bank Detail Verification</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

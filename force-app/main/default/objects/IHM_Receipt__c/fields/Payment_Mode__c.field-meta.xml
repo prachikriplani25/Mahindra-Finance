@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Mode__c</fullName>
+    <description>This field is to store Payment Mode of IHM Receipt for CPC</description>
+    <label>Payment Mode</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>CASH</fullName>
+                <default>false</default>
+                <label>CASH</label>
+            </value>
+            <value>
+                <fullName>CHEQUE</fullName>
+                <default>false</default>
+                <label>CHEQUE</label>
+            </value>
+            <value>
+                <fullName>DRAFT</fullName>
+                <default>false</default>
+                <label>DRAFT</label>
+            </value>
+            <value>
+                <fullName>ELECTRONIC_FUND_TRANSFER</fullName>
+                <default>false</default>
+                <label>ELECTRONIC_FUND_TRANSFER</label>
+            </value>
+            <value>
+                <fullName>DEMAND_DRAFT</fullName>
+                <default>false</default>
+                <label>DEMAND_DRAFT</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

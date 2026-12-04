@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FES_Fields_Validation</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Query_Verification_Validation_Rules__c),
+$CustomMetadata.App_Constants__mdt.FES_Opportunity_Record_Types.Value__c = Applicant__r.Loan__r.RecordType.DeveloperName,
+OR(
+ISNULL( TEXT( Residence_Construction__c )),
+ISNULL( Reference_Feedback_1__c ),
+ISNULL( Reference_Feedback_2__c ),
+ISNULL( Location_Accessibility__c ),
+ISNULL( Inspection_Date__c ),
+ISNULL( Photographed_by_Name__c ),
+ISNULL( MMFSL_Executive_Name__c ),
+ISNULL( TEXT( Body_Condition__c )),
+ISNULL( Meter_Reading_Hrs__c ),
+ISNULL( Asset_Name__c ),
+ISNULL( TEXT( Installation_Completed__c )),
+ISNULL( TEXT( Tyre_Condition__c  ))
+)
+)</errorConditionFormula>
+    <errorMessage>The following fields are required: Asset Name, Meter Reading (Hrs), Tyre Condition, Body Condition, Installation Completed, Inspection Date, Photographed by Name, MMFSL Executive Name, Residence Construction, Location Accessibility, Reference Feedback</errorMessage>
+</ValidationRule>

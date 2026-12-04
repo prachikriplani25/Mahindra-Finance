@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document_Master_Name__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Document Master Name</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Combined Document</fullName>
+                <default>true</default>
+                <label>Combined Document</label>
+            </value>
+            <value>
+                <fullName>Combined Persona Document</fullName>
+                <default>false</default>
+                <label>Combined Persona Document</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

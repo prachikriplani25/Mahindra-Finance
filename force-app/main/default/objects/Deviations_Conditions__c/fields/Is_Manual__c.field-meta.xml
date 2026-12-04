@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Manual__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This is created as part of DN-278. This field will be used to identify the Manual Deviations.</description>
+    <label>Is Manual</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

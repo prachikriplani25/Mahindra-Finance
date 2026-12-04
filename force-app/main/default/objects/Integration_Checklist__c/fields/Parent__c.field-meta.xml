@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parent__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This is the parent integration checklist due to which current integration record got created.</description>
+    <label>Parent</label>
+    <referenceTo>Integration_Checklist__c</referenceTo>
+    <relationshipLabel>Integration Checklists (Parent)</relationshipLabel>
+    <relationshipName>Integration_Checklists1</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

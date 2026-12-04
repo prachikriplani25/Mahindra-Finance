@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Post_Sanction_Additional_Send_Back__c</fullName>
+    <description>This field is created to capture Additional Validations Failures at Post Sanction Stage</description>
+    <label>Post Sanction Validation Send Back</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>SOH Mismatch</fullName>
+                <default>false</default>
+                <label>SOH Mismatch</label>
+            </value>
+            <value>
+                <fullName>First EMI Invalid Date</fullName>
+                <default>false</default>
+                <label>First EMI Invalid Date</label>
+            </value>
+            <value>
+                <fullName>Rate Mismatch</fullName>
+                <default>false</default>
+                <label>Rate Mismatch</label>
+            </value>
+            <value>
+                <fullName>Eligibility Validation Failure</fullName>
+                <default>false</default>
+                <label>Eligibility Validation Failure</label>
+            </value>
+            <value>
+                <fullName>Net Disbursement Validation Failure</fullName>
+                <default>false</default>
+                <label>Net Disbursement Validation Failure</label>
+            </value>
+            <value>
+                <fullName>Minimum Installment Validation failure</fullName>
+                <default>false</default>
+                <label>Minimum Installment Validation failure</label>
+            </value>
+            <value>
+                <fullName>PCL API Error</fullName>
+                <default>false</default>
+                <label>PCL API Error</label>
+            </value>
+            <value>
+                <fullName>ECC API Error</fullName>
+                <default>false</default>
+                <label>ECC API Error</label>
+            </value>
+            <value>
+                <fullName>Repayment/Partial Update API Error</fullName>
+                <default>false</default>
+                <label>Repayment/Partial Update API Error</label>
+            </value>
+            <value>
+                <fullName>NOC API Error</fullName>
+                <default>false</default>
+                <label>NOC API Error</label>
+            </value>
+            <value>
+                <fullName>NOC API Validation Error</fullName>
+                <default>false</default>
+                <label>NOC API Validation Error</label>
+            </value>
+            <value>
+                <fullName>Duplicate Applicants added for Loan Application</fullName>
+                <default>false</default>
+                <label>Duplicate Applicants added for Loan Application</label>
+            </value>
+            <value>
+                <fullName>Another application in pipeline</fullName>
+                <default>false</default>
+                <label>Another application in pipeline</label>
+            </value>
+            <value>
+                <fullName>Asset already part of DO Issued Application</fullName>
+                <default>false</default>
+                <label>Asset already part of DO Issued Application</label>
+            </value>
+            <value>
+                <fullName>Duplicate Insurance Add-On</fullName>
+                <default>false</default>
+                <label>Duplicate Insurance Add-On</label>
+            </value>
+            <value>
+                <fullName>Group Exposure API Error</fullName>
+                <default>false</default>
+                <label>Group Exposure API Error</label>
+            </value>
+            <value>
+                <fullName>Group Exposure Validation Error</fullName>
+                <default>false</default>
+                <label>Group Exposure Validation Error</label>
+            </value>
+            <value>
+                <fullName>Contract Status Validation Error</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Contract Status Validation Error</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

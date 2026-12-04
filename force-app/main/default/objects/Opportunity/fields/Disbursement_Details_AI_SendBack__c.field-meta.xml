@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disbursement_Details_AI_SendBack__c</fullName>
+    <description>This field is created as part of MT-10973. This field will hold Send Back information for the Disbursement Details section on the loan application from AI.</description>
+    <label>Disbursement Details AI Send Back</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>Disbursement_To__c</fullName>
+                <default>false</default>
+                <label>Disbursement To</label>
+            </value>
+            <value>
+                <fullName>Favouring Name</fullName>
+                <default>false</default>
+                <label>Favouring Name</label>
+            </value>
+            <value>
+                <fullName>IFSC CODE</fullName>
+                <default>false</default>
+                <label>IFSC CODE</label>
+            </value>
+            <value>
+                <fullName>Bank Name</fullName>
+                <default>false</default>
+                <label>Bank Name</label>
+            </value>
+            <value>
+                <fullName>Bank branch name</fullName>
+                <default>false</default>
+                <label>Bank branch name</label>
+            </value>
+            <value>
+                <fullName>Account No.</fullName>
+                <default>false</default>
+                <label>Account No.</label>
+            </value>
+            <value>
+                <fullName>Validations Failure</fullName>
+                <default>false</default>
+                <label>Validations Failure</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

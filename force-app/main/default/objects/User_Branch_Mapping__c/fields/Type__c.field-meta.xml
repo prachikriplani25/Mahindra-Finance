@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type__c</fullName>
+    <label>Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>FCU Manager</fullName>
+                <default>false</default>
+                <label>FCU Manager</label>
+            </value>
+            <value>
+                <fullName>Area Business Manager</fullName>
+                <default>false</default>
+                <label>Area Business Manager</label>
+            </value>
+            <value>
+                <fullName>Divisional Manager</fullName>
+                <default>false</default>
+                <label>Divisional Manager</label>
+            </value>
+            <value>
+                <fullName>FCU Executives</fullName>
+                <default>false</default>
+                <label>FCU Executives</label>
+            </value>
+            <value>
+                <fullName>Credit Manager</fullName>
+                <default>false</default>
+                <label>Credit Manager</label>
+            </value>
+            <value>
+                <fullName>User Branch Right</fullName>
+                <default>false</default>
+                <label>User Branch Right</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

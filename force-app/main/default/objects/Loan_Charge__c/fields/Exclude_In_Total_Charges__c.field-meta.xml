@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Exclude_In_Total_Charges__c</fullName>
+    <description>This field is used to identify whether the charge should be excluded in total charges calculation.</description>
+    <formula>OR(
+  CONTAINS(LOWER(Name), &quot;margin&quot;),
+  CONTAINS(LOWER(Name), &quot;total payout&quot;),
+  CONTAINS(LOWER(Name), &quot;dealer subvention&quot;)
+)</formula>
+    <label>Exclude In Total Charges</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

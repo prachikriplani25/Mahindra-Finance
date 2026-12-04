@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Self_Employed_Business_Mandatory_Fields</fullName>
+    <active>false</active>
+    <description>To validate if all the mandatory fields are populated if Customer Segment is Self Employed - Business</description>
+    <errorConditionFormula>AND(
+        NOT( $Setup.Bypass_Validation_Rules__c.Viability_Template_Validation_Rules__c
+        ),
+        ISPICKVAL(Customer_Segment_Type__c, &apos;SelfEmployedBusiness&apos;),
+        OR(
+       
+        ISNULL(Gross_Income_Self_Employed__c),
+        ISNULL(Net_Annual_Income_Self_Employed__c),
+        ISNULL(Gross_Obligations__c),
+        LEN(PD_Outcome__c) &lt;= 0,
+        ISBLANK(TEXT(Number_of_family_members__c)),
+        ISBLANK(TEXT(Number_of_earning_family_members__c))
+
+        )
+
+
+        )</errorConditionFormula>
+    <errorMessage>VT-ERR-09:Gross Income,Gross Obligations,Net Income,PD Outcome,No of Family Members and No of earned Family Members is mandatory</errorMessage>
+</ValidationRule>

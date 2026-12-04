@@ -1,0 +1,2343 @@
+<apex:page sidebar="false" controller="LoanApplicationFormController" action="{!getWrapperData}" showHeader="false" renderAs="pdf" standardStylesheets="false" applyBodyTag="false" applyHtmlTag="false">
+    <head> 
+        
+        <style>
+            table {
+            page-break-inside: avoid;
+            }
+            thead {
+            display: table-header-group;
+            }
+            @page {
+            margin-right:0.0in;
+            margin-top:0.0in;
+            margin-left:0.0in;
+            padding-right:0.0in;
+            padding-left:0.0in;
+            padding-top:0.0in;        
+            @bottom-left {
+            content: element(footer);
+            }           
+            }
+            
+            div.footer {
+            display : block;
+            background-color : #E1E0E0;
+            height:100%;
+            position: running(footer);
+            }
+            
+            .fontStyle {
+            color: #313133;
+            font-size : 12px;
+            font-family: sans-serif;
+            letter-spacing: 0px;            
+            }
+            
+            .fontColor{
+            color: #313133;
+            }
+            
+            .fontSize{
+            font-size : 12px;             
+            }
+            .page3fontSize{
+            font-size : 10px;             
+            }
+            
+            .fontFamily{
+            font-family:sans-serif;
+            }
+            
+            .fontBold {
+            font-weight :bold;
+            }
+            
+            .instructionsfontStyle{
+            font-size : 8px;
+            font-family: sans-serif;
+            color: #313133;
+            }
+            .footerStyle{
+            font-size : 10px;
+            /* font-family: sans-serif; */
+            font-family:sans-serif;
+            color: #313133;
+            }
+            .cellStyle {
+            border-bottom: 0.25px solid #5A5B5E !important; 
+            display: inline-table;
+            overflow-wrap: anywhere;
+            }
+            
+            .formHeaderStyle{
+            margin-top: -1.5%;
+            color: #D80028;
+            font-weight:Bold; 
+            font-size:18px;
+            font: normal normal 500 25px/30px Quantum Rise;
+            height : 25px !important;
+            }
+            
+            .tableBorder td {
+            border: 1px solid #CC0029;
+            border-collapse: collapse;
+            }
+            .tableCellPadding td{
+            padding-top:3px;
+            }
+            
+            .tableStyle {
+            text-align: left;
+            width:100%;
+            table-layout: fixed ;          
+            }
+            
+            .instructionsFont{
+            font-size:10px;
+            }
+            
+            .docListHeader {
+            font-size :10px;
+            }
+            
+            .sectionMargin{
+            margin-top:0.25%;
+            }
+            
+            .sectionHeaderStyle{
+            font-weight:Bold;
+            text-align: left;
+            color: #1A1818;
+            padding-left:10px !important;
+            }
+            
+            .docListStyle{
+            text-align:justify;
+            margin:0px;
+            padding-left:12px !important;
+            padding:2px;
+            }
+            
+            
+        </style>
+        
+    </head> 
+    
+    
+    <body style="margin:15px;" class="fontSize fontFamily">
+        <!-- Page 1-->
+        <img src="/resource/1685453951000/Group9" width="100%" height="100%" 
+             style="position: fixed;background-repeat:repeat;left: 0in; top:0in; z-index:0"/>
+        
+        <div class="footer" style="text-align:center;height:50px">
+            <div style="Border:2px #D6002B solid; width:100%">
+            </div>
+            <div>
+                <ul style="list-Style:none;padding:0px;margin-top:5px !important" class="footerStyle">
+                    <li>
+                        Registered Office: {!loanAppFormDetails.companyRegisteredOffice} 
+                    </li>
+                    <li>
+                        Corporate Office: {!loanAppFormDetails.corporateOfficeAddress} Phone: {!loanAppFormDetails.phoneNumber} Fax: {!loanAppFormDetails.fax} 
+                    </li>
+                    <li>
+                        Website: {!loanAppFormDetails.website} CIN: {!loanAppFormDetails.cinNumber}
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+        <div class="header" style="float:right;">
+            <apex:image url="{!$Resource.PdfMahindraLogo}"/>
+        </div>
+        <br/>
+        <br/>
+        <div>
+            <apex:image url="{!$Resource.redPath}" style="position:fixed; background-repeat:repeat; left: 0in; z-index:0"/>
+        </div>
+        <div style="margin-top:3%">
+            <div style='height: 15px;' class="fontStyle fontBold">
+                IMPORTANT INSTRCUTIONS
+            </div>
+            <div style="margin-top: -1.5%;margin-left: -1%;font-size:10px;" class="fontColor fontFamily">
+                <ul style="text-align:justify">
+                    <li>KYC is mandatory for the loan application</li>
+                    <li>Self-attested copy of Proof of Identity and Address documents are required</li>
+                    <li>In case of no PAN number, applicant to fill and duly sign copy of FORM 60</li>
+                </ul>  
+            </div>              
+        </div>
+        <!-- Form name -->
+        <div align="center" class="formHeaderStyle">
+            Loan Application Form
+        </div>
+        <!-- Application Details -->
+        <div style="margin-top:1%;width:100%;" >
+            <table border="0" class="tableStyle fontFamily fontSize fontColor">
+                <tr>
+                    <td style="width:45%">
+                        <div>
+                            <div style="width:32%;float:left;" class="fontBold">
+                                Application No :
+                            </div> 
+                            <div style="width:63%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.Application_Id__c}
+                            </div>
+                        </div>
+                    </td>                    
+                    <td style="width:35%" >
+                        <div>
+                            <div style="width:47%;  float:left" class="fontBold">
+                                Application Date :</div>
+                            <div style="width:48%;" class="cellStyle">
+                                <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                    <apex:param value="{!loanAppFormDetails.loanApplication.DateTimeCreated__c}" />
+                                </apex:outputText>
+                                
+                            </div>
+                        </div>                       
+                    </td>                    
+                    <td style="width:35%">
+                    </td>                    
+                </tr>
+                <tr>
+                    <td width="33%">                      
+                        <div>
+                            <div style="width:30%;float:left" class="fontBold">
+                                Loan Product :
+                            </div> 
+                            <div style="width:65%;" class="cellStyle">
+                                <!-- {!loanAppFormDetails.loanApplication.Sector__c} -->
+                                {!loanAppFormDetails.loanApplication.Loan_Assets__r[0].Name}
+                            </div>
+                        </div>
+                    </td>                    
+                    <td width="33%">                       
+                        <div>
+                            <div style="width:31%;float:left" class="fontBold">
+                                Loan Type :
+                            </div> 
+                            <div style="width:64%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.Contract_Type__c}
+                            </div>
+                        </div>
+                    </td>
+                    
+                    <td width="33%">                      
+                        <div>
+                            <div style="width:21%;float:left" class="fontBold">
+                                Usage :
+                            </div> 
+                            <div style="width:79%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.Loan_Assets__r[0].Asset_Usage__c}
+                            </div>
+                        </div>
+                    </td>
+                    
+                </tr>
+                <tr>
+                    <td width="33%">                      
+                        <div>
+                            <div style="width:34%;float:left" class="fontBold">
+                                Executive Name : 
+                            </div> 
+                            <div style="width:61%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.MMFSL_Executive_Name__c}
+                            </div>
+                        </div>
+                    </td>
+                    
+                    <td width="33%">                       
+                        <div>
+                            <div style="width:26%;float:left" class="fontBold">
+                                BE Code : 
+                            </div> 
+                            <div style="width:69%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.BE_Code__c}
+                            </div>
+                        </div>
+                    </td>
+                    
+                    <td width="33%">                      
+                        <div>
+                            <div style="width:23%;float:left" class="fontBold">
+                                Branch : 
+                            </div> 
+                            <div style="width:77%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.Branch__r.Name}
+                            </div>
+                        </div>
+                    </td>
+                    
+                </tr>
+            </table>
+            
+        </div>
+        <!-- Applicant Details -->
+        <div style="margin-top:1%;background: #FFFFFF 0% 0% no-repeat padding-box;border: 1px solid #CC0029;height: 18px;">          
+            <div style="text-align: center;color: #D80028;" class="fontSize fontBold fontFamily"> 
+                Applicant Details           
+            </div>                    
+        </div>
+        <!-- A. Personal & Contact Details -->        
+        <div style="margin-top:1%;background-color: #C7C9CB;height: 15px;color:#C7C9CB">
+            <div style="margin-top:6px;background-color:#1A1818;width:4px;color:#1A1818;height: 15px;float:left">
+            </div>
+            <div style="text-align: left;color: #1A1818;height:13px;padding-left:10px !important"
+                 class="fontSize fontFamily fontBold">   
+                A. Personal &amp; Contact Details  
+            </div>          
+        </div>
+        <div style="margin-top:0.5%;width:100%;" >
+            <table border="0" class="tableStyle fontStyle fontFamily">
+                <tr>
+                    <td colspan="2">
+                        <div>
+                            <div style="width:35%;float:left">
+                                <span class="fontBold"> Constitution :</span> {!loanAppFormDetails.primaryApplicant.details.Constitution__c}
+                            </div> 
+                            <div style="width:60%;">
+                                
+                            </div>
+                        </div>
+                    </td>                    
+                    <td >                                       
+                    </td>                    
+                    
+                </tr>
+                <tr>
+                    <td colspan="3">                      
+                        <div>
+                            <div style="width:14%;float:left" class="fontBold">
+                                Applicant Name : 
+                            </div> 
+                            <div style="width:81%;" class="cellStyle">                               
+                                {!loanAppFormDetails.primaryApplicant.fullName}                              
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+                <tr>
+                    <td colspan="2">                       
+                        <div>
+                            <div style="width:45%;float:left" class="fontBold">
+                                Date of Birth / Date of Incorporation :  
+                            </div> 
+                            <div style="width:40%;" class="cellStyle">
+                                <!-- Show DOB when available -->
+                                <apex:outputText value="{0,date,dd/MM/yyyy}"
+                                                 rendered="{!NOT(ISBLANK(loanAppFormDetails.primaryApplicant.details.Date_of_Birth__c))}">
+                                    <apex:param value="{!loanAppFormDetails.primaryApplicant.details.Date_of_Birth__c}" />
+                                </apex:outputText>
+                                
+                                <!-- Show Business Stability when DOB is null -->
+                                <apex:outputText value="{0,date,dd/MM/yyyy}"
+                                                 rendered="{!ISBLANK(loanAppFormDetails.primaryApplicant.details.Date_of_Birth__c)}">
+                                    <apex:param value="{!loanAppFormDetails.primaryApplicant.details.Date_of_Incorporation__c}" />
+                                </apex:outputText>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="20%">                      
+                        <div>
+                            <div style="width:24%;float:left" class="fontBold">
+                                Gender : 
+                            </div> 
+                            <div style="width:71%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.details.Gender__c,'N/A')}
+                            </div>
+                        </div>
+                    </td>                 
+                    <td colspan="2">                      
+                        <div>
+                            <div style="width:45%;float:left" class="fontBold">
+                                Age/Stability as per constitution type : 
+                            </div> 
+                            <div style="width:20%;" class="cellStyle">
+                                <!-- Show Age when available -->
+                                <apex:outputText value="{!loanAppFormDetails.primaryApplicant.details.Age__c} YRS"
+                                                 rendered="{!NOT(ISBLANK(loanAppFormDetails.primaryApplicant.details.Age__c))}">
+                                </apex:outputText>
+                                <!-- Show Business Stability when Age is null -->
+                                <apex:outputText value="{!loanAppFormDetails.primaryApplicant.details.Business_Stability_In_Years__c} YRS"
+                                                 rendered="{!ISBLANK(loanAppFormDetails.primaryApplicant.details.Age__c)}">
+                                </apex:outputText>
+                            </div>
+                        </div>
+                    </td>                   
+                </tr>
+                <tr>
+                    <td>                      
+                        <div>
+                            <div style="width:38%;float:left" class="fontBold">
+                                Marital Status :
+                            </div> 
+                            <div style="width:57%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.details.Marital_Status__c,'N/A')}
+                            </div>
+                        </div>
+                    </td>                  
+                    <td>                       
+                        <div>
+                            <div style="width:80%;float:left" class="fontBold">
+                                Politically Exposed Person (PEP) :  
+                            </div> 
+                            <div style="width:20%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.details.Politically_Exposed_Person__c}
+                            </div>
+                        </div>
+                    </td>
+                    
+                    <td>                      
+                        <div>
+                            <div style="width:30%;float:left" class="fontBold">
+                                Nationality : 
+                            </div> 
+                            <div style="width:70%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',UPPER( loanAppFormDetails.primaryApplicant.details.Nationality__c ),'N/A')}
+                            </div>
+                        </div>
+                    </td>
+                    
+                </tr>
+                <tr>
+                    <td colspan="3">                      
+                        <div>
+                            <div style="width:19%;float:left" class="fontBold">
+                                Father’s / Spouse Name : 
+                            </div> 
+                            <div style="width:81%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.fatherSpouseName,'N/A')}
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+                <tr>
+                    <td colspan="3">                      
+                        <div>
+                            <div style="width:13%;float:left" class="fontBold">
+                                Mother’s Name :  
+                            </div> 
+                            <div style="width:87%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.details.Mother_Name__c,'N/A')}
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+            </table>       
+        </div>
+        <!-- Permanent Address -->
+        <div style="margin-left:4px;margin-top:1%;background-color: #C7C9CB;height: 15px;color:#C7C9CB">           
+            <div style="font-weight:Bold;text-align: center;color: #1A1818;height:13px;padding-left:10px !important"
+                 class="fontSize fontFamily">   
+                Permanent Address / Registered Office Address
+            </div>          
+        </div>
+        <div style="margin-top:0.5%;width:100%;" >
+            <table border="0" class="tableStyle fontSize fontColor fontFamily">              
+                <tr>
+                    <td colspan="3" style="width:100%">                      
+                        <div>
+                            <div style="width:11%;float:left" class="fontBold">
+                                Address line : 
+                            </div> 
+                            <div style="width:89%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.permanentAddress.addressLine}
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+                <tr>
+                    <td colspan="2" style="width:60%">                      
+                        <div>
+                            <div style="width:22%;float:left" class="fontBold">
+                                City/Town/Village :   
+                            </div> 
+                            <div style="width:73%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.permanentAddress.city}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%">                      
+                        <div>
+                            <div style="width:12%;float:left" class="fontBold">
+                                Pin :    
+                            </div> 
+                            <div style="width:88%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.permanentAddress.pincode}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>
+                <tr>
+                    <td colspan="2" style="width:60%">                      
+                        <div>
+                            <div style="width:11%;float:left" class="fontBold">
+                                District :   
+                            </div> 
+                            <div style="width:84%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.permanentAddress.district}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%">                      
+                        <div>
+                            <div style="width:16%;float:left" class="fontBold">
+                                State :     
+                            </div> 
+                            <div style="width:84%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.permanentAddress.state}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>
+            </table>           
+        </div>
+        <!-- Current Address -->
+        <div style="margin-top:1%;width:100%;">
+            <div style="margin-left:4px;background-color: #C7C9CB;height: 15px;color:#C7C9CB">           
+                <div style="font-weight:Bold;text-align: center;color: #1A1818;height:13px;padding-left:10px !important"
+                     class="fontSize fontFamily">   
+                    Current Address / Principal Place of Business
+                </div>          
+            </div>
+            <div style="margin-top:0.5%;width:100%;" >
+                <table border="0" class="tableStyle fontSize fontColor fontFamily">              
+                    <tr>
+                        <td colspan="3" style="width:100%">                      
+                            <div>
+                                <div style="width:11%;float:left" class="fontBold">
+                                    Address line : 
+                                </div> 
+                                <div style="width:89%;" class="cellStyle">
+                                    {!loanAppFormDetails.primaryApplicant.currentAddress.addressLine}
+                                </div>
+                            </div>
+                        </td>                     
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="width:60%">                      
+                            <div>
+                                <div style="width:22%;float:left" class="fontBold">
+                                    City/Town/Village :   
+                                </div> 
+                                <div style="width:73%;" class="cellStyle">
+                                    {!loanAppFormDetails.primaryApplicant.currentAddress.city}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1" style="width:40%">                      
+                            <div>
+                                <div style="width:12%;float:left" class="fontBold">
+                                    Pin :    
+                                </div> 
+                                <div style="width:88%;" class="cellStyle">
+                                    {!loanAppFormDetails.primaryApplicant.currentAddress.pincode}
+                                </div>
+                            </div>
+                        </td>  
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="width:60%">                      
+                            <div>
+                                <div style="width:11%;float:left" class="fontBold">
+                                    District :   
+                                </div> 
+                                <div style="width:84%;" class="cellStyle">
+                                    {!loanAppFormDetails.primaryApplicant.currentAddress.district}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1" style="width:40%">                      
+                            <div>
+                                <div style="width:16%;float:left" class="fontBold">
+                                    State :     
+                                </div> 
+                                <div style="width:84%;" class="cellStyle">
+                                    {!loanAppFormDetails.primaryApplicant.currentAddress.state}
+                                </div>
+                            </div>
+                        </td>  
+                    </tr>
+                    <tr>
+                        <td colspan="1" style="width:33%">                      
+                            <div>
+                                <div style="width:30%;float:left" class="fontBold">
+                                    Mobile No. :   
+                                </div> 
+                                
+                                <div style="width:65%;" class="cellStyle">
+                                    {!if(loanAppFormDetails.primaryApplicant.details.Mobile_Number__c!=null,
+                                    '+91 ','')} {!loanAppFormDetails.primaryApplicant.details.Mobile_Number__c}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1" style="width:33%">                      
+                            <div>
+                                <div style="width:48%;float:left" class="fontBold">
+                                    Alternate Mo. No. :      
+                                </div> 
+                                <div style="width:47%;" class="cellStyle">  
+                                    {!if(loanAppFormDetails.primaryApplicant.details.Alternate_Mobile_Number__c!=null,
+                                    '+91 ','')}
+                                    {!loanAppFormDetails.primaryApplicant.details.Alternate_Mobile_Number__c}
+                                </div>
+                            </div>
+                        </td>
+                        <td colspan="1" style="width:33%">                      
+                            <div>
+                                <div style="width:25%;float:left" class="fontBold">
+                                    Email ID :      
+                                </div> 
+                                <div style="width:75%;" class="cellStyle">
+                                    {!loanAppFormDetails.primaryApplicant.details.Email_Id__c}
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                </table>        
+            </div>
+        </div>
+        <!-- B. ID Details  -->
+        <div style="margin-top:1%;background-color: #C7C9CB;height: 15px;position:relative">
+            <div style="background-color:#1A1818;width:4px;color:#1A1818;height:15px;float:left;position:absolute">
+            </div>
+            <div style="text-align: left;color: #1A1818;height:13px;padding-left:10px !important"
+                 class="fontSize fontFamily fontBold">  
+                B. ID Details  
+                
+            </div>
+        </div>
+        <div style="margin-top:0.5%;width:100%;" >
+            <table border="0" style="text-align: left;width:100%;" class="fontSize fontColor fontFamily">              
+                <tr>
+                    <td colspan="2" style="width:60%;">                      
+                        <div>
+                            <div style="width:20%;float:left" class="fontBold">
+                                PAN Card No. :    
+                            </div> 
+                            <div style="width:75%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Use_Form_60__c,'N/A',loanAppFormDetails.primaryApplicant.details.PAN_ID__c)}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%;">                      
+                        <div>
+                            <div style="width:59%;float:left" class="fontBold">
+                                Form 60 <span style="font-weight:normal !important">(if PAN not available)</span> :   
+                            </div> 
+                            <div style="width:41%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Use_Form_60__c,'YES','No')}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>
+                
+                <tr>
+                    <td colspan="2" style="width:60%;">                      
+                        <div>
+                            <div style="width:23%;float:left" class="fontBold">
+                                Proof of Identity :     
+                            </div> 
+                            <div style="width:72%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.details.POI_Type__c}
+                                
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%;">                      
+                        <div>
+                            <div style="width:42%;float:left" class="fontBold">
+                                Proof of Identity No. :    
+                            </div> 
+                            <div style="width:58%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.details.POI_ID__c}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>
+                <tr>
+                    <td colspan="2" style="width:60%;">                      
+                        <div>
+                            <div style="width:24%;float:left" class="fontBold">
+                                Proof of Address :    
+                            </div> 
+                            <div style="width:71%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.details.POA_Type__c} 
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%;">                      
+                        <div>
+                            <div style="width:43%;float:left" class="fontBold">
+                                Proof of Address No. :     
+                            </div> 
+                            <div style="width:57%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.details.POA_ID__c}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>
+            </table>                  
+        </div>
+        <!-- C. Profile/Employment Details -->
+        <div style="margin-top:1%;background-color: #C7C9CB;height: 15px;position:relative">
+            <div style="background-color:#1A1818;width:4px;color:#1A1818;height:15px;float:left;position:absolute">
+            </div>
+            <div style="text-align: left;color: #1A1818;height:13px;padding-left:10px !important"
+                 class="fontSize fontFamily fontBold">  
+                C. Profile/Employment Details  
+            </div>
+        </div>
+        <div style="margin-top:0.5%;width:100%;" >
+            <table border="0" style="text-align: left;width:100%;" class="fontSize fontColor fontFamily">              
+                <tr>
+                    <td colspan="2" style="width:60%;">                      
+                        <div>
+                            <div style="width:22%;float:left" class="fontBold">
+                                Primary Profile :    
+                            </div> 
+                            <div style="width:73%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.details.Customer_Segment__c}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%;">                      
+                        <div>
+                            <div style="width:28%;float:left" class="fontBold">
+                                Sub Profile :   
+                            </div> 
+                            <div style="width:72%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.details.Customer_Sub_Segment__c}
+                            </div>
+                        </div>
+                    </td>  
+                    
+                </tr>
+                
+                <tr>
+                    <td colspan="2" style="width:60%;">                      
+                        <div>
+                            <div style="width:43%;float:left" class="fontBold">
+                                Declared Annual Gross Income :    
+                            </div> 
+                            <div style="width:52%;" class="cellStyle">
+                                Rs. {!loanAppFormDetails.primaryApplicant.details.Declared_Annual_Gross_Income__c}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%;">                      
+                        <div>
+                            <div style="width:70%;float:left" class="fontBold">
+                                Total years in Business/Profession :    
+                            </div> 
+                            <div style="width:30%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.details.Total_Employment__c}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>                  
+            </table>                  
+        </div>
+        
+        <!-- D. Asset & Loan Details -->
+        
+        <div style="margin-top:-0.5%;background-color: #C7C9CB;height: 15px;color:#C7C9CB;position:relative">
+            <div style="background-color:#1A1818;width:4px;color:#1A1818;height: 15px;float:left;position:absolute">
+            </div>
+            <div style="font-weight:Bold;text-align: left;color: #1A1818;height:13px;padding-left:10px !important"
+                 class="fontSize fontFamily">   
+                D. Asset &amp; Loan Details  
+            </div>          
+        </div>
+        <div style="margin-top:0.5%;width:100%;" >
+            <table border="0" style="text-align: left;width:100%;" class="fontSize fontColor fontFamily">              
+                <tr>
+                    <td colspan="2" style="width:60%;">                      
+                        <div>
+                            <div style="width:28%;float:left" class="fontBold">
+                                Vehicle/Asset Name :    
+                            </div> 
+                            <div style="width:67%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.Loan_Assets__r[0].Name}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%;">                      
+                        <div>
+                            <div style="width:30%;float:left" class="fontBold">
+                                No. of Assets :   
+                            </div> 
+                            <div style="width:70%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.Loan_Assets__r.size}
+                            </div>
+                        </div>
+                    </td>  
+                    
+                </tr>
+                
+                <tr>
+                    <td colspan="2" style="width:60%;">                      
+                        <div>
+                            <div style="width:28%;float:left" class="fontBold">
+                                Dealer/Broker Name :    
+                            </div> 
+                            <div style="width:67%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.Loan_Assets__r[0].Dealer_Broker_Name__r.Name}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%;">                      
+                        <div>
+                            <div style="width:25%;float:left" class="fontBold">
+                                Asset Cost :    
+                            </div> 
+                            <div style="width:75%;" class="cellStyle">
+                                Rs. {!loanAppFormDetails.loanApplication.Loan_Assets__r[0].Asset_Cost__c}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>  
+                <tr>
+                    <td colspan="2" style="width:60%;">                      
+                        <div>
+                            <div style="width:24%;float:left" class="fontBold">
+                                Finance Amount :   
+                            </div> 
+                            <div style="width:71%;" class="cellStyle">
+                                {!if(loanAppFormDetails.loanApplication.Loan_Assets__r[0].Asset_Finance_Amount__c!=null,
+                                'Rs. ','')}
+                                {!loanAppFormDetails.loanApplication.Loan_Assets__r[0].Asset_Finance_Amount__c}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%;">                      
+                        <div>
+                            <div style="width:25%;float:left" class="fontBold">
+                                Frequency :   
+                            </div> 
+                            <div style="width:75%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.EMI_Frequency__c}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>                 
+            </table>                  
+        </div>
+        <!-- Asset Details -->
+        <div style="margin-top:0.5%;width:100%">
+            <table  style="text-align: left;width:100%;border: 1px solid #CC0029;border-collapse: collapse;" 
+                   class="tableBorder fontSize fontColor fontFamily">
+                <tr style="text-align:center;" class="fontBold">
+                    <td colspan="1" style="width:20%;">
+                        Add on Products :
+                    </td>
+                    <td colspan="1" style="width:55%;">
+                        Asset Type
+                    </td>
+                    <td colspan="1" style="width:25%;">
+                        Finance Amount
+                    </td>
+                </tr>
+                <apex:variable var="index" value="{!1}"/>
+                <apex:repeat var="addOnProd" value="{!loanAppFormDetails.addOnProducts}">                  
+                    <tr class="fontSize fontColor fontFamily"> 
+                        <apex:outputText rendered="{!index==1}">
+                            <td rowspan="10" style="width:20%;text-align:center;" >
+                                <span class="fontBold" style="padding-right:2px"> Total Add-on Finance Amount :</span>
+                                <apex:outputText value="Rs. {!(loanAppFormDetails.loanApplication.Total_Add_On_Finance_Amount__c + loanAppFormDetails.loanApplication.Insurance_Premium__c)}"
+                                                 rendered="{!loanAppFormDetails.addOnProducts.size > 0}" />
+                                
+                            </td>
+                        </apex:outputText>
+                        <td colspan="1" style="width:55%;">
+                            <apex:outputLabel value="{!index}."/>
+                            {!addOnProd.Name}
+                        </td>
+                        <td colspan="1" style="width:25%;">
+                            <apex:outputText value="Rs. {!addOnProd.Add_on_Funding_Amount__c}"
+                                             rendered="{!addOnProd.Add_On_Product_Type__c!='Insurance'}" />
+                            <apex:outputText value="Rs. {!addOnProd.Premium__c}"
+                                             rendered="{!addOnProd.Add_On_Product_Type__c=='Insurance'}" />
+                        </td>
+                    </tr>
+                    <apex:variable var="index" value="{!index+1}"/>
+                </apex:repeat>             
+            </table>            
+        </div>
+        <!-- Gross Details -->
+        <div style="margin-top:2%;width:100%;page-break-after:always;" >
+            <table border="0" style="text-align: left;width:100%;" class="fontSize fontColor fontFamily">              
+                <tr>
+                    <td colspan="1" style="width:50%;">                      
+                        <div>
+                            <div style="width:38%;float:left" class="fontBold">
+                                Gross Finance Amount :    
+                            </div> 
+                            <div style="width:57%;" class="cellStyle">
+                                <apex:outputText value="Rs. {!loanAppFormDetails.loanApplication.Gross_Finance_Amount__c}"
+                                                 rendered="{!loanAppFormDetails.loanApplication.Gross_Finance_Amount__c!=null}" />                               
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:50%;">                      
+                        <div>
+                            <div style="width:30%;float:left" class="fontBold">
+                                Repayment Mode :   
+                            </div> 
+                            <div style="width:70%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.Repayment_Mode__c}
+                            </div>
+                        </div>
+                    </td>                      
+                </tr>                
+            </table>                  
+        </div>
+        <!-- Page 2 -->
+        <div style="margin-top:9%">         
+            <div style="float:right;">
+                <apex:image url="{!$Resource.PdfMahindraLogo}"/>
+                
+            </div>
+            <div>
+                <apex:image url="{!$Resource.redPath}" style="position:fixed; background-repeat:repeat; left: 0in; z-index:0"/>
+                
+            </div> 
+        </div>
+        <!-- E. Other Details -->
+        <div style="margin-top:8%;background-color: #C7C9CB;height: 15px;color:#C7C9CB;position:relative">
+            <div style="background-color:#1A1818;width:4px;color:#1A1818;height: 15px;float:left;position:absolute">
+            </div>
+            <div style="font-weight:Bold;text-align: left;color: #1A1818;height:13px;padding-left:10px !important"
+                 class="fontSize fontFamily">   
+                E. Other Details 
+            </div>          
+            
+        </div>
+        <div style="margin-top:1%;width:100%;" >
+            <table border="0" style="text-align: left;width:100%;" class="fontSize fontColor fontFamily">              
+                <tr>
+                    <td width="33%">                      
+                        <div>
+                            <div style="width:55%;float:left" class="fontBold">
+                                Residence Ownership :
+                            </div> 
+                            <div style="width:40%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.currentAddress.ownership,'N/A')}
+                            </div>
+                        </div>
+                    </td>                    
+                    <td width="33%">                       
+                        <div>
+                            <div style="width:45%;float:left" class="fontBold">
+                                Residence Type :
+                            </div> 
+                            <div style="width:50%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.currentAddress.residenceType,'N/A')}
+                            </div>
+                        </div>
+                    </td>
+                    
+                    <td width="34%">                      
+                        <div>
+                            <div style="width:75%;float:left" class="fontBold">
+                                No. of years stayed at residence :
+                            </div> 
+                            <div style="width:25%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.currentAddress.noOfYears,'N/A')}
+                            </div>
+                        </div>
+                    </td>                     
+                </tr>    
+                <tr>
+                    <td width="33%">                      
+                        <div>
+                            <div style="width:32%;float:left" class="fontBold">
+                                Family Size :
+                            </div> 
+                            <div style="width:63%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.viabilityTemplate.Number_of_family_members__c,'N/A')}
+                            </div>
+                        </div>
+                    </td>                    
+                    <td width="33%">                       
+                        <div>
+                            <div style="width:46%;float:left" class="fontBold">
+                                Earning Members :
+                            </div> 
+                            <div style="width:49%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.viabilityTemplate.Number_of_earning_family_members__c,'N/A')}
+                            </div>
+                        </div>
+                    </td>
+                    
+                    <td width="34%">                      
+                        <div>
+                            <div style="width:50%;float:left" class="fontBold">
+                                Dependent Members :
+                            </div> 
+                            <div style="width:50%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.dependentMembers,'N/A')}
+                            </div>
+                        </div>
+                    </td>                     
+                </tr>  
+                <tr>
+                    <td width="33%">                      
+                        <div>
+                            <div style="width:25%;float:left" class="fontBold">
+                                Religion :
+                            </div> 
+                            <div style="width:70%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.details.Religion__c,'N/A')}
+                            </div>
+                        </div>
+                    </td>                    
+                    <td width="33%">                       
+                        <div>
+                            <div style="width:30%;float:left" class="fontBold">
+                                Category :
+                            </div> 
+                            <div style="width:55%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.details.Category__c,'N/A')}
+                            </div>
+                        </div>
+                    </td>
+                    
+                    <td width="34%">                      
+                        <div>
+                            <div style="width:65%;float:left" class="fontBold">
+                                Educational Qualification :
+                            </div> 
+                            <div style="width:35%;" class="cellStyle">
+                                {!if(loanAppFormDetails.primaryApplicant.details.Entity_Type__c == 'Individual',loanAppFormDetails.primaryApplicant.details.Education_Qualification__c,'N/A')}
+                            </div>
+                        </div>
+                    </td>                     
+                </tr>  
+            </table>                  
+        </div>
+        <!-- Co-Applicant Details -->
+        <div style="margin-top:1%;background: #FFFFFF 0% 0% no-repeat padding-box;border: 1px solid #CC0029;height: 18px;">          
+            <div style="text-align: center;color: #D80028;" class="fontSize fontBold fontFamily"> 
+                Co-applicant Details           
+            </div>                    
+        </div>
+        <div style="margin-top:0.5%;width:100%;" >
+            <table border="0"  class="tableStyle fontStyle">
+                <tr>
+                    <td colspan="2">
+                        <div>
+                            <div style="width:35%;float:left" class="fontBold">
+                                <span class="fontBold"> Constitution :</span> {!loanAppFormDetails.coApplicant.details.Constitution__c}
+                                
+                            </div> 
+                            <div style="width:60%;">                           
+                            </div>
+                        </div>
+                    </td>                    
+                    <td >                                       
+                    </td>                    
+                    
+                </tr>
+                <tr>
+                    <td colspan="3">                      
+                        <div>
+                            <div style="width:14%;float:left" class="fontBold">
+                                Applicant Name : 
+                            </div> 
+                            <div style="width:81%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.fullName}    
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+                <tr>
+                    <td colspan="2">                       
+                        <div>
+                            <div style="width:45%;float:left" class="fontBold">
+                                Date of Birth / Date of Incorporation :  
+                            </div> 
+                            <div style="width:40%;" class="cellStyle">
+                                <!-- Show DOB when available -->
+                                <apex:outputText value="{0,date,dd/MM/yyyy}"
+                                                 rendered="{!NOT(ISBLANK(loanAppFormDetails.coApplicant.details.Date_of_Birth__c))}">
+                                    <apex:param value="{!loanAppFormDetails.coApplicant.details.Date_of_Birth__c}" />
+                                </apex:outputText>
+                                
+                                <!-- Show Business Stability when DOB is null -->
+                                <apex:outputText value="{0,date,dd/MM/yyyy}"
+                                                 rendered="{!ISBLANK(loanAppFormDetails.coApplicant.details.Date_of_Birth__c)}">
+                                    <apex:param value="{!loanAppFormDetails.coApplicant.details.Date_of_Incorporation__c}" />
+                                </apex:outputText>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="20%">                      
+                        <div>
+                            <div style="width:24%;float:left" class="fontBold">
+                                Gender : 
+                            </div> 
+                            <div style="width:71%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.details.Gender__c}
+                            </div>
+                        </div>
+                    </td>                 
+                    <td colspan="2"> 
+                        <div>
+                            <div style="width:45%;float:left" class="fontBold">
+                                Age/Stability as per constitution type : 
+                            </div> 
+                            <div style="width:20%;" class="cellStyle">
+                                <!-- Show Age when available -->
+                                <apex:outputText value="{!loanAppFormDetails.coApplicant.details.Age__c} YRS"
+                                                 rendered="{!NOT(ISBLANK(loanAppFormDetails.coApplicant.details.Age__c))}">
+                                </apex:outputText>
+                                <!-- Show Business Stability when Age is null -->
+                                <apex:outputText value="{!loanAppFormDetails.coApplicant.details.Business_Stability_In_Years__c} YRS"
+                                                 rendered="{!ISBLANK(loanAppFormDetails.coApplicant.details.Age__c)}">
+                                </apex:outputText>
+                            </div>
+                        </div>
+                    </td>                   
+                </tr>
+                <tr>
+                    <td>                      
+                        <div>
+                            <div style="width:38%;float:left" class="fontBold">
+                                Marital Status :
+                            </div> 
+                            <div style="width:57%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.details.Marital_Status__c}
+                            </div>
+                        </div>
+                    </td>                  
+                    <td>                       
+                        <div>
+                            <div style="width:80%;float:left" class="fontBold">
+                                Politically Exposed Person (PEP) :  
+                            </div> 
+                            <div style="width:20%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.details.Politically_Exposed_Person__c}
+                            </div>
+                        </div>
+                    </td>
+                    
+                    <td>                      
+                        <div>
+                            <div style="width:30%;float:left" class="fontBold">
+                                Nationality : 
+                            </div> 
+                            <div style="width:70%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.details.Nationality__c}
+                            </div>
+                        </div>
+                    </td>
+                    
+                </tr>
+                <tr>
+                    <td colspan="3">                      
+                        <div>
+                            <div style="width:19%;float:left" class="fontBold">
+                                Father’s / Spouse Name : 
+                            </div> 
+                            <div style="width:81%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.fatherSpouseName}
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+                <tr>
+                    <td colspan="3">                      
+                        <div>
+                            <div style="width:13%;float:left" class="fontBold">
+                                Mother’s Name :  
+                            </div> 
+                            <div style="width:87%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.details.Mother_Name__c}
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+            </table>       
+        </div>
+        <!-- Permanent Address Co-applicant -->
+        <div style="margin-left:4px;margin-top:1%;background-color: #C7C9CB;height: 15px;color:#C7C9CB">           
+            <div style="font-weight:Bold;text-align: center;color: #1A1818;height:13px;padding-left:10px !important"
+                 class="fontSize fontFamily">   
+                Permanent Address / Registered Office Address  
+            </div>          
+        </div>
+        <div style="margin-top:0.5%;width:100%;" >
+            <table border="0" class="tableStyle fontSize fontColor fontFamily">              
+                <tr>
+                    <td colspan="3" style="width:100%">                      
+                        <div>
+                            <div style="width:11%;float:left" class="fontBold">
+                                Address line : 
+                            </div> 
+                            <div style="width:89%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.permanentAddress.addressLine}
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+                <tr>
+                    <td colspan="2" style="width:60%">                      
+                        <div>
+                            <div style="width:22%;float:left" class="fontBold">
+                                City/Town/Village :   
+                            </div> 
+                            <div style="width:73%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.permanentAddress.city}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%">                      
+                        <div>
+                            <div style="width:12%;float:left" class="fontBold">
+                                Pin :    
+                            </div> 
+                            <div style="width:88%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.permanentAddress.pincode}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>
+                <tr>
+                    <td colspan="2" style="width:60%">                      
+                        <div>
+                            <div style="width:11%;float:left" class="fontBold">
+                                District :   
+                            </div> 
+                            <div style="width:84%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.permanentAddress.district}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%">                      
+                        <div>
+                            <div style="width:16%;float:left" class="fontBold">
+                                State :     
+                            </div> 
+                            <div style="width:84%;" class="cellStyle">
+                                {!loanAppFormDetails.coApplicant.permanentAddress.state}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>
+            </table>           
+        </div>
+        <!-- Current Address Co-applicant-->
+        <div style="margin-top:1%;width:100%;">
+            <div style="margin-left:4px;background-color: #C7C9CB;height: 15px;color:#C7C9CB">           
+                <div style="font-weight:Bold;text-align: center;color: #1A1818;height:13px;padding-left:10px !important"
+                     class="fontSize fontFamily">   
+                    Current Address / Principal Place of Business 
+                </div>          
+            </div>
+            <div style="margin-top:0.5%;width:100%;" >
+                <table border="0" class="tableStyle fontSize fontColor fontFamily">              
+                    <tr>
+                        <td colspan="3" style="width:100%">                      
+                            <div>
+                                <div style="width:11%;float:left" class="fontBold">
+                                    Address line : 
+                                </div> 
+                                <div style="width:89%;" class="cellStyle">
+                                    {!loanAppFormDetails.coApplicant.currentAddress.addressLine}
+                                </div>
+                            </div>
+                        </td>                     
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="width:60%">                      
+                            <div>
+                                <div style="width:22%;float:left" class="fontBold">
+                                    City/Town/Village :   
+                                </div> 
+                                <div style="width:73%;" class="cellStyle">
+                                    {!loanAppFormDetails.coApplicant.currentAddress.city}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1" style="width:40%">                      
+                            <div>
+                                <div style="width:12%;float:left" class="fontBold">
+                                    Pin :    
+                                </div> 
+                                <div style="width:88%;" class="cellStyle">
+                                    {!loanAppFormDetails.coApplicant.currentAddress.pincode}
+                                </div>
+                            </div>
+                        </td>  
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="width:60%">                      
+                            <div>
+                                <div style="width:11%;float:left" class="fontBold">
+                                    District :   
+                                </div> 
+                                <div style="width:84%;" class="cellStyle">
+                                    {!loanAppFormDetails.coApplicant.currentAddress.district}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1" style="width:40%">                      
+                            <div>
+                                <div style="width:16%;float:left" class="fontBold">
+                                    State :     
+                                </div> 
+                                <div style="width:84%;" class="cellStyle">
+                                    {!loanAppFormDetails.coApplicant.currentAddress.state}
+                                </div>
+                            </div>
+                        </td>  
+                    </tr>
+                    <tr>
+                        <td colspan="1" style="width:33%">                      
+                            <div>
+                                <div style="width:30%;float:left" class="fontBold">
+                                    Mobile No. :   
+                                </div> 
+                                <div style="width:65%;" class="cellStyle">
+                                    {!if(loanAppFormDetails.coApplicant.details.Mobile_Number__c!=null,
+                                    '+91 ','')} {!loanAppFormDetails.coApplicant.details.Mobile_Number__c}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1" style="width:33%">                      
+                            <div>
+                                <div style="width:48%;float:left" class="fontBold">
+                                    Alternate Mo. No. :      
+                                </div> 
+                                <div style="width:47%;" class="cellStyle">
+                                    {!if(loanAppFormDetails.coApplicant.details.Alternate_Mobile_Number__c!=null,
+                                    '+91 ','')}
+                                    {!loanAppFormDetails.coApplicant.details.Alternate_Mobile_Number__c}
+                                </div>
+                            </div>
+                        </td>
+                        <td colspan="1" style="width:33%">                      
+                            <div>
+                                <div style="width:25%;float:left" class="fontBold">
+                                    Email ID :      
+                                </div> 
+                                <div style="width:75%;" class="cellStyle">
+                                    {!loanAppFormDetails.coApplicant.details.Email_Id__c}
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td  colspan="2" style="width:60%;">                      
+                            <div>
+                                <div style="width:18%;float:left" class="fontBold">
+                                    PAN Card No. :    
+                                </div> 
+                                <div style="width:77%;" class="cellStyle">
+                                    {!if(loanAppFormDetails.coApplicant.details.Use_Form_60__c,'N/A',loanAppFormDetails.coApplicant.details.PAN_ID__c)}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1"  style="width:40%;">                      
+                            <div>
+                                <div style="width:72%;float:left" class="fontBold">
+                                    Form 60 <span style="font-weight:normal !important">(if PAN not available)</span> :   
+                                </div> 
+                                <div style="width:28%;" class="cellStyle">
+                                    {!if(loanAppFormDetails.coApplicant.details.Use_Form_60__c,'YES','No')}
+                                </div>
+                            </div>
+                        </td>  
+                    </tr>
+                    
+                </table>        
+            </div>
+        </div>
+        <!-- Guarantor Details -->
+        <div style="margin-top:1%;background: #FFFFFF 0% 0% no-repeat padding-box;border: 1px solid #CC0029;height: 18px;">          
+            <div style="text-align: center;color: #D80028;" class="fontSize fontBold fontFamily"> 
+                Guarantor Details           
+            </div>                    
+        </div>
+        <div style="margin-top:0.5%;width:100%;" >
+            <table border="0"  class="tableStyle fontStyle">
+                <tr>
+                    <td colspan="2">
+                        <div>
+                            <div style="width:35%;float:left" class="fontBold">
+                                <span class="fontBold"> Constitution :</span> {!loanAppFormDetails.guarantor.details.Constitution__c}
+                            </div> 
+                            <div style="width:60%;">                           
+                            </div>
+                        </div>
+                    </td>                    
+                    <td >                                       
+                    </td>                    
+                    
+                </tr>
+                <tr>
+                    <td colspan="3">                      
+                        <div>
+                            <div style="width:14%;float:left" class="fontBold">
+                                Applicant Name : 
+                            </div> 
+                            <div style="width:81%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.fullName} 
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+                <tr>
+                    <td colspan="2">                       
+                        <div>
+                            <div style="width:45%;float:left" class="fontBold">
+                                Date of Birth / Date of Incorporation :  
+                            </div> 
+                            <div style="width:40%;" class="cellStyle">
+                                <!-- Show DOB when available -->
+                                <apex:outputText value="{0,date,dd/MM/yyyy}"
+                                                 rendered="{!NOT(ISBLANK(loanAppFormDetails.guarantor.details.Date_of_Birth__c))}">
+                                    <apex:param value="{!loanAppFormDetails.guarantor.details.Date_of_Birth__c}" />
+                                </apex:outputText>
+                                
+                                <!-- Show Business Stability when DOB is null -->
+                                <apex:outputText value="{0,date,dd/MM/yyyy}"
+                                                 rendered="{!ISBLANK(loanAppFormDetails.guarantor.details.Date_of_Birth__c)}">
+                                    <apex:param value="{!loanAppFormDetails.guarantor.details.Date_of_Incorporation__c}" />
+                                </apex:outputText>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="20%">                      
+                        <div>
+                            <div style="width:24%;float:left" class="fontBold">
+                                Gender : 
+                            </div> 
+                            <div style="width:71%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.details.Gender__c}
+                            </div>
+                        </div>
+                    </td>
+                    <td colspan="2"> 
+                        <div>
+                            <div style="width:45%;float:left" class="fontBold">
+                                Age/Stability as per constitution type : 
+                            </div> 
+                            <div style="width:20%;" class="cellStyle">
+                                <!-- Show Age when available -->
+                                <apex:outputText value="{!loanAppFormDetails.guarantor.details.Age__c} YRS"
+                                                 rendered="{!NOT(ISBLANK(loanAppFormDetails.guarantor.details.Age__c))}">
+                                </apex:outputText>
+                                <!-- Show Business Stability when Age is null -->
+                                <apex:outputText value="{!loanAppFormDetails.guarantor.details.Business_Stability_In_Years__c} YRS"
+                                                 rendered="{!ISBLANK(loanAppFormDetails.guarantor.details.Age__c)}">
+                                </apex:outputText>
+                            </div>
+                        </div>
+                    </td>             
+                </tr>
+                <tr>
+                    <td>                      
+                        <div>
+                            <div style="width:38%;float:left" class="fontBold">
+                                Marital Status :
+                            </div> 
+                            <div style="width:57%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.details.Marital_Status__c}
+                            </div>
+                        </div>
+                    </td>                  
+                    <td>                       
+                        <div>
+                            <div style="width:80%;float:left" class="fontBold">
+                                Politically Exposed Person (PEP) :  
+                            </div> 
+                            <div style="width:20%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.details.Politically_Exposed_Person__c}
+                            </div>
+                        </div>
+                    </td>
+                    
+                    <td>                      
+                        <div>
+                            <div style="width:30%;float:left" class="fontBold">
+                                Nationality : 
+                            </div> 
+                            <div style="width:70%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.details.Nationality__c}
+                            </div>
+                        </div>
+                    </td>
+                    
+                </tr>
+                <tr>
+                    <td colspan="3">                      
+                        <div>
+                            <div style="width:19%;float:left" class="fontBold">
+                                Father’s / Spouse Name : 
+                            </div> 
+                            <div style="width:81%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.fatherSpouseName}
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+                <tr>
+                    <td colspan="3">                      
+                        <div>
+                            <div style="width:13%;float:left" class="fontBold">
+                                Mother’s Name :  
+                            </div> 
+                            <div style="width:87%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.details.Mother_Name__c}
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+            </table>       
+        </div>
+        <!-- Permanent Address Guarantor -->
+        <div style="margin-left:4px;margin-top:1%;background-color: #C7C9CB;height: 15px;color:#C7C9CB">           
+            <div style="font-weight:Bold;text-align: center;color: #1A1818;height:13px;padding-left:10px !important"
+                 class="fontSize fontFamily">   
+                Permanent Address / Registered Office Address 
+            </div>          
+        </div>
+        <div style="margin-top:0.5%;width:100%;" >
+            <table border="0" class="tableStyle fontSize fontColor fontFamily">              
+                <tr>
+                    <td colspan="3" style="width:100%">                      
+                        <div>
+                            <div style="width:11%;float:left" class="fontBold">
+                                Address line : 
+                            </div> 
+                            <div style="width:89%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.permanentAddress.addressLine}
+                            </div>
+                        </div>
+                    </td>                           
+                </tr>
+                <tr>
+                    <td colspan="2" style="width:60%">                      
+                        <div>
+                            <div style="width:22%;float:left" class="fontBold">
+                                City/Town/Village :   
+                            </div> 
+                            <div style="width:73%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.permanentAddress.city}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%">                      
+                        <div>
+                            <div style="width:12%;float:left" class="fontBold">
+                                Pin :    
+                            </div> 
+                            <div style="width:88%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.permanentAddress.pincode}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>
+                <tr>
+                    <td colspan="2" style="width:60%">                      
+                        <div>
+                            <div style="width:11%;float:left" class="fontBold">
+                                District :   
+                            </div> 
+                            <div style="width:84%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.permanentAddress.district}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%">                      
+                        <div>
+                            <div style="width:16%;float:left" class="fontBold">
+                                State :     
+                            </div> 
+                            <div style="width:84%;" class="cellStyle">
+                                {!loanAppFormDetails.guarantor.permanentAddress.state}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>
+            </table>           
+        </div>
+        <!-- Current Address Guarantor-->
+        <div style="margin-top:1%;width:100%;page-break-after:always;">
+            <div style="margin-left:4px;background-color: #C7C9CB;height: 15px;color:#C7C9CB">           
+                <div style="font-weight:Bold;text-align: center;color: #1A1818;height:13px;padding-left:10px !important"
+                     class="fontSize fontFamily">   
+                    Current Address / Principal Place of Business 
+                </div>          
+            </div>
+            <div style="margin-top:0.5%;width:100%;" >
+                <table border="0" class="tableStyle fontSize fontColor fontFamily">              
+                    <tr>
+                        <td colspan="3" style="width:100%">                      
+                            <div>
+                                <div style="width:11%;float:left" class="fontBold">
+                                    Address line : 
+                                </div> 
+                                <div style="width:89%;" class="cellStyle">
+                                    {!loanAppFormDetails.guarantor.currentAddress.addressLine}
+                                </div>
+                            </div>
+                        </td>                     
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="width:60%">                      
+                            <div>
+                                <div style="width:22%;float:left" class="fontBold">
+                                    City/Town/Village :   
+                                </div> 
+                                <div style="width:73%;" class="cellStyle">
+                                    {!loanAppFormDetails.guarantor.currentAddress.city}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1" style="width:40%">                      
+                            <div>
+                                <div style="width:12%;float:left" class="fontBold">
+                                    Pin :    
+                                </div> 
+                                <div style="width:88%;" class="cellStyle">
+                                    {!loanAppFormDetails.guarantor.currentAddress.pincode}
+                                </div>
+                            </div>
+                        </td>  
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="width:60%">                      
+                            <div>
+                                <div style="width:11%;float:left" class="fontBold">
+                                    District :   
+                                </div> 
+                                <div style="width:84%;" class="cellStyle">
+                                    {!loanAppFormDetails.guarantor.currentAddress.district}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1" style="width:40%">                      
+                            <div>
+                                <div style="width:16%;float:left" class="fontBold">
+                                    State :     
+                                </div> 
+                                <div style="width:84%;" class="cellStyle">
+                                    {!loanAppFormDetails.guarantor.currentAddress.state}
+                                </div>
+                            </div>
+                        </td>  
+                    </tr>
+                    <tr>
+                        <td colspan="1" style="width:33%">                      
+                            <div>
+                                <div style="width:30%;float:left" class="fontBold">
+                                    Mobile No. :   
+                                </div> 
+                                <div style="width:65%;" class="cellStyle">
+                                    {!if(loanAppFormDetails.guarantor.details.Mobile_Number__c!=null,
+                                    '+91 ','')} {!loanAppFormDetails.guarantor.details.Mobile_Number__c}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1" style="width:33%">                      
+                            <div>
+                                <div style="width:48%;float:left" class="fontBold">
+                                    Alternate Mo. No. :      
+                                </div> 
+                                <div style="width:47%;" class="cellStyle">
+                                    {!if(loanAppFormDetails.guarantor.details.Alternate_Mobile_Number__c!=null,
+                                    '+91 ','')}
+                                    {!loanAppFormDetails.guarantor.details.Alternate_Mobile_Number__c}
+                                </div>
+                            </div>
+                        </td>
+                        <td colspan="1" style="width:33%">                      
+                            <div>
+                                <div style="width:25%;float:left" class="fontBold">
+                                    Email ID :      
+                                </div> 
+                                <div style="width:75%;" class="cellStyle">
+                                    {!loanAppFormDetails.guarantor.details.Email_Id__c}
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td  colspan="2" style="width:60%;">                      
+                            <div>
+                                <div style="width:18%;float:left" class="fontBold">
+                                    PAN Card No. :    
+                                </div> 
+                                <div style="width:77%;" class="cellStyle">
+                                    {!if(loanAppFormDetails.guarantor.details.Use_Form_60__c,'N/A',loanAppFormDetails.guarantor.details.PAN_ID__c)}
+                                </div>
+                            </div>
+                        </td>  
+                        <td colspan="1"  style="width:40%;">                      
+                            <div>
+                                <div style="width:72%;float:left" class="fontBold">
+                                    Form 60 <span style="font-weight:normal !important">(if PAN not available)</span> :   
+                                </div> 
+                                <div style="width:28%;" class="cellStyle">
+                                    {!if(loanAppFormDetails.guarantor.details.Use_Form_60__c,'YES','No')}
+                                </div>
+                            </div>
+                        </td>  
+                    </tr>
+                    
+                </table>        
+            </div>
+            <br/>
+        </div>
+        <!-- Page 3 -->              
+        <div style="margin-top:18%">
+            <div style="float:right;">
+                <apex:image url="{!$Resource.PdfMahindraLogo}"/>               
+            </div>
+        </div>
+        <div style="margin-top:-12%">
+            <apex:image url="{!$Resource.redPath}" style="position:fixed; background-repeat:repeat; left: 0in; z-index:0"/>               
+        </div> 
+        <!-- Priority Sector Lending -->
+        
+        <div style="margin-top:4%;background: #FFFFFF 0% 0% no-repeat padding-box;border: 1px solid #CC0029;height: 12px;">          
+            <div style="text-align: center;color: #D80028;" class="page3fontSize fontBold fontFamily"> 
+                Priority Sector Lending          
+            </div>                    
+        </div>
+        <!-- -->
+        <div style="width:100%;" class="sectionMargin" >
+            <table style="text-align: left;width:100%;border: 1px solid #CC0029;border-collapse: collapse;" 
+                   class="tableBorder  page3fontSize fontColor fontFamily">                  
+                <tr style="height: 15px;" >
+                    <td colspan="3" style="width:100%">                      
+                        <div style="text-align:center;" class="fontBold">
+                            Agriculturists / Individual Farmer                               
+                        </div>
+                    </td>                     
+                </tr>
+               <tr style="height: 15px;" >
+                    <td colspan="3" style="width:100%">                      
+                        <div style="text-align:center;" class="fontBold">
+                            Individual Farmer with Land / Agriculturists without Land                              
+                        </div>
+                    </td>                     
+                </tr>
+                <!--         
+                <apex:outputPanel rendered="{!if(loanAppFormDetails.primaryApplicant.details.Customer_Segment__c == 'Agriculture'
+                                            ,true,false)}">
+                    <tr style="height: 15px;" >
+                        <td colspan="3" style="width:100%">                      
+                            <div style="text-align:center;" class="fontBold">
+                                {!loanAppFormDetails.primaryApplicant.details.PSL_Category__c}                              
+                            </div>
+                        </td>                     
+                    </tr>
+                </apex:outputPanel>
+                -->
+                <tr style="height: 15px;">
+                    <td colspan="1" style="width:10%">                      
+                        <div style="text-align:center;" class="fontBold">
+                            
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:60%">                      
+                        <div style="text-align:center;" class="fontBold">
+                            Customer Profile                           
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:30%">                      
+                        <div style="text-align:center;" class="fontBold">
+                            Purpose                            
+                        </div>
+                    </td>  
+                </tr>
+                <tr style="height: 15px;">
+                    <td colspan="1" style="width:10%">                      
+                        <div style="text-align:center;" class="fontBold">
+                            
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:60%">                      
+                        <div style="text-align:left;padding-left:5px">
+                            <apex:outputText value="{!loanAppFormDetails.customerProfile}" />                         
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:30%">                      
+                        <div style="text-align:left;padding-left:5px">
+                            {!if(loanAppFormDetails.primaryApplicant.details.PSL_Category__c == 'Non PSL','', loanAppFormDetails.primaryApplicant.details.Purpose_of_Loan__c)}                      
+                        </div>
+                    </td>  
+                </tr>
+                <tr style="height: 15px;">
+                    <td colspan="1" style="width:10%">                      
+                        <div style="text-align:center;" class="fontBold">
+                            Declaration                          
+                        </div>
+                    </td>  
+                    <td colspan="2" style="width:90%">                      
+                        <div style="text-align:left;padding-left:5px;margin-top:0.5%;" class="page3fontSize fontFamily">
+                            
+                            I/We hereby declare/confirm that the vehicle purchase/to be purchased by me/us shall be used for: Agriculture and 
+                            allied activities and/or assist the transportation of agricultural input and farm products.
+                            I/We are aware that it is on the faith of this representation, declaration, and confirmation that 
+                            you have agreed to consider my/our loan application for financial assistance under category of Priority Sector Advances. 
+                            I/We shall indemnify the company to make the loss good in event of any loss/damage that may arise on account of 
+                            false/incorrect declaration by me/us.                                                       
+                            <div class="fontBold" style="margin-top:0.5%;margin-bottom:1%;width:15%;border-bottom: 0.25px solid #5A5B5E !important;">
+                                {!if(loanAppFormDetails.customerProfile!=null,'YES','')}
+                            </div>                            
+                        </div>
+                    </td>
+                </tr>
+            </table>        
+        </div>
+        <!-- -->
+        <!-- Reference Details -->
+        <div style="background-color: #C7C9CB;height: 12px;color:#C7C9CB" class="sectionMargin">           
+            <div class="sectionHeaderStyle page3fontSize fontFamily">   
+                Reference Details  
+            </div>          
+        </div>
+        <div style="width:100%;" class="sectionMargin" >
+            <table border="0" class="tableStyle page3fontSize fontColor fontFamily">              
+                <tr>
+                    <td colspan="1" style="width:60%">                      
+                        <div>
+                            <div style="width:28%;float:left" class="fontBold">
+                                Reference Name 1 :   
+                            </div> 
+                            <div style="width:67%;" class="cellStyle">
+                                {!loanAppFormDetails.reference[0].Reference_Name_1__c}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%">                      
+                        <div>
+                            <div style="width:25%;float:left" class="fontBold">
+                                Mobile No.:   
+                            </div> 
+                            <div style="width:75%;" class="cellStyle">
+                                {!if(loanAppFormDetails.reference[0].Reference_Mobile_Number_1__c!=null,
+                                '+91 ','')} {!loanAppFormDetails.reference[0].Reference_Mobile_Number_1__c}
+                            </div>
+                        </div>
+                    </td>  
+                    
+                </tr>
+                <tr>
+                    <td colspan="1" style="width:60%">                      
+                        <div>
+                            <div style="width:28%;float:left" class="fontBold">
+                                Reference Name 2 :   
+                            </div> 
+                            <div style="width:67%;" class="cellStyle">
+                                {!loanAppFormDetails.reference[0].Reference_Name_2__c}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%">                      
+                        <div>
+                            <div style="width:25%;float:left" class="fontBold">
+                                Mobile No.:   
+                            </div> 
+                            <div style="width:75%;" class="cellStyle">
+                                {!if(loanAppFormDetails.reference[0].Reference_Mobile_Number_2__c !=null,
+                                '+91 ','')} {!loanAppFormDetails.reference[0].Reference_Mobile_Number_2__c}
+                            </div>
+                        </div>
+                    </td>  
+                </tr>
+                
+                
+            </table>           
+        </div>
+        <!-- Signature Details -->
+        <!-- Header -->
+        <div style="width:100%;" class="sectionMargin">
+            <table class="tableStyle page3fontSize fontColor fontFamily" style="border-collapse:collapse;"> 
+                <tr style="background-color: #C7C9CB;height: 15px;color: #1A1818;" class="fontBold">
+                    <td colspan="1" style="text-align:center;
+                                           width:33.33%;border-right: 0.25px solid #5A5B5E !important;">
+                        Applicant
+                    </td>
+                    <td colspan="1" style="text-align:center;width:33.33%;border-right: 0.25px solid #5A5B5E !important;">
+                        Co-Applicant
+                    </td>
+                    <td colspan="1" style="text-align:center;width:33.33%;">
+                        Guarantor
+                    </td>
+                </tr> 
+            </table>
+        </div>
+        <!-- Content -->
+        <div style="width:100%;" class="sectionMargin" >
+            <table class="tableStyle page3fontSize fontColor fontFamily tableCellPadding"> 
+                <tr>
+                    <td colspan="1" style="width:33.33%;">                      
+                        <div>
+                            <div style="width:28%;float:left" class="fontBold">
+                                Signature :   
+                            </div> 
+                            <div style="width:67%;" class="cellStyle">
+                                
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:33.33%;">                      
+                        <div>
+                            <div style="width:28%;float:left" class="fontBold">
+                                Signature :   
+                            </div> 
+                            <div style="width:67%;" class="cellStyle">
+                                
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:33.33%;">                      
+                        <div>
+                            <div style="width:28%;float:left" class="fontBold">
+                                Signature :   
+                            </div> 
+                            <div style="width:72%;" class="cellStyle">
+                                
+                            </div>
+                        </div>
+                    </td> 
+                </tr>    
+                <tr>  
+                    <td colspan="1">                      
+                        <div>
+                            <div style="width:18%;float:left" class="fontBold">
+                                Date :   
+                            </div> 
+                            <div style="width:77%;" class="cellStyle">
+                                <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                    <apex:param value="{!loanAppFormDetails.loanApplication.DateTimeCreated__c}" />
+                                </apex:outputText>
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1">                      
+                        <div>
+                            <div style="width:18%;float:left" class="fontBold">
+                                Date :   
+                            </div> 
+                            <div style="width:77%;" class="cellStyle">
+                            <!--    <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                    <apex:param value="{!loanAppFormDetails.loanApplication.DateTimeCreated__c}" />
+                                </apex:outputText> -->
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1">                      
+                        <div>
+                            <div style="width:18%;float:left" class="fontBold">
+                                Date :   
+                            </div> 
+                            <div style="width:82%;" class="cellStyle">
+                              <!--   <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                    <apex:param value="{!loanAppFormDetails.loanApplication.DateTimeCreated__c}" />
+                                </apex:outputText> -->
+                            </div>
+                        </div>
+                    </td> 
+                </tr>
+                <tr>  
+                    <td colspan="1">                      
+                        <div>
+                            <div style="width:20%;float:left" class="fontBold">
+                                Place :   
+                            </div> 
+                            <div style="width:75%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.Branch__r.Branch_City__c}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1">                      
+                        <div>
+                            <div style="width:20%;float:left" class="fontBold">
+                                Place :   
+                            </div> 
+                            <div style="width:75%;" class="cellStyle">
+                                <!-- {!loanAppFormDetails.loanApplication.Branch__r.Branch_City__c} -->
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1">                      
+                        <div>
+                            <div style="width:20%;float:left" class="fontBold">
+                                Place :  
+                            </div> 
+                            <div style="width:80%;" class="cellStyle">
+                               <!-- {!loanAppFormDetails.loanApplication.Branch__r.Branch_City__c} -->
+                            </div>
+                        </div>
+                    </td> 
+                </tr>  
+            </table>           
+        </div>
+        <!--- Kindly Note -->
+        <div style="background-color: #C7C9CB;height: 15px;color:#C7C9CB" class="sectionMargin">           
+            <div   class="sectionHeaderStyle page3fontSize fontFamily">   
+                Kindly Note  
+            </div>          
+        </div>
+        <div  style="margin-top:-1%;margin-left:-5%;">
+            <ul style="list-Style:none;text-align:justify;" class="fontColor fontFamily instructionsFont">
+                <li>
+                    MMFSL will decide the quantum of the loan at its sole discretion.   
+                </li>
+                <li>
+                    MMFSL reserves the right to reject any application without assigning any reasons. 
+                </li>
+                <li>
+                    MMFSL may request for additional documents other than those collected in connection with the application. 
+                </li>
+                <li>
+                    In case of change in Mode of Repayment, applicable increase in Interest Rate and upfront Cash Handling Charges shall be payable by you. 
+                    Incomplete/defective application will not be processed and MMFSL shall not be responsible in any manner for the resulting delay or otherwise. That all postdated cheques are to be issued favoring Mahindra and Mahindra Financial Services Ltd. only. 
+                </li>
+                <li>
+                    The rates of interest are subject to change as the situation warrants and are subject to the discretion of the management on a case-to-case basis. 
+                </li>
+                <li>
+                    The product feature details are as follows: 
+                </li>
+                <li>
+                    Loan Amount: Maximum 100% of the cost of the asset, Minimum value Rs.50,000/-; Loan Tenure: Maximum 84 months, Minimum 6 months and rate of interest will be fixed which shall be dependent on factors such as usage of vehicle, tenure, creditworthiness of the borrower, end use, etc.                
+                </li>
+            </ul>
+            
+        </div>
+        <!--- Approach for gradation of risk -->
+        <div style="margin-top:-1%;background-color: #C7C9CB;height: 15px;color:#C7C9CB">           
+            <div class="sectionHeaderStyle page3fontSize fontFamily">   
+                Approach for gradation of risk  
+            </div>          
+        </div>
+        <div style="margin-top:-1%;margin-left:-5%;">
+            <ul style="list-Style:none;text-align:justify;" class="fontColor fontFamily instructionsFont">               
+                <li>
+                    The decision to give a loan and the interest rate applicable to each loan account is assessed on a case to case basis, based on multiple parameters such as the type of the asset being financed, borrower profile and repayment capacity, borrower's other financial commitments, past repayment track record if any, the security for the loan as represented by the underlying assets, loan to value ratio, mode of payment, tenure of the loan, geography (location) of the borrower, end use of the asset etc. Such information is collated based on the borrower's inputs and field inspection by the company officials. 
+                </li>
+                <li>
+                    The rate of interest is arrived at based on the weighted average cost of funds, administrative costs, risk premium and profit margin.                   
+                </li>
+                
+            </ul>
+            
+        </div>
+        
+        <!-- Acknowledgement Slip -->    
+        <div style="margin-top:-1%;background: #FFFFFF 0% 0% no-repeat padding-box;border: 1px solid #CC0029;height: 12px;">          
+            <div style="text-align: center;color: #D80028;" class="page3fontSize fontBold fontFamily"> 
+                Acknowledgement Slip          
+            </div>                    
+            
+        </div>
+        <div style="width:100%;" >
+            <table class="tableStyle page3fontSize fontColor fontFamily tableCellPadding"> 
+                <tr>
+                    <td colspan="1" style="width:60%;">                      
+                        <div>
+                            <div style="width:26%;float:left" class="fontBold">
+                                Name of the Applicant :   
+                            </div> 
+                            <div style="width:69%;" class="cellStyle">
+                                {!loanAppFormDetails.primaryApplicant.fullName}
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%;">                      
+                        <div>
+                            <div style="width:35%;float:left" class="fontBold">
+                                Date of Application :   
+                            </div> 
+                            <div style="width:65%;" class="cellStyle">
+                                <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                    <apex:param value="{!loanAppFormDetails.loanApplication.DateTimeCreated__c}" />
+                                </apex:outputText>
+                            </div>
+                        </div>
+                    </td>  
+                </tr>    
+                <tr>  
+                    <td colspan="1" style="width:60%;">                      
+                        <div>
+                            <div style="width:22%;float:left" class="fontBold">
+                                Stamp / Signature : 
+                            </div> 
+                            <div style="width:73%;" class="cellStyle">
+                                
+                            </div>
+                        </div>
+                    </td>  
+                    <td colspan="1" style="width:40%;">                      
+                        <div>
+                            <div style="width:15%;float:left" class="fontBold">
+                                Branch :   
+                            </div> 
+                            <div style="width:85%;" class="cellStyle">
+                                {!loanAppFormDetails.loanApplication.Branch__r.Name}
+                            </div>
+                        </div>
+                    </td>  
+                    
+                </tr>
+            </table>           
+            
+        </div>
+        <!-- -->
+        <div style="margin-left:-5%;margin-top:-1%;">
+            <ul style="list-Style:none;text-align:justify;" class="fontColor fontFamily instructionsFont">               
+                <li>
+                    In case you don't hear from us within the next 10 working days, the application is deemed to be rejected. 
+                </li>
+                <li>
+                    That the receipt of your application form for the loan does not imply automatic approval of your loan by MMFSL.                
+                </li>
+            </ul>           
+        </div>
+        <!-- List of Documents -->    
+        <div style="margin-top:-1%;background: #FFFFFF 0% 0% no-repeat padding-box;border: 1px solid #CC0029;height: 12px;">          
+            <div style="text-align: center;color: #D80028;" class="page3fontSize fontBold fontFamily"> 
+                List of Documents          
+            </div>                            
+        </div>
+        <div style="width:100%;" class="sectionMargin">
+            <table style="text-align: left;width:100%;border: 1px solid #CC0029;border-collapse: collapse;" 
+                   class="tableBorder fontColor fontFamily">              
+                <tr>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="fontBold">
+                            
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:55%">                      
+                        <div style="text-align:center;" class="fontBold docListHeader">
+                            Salaried individuals                               
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="fontBold docListHeader">
+                            Professionals                               
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="fontBold docListHeader">
+                            Businessmen                               
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="fontBold docListHeader">
+                            Age Proof (Any one of the document)                                        
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:55%;">                      
+                        <div  class="instructionsFont">
+                            <ul class="docListStyle">
+                                <li>
+                                    School Leaving Certiﬁcate/Birth Certiﬁcate
+                                </li>
+                                <li>
+                                    Passport/Driving License
+                                </li>
+                                <li>
+                                    Election ID Card/PAN Card
+                                </li>
+                            </ul>                                 
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="instructionsFont">
+                            Same                               
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="instructionsFont">
+                            Same                               
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="fontBold docListHeader">
+                            Identity Proof (Any one of the document)                                        
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:55%">                      
+                        <div style="text-align:left;" class="instructionsFont">
+                            <ul class="docListStyle">
+                                <li>
+                                    Masked AADHAAR Card/Passport/Driving License/Voter ID/NREGA Card/NPR letter                                
+                                </li>
+                                <li>
+                                    Photocredit Card (with embossed signature) &amp; Two Months' Statements
+                                </li>
+                                <li>
+                                    Bankers Sign Veriﬁcation
+                                </li>
+                            </ul>                                 
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="instructionsFont">
+                            Same                               
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="instructionsFont">
+                            Same                               
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="fontBold docListHeader">
+                            Proof of Permanent Address                                       
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:55%">                      
+                        <div style="text-align:left;" class="instructionsFont">
+                            <ul class="docListStyle">
+                                <li>
+                                    Masked AADHAAR Card/Passport/Driving License/Voter ID/NREGA Card/NPR letter
+                                </li>                               
+                            </ul>                                 
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;">
+                            
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;">
+                            
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="fontBold docListHeader">
+                            Proof of Current Address                                       
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:55%">                      
+                        <div style="text-align:left;" class="instructionsFont">
+                            <ul class="docListStyle"> 
+                                <li>
+                                    Passport/Driving License/Voter ID/NREGA Card/Proof of possession of 
+                                    Aadhaar/Utility bill not more then Two months' old (electricity/postpaid/telephone/piped 
+                                    gas Water bill)/ Property or Municipal tax receipt/Letter of allotment of accommodation 
+                                    from employer issued by State or Central Government departments, statutory or regulatory bodies,
+                                    public sector undertakings, scheduled commercial banks, ﬁnancial institutions and listed companies. 
+                                    Similarly, leave and license agreements with such employers allotting oﬃcial accommodation.
+                                </li>
+                            </ul>                              
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="instructionsFont">
+                            Same                               
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="instructionsFont">
+                            Same                               
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="4" style="width:100%">
+                        <div style="text-align:left;" class="instructionsFont">
+                            <span class="fontBold docListHeader">Please Note:-</span> 
+                            <ul class="docListStyle"> 
+                                <li style="margin-left:15px;padding:0px;">
+                                    If Permanent Address is same as Corresponding Address (In Metadata), 
+                                    then single Address Proofs are considered and it should be a proper OVD document.
+                                </li>
+                                <li style="margin-left:15px;padding:0px;">
+                                    If Permanent Address is same as Corresponding Address (In Metadata), 
+                                    then single Address Proofs are considered and it should be a proper OVD document.
+                                </li>
+                            </ul>
+                        </div>
+                    </td>               
+                </tr>
+                <tr>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="fontBold docListHeader">
+                            Income Proof                                       
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:55%">                      
+                        <div style="text-align:left;" class="instructionsFont">
+                            <ul class="docListStyle">                       
+                                <li>
+                                    Latest 3 months' Salary Slips
+                                </li>
+                                <li>
+                                    Form 16/IT Returns for last 2 years
+                                </li>
+                                <li>
+                                    Appointment Letter/Employer Certiﬁcate
+                                </li>
+                            </ul>                              
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="instructionsFont">
+                            <apex:outputText value="Profit & Loss A/c and Balance Sheet with all Schedules for last 2 yrs. IT Returns for last 2 yrs."></apex:outputText>                                
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="fontColor fontFamily instructionsFont">
+                            Profit &amp; Loss A/c and Balance Sheet with all Schedules for last 2 yrs. IT Returns for last 2 yrs.                               
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="fontBold docListHeader">
+                            Banking History                                       
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:55%">                      
+                        <div style="text-align:left;" class="instructionsFont">
+                            <ul class="docListStyle">                       
+                                <li>
+                                    Latest 6 months' Bank Statements
+                                </li>                               
+                            </ul>                              
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="instructionsFont">
+                            Same
+                        </div>
+                    </td>
+                    <td colspan="1" style="width:15%">                      
+                        <div style="text-align:center;" class="instructionsFont">
+                            Same
+                        </div>
+                    </td>
+                </tr>
+            </table>        
+        </div>        
+    </body> 
+</apex:page>

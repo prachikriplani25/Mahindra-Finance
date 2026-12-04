@@ -1,0 +1,45 @@
+<apex:page action="{!getDocument}" standardController="Document_Checklist__c" 
+    extensions="DocumentViewerHtmlController" sidebar="false" showHeader="false">
+    <apex:includeScript value="{!$Resource.JSPDF }"/>
+    <apex:includeScript value="{!$Resource.html2canvas }"/>
+    <style>
+        .printBtn {
+            background: rgb(181 28 44);
+            border: none;
+            color: #fff !important;
+        	cursor: pointer;
+            padding: 10px;
+            margin-top: 20px; 
+        }
+        .printDiv {
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 16px;
+        }
+    </style>
+    <div class="printDiv">
+        <button class="printBtn" onclick="downloadPDF()">Download</button>
+    </div>
+    <div id="content">
+    	<apex:outputText escape="false" value="{!htmlContent}"></apex:outputText>
+    </div>
+    <div id="editor"></div>
+    <script>
+        window.jsPDF = window.jspdf.jsPDF;
+        var docPDF = new jsPDF();
+        
+        function downloadPDF(){
+        
+            var elementHTML = document.querySelector("#content");
+            docPDF.html(elementHTML, {
+                callback: function(docPDF) {
+                    docPDF.save('SherlockReport_{!documentId}'+'.pdf');
+                },
+                x: 15,
+                y: 15,
+                width: 110,
+                windowWidth: 600
+            });
+        }
+    </script>
+</apex:page>

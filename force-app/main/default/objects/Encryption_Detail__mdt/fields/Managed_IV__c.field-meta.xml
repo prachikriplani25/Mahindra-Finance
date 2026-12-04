@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Managed_IV__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field signifies whether we need to use Managed IV for Encryption</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Managed IV ?</label>
+    <type>Checkbox</type>
+</CustomField>

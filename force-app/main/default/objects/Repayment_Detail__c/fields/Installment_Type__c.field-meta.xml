@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Installment_Type__c</fullName>
+    <label>Installment Type</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Balloon</fullName>
+                <default>false</default>
+                <label>Balloon</label>
+            </value>
+            <value>
+                <fullName>Bullet</fullName>
+                <default>false</default>
+                <label>Bullet</label>
+            </value>
+            <value>
+                <fullName>Equated installment/Rentals</fullName>
+                <default>false</default>
+                <label>Equated installment/Rentals</label>
+            </value>
+            <value>
+                <fullName>Graded installment/Rental</fullName>
+                <default>false</default>
+                <label>Graded installment/Rental</label>
+            </value>
+            <value>
+                <fullName>Equated</fullName>
+                <default>false</default>
+                <label>Equated</label>
+            </value>
+            <value>
+                <fullName>Structured</fullName>
+                <default>false</default>
+                <label>Structured</label>
+            </value>
+            <value>
+                <fullName>Customized</fullName>
+                <default>false</default>
+                <label>Customized</label>
+            </value>
+            <value>
+                <fullName>Non-Equated</fullName>
+                <default>false</default>
+                <label>Non-Equated</label>
+            </value>
+            <value>
+                <fullName>Non- Equated</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Non- Equated</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

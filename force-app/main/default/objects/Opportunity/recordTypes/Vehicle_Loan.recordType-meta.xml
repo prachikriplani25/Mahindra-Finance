@@ -1,0 +1,4058 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vehicle_Loan</fullName>
+    <active>true</active>
+    <businessProcess>Loan Process</businessProcess>
+    <label>Vehicle Loan</label>
+    <picklistValues>
+        <picklist>AI_Additional_Validation_Status__c</picklist>
+        <values>
+            <fullName>Post Sanction Validation Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Sanction Validation Success</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre DO Validation Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre DO Validation Success</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AI_Application_Process_Status__c</picklist>
+        <values>
+            <fullName>Eligible Post Sanction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eligible Pre DO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eligible Pre Sanction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Eligible Post Sanction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Eligible Pre DO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Eligible Pre Sanction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Processed For AI</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Ready For AI Execution</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Add_Insurance_Premium__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Approval_History_Status__c</picklist>
+        <values>
+            <fullName>A</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>F</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Q</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Approval_Status__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Assigned</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Asset_Delivered_Installed__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>BRE_Trigger_Reason__c</picklist>
+        <values>
+            <fullName>Send for Offer check</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>BRE_Trigger__c</picklist>
+        <values>
+            <fullName>BRE-1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BRE-2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BRE-3</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Branch_Ops_Verification_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed with Deferred</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Received</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saved</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CPC_Dedupe_Tasks_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Send Back</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CPC_Disbursement_Task_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Send Back</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CPC_PD_AI_Final_Outcome__c</picklist>
+        <values>
+            <fullName>AI Call Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Need Manual Verification</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CPC_PS_AI_Final_Outcome__c</picklist>
+        <values>
+            <fullName>AI Call Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Need Manual Verification</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CPC_Post_Sanction_Task_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Send Back</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CPC_Pre_DO_Verification_Task_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Send Back</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CPC_TVR_Task_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>On Hold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Send Back</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cash_Flow_Collectible__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cash_Flow_Details_AI_SendBack_PreDO__c</picklist>
+        <values>
+            <fullName>Additional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Advance EMI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cash Flow Collectible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Documentation Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MAS Premium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MLS Premium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motor Vehicle Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Processing Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Deposit Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stamp Duty Fee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Total Cash Flow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Total IHM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Valuation Charges</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cash_Flow_Details_AI_SendBack__c</picklist>
+        <values>
+            <fullName>Additional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Advance EMI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cash Flow Collectible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Documentation Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MAS Premium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MLS Premium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motor Vehicle Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Processing Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Deposit Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stamp Duty Fee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Total Cash Flow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Total IHM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Valuation Charges</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cash_Flow_Details_AI_Verified_PreDO__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cash_Flow_Details_AI_Verified__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cash_Flow_Details_QC_SendBack__c</picklist>
+        <values>
+            <fullName>Additional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Advance EMI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Agreed With CPC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cash Flow Collectible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Documentation Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MAS Premium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MLS Premium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motor Vehicle Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Processing Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Deposit Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stamp Duty Fee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Total Cash Flow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Total IHM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Valuation Charges</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cash_Flow_Details_SendBack__c</picklist>
+        <values>
+            <fullName>Additional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Advance EMI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cash Flow Collectible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Documentation Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MAS Premium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MLS Premium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motor Vehicle Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Processing Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Deposit Charges</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stamp Duty Fee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Total Cash Flow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Total IHM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Valuation Charges</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Consent_AI_Send_Back__c</picklist>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Consent_Send_Back__c</picklist>
+        <values>
+            <fullName>DPDP consent Correction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Contract_Type__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>External_Refinance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internal_BT_Refinance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PQXPL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sale_Purchase</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Credit_Approval_Status__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Approved by Credit L1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Approved by L1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Approved by L2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Approved by L3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Approved by Superior Credit Head</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Approved by Superior Sales Head</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Assigned</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Recalled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Refer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Referred Comments</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Send Back to Credit L1</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Current_Overdue__c</picklist>
+        <values>
+            <fullName>0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>30</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>60</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>90</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Customer_Opt_for_MLS__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Dealer_Recommendation__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Dedupe_Check_Result__c</picklist>
+        <values>
+            <fullName>Match</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Match</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Disbursement_Details_AI_SendBack__c</picklist>
+        <values>
+            <fullName>Account No%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bank Name</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bank branch name</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disbursement_To%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Favouring Name</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IFSC CODE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Validations Failure</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Disbursement_Details_AI_Verified__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Disbursement_Details_Send_Back__c</picklist>
+        <values>
+            <fullName>Account No%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bank Name</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bank branch name</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disbursement_To%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Favouring Name</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IFSC CODE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Validations Failure</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Disbursement_Mode__c</picklist>
+        <values>
+            <fullName>Account Transfer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NEFT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RTGS</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Disbursement_To__c</picklist>
+        <values>
+            <fullName>Applicant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Broker</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Co-Applicant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dealer</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>OEM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seller</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Disbursement_Type_Validation__c</picklist>
+        <values>
+            <fullName>Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Matched</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not-Matched</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Disbursement_Type__c</picklist>
+        <values>
+            <fullName>Regular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TA adjustment</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Documents_AI_SendBack_PreDO__c</picklist>
+        <values>
+            <fullName>ACH form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Application Form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Docket</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Loan Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MMR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Physical ACH Mandate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RTO Kit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sanction Letter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Signature Verification proof</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Documents_AI_SendBack__c</picklist>
+        <values>
+            <fullName>Bureau Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MMR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motor Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OHP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proforma Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Copy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Udyam Registration certificate</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Documents_AI_Verified_PreDO__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Documents_AI_Verified__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Documents_QC_SendBack__c</picklist>
+        <values>
+            <fullName>Agreed With CPC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bureau Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motor Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OHP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proforma Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Copy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Documents_QC_Send_Back_PreDO__c</picklist>
+        <values>
+            <fullName>ACH form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Agreed With CPC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Application Form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Docket</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Loan Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MMR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Physical ACH Mandate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RTO Kit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sanction Letter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Signature Verification proof</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Documents_SendBack_PreDO__c</picklist>
+        <values>
+            <fullName>ACH form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Application Form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FI Report - Current Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FI Report - Permanent Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Loan Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MMR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Physical ACH Mandate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sanction Letter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Signature Verification proof</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Documents_SendBack__c</picklist>
+        <values>
+            <fullName>Bureau Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MMR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motor Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OHP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proforma Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Copy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Udyam Registration certificate</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ECC_Parent_Instalment_Frequency__c</picklist>
+        <values>
+            <fullName>H</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>M</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Q</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Y</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>EMI_Dues_Date__c</picklist>
+        <values>
+            <fullName>05th</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10th</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>15th</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>20th</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25th</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>EMI_Frequency__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>EStamp_Available__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>FCU_Sampled_Status__c</picklist>
+        <values>
+            <fullName>Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Negative</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Positive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Refer to Credit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Risk Alert</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>FCU_Status__c</picklist>
+        <values>
+            <fullName>FCU Approval In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FCU Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FCU Positive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FCU Rejected</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FCU Sampled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FCU Screened</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FCU Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FCU Send Back by Approver</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RCU Sent Back to Vendor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Withdraw by BE</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>FCU_Vendor_TAT__c</picklist>
+        <values>
+            <fullName>Beyond T%2B2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>T%2B0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>T%2B1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>T%2B2</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>FCU_Vertical__c</picklist>
+        <values>
+            <fullName>B2W</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BAU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BCV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BDM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BFE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BLM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BPL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BRE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BSO</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>FOS_Stage__c</picklist>
+        <values>
+            <fullName>Consent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DO Issuance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KYC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Sanction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sanction</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Financer_Name__c</picklist>
+        <values>
+            <fullName>MMFSL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other Financer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ForecastCategoryName</picklist>
+        <values>
+            <fullName>Best Case</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Omitted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pipeline</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Hold_Disbursement_Type__c</picklist>
+        <values>
+            <fullName>Hold Amount</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hold Percentage</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Hold_Disbursement__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Hold_Reason__c</picklist>
+        <values>
+            <fullName>Body Funding Case</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delivery Challan Pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Genset Installation Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PDD Pending %28Invoice%2C Insurance%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LMS_Disbursal_Status__c</picklist>
+        <values>
+            <fullName>Fully Disbursed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partially Disbursed</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LMS_IBT_Integration_Status__c</picklist>
+        <values>
+            <fullName>Closure API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closure API Not Applicable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closure API Success</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC Hold API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC Hold API Not Applicable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC Hold API Success</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RJV API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RJV API Not Applicable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RJV API Success</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LMS_Integration_Status__c</picklist>
+        <values>
+            <fullName>Create Instrument API error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Create Instrument API successful</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DO Enquiry API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DO Enquiry API Successful</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disbursal API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disbursal API Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disbursal API Successful</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ECM API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ECM API Successful</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LAN Number API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LAN Number API Successful</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Partial Update API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partial Update API Success</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Limit Update API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Limit Update API Successful</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reciept API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reciept API Successful</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repayment API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repayment API Success</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update API Successful</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LeadSource</picklist>
+        <values>
+            <fullName>Advertisement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Employee Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>External Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Google AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Purchased List</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Webinar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Website</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lead_Source_Type__c</picklist>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>100</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>101</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>102</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>103</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>104</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>105</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>106</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>107</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>108</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>109</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>11</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>110</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>111</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>112</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>113</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>114</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>115</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>12</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>13</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>35</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>51</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>52</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>53</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>69</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>692</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>70</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>74</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>75</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>77</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>78</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>79</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>80</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>81</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>82</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>83</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>84</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>85</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>86</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>87</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>88</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>89</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>90</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>91</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>92</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>93</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>94</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>95</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>96</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>97</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>98</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>99</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lead_Source__c</picklist>
+        <values>
+            <fullName>50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>69</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>75</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>78</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>81</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>97</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>98</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lead_Sub_Source_Type__c</picklist>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>100</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>101</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>102</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>103</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>104</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>105</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>106</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>107</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>108</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>109</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>11</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>110</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>111</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>112</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>113</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>114</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>115</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>13</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>51</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>52</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>53</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>69</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>692</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>74</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>75</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>78</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>82</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>83</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>84</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>85</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>86</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>87</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>88</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>89</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>90</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>91</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>92</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>93</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>94</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>95</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>96</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>97</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>98</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>99</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lead_Sub_Source__c</picklist>
+        <values>
+            <fullName>Parivartan</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Loan_Application_RCU_AI_Verified__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Loan_Discovery_Decision__c</picklist>
+        <values>
+            <fullName>ALLOWED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BLOCKED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WARNING</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Location_Tagged__c</picklist>
+        <values>
+            <fullName>OGL 1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OGL 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Within City Limits</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Loss_Reason__c</picklist>
+        <values>
+            <fullName>Lost to Competitor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Budget %2F Lost Funding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Decision %2F Non-Responsive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Price</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Margin_Amount_Details_AI_SendBack__c</picklist>
+        <values>
+            <fullName>Margin_Amount%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Margin_Collectible%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Margin_Amount_Details_AI_Verified__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Margin_Amount_Details_QC_SendBack__c</picklist>
+        <values>
+            <fullName>Agreed With CPC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Margin_Amount%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Margin_Collectible%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Margin_Amount_Details_SendBack__c</picklist>
+        <values>
+            <fullName>Margin_Amount%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Margin_Collectible%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Margin_Collectible__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>New_Business_Unit_Name__c</picklist>
+        <values>
+            <fullName>BAU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BCV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BDM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BFE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BLM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BRE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BSO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOT</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Number_of_Asset__c</picklist>
+        <values>
+            <fullName>Multi Asset</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Single</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>OneApp_CPC_Refer__c</picklist>
+        <values>
+            <fullName>NO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YES</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Ownership_Proof__c</picklist>
+        <values>
+            <fullName>Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Book</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOH</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PDD_Integration_Status__c</picklist>
+        <values>
+            <fullName>Insurance API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Insurance API Successful</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PL_Product_Type__c</picklist>
+        <values>
+            <fullName>PQXPL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SAL PL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XPL</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Post_Sanction_AI_Outcome__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Post_Sanction_Additional_Send_Back__c</picklist>
+        <values>
+            <fullName>Another application in pipeline</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Asset already part of DO Issued Application</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Duplicate Applicants added for Loan Application</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ECC API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eligibility Validation Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>First EMI Invalid Date</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Minimum Installment Validation failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC API Validation Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Net Disbursement Validation Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PCL API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rate Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repayment%2FPartial Update API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOH Mismatch</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Post_Sanction_CPC_Verification_Required__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Post_Sanction_Validation_AI_SendBack__c</picklist>
+        <values>
+            <fullName>First EMI Invalid Date</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOH Mismatch</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Post_Sanction_Validation_AI_Verified__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pre_DO_CPC_Verification_Required__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pre_DO_Validation_AI_SendBack__c</picklist>
+        <values>
+            <fullName>Closure Value Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contract Type Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ECC API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eligibility API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eligibility Validation Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engine number%2FChassis No%2E%2FRegistration No%2E already exists in live contract%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Executive and Parent Contract Branch Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Executive and Parent Contract Vertical Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>First EMI Invalid Date</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Group Exposure API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One or more CIF from the contract falls under %3E89 days Aging%2C NPA%2C or BADDEBT bucket%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PCL API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Limit Unavailable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rate Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOH Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>The date of Sanction date and contract creation date must be within 60 days of each other%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unable to verify asset details at this time%2E Please retry or contact support%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vertical Mismatch</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pre_DO_Validation_AI_Verified__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pre_DO_Validation_Send_Back__c</picklist>
+        <values>
+            <fullName>App-To-App Asset Dedupe Validation Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closure Value Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contract Type Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Custodian Code is missing%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer is not Eligible to proceed ahead with this application%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DO cannot be issued as RCU status is Risk Alert%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DO cannot be issued%2E This asset is already financed under live contract%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ECC API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eligibility API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eligibility Validation Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engine number%2FChassis No%2E%2FRegistration No%2E already exists in live contract%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Executive and Parent Contract Branch Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Executive and Parent Contract Vertical Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>First EMI Invalid Date</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Group Exposure API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hold Disbursement Validation Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installment amount cannot be lesser than Minimum Installment Amount</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LDD BLOCKED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LDD_Applicant record is mandatory for Loan Discovery API</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LDD_At least one identifier %28PAN%2C DL%2C Passport%2C Voter ID%2C Cluster ID%29 must be provided for Applicant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LDD_Loan Discovery API Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LDD_Mobile Number is mandatory for Loan Discovery API for Applicant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LDD_No response received from Loan Discovery API</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LDD_Unable to parse Loan Discovery API response</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LDD_WARNING</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC already issued for the parent contract%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Net disbursement is lower than 25%2C000%2E Please sendback case to get revised inputs%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Send Back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One or more CIF from the contract falls under %3E89 days Aging%2C NPA%2C or BADDEBT bucket%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PCL API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Limit API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Limit Unavailable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Limit Unavailable - Allowed Days limit exceeded</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Limit Unavailable - Count limit exceeded</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Limit Unavailable - Pending amount limit exceeded</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rate Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repayment%2FPartial Update API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOH Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>The date of Sanction date and contract creation date must be within 60 days of each other%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unable to verify asset details at this time%2E Please retry or contact support%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vertical Mismatch</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pre_Do_AI_Outcome__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pre_Sanction_AI_Integration_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Skipped</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pre_Sanction_AI_Outcome__c</picklist>
+        <values>
+            <fullName>Amber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Process_for_the_Application__c</picklist>
+        <values>
+            <fullName>ABM RC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CAT A</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CAT B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CAT C</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Push_PDD_Integration_Status__c</picklist>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Push PDD API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Push PDD API Successful</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>QC_Skipped_Reason__c</picklist>
+        <values>
+            <fullName>Capacity Not Available</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forced Logout</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User Not Available</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>QC_Status__c</picklist>
+        <values>
+            <fullName>QC Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>QC Passed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>QC Skipped</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>RCU_Manager_Send_Back_Reason__c</picklist>
+        <values>
+            <fullName>Document level</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Entity level</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>RCU_Risk_Categorization__c</picklist>
+        <values>
+            <fullName>High Risk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low Risk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medium Risk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Very High Risk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Very Low Risk</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>RCU_referred_by__c</picklist>
+        <values>
+            <fullName>Refer Action by CPC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Refer Action by UW</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>RC_Limit_Status__c</picklist>
+        <values>
+            <fullName>Available</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Available</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Send Back</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason_to_Refer_to_RCU__c</picklist>
+        <values>
+            <fullName>Verify Bank Statement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Verify Business Profile</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Verify Financial document</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Verify Income document</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Verify Other Documents %28Special Docs provided by business team%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Verify Residence Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Verify Vehicle details</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reject_Reopen_Reason__c</picklist>
+        <values>
+            <fullName>Addition of Co Borrower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Additional Banking provided</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Additional income proof provided</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Changes in Asset %2C Loan or Tenure details</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Justification %2F documentation provided for Bureau match</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Recommendation by Business</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Repayment_Mode__c</picklist>
+        <values>
+            <fullName>ACH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cash</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PDC</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sanction_Priority__c</picklist>
+        <values>
+            <fullName>Sanction 1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sanction 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sanction 3</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Secondary_Lead_Source_Type__c</picklist>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>100</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>101</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>102</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>103</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>104</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>105</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>106</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>107</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>108</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>109</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>11</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>110</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>111</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>112</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>113</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>114</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>115</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>12</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>13</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>35</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>51</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>52</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>53</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>69</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>692</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>70</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>74</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>75</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>77</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>78</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>79</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>80</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>81</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>82</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>83</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>84</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>85</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>86</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>87</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>88</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>89</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>90</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>91</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>92</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>93</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>94</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>95</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>96</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>97</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>98</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>99</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sector__c</picklist>
+        <values>
+            <fullName>BAU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BCV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BFE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BLM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BPL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BRE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BSO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOT</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Send_Back_Reason__c</picklist>
+        <values>
+            <fullName>Addition of Co borrower %2F Guarantor required</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Asset Inspection report not filled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bank statement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CIBIL related Clarification %2FDocumentation required</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change in Tenure%2C LTV or IRR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Changes in Loan%2C Asset Details or Scheme code</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Reject</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Data entry change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FI Report %2F FI Photos not available</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Income %2F Viability sheet not present</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OAS or mailer approval is pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Permanent address verification pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Personal Discussion pending %E2%80%93 customer is not contactable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales -Others Send back</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales- PF changes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales- ROI changes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales-Cross sell Changes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales-Payout Changes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vehicle Quotation %2F Valuation not available</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sherlock_Integration_Status__c</picklist>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sherlock API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sherlock Internal API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sherlock Internal API Success</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sherlock Issue API Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sherlock Issue API Success</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Source_System__c</picklist>
+        <values>
+            <fullName>WA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Source__c</picklist>
+        <values>
+            <fullName>Branch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Broker</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Business Direct</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CSC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Call Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DIRECT MARKETING</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dealer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IPPB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MFCWL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marketing Leads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Refer2Win</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMART BRANCH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Self</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sub_Stage__c</picklist>
+        <values>
+            <fullName>App to App dedupe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Application Generation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Auto-Cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Banking details</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bureau</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CPC Authorization</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CPC Data entry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CPC Verification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consent Received</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consent Triggered</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit approval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit decision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DDE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DO Generation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DO Issued</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Data Entry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dedupe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Deviation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disbursement Initiation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Document Generation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E-sign%2Fstamping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Exposure check</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fraud check</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IBT Processing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Income Details - ITR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mandate registration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manual KYC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Offer generation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>QC Audit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RCU and CPV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reject Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rejected by Underwriter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scorecard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>System Verification 1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Triangulation check</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Validation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Withdrawn Applications</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>cKYC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eKYC</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Super_Vertical__c</picklist>
+        <values>
+            <fullName>BAU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BCV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BDM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BFE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BLM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BRE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BSO</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Surrender_MAS__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Surrender_MLS__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>TVR_Hold_Reason__c</picklist>
+        <values>
+            <fullName>Applicant Not Reachable%2FNot Available</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Co-Applicant Not Reachable%2FNot Available</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guarantor Not Reachable%2FNot Available</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Tax_invoice_available_for_Disbursement__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Timble_Integration_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initiated</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>FES</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PV</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Vintage_of_Loan__c</picklist>
+        <values>
+            <fullName>%3C 1 year</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E 1 year</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WL_Product_Type__c</picklist>
+        <values>
+            <fullName>PAIBT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PAIBTWA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Withdraw_Rejection_Reason__c</picklist>
+        <values>
+            <fullName>AML Match found</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Age norms not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Already Finance by other Bank%2FNBFC%2FFI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Asset in Poor Condition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Asset norms not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Automatically withdrawn after 60 days</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Banking norms not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bureau norms not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Case withdrawn due to negative cluster</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change of Business Unit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit score norms not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer not interested</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dedupe match negative</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Down payment%2FMargin Money Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Duplicate lead</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eligibility norm not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FI negative</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fraud%2Ffake Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Income norms not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Interest rate is high</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internal Loan Written off %2F Settled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LTV norms not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lost to competition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manipulated Asset documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manipulated Income documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manipulated KYC documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manipulated business documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manipulated property documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Need Higher Loan Amount</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Negative Area</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not doable %28negative area%2F unserviceable area%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not eligible%2Fpoor bureau track</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not satisfied with ROI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Policy Norms not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Postpone the plan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Process with market Place platform</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repayment norms not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stability norms not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Suspicious Profile</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TVR Negative</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Third party usage confirmed in verification%2FTVR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vehicle availability issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vehicle delivery Postponed%2FCancelled</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eSignature_Type__c</picklist>
+        <values>
+            <fullName>biometric</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>otp</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

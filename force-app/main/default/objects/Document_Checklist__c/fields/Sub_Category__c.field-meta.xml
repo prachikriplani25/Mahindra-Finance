@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Category__c</fullName>
+    <description>Editable subcategory for user to enter the sub-category of the document. This is only available when sub-category is not copied from masters</description>
+    <label>Sub-Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Category__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Aadhaar Card</fullName>
+                <default>false</default>
+                <label>Aadhaar Card</label>
+            </value>
+            <value>
+                <fullName>PAN Card</fullName>
+                <default>false</default>
+                <label>PAN Card</label>
+            </value>
+            <value>
+                <fullName>Passport</fullName>
+                <default>false</default>
+                <label>Passport</label>
+            </value>
+            <value>
+                <fullName>Drivers License</fullName>
+                <default>false</default>
+                <label>Drivers License</label>
+            </value>
+            <value>
+                <fullName>Voter Id</fullName>
+                <default>false</default>
+                <label>Voter Id</label>
+            </value>
+            <value>
+                <fullName>EPFO Passbook</fullName>
+                <default>false</default>
+                <label>EPFO Passbook</label>
+            </value>
+            <value>
+                <fullName>Customer Photo</fullName>
+                <default>false</default>
+                <label>Customer Photo</label>
+            </value>
+            <value>
+                <fullName>Last 3 Months Salary Slips</fullName>
+                <default>false</default>
+                <label>Last 3 Months Salary Slips</label>
+            </value>
+            <value>
+                <fullName>Last 6 Months Bank Statements</fullName>
+                <default>false</default>
+                <label>Last 6 Months Bank Statements</label>
+            </value>
+            <value>
+                <fullName>POI</fullName>
+                <default>false</default>
+                <label>POI</label>
+            </value>
+            <value>
+                <fullName>POA</fullName>
+                <default>false</default>
+                <label>POA</label>
+            </value>
+            <value>
+                <fullName>Form 60</fullName>
+                <default>false</default>
+                <label>Form 60</label>
+            </value>
+            <value>
+                <fullName>Additional Address Proof</fullName>
+                <default>false</default>
+                <label>Additional Address Proof</label>
+            </value>
+            <value>
+                <fullName>DOB Proof</fullName>
+                <default>false</default>
+                <label>DOB Proof</label>
+            </value>
+            <value>
+                <fullName>Name &amp; Address Undertaking</fullName>
+                <default>false</default>
+                <label>Name &amp; Address Undertaking</label>
+            </value>
+            <value>
+                <fullName>Bureau Report</fullName>
+                <default>false</default>
+                <label>Bureau Report</label>
+            </value>
+            <value>
+                <fullName>OHP</fullName>
+                <default>false</default>
+                <label>OHP</label>
+            </value>
+            <value>
+                <fullName>Income Proof-ITR</fullName>
+                <default>false</default>
+                <label>Income Proof-ITR</label>
+            </value>
+            <value>
+                <fullName>Income Proof-Salary slip</fullName>
+                <default>false</default>
+                <label>Income Proof-Salary slip</label>
+            </value>
+            <value>
+                <fullName>Additional Income Proof</fullName>
+                <default>false</default>
+                <label>Additional Income Proof</label>
+            </value>
+            <value>
+                <fullName>Land Document</fullName>
+                <default>false</default>
+                <label>Land Document</label>
+            </value>
+            <value>
+                <fullName>Bank statement 2</fullName>
+                <default>false</default>
+                <label>Bank statement 2</label>
+            </value>
+            <value>
+                <fullName>Bank Statement 1</fullName>
+                <default>false</default>
+                <label>Bank Statement 1</label>
+            </value>
+            <value>
+                <fullName>Shop &amp; Establishment License</fullName>
+                <default>false</default>
+                <label>Shop &amp; Establishment License</label>
+            </value>
+            <value>
+                <fullName>Driving License</fullName>
+                <default>false</default>
+                <label>Driving License</label>
+            </value>
+            <value>
+                <fullName>Old RC Copy</fullName>
+                <default>false</default>
+                <label>Old RC Copy</label>
+            </value>
+            <value>
+                <fullName>Attachment Letter</fullName>
+                <default>false</default>
+                <label>Attachment Letter</label>
+            </value>
+            <value>
+                <fullName>DOGH</fullName>
+                <default>false</default>
+                <label>DOGH</label>
+            </value>
+            <value>
+                <fullName>MLS Form</fullName>
+                <default>false</default>
+                <label>MLS Form</label>
+            </value>
+            <value>
+                <fullName>MAS Form</fullName>
+                <default>false</default>
+                <label>MAS Form</label>
+            </value>
+            <value>
+                <fullName>Application Form</fullName>
+                <default>false</default>
+                <label>Application Form</label>
+            </value>
+            <value>
+                <fullName>Sanction Letter</fullName>
+                <default>false</default>
+                <label>Sanction Letter</label>
+            </value>
+            <value>
+                <fullName>Loan Agreement</fullName>
+                <default>false</default>
+                <label>Loan Agreement</label>
+            </value>
+            <value>
+                <fullName>Signature Verification proof</fullName>
+                <default>false</default>
+                <label>Signature Verification proof</label>
+            </value>
+            <value>
+                <fullName>MMR</fullName>
+                <default>false</default>
+                <label>MMR</label>
+            </value>
+            <value>
+                <fullName>Proforma Invoice</fullName>
+                <default>false</default>
+                <label>Proforma Invoice</label>
+            </value>
+            <value>
+                <fullName>Motor Insurance</fullName>
+                <default>false</default>
+                <label>Motor Insurance</label>
+            </value>
+            <value>
+                <fullName>RTO Kit</fullName>
+                <default>false</default>
+                <label>RTO Kit</label>
+            </value>
+            <value>
+                <fullName>Physical ACH Mandate</fullName>
+                <default>false</default>
+                <label>Physical ACH Mandate</label>
+            </value>
+            <value>
+                <fullName>Post Dated Cheque</fullName>
+                <default>false</default>
+                <label>Post Dated Cheque</label>
+            </value>
+            <value>
+                <fullName>Security Post Dated Cheque</fullName>
+                <default>false</default>
+                <label>Security Post Dated Cheque</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>RC Copy</fullName>
+                <default>false</default>
+                <label>RC Copy</label>
+            </value>
+            <value>
+                <fullName>FD Receipt</fullName>
+                <default>false</default>
+                <label>FD Receipt</label>
+            </value>
+            <value>
+                <fullName>FD Lien Form</fullName>
+                <default>false</default>
+                <label>FD Lien Form</label>
+            </value>
+            <value>
+                <fullName>Funds transfer / cheque transfer confirmation receipt for FD</fullName>
+                <default>false</default>
+                <label>Funds transfer / cheque transfer confirmation receipt for FD</label>
+            </value>
+            <value>
+                <fullName>FD lien Letter</fullName>
+                <default>false</default>
+                <label>FD lien Letter</label>
+            </value>
+            <value>
+                <fullName>Declaration Form(for FD Lien)</fullName>
+                <default>false</default>
+                <label>Declaration Form(for FD Lien)</label>
+            </value>
+            <value>
+                <fullName>Consent</fullName>
+                <default>false</default>
+                <label>Consent</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Customer Profile Documents</controllingFieldValue>
+            <valueName>Driving License</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Profile Documents</controllingFieldValue>
+            <valueName>Old RC Copy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Profile Documents</controllingFieldValue>
+            <valueName>Attachment Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Related Documents</controllingFieldValue>
+            <valueName>MMR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Related Documents</controllingFieldValue>
+            <valueName>Proforma Invoice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Related Documents</controllingFieldValue>
+            <valueName>Motor Insurance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Related Documents</controllingFieldValue>
+            <valueName>RTO Kit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Asset Related Documents</controllingFieldValue>
+            <valueName>RC Copy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Loan Related Documents</controllingFieldValue>
+            <valueName>Application Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Loan Related Documents</controllingFieldValue>
+            <valueName>Sanction Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Loan Related Documents</controllingFieldValue>
+            <controllingFieldValue>Income Assessment Documents</controllingFieldValue>
+            <valueName>Loan Agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Loan Related Documents</controllingFieldValue>
+            <valueName>Signature Verification proof</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Repayment Documents</controllingFieldValue>
+            <valueName>Physical ACH Mandate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Repayment Documents</controllingFieldValue>
+            <valueName>Post Dated Cheque</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Repayment Documents</controllingFieldValue>
+            <valueName>Security Post Dated Cheque</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>FD Documents</controllingFieldValue>
+            <valueName>FD Receipt</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>FD Documents</controllingFieldValue>
+            <valueName>FD Lien Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>FD Documents</controllingFieldValue>
+            <valueName>Funds transfer / cheque transfer confirmation receipt for FD</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>FD Documents</controllingFieldValue>
+            <valueName>FD lien Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>FD Documents</controllingFieldValue>
+            <valueName>Declaration Form(for FD Lien)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Other Documents</controllingFieldValue>
+            <valueName>Others</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Insurance Documents</controllingFieldValue>
+            <valueName>DOGH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Insurance Documents</controllingFieldValue>
+            <valueName>MLS Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Insurance Documents</controllingFieldValue>
+            <valueName>MAS Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>Aadhaar Card</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>PAN Card</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>Passport</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>Drivers License</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>Voter Id</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <controllingFieldValue>Customer Photo</controllingFieldValue>
+            <valueName>Customer Photo</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>POI</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>POA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>Form 60</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>Additional Address Proof</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>DOB Proof</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC Documents</controllingFieldValue>
+            <valueName>Name &amp; Address Undertaking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Income Documents</controllingFieldValue>
+            <valueName>EPFO Passbook</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Income Documents</controllingFieldValue>
+            <valueName>Last 3 Months Salary Slips</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Income Documents</controllingFieldValue>
+            <valueName>Last 6 Months Bank Statements</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bank Statements</controllingFieldValue>
+            <valueName>Bank statement 2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bank Statements</controllingFieldValue>
+            <valueName>Bank Statement 1</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consent Documents</controllingFieldValue>
+            <valueName>Consent</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bureau Documents</controllingFieldValue>
+            <valueName>Bureau Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sanction Documents</controllingFieldValue>
+            <valueName>OHP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Income proof Documents</controllingFieldValue>
+            <valueName>Income Proof-ITR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Income proof Documents</controllingFieldValue>
+            <valueName>Income Proof-Salary slip</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Income proof Documents</controllingFieldValue>
+            <valueName>Additional Income Proof</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Income Assessment Documents</controllingFieldValue>
+            <valueName>Land Document</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Business Proof Documents</controllingFieldValue>
+            <valueName>Shop &amp; Establishment License</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

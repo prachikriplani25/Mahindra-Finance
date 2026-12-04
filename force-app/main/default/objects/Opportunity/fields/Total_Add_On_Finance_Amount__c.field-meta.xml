@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Add_On_Finance_Amount__c</fullName>
+    <description>This field signifies the Total Add-On Finance Amount</description>
+    <inlineHelpText>This is sum of add-on asset cost. where Add to Loan = Yes</inlineHelpText>
+    <label>Total Add-On Asset Finance Amount</label>
+    <summarizedField>Add_On_Product__c.Add_on_Funding_Amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>Add_On_Product__c.Add_to_Loan__c</field>
+        <operation>equals</operation>
+        <value>Yes</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>Add_On_Product__c.Add_On_Product_Type__c</field>
+        <operation>equals</operation>
+        <value>Other</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>Add_On_Product__c.Is_Active__c</field>
+        <operation>equals</operation>
+        <value>True</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Add_On_Product__c.Loan__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

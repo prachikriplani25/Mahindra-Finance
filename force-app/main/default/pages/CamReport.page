@@ -1,0 +1,2127 @@
+<apex:page applyHtmlTag="false" showHeader="false" applyBodyTag="false" renderAs="pdf" controller="CamReportController"
+    action="{!getWrapperData}">
+
+    <head>
+        <style type="text/CSS">
+            @page {
+            margin-right:0.0in;
+            margin-top:0.05in;
+            margin-left:0.0in;
+            padding-right:0.0in;
+            padding-left:0.0in;
+            padding-top:0.0in;        
+            @bottom-left {
+            content: element(footer);
+            }
+            }
+            div.footer {
+            display : block;
+            background-color : #E1E0E0;
+            height:100%;
+            position: running(footer);
+            }
+            
+            
+            #divStyle{
+            //Border: 0.5px #bdbdbd solid;
+            padding-bottom : 5px;
+            float:center;
+            display: table;
+            width: 100%;
+            border-collapse: separate;
+            font-weight: 400;
+            }
+            
+            #dynamicStyle{
+            Border: 0.5px #bdbdbd solid;
+            margin-bottom : 5px;
+            display: table;
+            border-collapse: separate;
+            font-weight: 400;
+            }
+            
+            #innerDiv{
+            width:50%;
+            float:left;
+            }
+            
+            .unordered li {
+            margin-bottom: 10px;
+            }
+            
+            #headingDiv{
+            padding:10%;
+            background:#bdbdbd;
+            background-repeat:repeat;
+            }
+            
+            .nbackground{
+            
+            background : #ECECEC;
+            }
+
+            .sectionbground{
+            background : #d9d7d7;
+            }
+            
+            .headingTd{
+            
+                font-weight:Bold;
+                width:50%;
+                font-weight:Bold;
+                width:50%;
+            }
+            .fontBold{
+            font-weight:Bold; 
+            }
+            .deviation{
+                font-weight:Bold; 
+                text-align:center; 
+                background:#bdbdbd;
+                padding:10px%;
+                border-radius:8%;
+            
+            }
+            .headingClass{
+            
+                    color:#D80028;
+                    font-weight:Bold;
+                    font-size:20px;
+                    color:#D80028;
+                    font-weight:Bold;
+                    font-size:20px;
+            }
+            
+            .bureauDiv{
+                font-weight:Bold; 
+                width:100%; 
+                margin-top:3%; 
+                padding:0.5%;
+                font-weight:Bold; 
+                width:100%; 
+                margin-top:3%; 
+                padding:0.5%;
+            
+            }
+            .footerStyle{
+                font-size : 12px;
+                color: #313133;
+            }
+            .customerNameHeading{
+                font-size : 15px;
+                font-weight:bold;
+                color: #2e2d2d;
+                padding-top:5px;
+            }
+              td{
+            padding:2px;
+            }
+        </style>
+    </head>
+
+    <body style="font-family: sans-serif; font-size:14px">
+        <br />
+        <br />
+
+        <img src="{!$Resource.Group9}" width="100%" height="100%"
+            style="position: fixed;background-repeat:repeat;left: 0in; top:0in; z-index:0" />
+        <div class="footer footerStyle" style="text-align:center;">
+            <div style="Border:2px #D6002B solid; width:100%">
+            </div>
+
+            <apex:image url="{!$Resource.LocationImage}" /> &nbsp; Branch Address: {!camReportDetails.branchAddress}
+
+
+            <apex:image url="{!$Resource.PhoneImage}" /> {!$Label.Toll_Free_Number} &nbsp; &nbsp;
+            <apex:image url="{!$Resource.WebsiteImage}" /> Website: {!$Label.Website}
+
+        </div>
+        <div style="float:right;">
+            <apex:image url="{!$Resource.PdfMahindraLogo}" />
+        </div>
+        <br />
+        <br />
+        <div>
+            <apex:image url="{!$Resource.redPath}"
+                style="position:fixed; background-repeat:repeat; left: 0in; z-index:0" />
+        </div>
+        <div align="center" class="headingClass">
+            CAM Report
+        </div>
+        <div align="center" class="customerNameHeading">
+            ( {!camReportDetails.customerName} - {!camReportDetails.loanApplication.Application_Id__c} )
+        </div>
+        <div style="width:100%;">
+            <div style="padding:5%;padding-bottom:10px">
+                <div id="divStyle" class="deviation">
+                    <div class="fontBold">
+                        List of Deviations &amp; Authority
+                    </div>
+                </div>
+                <apex:repeat value="{!camReportDetails.applicantDisplayList}" var="appWrap" id="theRepeat1">
+                    <apex:outputpanel rendered="{!NOT(ISNULL(appWrap.deviations))}">
+                        <div style="margin-top:1%; padding:0.8%; text-align:left;">
+                            <b>{!appWrap.applicant.Applicant_Type__c}&nbsp;:</b>&nbsp;
+                            <apex:outputText value="{!IF(appWrap.applicant.Entity_Type__c=='Non-Individual' && appWrap.applicant.Constitution__c!='Sole Proprietor'  , appWrap.applicant.Entity_Name__c, appWrap.applicant.Name)}" />
+                        </div>
+                        <div style="Border: 0.5px #bdbdbd solid;">
+                            <div>
+                                <table style="width:100%">
+                                    <tr style="Font-weight:Bold;" class="nbackground">
+                                        <td style="width:10%">
+                                            Type
+                                        </td>
+                                        <td style="width:45%">
+                                            Description
+                                        </td>
+                                        <td style="width:5%;text-align:center;">
+                                            Sales Approving Authority Level
+                                        </td>
+                                        <td style="width:5%;text-align:center;">
+                                            Credit Approving Authority Level
+                                        </td>
+                                        <td style="width:25%">
+                                            BE Remarks
+                                        </td>
+                                        <td style="width:10%">
+                                            Sanction Stage
+                                        </td>
+                                    </tr>
+                                    <apex:variable var="count" value="{!0}" />
+                                    <apex:variable var="deviationcount" value="{!1}" />
+                                    <apex:repeat value="{!appWrap.deviations}" var="deviation">
+                                        <tr
+                                            style="{!IF(MOD(count,2)==0, 'background-color: ⌗FFFFFF;','background-color: #f2f2f2;')}">
+                                            <td>
+                                                {!deviation.typeofDeviation}
+                                            </td>
+                                            <td>
+                                                {!deviation.description}
+                                            </td>
+                                            <td style="text-align:center;">
+                                                {!deviation.approvingAuthorityLevel}
+                                            </td>
+                                            <td style="text-align:center;">
+                                                {!deviation.creditApprovingAuthorityLevel}
+                                            </td>
+                                            <apex:outputPanel layout="none"
+                                                rendered="{! AND(deviation.typeofDeviation =='BRE Deviation',deviationcount < 2)}">
+                                                <td rowspan="{!appWrap.breDeviationCount}">
+                                                    <apex:outputpanel rendered="{!deviation.BEDeviationRemark !=''}">
+                                                        {!deviation.BEDeviationRemark}
+                                                    </apex:outputpanel>
+                                                    <apex:outputpanel rendered="{!deviation.BEDeviationRemark ==''}">
+                                                        {!deviation.BERemarks}
+                                                    </apex:outputpanel>
+                                                    <apex:outputpanel rendered="{!appWrap.breDeviationCount > 1}">
+                                                        <apex:variable var="deviationcount"
+                                                            value="{!deviationcount+1}" />
+                                                    </apex:outputpanel>
+                                                </td>
+                                            </apex:outputPanel>
+                                            <apex:outputpanel layout="none"
+                                                rendered="{!deviation.typeofDeviation !='BRE Deviation'}">
+                                                <td rowspan="1">
+                                                    {!deviation.BERemarks}
+                                                </td>
+                                            </apex:outputpanel>
+                                            <apex:outputpanel layout="none" rendered="{!deviation.Type == 'Sanction'}">
+                                                <td rowspan="1" style="text-align:center;">
+                                                    Pre
+                                                </td>
+                                            </apex:outputpanel>
+                                            <apex:outputpanel layout="none"
+                                                rendered="{!deviation.Type == 'Pre-DO Approval'}">
+                                                <td rowspan="1" style="text-align:center;">
+                                                    Post
+                                                </td>
+                                            </apex:outputpanel>
+                                        </tr>
+                                        <apex:variable var="count" value="{!count+1}" />
+                                    </apex:repeat>
+                                </table>
+                            </div>
+                        </div>
+                    </apex:outputpanel>
+                </apex:repeat><br />
+
+            </div>
+            <div style="padding:5%;padding-top:0;">
+                <div id="divStyle" class="deviation">
+                    <div class="fontBold">
+                        Sanction Conditions
+                    </div>
+                </div>
+                <div style="Border: 0.5px #bdbdbd solid;">
+                    <div>
+                        <table style="width:100%">
+                            <tr style="Font-weight:Bold;" class="nbackground">
+                                <td>
+                                    Description
+                                </td>
+                                <td>
+                                    BE Remarks
+                                </td>
+                            </tr>
+                            <apex:variable var="color" value="white" />
+                            <apex:repeat value="{!sanctionConditionList}" var="sanctionCondition">
+                                <tr>
+                                    <td>
+                                        {!sanctionCondition.Description__c}
+                                    </td>
+                                    <td>
+                                        {!sanctionCondition.BE_Remarks__c}
+                                    </td>
+                                </tr>
+                                <apex:variable var="color" value="{!IF(color == 'white', '#ECECEC', 'white')}" />
+                            </apex:repeat>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="width:100%;">
+            <!--  Added page break condition to keep Application summary always in one place-->
+            <div style="padding:5%;padding-top:0;page-break-inside:avoid;">
+                <div style="Border: 0.5px #bdbdbd solid;">
+                    <b style="padding:1%">Underwriter Remarks</b>
+                    <div style="padding:3%">
+                        <table style="width:100%">
+                            <tr style="Font-weight:Bold;" class="nbackground">
+                                <td>
+                                    User
+                                </td>
+                                <td>
+                                    Level
+                                </td>
+                                <td>
+                                    Action
+                                </td>
+                                <td>
+                                    Date Time
+                                </td>
+                                <td>
+                                    Comments
+                                </td>
+                            </tr>
+                            <apex:variable var="color" value="white" />
+                            <apex:repeat value="{!camReportDetails.comments}" var="com" id="comRepeat">
+                                <tr style="background-color: {!color}">
+                                    <td>
+                                        {!com.From_User__r.Name}
+                                    </td>
+                                    <td>
+                                        {!com.From_User_Level__c}
+                                    </td>
+                                    <td>
+                                        {!com.Action__c}
+                                    </td>
+                                    <td>
+                                        <apex:outputText value="{0,date,dd/MM/yyyy h:mm a}">
+                                            <apex:param value="{!com.CreatedDate+offset}" />
+                                        </apex:outputText>
+                                    </td>
+                                    <td>
+                                        <p>{!com.Send_Back_Reason__c}</p>
+                                        {!com.Comments__c}
+                                    </td>
+                                </tr>
+                                <apex:variable var="color" value="{!IF(color == 'white', '#ECECEC', 'white')}" />
+                            </apex:repeat>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="width:100%;">
+            <div style="padding:5%;padding-top:0;page-break-inside:avoid;">
+                <div id="divStyle" class="deviation">
+                    <div class="fontBold">
+                        Application Summary
+                    </div>
+                </div>
+                <div id="divStyle">
+                    <div style="Border: 0.5px #bdbdbd solid;">
+                        <table style="width:100%">
+                            <tr>
+                                <td style="width:25%;" class="headingTd">
+                                    Vertical/Sector
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.Vertical}
+                                </td>
+                                <td style="width:25%;" class="headingTd">
+                                    Branch name &amp; code
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.loanApplication.Branch__r.Name}
+                                    ({!camReportDetails.loanApplication.Branch__r.Branch_Code__c})
+                                </td>
+                            </tr>
+                            <tr style="background-color: #f2f2f2;">
+                                <td style="width:25%;" class="headingTd">
+                                    Contract Type
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.loanApplication.Contract_Type__c}
+                                </td>
+                                <td style="width:25%;" class="headingTd">
+                                    Division
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.divisionName}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="width:25%;" class="headingTd">
+                                    Application Id
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.loanApplication.Application_Id__c}
+                                </td>
+                                <td style="width:25%;" class="headingTd">
+                                    Circle
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.circleName}
+                                </td>
+                            </tr>
+                            <tr style="background-color: #f2f2f2;">
+                                <td style="width:25%;" class="headingTd">
+                                    Loan Application Number
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.loanApplication.Application_Number__c}
+                                </td>
+                                <td style="width:25%;" class="headingTd">
+                                    BE
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.loanApplication.MMFSL_Executive_Name__c}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="width:25%;" class="headingTd">
+                                    Application Date
+                                </td>
+                                <td style="width:25%;">
+                                    <apex:outputText value="{0,date,dd/MM/yyyy h:mm a}">
+                                        <apex:param value="{!camReportDetails.loanApplication.DateTimeCreated__c}" />
+                                    </apex:outputText>
+                                </td>
+                                <td style="width:25%;" class="headingTd">
+                                    ABM
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.loanApplication.ABM_Name__c}
+                                </td>
+                            </tr>
+                            <tr style="background-color: #f2f2f2;">
+                                <td style="width:25%;" class="headingTd">
+                                    Lead Source
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.loanApplication.Lead_Source__c}
+                                </td>
+                                <td style="width:25%;" class="headingTd">
+                                    DM
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.dmName}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="width:25%;" class="headingTd">
+                                    Lead Sub Source
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.loanApplication.Lead_Sub_Source__c }
+                                </td>
+                                <td style="width:25%;">
+                                </td>
+                                <td style="width:25%;">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="width:25%;" class="headingTd">
+                                    Lead Date
+                                </td>
+                                <td style="width:25%;">
+                                    <apex:outputText value="{0,date,dd/MM/yyyy h:mm a}">
+                                        <apex:param value="{!camReportDetails.loanApplication.Lead_Date__c}" />
+                                    </apex:outputText>
+                                </td>
+                                <td style="width:25%;" class="headingTd">
+                                    CH
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.chName}
+                                </td>
+                            </tr>
+                            <tr style="background-color: #f2f2f2;">
+                                <td style="width:25%;" class="headingTd">
+                                    Lead Source Name &amp; Code
+                                </td>
+                                <td style="width:25%;">
+                                    {!camReportDetails.loanApplication.Lead_Code_Name__c}
+                                </td>
+                                <td style="width:25%;" class="headingTd">
+                                </td>
+                                <td style="width:25%;">
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="width:100%;">
+            <div style="padding:5%; padding-top:1%;padding-bottom:10px;page-break-inside:avoid;page-break-before:avoid">
+                <div id="divStyle" class="deviation">
+                    <div class="fontBold">
+                        Dealer / Channel Partner &amp; Payout Details
+                    </div>
+                </div>
+                <div style="margin-top:1%; text-align:left;">
+                    <b>Partner Name &amp; Code&nbsp;:</b>&nbsp;{!camReportDetails.loanAsset.Dealer_Broker_Name__r.Name}
+                    &amp; {!camReportDetails.loanAsset.Dealer_Broker_Code__c}
+                </div><br />
+                <div id="divStyle">
+                    <div style="Border: 0.5px #bdbdbd solid;">
+                        <table style="width:100%">
+                            <tr>
+                                <td style="width: 25%;" class="headingTd">
+                                    Credit Days
+                                </td>
+                                <td style="width: 25%;">
+                                    {!camReportDetails.loanApplication.Credit_Days__c}
+                                </td>
+                                <td style="width: 25%;" class="headingTd">
+                                    Total Payout (in Rs.)
+                                </td>
+                                <td style="width: 25%;">
+                                    <apex:outputText value="{0, number, integer}">
+                                        <apex:param value="{!camReportDetails.payout.Total_Payout__c}" />
+                                    </apex:outputText>
+                                </td>
+                            </tr>
+                            <tr style="background-color: #f2f2f2;">
+                                <td style="width: 25%;" class="headingTd">
+                                    Primary Source
+                                </td>
+                                <td style="width: 25%;">
+                                    {!camReportDetails.loanApplication.Source__c}
+                                </td>
+                                <td style="width: 25%;" class="headingTd">
+                                    Salesman Payout (in Rs.)
+                                </td>
+                                <td style="width: 25%;">
+                                    <apex:outputText value="{0, number, integer}">
+                                        <apex:param value="{!camReportDetails.payout.Total_Salesman_Payout__c}" />
+                                    </apex:outputText>
+                                </td>
+                            </tr>
+                            <apex:outputPanel layout="none"
+                                rendered="{! AND(OR(camReportDetails.loanApplication.Vehicle_Type__c =='FES',camReportDetails.loanApplication.Vehicle_Type__c =='POCL'), OR(camReportDetails.loanApplication.Contract_Type__c =='Sale Purchase',camReportDetails.loanApplication.Contract_Type__c =='External Refinance',camReportDetails.loanApplication.Contract_Type__c =='Internal Balance Transfer / Refinance'))}">
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Process Type
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanApplication.Process_for_the_Application__c}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+
+                                    </td>
+                                    <td style="width: 25%;">
+
+                                    </td>
+                                </tr>
+                            </apex:outputPanel>
+                            <apex:outputPanel layout="none">
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        Plough Back (in Rs)
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.payout.Plough_Back__c}" />
+                                        </apex:outputText>
+                                    </td>
+                                    <apex:outputPanel layout="none">
+                                        <td style="width: 250px" class="headingTd">
+                                            Partner Payout (in Rs.)
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0, number, integer}">
+                                                <apex:param value="{!camReportDetails.payout.Payout_Amount__c}" />
+                                            </apex:outputText>
+                                        </td>
+                                    </apex:outputPanel>
+                                </tr>
+                            </apex:outputPanel>
+                            <apex:outputPanel layout="none"
+                                rendered="{! OR(camReportDetails.loanApplication.Vehicle_Type__c =='FES',camReportDetails.loanApplication.Vehicle_Type__c =='POCL')}">
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Secondory Source Payout
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanApplication.Source__c}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Secondory Source Payout (in Rs.)
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.payout.Secondary_Lead_Source_Payout__c}" />
+                                        </apex:outputText>
+                                    </td>
+                                </tr>
+                            </apex:outputPanel>
+                            <apex:outputPanel layout="none"
+                                rendered="{!AND(camReportDetails.loanApplication.Total_No_of_Units__c != null, camReportDetails.loanApplication.Total_No_of_Units__c > 1)}">
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Cumulative Payout Amount
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.payout.Cumulative_Payout__c}
+                                    </td>
+                                </tr>
+                            </apex:outputPanel>
+                            <!-- Dealer Recommended Visible only for FES Vehicle Type -->
+                            <apex:outputPanel layout="none"
+                                rendered="{!AND(camReportDetails.loanApplication.Vehicle_Type__c =='FES', camReportDetails.loanApplication.Contract_Type__c = 'New')}">
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        Dealer Recommended
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanApplication.Dealer_Recommendation__c}
+                                    </td>
+                                </tr>
+                            </apex:outputPanel>
+                        </table>
+                    </div>
+                    <!--<aside style="float: right; width: 48%;">
+                        <div style="Border: 0.5px #bdbdbd solid;">
+                        	<table style="width:100%">
+                                
+                                <tr>
+                                    
+                                </tr>
+                            </table>
+                        </div>
+                    </aside>-->
+                </div>
+            </div>
+        </div>
+        <div style="width:100%;">
+            <div style="padding-left:5%;padding-right:5%;padding-top:1%;">
+                <div id="divStyle" class="deviation">
+                    <div class="fontBold">
+                        Asset Details
+                    </div>
+                </div>
+                <div style="margin-top:1%; text-align:left;">
+                    <b>Asset Name&nbsp;:</b>&nbsp;{!camReportDetails.loanAsset.Name}
+                </div><br />
+                <div id="divStyle">
+                    <div style="Border: 0.5px #bdbdbd solid;">
+                        <table style="width:100%">
+                            <tr>
+                                <td style="width: 25%;" class="headingTd">
+                                    Asset Usage
+                                </td>
+                                <td style="width: 25%;">
+                                    {!camReportDetails.loanAsset.Asset_Usage__c}
+                                </td>
+                                <td style="width: 25%;" class="headingTd">
+                                    Assets Invoice Value
+                                </td>
+                                <td style="width: 25%;">
+                                    <apex:outputText value="{0, number, integer}">
+                                        <apex:param value="{!camReportDetails.loanAsset.Asset_Cost__c}" />
+                                    </apex:outputText>
+                                </td>
+                            </tr>
+                            <tr style="background-color: #f2f2f2;">
+                                <td style="width: 25%;" class="headingTd">
+                                    Mfg.Month &amp; Year
+                                </td>
+                                <td style="width: 25%;">
+                                    <apex:outputPanel layout="none"
+                                        rendered="{!camReportDetails.loanAsset.Manufacturing_Month__c != null}">
+                                        {!camReportDetails.loanAsset.Manufacturing_Month__c} &amp;
+                                        {!camReportDetails.loanAsset.Manufacturing_Year__c}
+                                    </apex:outputPanel>
+                                    <apex:outputPanel layout="none"
+                                        rendered="{!camReportDetails.loanAsset.Manufacturing_Month__c == null}">
+                                        {!camReportDetails.loanAsset.Manufacturing_Year__c}
+                                    </apex:outputPanel>
+                                </td>
+                                <td style="width: 25%;" class="headingTd">
+                                    Assets Finance Amount
+                                </td>
+                                <td style="width: 25%;">
+                                    <apex:outputText value="{0, number, integer}">
+                                        <apex:param value="{!camReportDetails.loanAsset.Asset_Finance_Amount__c}" />
+                                    </apex:outputText>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="width: 25%;" class="headingTd">
+                                    No. of Assets
+                                </td>
+                                <td style="width: 25%;">
+                                    {!camReportDetails.loanApplication.Total_No_of_Units__c}
+                                </td>
+                                <td style="width: 25%;" class="headingTd">
+                                    Gross Assets Cost
+                                </td>
+                                <td style="width: 25%;">
+                                    <apex:outputText value="{0, number, integer}">
+                                        <apex:param value="{!camReportDetails.grossAssetCost}" />
+                                    </apex:outputText>
+                                </td>
+                            </tr>
+                            <tr style="background-color: #f2f2f2;">
+                                <td style="width: 25%;" class="headingTd">
+                                    Add on Asset
+                                </td>
+                                <td style="width: 25%;">
+                                    {!camReportDetails.loanAsset.Add_on_Asset_Requirement__c}
+                                </td>
+                                <td style="width: 25%;" class="headingTd">
+                                    Gross Finance Amount
+                                </td>
+                                <td style="width: 25%;">
+                                    <apex:outputText value="{0, number, integer}">
+                                        <apex:param value="{!camReportDetails.grossFinanceAmount}" />
+                                    </apex:outputText>
+                                </td>
+                            </tr>
+                            <apex:outputPanel layout="none"
+                                rendered="{! AND(camReportDetails.loanApplication.Contract_Type__c = 'New',OR(camReportDetails.loanApplication.Vehicle_Type__c =='PV',camReportDetails.loanApplication.Vehicle_Type__c =='FES'))}">
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Subsidy Applicable
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanAsset.Subsidy_Approved__c}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Subsidy Name
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanAsset.Subsidy_Scheme_Name__c}
+                                    </td>
+                                </tr>
+                            </apex:outputPanel>
+                            <apex:outputPanel layout="none"
+                                rendered="{! AND(camReportDetails.loanApplication.Contract_Type__c = 'New',OR(camReportDetails.loanApplication.Vehicle_Type__c =='PV',camReportDetails.loanApplication.Vehicle_Type__c =='FES'))}">
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        Subsidy Amount
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.loanAsset.Subsidy_Eligibile_Amount__c}" />
+                                        </apex:outputText>
+                                    </td>
+                                    <apex:outputPanel layout="none"
+                                        rendered="{!camReportDetails.loanApplication.Vehicle_Type__c =='FES'}">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Assest Delivered(Yes/No)
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.loanAsset.Asset_Delivered__c}
+                                        </td>
+                                    </apex:outputPanel>
+                                </tr>
+                            </apex:outputPanel>
+                            <tr style="background-color: #f2f2f2;">
+                                <td style="width: 25%;" class="headingTd">
+                                    Assets to be Disbursed
+                                </td>
+                                <td style="width: 25%;">
+                                    {!camReportDetails.loanApplication.Assets_to_be_Disbursed__c}
+                                </td>
+                            </tr>
+                            <apex:outputPanel layout="none"
+                                rendered="{! OR(camReportDetails.loanApplication.Vehicle_Type__c =='FES',camReportDetails.loanApplication.Vehicle_Type__c =='POCL')}">
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Registration Number
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanAsset.Registration_No__c}
+                                    </td>
+                                    <apex:outputPanel layout="none"
+                                        rendered="{! OR(camReportDetails.loanApplication.Contract_Type__c =='Sale Purchase',camReportDetails.loanApplication.Contract_Type__c =='External Refinance',camReportDetails.loanApplication.Contract_Type__c =='Internal Balance Transfer / Refinance')}">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Soft Valuation
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0, number, integer}">
+                                                <apex:param value="{!camReportDetails.loanAsset.Soft_Valuation_amount__c}" />
+                                            </apex:outputText>
+                                        </td>
+                                    </apex:outputPanel>
+                                </tr>
+                            </apex:outputPanel>
+                            <apex:outputPanel layout="none"
+                                rendered="{! AND(OR(camReportDetails.loanApplication.Vehicle_Type__c =='FES',camReportDetails.loanApplication.Vehicle_Type__c =='POCL'), OR(camReportDetails.loanApplication.Contract_Type__c =='Sale Purchase',camReportDetails.loanApplication.Contract_Type__c =='External Refinance',camReportDetails.loanApplication.Contract_Type__c =='Internal Balance Transfer / Refinance'))}">
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        Hypothecated To
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanAsset.Hypothecated_To__c}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Disposed Asset Value
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanAsset.Disposal_Asset_Value__c}
+                                    </td>
+                                </tr>
+                            </apex:outputPanel>
+                            <apex:outputPanel layout="none"
+                                rendered="{!camReportDetails.loanApplication.Vertical__c == 'BCV'}">
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Asset Deployment
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanAsset.Asset_Deployment__c}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Body Type
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanAsset.Variant__r.Body_Type__c}
+                                    </td>
+                                </tr>
+                            </apex:outputPanel>
+                            <apex:outputPanel layout="none" rendered="{!camReportDetails.isPVCV}">
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Work Order
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanAsset.Work_Order__c}
+                                    </td>
+                                </tr>
+                            </apex:outputPanel>
+                        </table>
+                    </div>
+                </div>
+                <apex:outputPanel layout="none"
+                    rendered="{! AND(camReportDetails.insuranceValuations != null,OR(camReportDetails.loanApplication.Vehicle_Type__c =='FES',camReportDetails.loanApplication.Vehicle_Type__c =='POCL'), OR(camReportDetails.loanApplication.Contract_Type__c =='Sale Purchase',camReportDetails.loanApplication.Contract_Type__c =='External Refinance',camReportDetails.loanApplication.Contract_Type__c =='Internal Balance Transfer / Refinance'))}">
+                    <div id="divStyle">
+                        <!--<div align="center" style="font-weight:Bold; background:#bdbdbd;">
+                        Add on Assets
+                    </div>-->
+                        <div style="Border: 0.5px #bdbdbd solid;">
+                            <table style="width:100%">
+                                <tr style="Font-weight:Bold;" class="nbackground">
+                                    <td style="width:20%">
+                                        Valuation Type
+                                    </td>
+                                    <td style="width:16%">
+                                        Valuation Date
+                                    </td>
+                                    <td style="width:16%">
+                                        Valuation Amount
+                                    </td>
+                                    <td style="width:16%">
+                                        Insurance Declared Value
+                                    </td>
+                                    <td style="width:16%">
+                                        Policy End Date
+                                    </td>
+                                    <td style="width:16%">
+                                        Number of Ownership
+                                    </td>
+                                </tr>
+                                <apex:variable var="color" value="white" />
+                                <apex:repeat value="{!camReportDetails.insuranceValuations}" var="val" id="insRepeat">
+                                    <tr style="background-color: {!color}">
+                                        <td width="20%">
+                                            {!val.valuationType}
+                                        </td>
+                                        <td width="16%">
+                                            <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                                <apex:param value="{!val.valuationDate}" />
+                                            </apex:outputText>
+                                        </td>
+                                        <td width="16%">
+                                            <apex:outputText value="{0, number, integer}">
+                                                <apex:param value="{!val.valuationAmount}" />
+                                            </apex:outputText>
+                                        </td>
+                                        <td width="16%">
+                                            <apex:outputText value="{0, number, integer}">
+                                                <apex:param value="{!val.insuranceDeclaredValue}" />
+                                            </apex:outputText>
+                                        </td>
+                                        <td width="16%">
+                                            <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                                <apex:param value="{!val.policyEndDate}" />
+                                            </apex:outputText>
+                                        </td>
+                                        <td width="16%">
+                                            {!val.numberofOwnership}
+                                        </td>
+                                    </tr>
+                                    <apex:variable var="color" value="{!IF(color == 'white', '#ECECEC', 'white')}" />
+                                </apex:repeat>
+                            </table>
+                        </div>
+                    </div>
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!camReportDetails.addOnProducts != null}">
+                    <div id="divStyle">
+                        <div align="center" style="font-weight:Bold; background:#bdbdbd;padding-top:10px;">
+                            Add on Assets
+                        </div>
+                        <div>
+                            <table style="width:100%">
+                                <tr style="Font-weight:Bold; background:white;">
+                                    <td style="width:33%">
+                                        Add on Asset
+                                    </td>
+                                    <td style="width:33%">
+                                        Add on Asset Cost
+                                    </td>
+                                    <td style="width:33%">
+                                        Add on Finance Amount
+                                    </td>
+                                </tr>
+                                <apex:variable var="color" value="#ECECEC" />
+                                <apex:repeat value="{!camReportDetails.addOnProducts}" var="prod" id="assetRepeat">
+                                    <tr style="background-color: {!color}">
+                                        <td width="33%">
+                                            {!prod.addOnAsset}
+                                        </td>
+                                        <td width="33%">
+                                            <apex:outputText value="{0, number, integer}">
+                                                <apex:param value="{!prod.addOnAssetCost}" />
+                                            </apex:outputText>
+                                        </td>
+                                        <td width="33%">
+                                            <apex:outputText value="{0, number, integer}">
+                                                <apex:param value="{!prod.addOnFundingAmount}" />
+                                            </apex:outputText>
+                                        </td>
+                                    </tr>
+                                    <apex:variable var="color" value="{!IF(color == '#ECECEC', 'white', '#ECECEC')}" />
+                                </apex:repeat>
+                            </table>
+                        </div>
+                    </div>
+                </apex:outputPanel>
+            </div>
+            <div style="width:100%;">
+                <div style="padding:5%; Padding-top:3%; padding-bottom:10px;">
+
+                    <div id="divStyle" class="deviation">
+                        <div class="fontBold">
+                            Loan Details
+                        </div>
+                    </div>
+                    <div id="divStyle">
+                        <div style="Border: 0.5px #bdbdbd solid;">
+                            <table style="width:100%">
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        BRE Name
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanApplication.BRE_Trigger__c}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Asset LTV %
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputfield value="{!camReportDetails.loanApplication.Asset_LTV__c}" />
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        Repayer
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanApplication.Repayment_Account_From__r.Name}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Gross LTV %
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputfield value="{!camReportDetails.loanApplication.Gross_LTV__c}" />
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Scheme Name
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.schemeName}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Gross LTV on Asset%
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.grossLTVonFinanceCost}
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        Sanction Amount
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.sanctionAmount}" />
+                                        </apex:outputText>
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Scheme AIR %
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.schemeAIR}
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Frequency
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.repaymentDetail.Repayment_Frequency__c}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        AIR Offered %
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.offeredAIR}
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        No. of installments
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.numberOfEMI}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Company AIR %
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.repaymentDetail.Company_AIR__c}
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Installment (Amount)
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.EMI}" />
+                                        </apex:outputText>
+                                    </td>
+                                    <td class="headingTd" style="width: 48%;">
+                                        Bank Rate
+                                    </td>
+                                    <td style="width: 48%;">
+                                        <apex:outputfield value="{!camReportDetails.repaymentDetail.Bank_Rate__c}" />
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        Tenure(in Months)
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.repaymentDetail.Tenure_in_months__c}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Total Charges
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.totalCharges}" />
+                                        </apex:outputText>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Moratorium Days
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.repaymentDetail.Moratorium_Days__c}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Stamping Charges
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.breOutput.Stamp_Duty__c }" />
+                                        </apex:outputText>
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        Subvention
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.loanApplication.Dealer_Subvention__c}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Processing Charges
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.breOutput.Processing_Fee__c}" />
+                                        </apex:outputText>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        FOIR
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputpanel rendered="{!camReportDetails.loanApplication.FOIR__c ==null}">
+                                            NA
+                                        </apex:outputpanel>
+                                        <apex:outputpanel rendered="{!camReportDetails.loanApplication.FOIR__c !=null}">
+                                            <apex:outputText value="{0, number, integer}">
+                                                <apex:param value="{!camReportDetails.loanApplication.FOIR__c}" />
+                                            </apex:outputText>
+                                        </apex:outputpanel>
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Documentation Charges
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.breOutput.Documentation_Charge__c}" />
+                                        </apex:outputText>
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        PSL(Y/N)
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.psl}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        PSL Category
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.pslCategory}
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        MLS(Y/N)
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.Mls}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        MLS Premium
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.MlsPremium}" />
+                                        </apex:outputText>
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width: 25%;" class="headingTd">
+                                        MAS(Y/N)
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!camReportDetails.Mas}
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        MAS Premium
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0, number, integer}">
+                                            <apex:param value="{!camReportDetails.MasPremium}" />
+                                        </apex:outputText>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 25%;" class="headingTd">
+                                        Rate
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputfield value="{!camReportDetails.repaymentDetail.Rate__c}" />
+                                    </td>
+                                    <td style="width: 25%;" class="headingTd">
+                                        First Installment Month
+                                    </td>
+                                    <td style="width: 25%;">
+                                        <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                            <apex:param value="{!camReportDetails.repaymentDetail.First_Installment_Month__c}" />
+                                        </apex:outputText>
+                                    </td>
+                                </tr>
+                                <apex:outputPanel layout="none">
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Cash Handling Charges
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0, number, integer}">
+                                                <apex:param value="{!camReportDetails.breOutput.Cash_Handling_Charges__c}" />
+                                            </apex:outputText>
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Repayment Mode
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.loanApplication.Repayment_Mode__c}
+                                        </td>
+
+                                    </tr>
+                                </apex:outputPanel>
+                                <tr>
+                                    <apex:outputPanel layout="none"
+                                        rendered="{! AND(camReportDetails.loanApplication.Contract_Type__c !='New',OR(camReportDetails.loanApplication.Vehicle_Type__c =='FES',camReportDetails.loanApplication.Vehicle_Type__c =='POCL'))}">
+                                        <td style="width: 25%;" class="headingTd">
+                                            MIBL Motor Insurance Available (Y/N)
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.miblAvailable}
+                                        </td>
+                                    </apex:outputPanel>
+                                    <td style="width:25%;" class="headingTd">
+                                        Sherlock Status
+                                    </td>
+                                    <td style="width:25%;">
+                                        {!camReportDetails.loanApplication.Sherlock_Decision__c}
+                                    </td>
+                                </tr>
+                                <apex:outputpanel layout="none"
+                                    rendered="{!camReportDetails.breOutput.Pre_Approved__c == 'Yes'}">
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Pre-Approved
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.breOutput.Pre_Approved__c}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Pre-Approved Amount
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0, number, integer}">
+                                                <apex:param value="{!camReportDetails.breOutput.Pre_Approved_Amount__c}" />
+                                            </apex:outputText>
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Pre-Approved Validity
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.breOutput.Pre_Approved_Validity__c}
+                                        </td>
+                                    </tr>
+                                </apex:outputpanel>
+                                <apex:outputpanel layout="none"
+                                    rendered="{!camReportDetails.breOutput.Pre_Qualified__c == 'Yes'}">
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Pre-Qualified
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.breOutput.Pre_Qualified__c}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Pre-Qualified Amount
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0, number, integer}">
+                                                <apex:param value="{!camReportDetails.breOutput.Pre_Qualified_Amount__c}" />
+                                            </apex:outputText>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Pre-Qualified Validity
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.breOutput.Pre_Qualified_Validity__c}
+                                        </td>
+                                    </tr>
+                                </apex:outputpanel>
+                                <apex:outputpanel layout="none">
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width:25%;" class="headingTd">
+                                            M1 Customer
+                                        </td>
+                                        <td style="width:25%;">
+                                            {!camReportDetails.breOutput.M1_Customer__c }
+                                        </td>
+                                    </tr>
+                                </apex:outputpanel>
+                                <apex:outputpanel layout="none"
+                                    rendered="{!camReportDetails.loanApplication.Total_No_of_Units__c != null && camReportDetails.loanApplication.Total_No_of_Units__c > 1}">
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Cumulative Total Asset Cost
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.loanApplication.Cumulative_Total_Asset_Cost__c}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Cumulative Total Finance Cost
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0,number,##,###}">
+                                                <apex:param value="{!camReportDetails.loanApplication.Cumulative_Total_Finance_Cost__c}" />
+                                            </apex:outputText>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Cumulative Total Charges
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.loanApplication.Cumulative_Total_Charges__c}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Cumulative MLS Premium
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0,number,##,###}">
+                                                <apex:param value="{!camReportDetails.cumulativeMLSPremium}" />
+                                            </apex:outputText>
+                                        </td>
+                                    </tr>
+                                </apex:outputpanel>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <apex:outputPanel layout="none"
+                rendered="{!camReportDetails.loanApplication.Contract_Type__c =='Internal Balance Transfer / Refinance'}">
+
+
+                <div style="width:100%;">
+                    <div style="padding:5%; Padding-top:3%; padding-bottom:10px;">
+
+                        <div id="divStyle" class="deviation">
+                            <div class="fontBold">
+                                IBT- Details
+                            </div>
+                        </div>
+                        <div id="divStyle">
+                            <div style="Border: 0.5px #bdbdbd solid;">
+                                <table style="width:100%">
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Parent Contract Vertical
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.parentContractVertical}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Parent Contract Status
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.parentContractStatus}
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Closure Date/Last EMI Paid Date
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                                <apex:param value="{!camReportDetails.parentChildContractDetail.ClosureDate}" />
+                                            </apex:outputText>
+
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            % SOH PAID
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.sohPaidPercentage}
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Parent Loan AMT
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.parentLoanAMT}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Proposed Loan Amount
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.proposedLoanAmount}
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Current IDV
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.currentIDV}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            IDV % of Finance Amt
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.IDVofFinanceAmt}
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Number of EMI Paid
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.numberofEMIPaid}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Asset Registration Type
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.assetRegistrationType}
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Parent IRR
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.parentIRR}
+                                        </td>
+                                        <td class="headingTd" style="width: 48%;">
+                                            IRR GAP
+                                        </td>
+                                        <td style="width: 48%;">
+                                            {!camReportDetails.parentChildContractDetail.IRRGAP}
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Parent Running EMI
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.parentRunningEMI}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Parent Avg EMI
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.parentAvgEMI}
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Linked Loan EMI
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.linkedLoanEMI}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Proposed EMI
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.proposedEMI }
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Higher EMI %
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.higherEMI}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Customer Classification
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.customerClassification}
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Child Loan AMT
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.childLoanAMT}
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Child Contract Status
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.childContractStatus }
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            CHILD % SOH PAID
+                                        </td>
+                                        <td style="width: 25%;">
+                                            {!camReportDetails.parentChildContractDetail.childSOHPaid}
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </apex:outputPanel>
+            <div style="padding-left:5%;padding-right:5%;padding-top:1%;">
+                <div id="divStyle" class="deviation">
+                    <div class="fontBold">
+                        Borrower Details
+                    </div>
+                </div>
+                <apex:repeat value="{!camReportDetails.applicantDisplayList}" var="appWrap" id="theRepeat">
+                    <div>
+                        <div style="page-break-inside:avoid;page-break-after:avoid;margin-top:1%;">
+                            <div style="margin-top:1%; padding:0.8%; text-align:left;">
+                                <b>{!appWrap.applicant.Applicant_Type__c}&nbsp;:</b>&nbsp;{!appWrap.applicant.Name}
+                            </div>
+                            <div id="divStyle" style="font-weight:Bold; width:100%; margin-top:2%; padding:0.5%;"
+                                class="sectionbground">
+                                <div>
+                                    Basic Profile
+                                </div>
+                            </div>
+                        </div>
+                        <div id="divStyle">
+                            <div style="Border: 0.5px #bdbdbd solid;">
+                                <table style="width:100%">
+                                    <tr>
+                                        <td style="width:25%;" class="headingTd">
+                                            Constitution
+                                        </td>
+                                        <td style="width:25%;">
+                                            {!appWrap.applicant.Constitution__c}
+                                        </td>
+                                        <td style="width:25%;" class="headingTd">
+                                            Gender
+                                        </td>
+                                        <td style="width:25%;">
+                                            {!appWrap.applicant.Gender__c}
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width:25%;" class="headingTd">
+                                            Mode of KYC
+                                        </td>
+                                        <td style="width:25%;">
+                                            <apex:outputText value="{!IF(appWrap.applicant.Entity_Type__c=='Non-Individual' && appWrap.applicant.Constitution__c!='Sole Proprietor'  , 'Manual', appWrap.applicant.KYC_Mode__c)}" />
+                                        </td>
+                                        <td style="width:25%;" class="headingTd">
+                                            Mobile No.
+                                        </td>
+                                        <td style="width:25%;">
+                                            <apex:outputText value="{!IF( appWrap.applicant.Entity_Type__c=='Non-Individual' , appWrap.applicant.Representative_Mobile_Number__c, appWrap.applicant.Mobile_Number__c)}" />
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width:25%;" class="headingTd">
+                                            Name as per KYC
+                                        </td>
+                                        <td style="width:25%;">
+                                            <apex:outputpanel rendered="{!appWrap.applicant.KYC_Mode__c=='DigiLocker'}">
+                                                {!appWrap.applicant.Name_as_per_DigiLocker__c}
+                                            </apex:outputpanel>
+                                            <apex:outputpanel rendered="{!appWrap.applicant.KYC_Mode__c=='CKYC'}">
+                                                {!appWrap.applicant.Full_Name_as_per_CKYC__c}
+                                            </apex:outputpanel>
+                                            <apex:outputpanel rendered="{!appWrap.applicant.KYC_Mode__c=='Aadhaar'}">
+                                                {!appWrap.applicant.Name_as_per_Aadhaar__c}
+                                            </apex:outputpanel>
+                                            <apex:outputpanel rendered="{!appWrap.applicant.KYC_Mode__c=='Manual'}">
+                                                {!appWrap.applicant.Name_as_per_PAN__c}
+                                            </apex:outputpanel>
+                                        </td>
+                                        <td style="width:25%;" class="headingTd">
+                                            Age(Yrs)
+                                        </td>
+                                        <td style="width:25%;">
+                                            {!appWrap.applicant.Age__c}
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width:25%;" class="headingTd">
+                                            Customer Segment
+                                        </td>
+                                        <td style="width:25%;">
+                                            {!appWrap.applicant.Customer_Segment__c}
+                                        </td>
+                                        <td style="width:25%;" class="headingTd">
+                                            Sub Segment
+                                        </td>
+                                        <td style="width:25%;">
+                                            {!appWrap.applicant.Customer_Sub_Segment__c}
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <apex:outputpanel layout="none"
+                                            rendered="{!NOT(ISBLANK(appWrap.applicant.Customer_Type__c))}">
+                                            <td style="width:25%;" class="headingTd">
+                                                Customer Type
+                                            </td>
+                                            <td style="width:25%;">
+                                                {!appWrap.applicant.Customer_Type__c}
+                                            </td>
+                                        </apex:outputpanel>
+                                        <td style="width:25%;" class="headingTd">
+                                            Current Employment Stability
+                                        </td>
+                                        <td style="width:25%;">
+                                            {!appWrap.applicant.Months_in_current_employment_business__c}
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width:25%;" class="headingTd">
+                                            Total Employment Stability
+                                        </td>
+                                        <td style="width:25%;">
+                                            {!appWrap.applicant.Total_Employment__c}
+                                        </td>
+                                        <td style="width:25%;" class="headingTd">
+                                            Residential Status
+                                        </td>
+                                        <td style="width:25%;">
+                                            {!appWrap.applicant.Residential_Status__c}
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width:25%;" class="headingTd">
+                                            Current Resident Ownership
+                                        </td>
+                                        <td style="width:25%;">
+                                            <apex:outputText rendered="{!NOT(ISNULL(appWrap.currentAddress))}"
+                                                value="{!appWrap.currentAddress.Ownership__c}">
+                                            </apex:outputText>
+                                        </td>
+                                        <td style="width:25%;" class="headingTd">
+                                            <apex:outputpanel rendered="{!appWrap.applicant.Applicant_Type__c !='Applicant'}">
+                                                Relationship with Applicant
+                                            </apex:outputpanel>
+                                        </td>
+                                        <td style="width:25%;">
+                                            {!appWrap.applicant.Party_Relationship__c}
+                                        </td>
+                                    </tr>
+                                    <apex:outputpanel layout="none"
+                                        rendered="{!AND(NOT(ISNULL(appWrap.currentAddress)), appWrap.currentAddress.Ownership__c == 'RENTED')}">
+                                        <tr style="background-color: #f2f2f2;">
+                                            <td style="width:25%;" class="headingTd">
+                                                No of Years in Current Residence
+                                            </td>
+                                            <td style="width:25%;">
+                                                <apex:outputText value="{!appWrap.currentAddress.No_of_Years_in_Current_Address__c}">
+                                                </apex:outputText>
+                                            </td>
+                                            <td style="width:25%;" class="headingTd">
+                                                No of Months in Current Residence
+                                            </td>
+                                            <td style="width:25%;">
+                                                <apex:outputText value="{!appWrap.currentAddress.No_of_Months_in_Current_Address__c}">
+                                                </apex:outputText>
+                                            </td>
+                                        </tr>
+                                    </apex:outputpanel>
+                                    <apex:outputPanel layout="none" rendered="{!camReportDetails.isPVCV}">
+                                        <tr>
+                                            <td style="width:25%;" class="headingTd">
+                                                Vehicles Owned
+                                            </td>
+                                            <td style="width:25%;">
+                                                {!appWrap.applicant.Vehicle_Owned__c}
+                                            </td>
+                                            <td style="width:25%;" class="headingTd">
+                                                Number of Loan Free Vehicles
+                                            </td>
+                                            <td style="width:25%;">
+                                                {!appWrap.applicant.Number_of_Loan_Free_Vehicles__c}
+                                            </td>
+                                        </tr>
+                                    </apex:outputPanel>
+                                    <apex:outputPanel layout="none"
+                                        rendered="{!appWrap.applicant.Entity_Type__c == 'Non-Individual'}">
+                                        <tr>
+                                            <td style="width:25%;" class="headingTd">
+                                                Industry Type
+                                            </td>
+                                            <td style="width:25%;">
+                                                {!appWrap.applicant.Industry__c}
+                                            </td>
+                                            <td style="width:25%;" class="headingTd">
+                                                Customer Profile
+                                            </td>
+                                            <td style="width:25%;">
+                                                {!appWrap.applicant.Customer_Type__c}
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="width:25%;" class="headingTd">
+                                                Nature of Business
+                                            </td>
+                                            <td style="width:25%;">
+                                                {!appWrap.applicant.Nature_of_Business__c}
+                                            </td>
+                                            <td style="width:25%;" class="headingTd">
+                                                Business Stability (In Years)
+                                            </td>
+                                            <td style="width:25%;">
+                                                {!appWrap.applicant.Business_Stability_In_Years__c}
+                                                <!-- {!applicant.Business_Stability__c} -->
+                                            </td>
+                                        </tr>
+                                    </apex:outputPanel>
+                                </table>
+                            </div>
+                        </div>
+                        <apex:outputpanel rendered="{!appWrap.applicant.Applicant_Type__c !='Guarantor'}">
+                            <div id="divStyle" style="font-weight:Bold; width:100%; margin-top:1%; padding:0.5%;"
+                                class="sectionbground">
+                                <div>
+                                    Income &amp; Bank Details
+                                </div>
+                            </div>
+                            <div style="Border: 0.5px #bdbdbd solid;">
+                                <table style="width:100%">
+                                    <apex:outputPanel layout="none"
+                                        rendered="{!appWrap.applicant.Entity_Type__c == 'Individual' || (appWrap.applicant.Entity_Type__c == 'Non-Individual' && appWrap.applicant.Constitution__c != 'Sole Proprietor')}">
+                                        <tr>
+                                            <td style="width: 48%;" class="headingTd">
+                                                Annual Income
+                                            </td>
+                                            <td style="width: 48%;">
+                                                <apex:outputText value="{!appWrap.applicantDetail.annualIncome}">
+                                                </apex:outputText>
+                                            </td>
+                                        </tr>
+                                        <tr style="background-color: #f2f2f2;">
+                                            <td style="width: 48%;" class="headingTd">
+                                                Average Net Monthly income
+                                            </td>
+                                            <td style="width: 48%;">
+
+                                                <apex:outputText value="{!appWrap.applicantDetail.averageNetMonthlyIncome}">
+                                                </apex:outputText>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="headingTd" style="width: 48%;">
+                                                Avg. Quarterly Balance
+                                            </td>
+                                            <td style="width: 48%;">
+                                                <apex:outputText value="{!appWrap.applicantDetail.averageBankBalance}">
+                                                </apex:outputText>
+                                            </td>
+                                        </tr>
+                                    </apex:outputpanel>
+                                    <apex:outputPanel layout="none"
+                                        rendered="{!appWrap.applicant.Entity_Type__c == 'Non-Individual'}">
+                                        <tr>
+                                            <td class="headingTd" style="width: 48%;">
+                                                Business Turnover
+                                            </td>
+                                            <td style="width: 48%;">
+                                                <apex:outputText value="{!appWrap.applicant.Turnover__c}">
+                                                </apex:outputText>
+                                            </td>
+                                        </tr>
+                                    </apex:outputPanel>
+                                </table>
+                            </div>
+                        </apex:outputpanel>
+                        <div id="divStyle" class="sectionbground bureauDiv">
+                            <div class="fontBold">
+                                Bureau Details
+                            </div>
+                        </div>
+                        <div id="divStyle">
+                            <div style="Border: 0.5px #bdbdbd solid;">
+                                <table style="width:100%">
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Bureau Name
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText rendered="{!NOT(ISNULL(appWrap.bureau))}"
+                                                value="{!appWrap.bureau.Name}">
+                                            </apex:outputText>
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Total Exposure
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText rendered="{!NOT(ISNULL(appWrap.bureau))}">
+                                                <apex:outputText rendered="{!NOT(ISBLANK(appWrap.bureau.Total_Exposure__c))}"
+                                                    value="{0,number,##,###}">
+                                                    <apex:param value="{!appWrap.bureau.Total_Exposure__c}" />
+                                                </apex:outputText>
+                                                <apex:outputText rendered="{!ISBLANK(appWrap.bureau.Total_Exposure__c)}"
+                                                    value="Refer Bureau Report">
+                                                </apex:outputText>
+                                            </apex:outputText>
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Bureau Score
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText rendered="{!NOT(ISNULL(appWrap.bureau))}"
+                                                value="{!IF(ISBLANK(appWrap.bureau.Credit_Score__c), appWrap.bureau.Bureau_Score__c, appWrap.bureau.Credit_Score__c)}">
+                                            </apex:outputText>
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Current DPD (Y/N)
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText rendered="{!AND(NOT(ISNULL(appWrap.bureau)), NOT(ISNULL(appWrap.bureau.Present_DPD__c)), appWrap.bureau.Present_DPD__c > 0) }"
+                                                value="Y">
+                                            </apex:outputText>
+                                            <apex:outputText rendered="{!AND(NOT(ISNULL(appWrap.bureau)), OR(ISNULL(appWrap.bureau.Present_DPD__c),  appWrap.bureau.Present_DPD__c <= 0))}"
+                                                value="N">
+                                            </apex:outputText>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Total Loan Accounts
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText rendered="{!NOT(ISNULL(appWrap.bureau))}"
+                                                value="{!appWrap.bureau.Total_Loan_Accounts__c}">
+                                            </apex:outputText>
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Overdue
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText rendered="{!NOT(ISNULL(appWrap.bureau))}"
+                                                value="{0,number,##,###}">
+                                                <apex:param value="{!appWrap.bureau.Overdue_Amount__c}" />
+                                            </apex:outputText>
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Active Loan Accounts
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText rendered="{!NOT(ISNULL(appWrap.bureau))}"
+                                                value="{!IF(NOT(ISBLANK(appWrap.bureau.Active_Loan_Accounts__c)),appWrap.bureau.Active_Loan_Accounts__c,'Refer Bureau Report')}">
+                                            </apex:outputText>
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Peak Delay Days
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText rendered="{!NOT(ISNULL(appWrap.bureau))}"
+                                                value="{!IF(NOT(ISBLANK(appWrap.bureau.Peak_Delay_Days__c)),appWrap.bureau.Peak_Delay_Days__c,'Refer Bureau Report')}">
+                                            </apex:outputText>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Current Balance
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText rendered="{!NOT(ISNULL(appWrap.bureau))}"
+                                                value="{0,number,##,###}">
+                                                <apex:param value="{!appWrap.bureau.Total_current_balance__c}" />
+                                            </apex:outputText>
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+
+                                        </td>
+                                        <td style="width: 25%;">
+
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                        <div style="Border: 0.5px #bdbdbd solid;">
+                            <table style="width:100%">
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="text-align: left;width: 48%;" class="headingTd">
+                                        No. of Accounts Identified as Settled/Writeoff
+                                    </td>
+                                    <td style="text-align: left;width: 48%;">
+                                        <apex:outputText rendered="{!NOT(ISNULL(appWrap.bureau))}"
+                                            value="{!IF(NOT(ISBLANK(appWrap.bureau.Settled_Writeoff_Accounts__c)),appWrap.bureau.Settled_Writeoff_Accounts__c,'Refer Bureau Report')}">
+                                        </apex:outputText>
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div id="divStyle" class="sectionbground bureauDiv">
+                            <div class="fontBold">
+                                Dedupe Details
+                            </div>
+                        </div>
+                        <div id="divStyle">
+                            <div style="Border: 0.5px #bdbdbd solid;">
+                                <table style="width:100%">
+                                    <tr>
+                                        <!--<td style="width: 25%;" class="headingTd">
+                                        Existing Customer
+                                    </td>
+                                    <td style="width: 25%;">
+                                        {!applicant.Existing_or_New_Customer__c}
+                                    </td>-->
+                                        <td style="width: 25%;" class="headingTd">
+                                            Proposed Exposure
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0,number,##,###}">
+                                                <apex:param value="{!camReportDetails.loanApplication.Cumulative_Sanctioned_Loan_Amount__c}" />
+                                            </apex:outputText>
+                                        </td>
+
+                                    </tr>
+                                    <tr style="background-color: #f2f2f2;">
+                                        <td style="width: 25%;" class="headingTd">
+                                            Previous Exposure
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0,number,##,###}">
+                                                <apex:param value="{!VALUE(camReportDetails.breOutput.Previous_Loan_Exposure__c)}" />
+                                            </apex:outputText>
+                                        </td>
+                                        <td style="width: 25%;" class="headingTd">
+                                            Total Exposure
+                                        </td>
+                                        <td style="width: 25%;">
+                                            <apex:outputText value="{0,number,##,###.##}">
+                                                <apex:param value="{!IF(VALUE(camReportDetails.breOutput.Previous_Loan_Exposure__c)==null,camReportDetails.loanApplication.Sanctioned_Loan_Amount__c,camReportDetails.loanApplication.Sanctioned_Loan_Amount__c + VALUE(camReportDetails.breOutput.Previous_Loan_Exposure__c) )}" />
+                                            </apex:outputText>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                        <div id="divStyle" class="sectionbground bureauDiv" style="page-break-inside:avoid;">
+                            <div class="fontBold">
+                                Other Details
+                            </div>
+                        </div>
+                        <apex:outputPanel rendered="{!appWrap.applicantDetail.fiWavier}">
+                            <div style="Border: 0.5px #bdbdbd solid;page-break-inside:avoid;">
+                                <b style="padding:0.5%">FI Outcome Details</b>
+                                <div style="padding:1.5%">
+                                    <table style="width:100%">
+                                        <tr>
+                                            <td style="width: 48%;" class="headingTd">
+                                                FI Wavier
+                                            </td>
+                                            <td style="width: 48%;">
+                                                <apex:outputText value="{!IF(appWrap.applicantDetail.fiWavier =true, 'Yes','No')}">
+                                                </apex:outputText>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                        </apex:outputPanel>
+                        <apex:outputPanel rendered="{!NOT(appWrap.applicantDetail.fiWavier)}">
+                            <div style="Border: 0.5px #bdbdbd solid;page-break-inside:avoid;">
+                                <b style="padding:0.5%">FI Outcome Details</b>
+                                <div style="padding:1.5%">
+                                    <table style="width:100%">
+                                        <tr style="Font-weight:Bold;" class="nbackground">
+                                            <td style="width:20%">
+                                                Address Type
+                                            </td>
+                                            <td style="width:20%">
+                                                FI Outcome
+                                            </td>
+                                            <td style="width:60%">
+                                                FI Remarks
+                                            </td>
+                                        </tr>
+                                        <apex:variable var="ficolor" value="white" />
+                                        <apex:outputPanel rendered="{!AND(NOT(ISNULL(appWrap.fiAddressDetails)), appWrap.fiAddressDetails.size > 0)}">
+                                            <tr style="background-color: {!ficolor}">
+                                                <td colspan="1">
+                                                    {!appWrap.fiAddressDetails[0].addressType}
+                                                </td>
+                                                <td colspan="1">
+                                                    {!appWrap.fiAddressDetails[0].FIOutcome}
+                                                </td>
+                                                <td colspan="3">
+                                                    {!appWrap.fiAddressDetails[0].FIRemarks}
+                                                </td>
+                                            </tr>
+                                        </apex:outputPanel>
+                                    </table>
+                                </div>
+                            </div><br />
+                        </apex:outputPanel>
+                        <div id="divStyle" style="page-break-inside:avoid;">
+                            <div style="border: 0.5px #bdbdbd solid;">
+                                <table style="width:100%">
+                                    <!--
+                                <tr>
+                                    <td style="width:25%;" class="headingTd">
+                                         Sherlock Status
+                                    </td>
+                                    <td style="width:25%;">
+                                        {!camReportDetails.loanApplication.Sherlock_Decision__c}
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width:25%;" class="headingTd">
+                                        Sherlock Score
+                                    </td>
+                                    <td style="width:25%;">
+                                        {!applicant.External_Fraud_Check_Score__c}
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width:25%;" class="headingTd">
+                                        Scorecard Outcome
+                                    </td>
+                                    <td style="width:25%;">
+                                     {!applicant.Scorecard_Outcome__c}
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #f2f2f2;">
+                                    <td style="width:25%;" class="headingTd">
+                                        Scorecard Colour
+                                    </td>
+                                    <td style="width:25%;">
+                                        {!applicant.Scorecard_Colour__c}
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="width:25%;" class="headingTd">
+                                        Scorecard Remarks
+                                    </td>
+                                    <td style="width:25%;">
+                                        {!applicant.Scorecard_Remarks__c}
+                                    </td>
+                                </tr>
+                                -->
+                                    <apex:outputpanel rendered="{!appWrap.applicant.Applicant_Type__c=='Applicant'}">
+                                        <tr style="background-color: #f2f2f2;">
+                                            <td style="width:15%;" class="headingTd">
+                                                Dibsbursement to
+                                            </td>
+                                            <td style="width:15%;">
+                                                {!camReportDetails.loanApplication.Disbursement_To__c}
+                                            </td>
+                                        </tr>
+                                    </apex:outputpanel>
+                                </table>
+                            </div>
+                        </div>
+                        <apex:outputText rendered="{!NOT(camReportDetails.isExposureDetailAvailable)}">
+                            <div id="divStyle" class="sectionbground bureauDiv" style="page-break-inside:avoid;">
+                                <div class="fontBold">
+                                    Exposure Details
+                                </div>
+                            </div>
+
+                            <div id="divStyle">
+                                <div style="Border: 0.5px #bdbdbd solid;">
+                                    <div id="divStyle">
+                                        <div style="Border: 0.5px #bdbdbd solid;">
+                                            <table style="width:100%">
+                                                <tr style="Font-weight:Bold;" class="nbackground">
+                                                    <td style="width:10%">
+                                                        Vertical
+                                                    </td>
+                                                    <td style="width:25%">
+                                                        Gross Exposure
+                                                    </td>
+                                                    <td style="width:15%;text-align:center;">
+                                                        POS (Principal O/s ie AUM)
+                                                    </td>
+                                                    <td style="width:5%;text-align:center;">
+                                                        Total AFC Due (Rs)
+                                                    </td>
+                                                    <td style="width:25%">
+                                                        No of Live contracts
+                                                    </td>
+                                                    <td style="width:10%">
+                                                        Proposed loan
+                                                    </td>
+                                                    <td style="width:10%">
+                                                        Total Exposure
+                                                    </td>
+                                                </tr>
+                                                <apex:variable var="count" value="{!0}" />
+                                                <apex:repeat value="{!appWrap.exposureDetail}" var="exposureDetail">
+                                                    <tr
+                                                        style="{!IF(MOD(count,2)==0, 'background-color: ⌗FFFFFF;','background-color: #f2f2f2;')}">
+                                                        <td>
+                                                            {!exposureDetail.vertical}
+                                                        </td>
+                                                        <td>
+                                                            <apex:outputText value="{0, number, ##,##,##,###}">
+                                                                <apex:param value="{!exposureDetail.grossExposure}" />
+                                                            </apex:outputText>
+                                                        </td>
+                                                        <td style="text-align:left;">
+                                                            <apex:outputText value="{0, number, ##,##,##,###}">
+                                                                <apex:param value="{!exposureDetail.POS}" />
+                                                            </apex:outputText>
+                                                        </td>
+                                                        <td style="text-align:left;">
+                                                            <apex:outputText value="{0, number, ##,##,##,###}">
+                                                                <apex:param value="{!exposureDetail.totalOverdueValue}" />
+                                                            </apex:outputText>
+                                                        </td>
+                                                        <td style="text-align:left;">
+                                                            <apex:outputText value="{0, number, ##,##,##,###}">
+                                                                <apex:param value="{!exposureDetail.liveContracts}" />
+                                                            </apex:outputText>
+                                                        </td>
+                                                        <td style="text-align:left;">
+                                                            <apex:outputText value="{0, number, ##,##,##,###}">
+                                                                <apex:param value="{!exposureDetail.proposedLoan}" />
+                                                            </apex:outputText>
+                                                        </td>
+                                                        <td style="text-align:left;">
+                                                            <apex:outputText value="{0, number, ##,##,##,###}">
+                                                                <apex:param value="{!exposureDetail.totalExposure}" />
+                                                            </apex:outputText>
+                                                        </td>
+                                                    </tr>
+                                                    <apex:variable var="count" value="{!count+1}" />
+                                                </apex:repeat>
+                                                <apex:outputPanel rendered="{!count == 0}">
+                                                    No Data
+                                                </apex:outputPanel>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </apex:outputText>
+                    </div>
+                </apex:repeat>
+            </div>
+        </div>
+    </body>
+
+
+</apex:page>

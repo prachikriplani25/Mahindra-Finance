@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LMS_Integration_Status__c</fullName>
+    <description>This is created as a part of MT-14123</description>
+    <label>LMS Integration Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Not Started</fullName>
+                <default>true</default>
+                <label>Not Started</label>
+            </value>
+            <value>
+                <fullName>DO Enquiry API Successful</fullName>
+                <default>false</default>
+                <label>DO Enquiry API Successful</label>
+            </value>
+            <value>
+                <fullName>DO Enquiry API Error</fullName>
+                <default>false</default>
+                <label>DO Enquiry API Error</label>
+            </value>
+            <value>
+                <fullName>ECM API Successful</fullName>
+                <default>false</default>
+                <label>ECM API Successful</label>
+            </value>
+            <value>
+                <fullName>ECM API Error</fullName>
+                <default>false</default>
+                <label>ECM API Error</label>
+            </value>
+            <value>
+                <fullName>Update API Successful</fullName>
+                <default>false</default>
+                <label>Update API Successful</label>
+            </value>
+            <value>
+                <fullName>Update API Error</fullName>
+                <default>false</default>
+                <label>Update API Error</label>
+            </value>
+            <value>
+                <fullName>Disbursal API Successful</fullName>
+                <default>false</default>
+                <label>Disbursal API Successful</label>
+            </value>
+            <value>
+                <fullName>Disbursal API Initiated</fullName>
+                <default>false</default>
+                <label>Disbursal API Initiated</label>
+            </value>
+            <value>
+                <fullName>Disbursal API Error</fullName>
+                <default>false</default>
+                <label>Disbursal API Error</label>
+            </value>
+            <value>
+                <fullName>LAN Number API Successful</fullName>
+                <default>false</default>
+                <label>LAN Number API Successful</label>
+            </value>
+            <value>
+                <fullName>LAN Number API Error</fullName>
+                <default>false</default>
+                <label>LAN Number API Error</label>
+            </value>
+            <value>
+                <fullName>Repayment API Success</fullName>
+                <default>false</default>
+                <label>Repayment API Success</label>
+            </value>
+            <value>
+                <fullName>Repayment API Error</fullName>
+                <default>false</default>
+                <label>Repayment API Error</label>
+            </value>
+            <value>
+                <fullName>Partial Update API Success</fullName>
+                <default>false</default>
+                <label>Partial Update API Success</label>
+            </value>
+            <value>
+                <fullName>Partial Update API Error</fullName>
+                <default>false</default>
+                <label>Partial Update API Error</label>
+            </value>
+            <value>
+                <fullName>Create Instrument API successful</fullName>
+                <default>false</default>
+                <label>Create Instrument API successful</label>
+            </value>
+            <value>
+                <fullName>Create Instrument API error</fullName>
+                <default>false</default>
+                <label>Create Instrument API error</label>
+            </value>
+            <value>
+                <fullName>RC Limit Update API Successful</fullName>
+                <default>false</default>
+                <label>RC Limit Update API Successful</label>
+            </value>
+            <value>
+                <fullName>RC Limit Update API Error</fullName>
+                <default>false</default>
+                <label>RC Limit Update API Error</label>
+            </value>
+            <value>
+                <fullName>Reciept API Successful</fullName>
+                <default>false</default>
+                <label>Reciept API Successful</label>
+            </value>
+            <value>
+                <fullName>Reciept API Error</fullName>
+                <default>false</default>
+                <label>Reciept API Error</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

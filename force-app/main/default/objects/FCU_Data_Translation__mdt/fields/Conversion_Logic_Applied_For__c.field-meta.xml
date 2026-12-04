@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Conversion_Logic_Applied_For__c</fullName>
+    <description>This field is created to capture what type of change is being expected</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Conversion Logic Applied For</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Data Type Change</fullName>
+                <default>true</default>
+                <label>Data Type Change</label>
+            </value>
+            <value>
+                <fullName>Picklist Value Change</fullName>
+                <default>false</default>
+                <label>Picklist Value Change</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

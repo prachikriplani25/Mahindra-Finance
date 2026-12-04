@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_CPC_Activity_on_FCU_SendBack</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Viability_Template_Validation_Rules__c
+),
+ISPICKVAL(Applicant__r.Loan__r.StageName, &apos;Post Sanction&apos;),
+ISPICKVAL(Applicant__r.Loan__r.FCU_Status__c, &apos;FCU Send Back&apos;),
+ISPICKVAL(Applicant__r.Loan__r.Sub_Stage__c, &apos;CPC Verification&apos;),
+OR(
+$Profile.Name = $CustomMetadata.App_Constants__mdt.Activity_History_CPC_Profile.Value__c ,
+$Profile.Name = $CustomMetadata.App_Constants__mdt.Quality_Control_User.Value__c
+),
+OR(
+ISCHANGED(Employment_Income_Details_CPCRemarks__c),
+ISCHANGED(Employment_Income_Details_QC_Remarks__c),
+ISCHANGED(Employment_Income_Details_QC_Send_Back__c),
+ISCHANGED(Employment_Income_Details_SendBack__c)
+)
+)</errorConditionFormula>
+    <errorMessage>This case has been sent back by RCU, please stop processing of this application</errorMessage>
+</ValidationRule>

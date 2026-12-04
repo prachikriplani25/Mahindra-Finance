@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>QC_Status__c</fullName>
+    <description>This Flag is used in the QC Module and it provides the application status as whether QC Passed or QC Failed.</description>
+    <label>QC Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>QC Passed</fullName>
+                <default>false</default>
+                <label>QC Passed</label>
+            </value>
+            <value>
+                <fullName>QC Failed</fullName>
+                <default>false</default>
+                <label>QC Failed</label>
+            </value>
+            <value>
+                <fullName>QC Skipped</fullName>
+                <default>false</default>
+                <label>QC Skipped</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

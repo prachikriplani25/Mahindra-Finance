@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BRE_Output__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field stores information about parent BRE Output record.</description>
+    <label>BRE Output</label>
+    <referenceTo>BRE_Output__c</referenceTo>
+    <relationshipLabel>Deviations &amp; Conditions</relationshipLabel>
+    <relationshipName>Deviations_Conditions</relationshipName>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

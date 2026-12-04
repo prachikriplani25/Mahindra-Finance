@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Application_CPC_Status__c</fullName>
+    <description>This field is created to check status of CPC Activity</description>
+    <externalId>false</externalId>
+    <formula>IF(
+    OR(
+        ISPICKVAL(CPC_Post_Sanction_Task_Status__c, &quot;Send Back&quot;),
+        AND(
+            NOT(ISPICKVAL(CPC_Post_Sanction_Task_Status__c, &quot;Send Back&quot;)),
+            NOT(ISBLANK(TEXT(CPC_Dedupe_Tasks_Status__c))),
+            ISPICKVAL(CPC_Dedupe_Tasks_Status__c, &quot;Send Back&quot;)
+        ),
+        ISPICKVAL(CPC_Disbursement_Task_Status__c, &quot;Send Back&quot;),
+        ISPICKVAL(CPC_Pre_DO_Verification_Task_Status__c, &quot;Send Back&quot;),
+        AND(
+            AND(NOT(ISPICKVAL(CPC_Disbursement_Task_Status__c, &quot;Send Back&quot;)), NOT(ISPICKVAL(CPC_Pre_DO_Verification_Task_Status__c, &quot;Send Back&quot;))),
+            NOT(ISBLANK(TEXT(CPC_TVR_Task_Status__c))),
+            ISPICKVAL(CPC_TVR_Task_Status__c, &quot;Send Back&quot;)
+        )
+    ),
+    &quot;Send Back&quot;,
+    IF(
+        AND(
+            NOT(ISBLANK(TEXT(CPC_TVR_Task_Status__c))),
+            ISPICKVAL(CPC_TVR_Task_Status__c, &quot;On Hold&quot;)
+        ),
+        &quot;On Hold&quot;,
+        IF(
+            AND(
+                AND(
+                    ISPICKVAL(CPC_Post_Sanction_Task_Status__c, &quot;Completed&quot;),
+                    IF(
+                        ISBLANK(TEXT(CPC_Dedupe_Tasks_Status__c)),
+                        true, 
+                        IF(
+                            ISPICKVAL(CPC_Dedupe_Tasks_Status__c, &quot;Completed&quot;),
+                            true, 
+                            false
+                        )
+                    )
+                ),
+                AND(
+                    IF(AND(NOT(ISBLANK(TEXT(CPC_Disbursement_Task_Status__c))), NOT(ISBLANK(TEXT(CPC_Pre_DO_Verification_Task_Status__c)))), 
+                        AND(
+                        ISPICKVAL(CPC_Disbursement_Task_Status__c, &quot;Completed&quot;),
+                        ISPICKVAL(CPC_Pre_DO_Verification_Task_Status__c, &quot;Completed&quot;),
+                        IF(
+                            ISBLANK(TEXT(CPC_TVR_Task_Status__c)),
+                            true, 
+                            IF(
+                                ISPICKVAL(CPC_TVR_Task_Status__c, &quot;Completed&quot;),
+                                true, 
+                                false
+                            )
+                        )), 
+                        true
+                    )
+                )
+            ), 
+            &quot;Completed&quot;, 
+            IF(AND(
+                ISBLANK(TEXT(CPC_TVR_Task_Status__c)),
+                ISBLANK(TEXT(CPC_Pre_DO_Verification_Task_Status__c)),
+                ISBLANK(TEXT(CPC_Disbursement_Task_Status__c)),
+                ISBLANK(TEXT(CPC_Dedupe_Tasks_Status__c)),
+                ISBLANK(TEXT(CPC_Post_Sanction_Task_Status__c))
+            ),
+            &quot;Not Started&quot;,
+            &quot;In Progress&quot;
+            )
+        )
+    )
+)</formula>
+    <label>Loan Application CPC Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

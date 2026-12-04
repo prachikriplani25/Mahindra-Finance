@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parent_Contract_Total_Closure_Value__c</fullName>
+    <description>This field is used to compute the all the existing contracts closure values.</description>
+    <label>Parent Contract Total Closure Value</label>
+    <summarizedField>Parent_Child_Contract_Detail__c.Closure_Value__c</summarizedField>
+    <summaryFilterItems>
+        <field>Parent_Child_Contract_Detail__c.Is_Active__c</field>
+        <operation>equals</operation>
+        <value>True</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Parent_Child_Contract_Detail__c.Loan_Application__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

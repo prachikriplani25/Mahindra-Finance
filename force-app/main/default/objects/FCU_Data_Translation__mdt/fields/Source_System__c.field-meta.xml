@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Source_System__c</fullName>
+    <description>This field is created to capture the Source System</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Source System</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>OneApp</fullName>
+                <default>true</default>
+                <label>OneApp</label>
+            </value>
+            <value>
+                <fullName>FOS</fullName>
+                <default>false</default>
+                <label>FOS</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

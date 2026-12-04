@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sherlock_Integration_Status__c</fullName>
+    <description>This field is used to store the Integration Status of Sherlocks APIs</description>
+    <label>Sherlock Integration Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sherlock Internal API Success</fullName>
+                <default>false</default>
+                <label>Sherlock Internal API Success</label>
+            </value>
+            <value>
+                <fullName>Sherlock Internal API Error</fullName>
+                <default>false</default>
+                <label>Sherlock Internal API Error</label>
+            </value>
+            <value>
+                <fullName>Sherlock Issue API Success</fullName>
+                <default>false</default>
+                <label>Sherlock Issue API Success</label>
+            </value>
+            <value>
+                <fullName>Sherlock Issue API Error</fullName>
+                <default>false</default>
+                <label>Sherlock Issue API Error</label>
+            </value>
+            <value>
+                <fullName>Not Started</fullName>
+                <default>false</default>
+                <label>Not Started</label>
+            </value>
+            <value>
+                <fullName>Sherlock API Error</fullName>
+                <default>false</default>
+                <label>Sherlock API Error</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

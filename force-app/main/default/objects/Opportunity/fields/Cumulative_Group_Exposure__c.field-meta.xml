@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cumulative_Group_Exposure__c</fullName>
+    <description>This field is a part for DN-302 user story. This field will be calculated in the case of multi asset and it will store Cumulative Group Exposure for all asset to be disbursed.</description>
+    <externalId>false</externalId>
+    <formula>If(NOT(ISBLANK(Assets_to_be_Disbursed__c)),
+(Assets_to_be_Disbursed__c * Asset_finance_Amount__c ) + (Group_Exposure__c - Asset_finance_Amount__c ),
+
+(BLANKVALUE(Total_No_of_Units__c,1) * Asset_finance_Amount__c ) + (Group_Exposure__c - Asset_finance_Amount__c )
+
+)</formula>
+    <label>Cumulative Group Exposure</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>Branch_Ops_Role_Sharing</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Branch Ops Role Sharing</label>
+        <sharedTo>
+            <role>Branch_Ops</role>
+        </sharedTo>
+        <booleanFilter>1</booleanFilter>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Vehicle Loan</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>CPC_User_Sharing</fullName>
+        <accessLevel>Read</accessLevel>
+        <description>Sharing loan application with CPC</description>
+        <label>CPC User Sharing</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>CPC_Head</roleAndSubordinatesInternal>
+        </sharedTo>
+        <booleanFilter>1</booleanFilter>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Vehicle Loan</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>FCU_OneApp_Underwriter</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>FCU OneApp Underwriter</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>Apex_Credit_Committee</roleAndSubordinatesInternal>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>OneApp</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>HelpDesk_Executive_Sharing</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>HelpDesk Executive Sharing</label>
+        <sharedTo>
+            <role>HelpDesk_Executive</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Vehicle Loan</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>MF_Mahindra_AI_Sharing</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>MF Mahindra AI Sharing</label>
+        <sharedTo>
+            <group>AI_Integration_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Vehicle Loan</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Mahindra_Read_Only_Access</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Mahindra Read Only Access</label>
+        <sharedTo>
+            <role>Mahindra_Read_Only_User</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Vehicle Loan</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>QC_User_Access</fullName>
+        <accessLevel>Read</accessLevel>
+        <description>Sharing rule created to share the records with QC Users</description>
+        <label>QC User Access</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>QC_Team_Leaders_Manager</roleAndSubordinatesInternal>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Vehicle Loan</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Sales_User_Sharing</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Sales User Sharing</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>COO</roleAndSubordinatesInternal>
+        </sharedTo>
+        <booleanFilter>1</booleanFilter>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Vehicle Loan</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Underwriter_User_Sharing</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Underwriter User Sharing</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>Head_Underwriting_Core_Business</roleAndSubordinatesInternal>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Vehicle Loan</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

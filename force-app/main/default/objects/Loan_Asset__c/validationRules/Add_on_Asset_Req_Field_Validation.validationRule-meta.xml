@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Add_on_Asset_Req_Field_Validation</fullName>
+    <active>false</active>
+    <description>If Vertical = &apos;BLM&apos; and Asset Usage = &apos;Commercial&apos; then the Add_on_Asset_Requirement__c field on Loan Asset should be freezed with the value No</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Loan_Asset_Validation_Rules__c),
+ISPICKVAL(Add_on_Asset_Requirement__c,&apos;Yes&apos;),
+ISPICKVAL(Loan__r.Sector__c,&apos;BLM&apos;),
+ISPICKVAL(Asset_Usage__c,&apos;Commercial&apos;)
+
+)</errorConditionFormula>
+    <errorMessage>LA-ERR-02 : For BLM vertical only ex-showroom funding is allowed</errorMessage>
+</ValidationRule>

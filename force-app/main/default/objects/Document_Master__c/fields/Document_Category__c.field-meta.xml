@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document_Category__c</fullName>
+    <label>Document Category</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Approval Justication documents</fullName>
+                <default>false</default>
+                <label>Approval Justication documents</label>
+            </value>
+            <value>
+                <fullName>Asset Inspection</fullName>
+                <default>false</default>
+                <label>Asset Inspection</label>
+            </value>
+            <value>
+                <fullName>Asset related documents</fullName>
+                <default>false</default>
+                <label>Asset related documents</label>
+            </value>
+            <value>
+                <fullName>Banking</fullName>
+                <default>false</default>
+                <label>Banking</label>
+            </value>
+            <value>
+                <fullName>Disbursement Documents</fullName>
+                <default>false</default>
+                <label>Disbursement Documents</label>
+            </value>
+            <value>
+                <fullName>Business Proof</fullName>
+                <default>false</default>
+                <label>Business Proof</label>
+            </value>
+            <value>
+                <fullName>Consent</fullName>
+                <default>false</default>
+                <label>Consent</label>
+            </value>
+            <value>
+                <fullName>CPV</fullName>
+                <default>false</default>
+                <label>CPV</label>
+            </value>
+            <value>
+                <fullName>Customer Profile</fullName>
+                <default>false</default>
+                <label>Customer Profile</label>
+            </value>
+            <value>
+                <fullName>IHM Receipt</fullName>
+                <default>false</default>
+                <label>IHM Receipt</label>
+            </value>
+            <value>
+                <fullName>Income document</fullName>
+                <default>false</default>
+                <label>Income document</label>
+            </value>
+            <value>
+                <fullName>Income Proof</fullName>
+                <default>false</default>
+                <label>Income Proof</label>
+            </value>
+            <value>
+                <fullName>Insurance</fullName>
+                <default>false</default>
+                <label>Insurance</label>
+            </value>
+            <value>
+                <fullName>KYC</fullName>
+                <default>false</default>
+                <label>KYC</label>
+            </value>
+            <value>
+                <fullName>Loan Application</fullName>
+                <default>false</default>
+                <label>Loan Application</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>PAN</fullName>
+                <default>false</default>
+                <label>PAN</label>
+            </value>
+            <value>
+                <fullName>PSL Documents</fullName>
+                <default>false</default>
+                <label>PSL Documents</label>
+            </value>
+            <value>
+                <fullName>Repayment</fullName>
+                <default>false</default>
+                <label>Repayment</label>
+            </value>
+            <value>
+                <fullName>Repayment Document</fullName>
+                <default>false</default>
+                <label>Repayment Document</label>
+            </value>
+            <value>
+                <fullName>Sanction Document</fullName>
+                <default>false</default>
+                <label>Sanction Document</label>
+            </value>
+            <value>
+                <fullName>Income Assessment</fullName>
+                <default>false</default>
+                <label>Income Assessment</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

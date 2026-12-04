@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Uneditable_Field_Validation</fullName>
+    <active>true</active>
+    <description>Creating this validation rule as part of UDBTEY-1159</description>
+    <errorConditionFormula>IF( ByPassValidationRule__c , FALSE,
+AND(
+NOT($Setup.Bypass_Validation_Rules__c.Loan_Application_Validation_Rules__c),Not(OR($Profile.Name = &apos;Salesforce API Only System Integrations&apos;,$Profile.Name = &apos;FCU OneApp Salesforce API&apos;)),
+OR(
+AND( ISCHANGED( Lead_Id__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( BE_Code__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( MMFSL_Executive_Name__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( Application_Id__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( DateTimeCreated__c )== TRUE , ISNEW() == FALSE),
+AND(
+OR($Profile.Name = &apos;CPC User&apos;,$Profile.Name = &apos;Sales&apos;,$Profile.Name = &apos;Quality Control User&apos;),
+OR(
+AND( ISCHANGED( Name ) == TRUE, ISNEW() == FALSE),
+AND( ISCHANGED( AccountId ) == TRUE, ISNEW() == FALSE),
+AND( ISCHANGED( CloseDate ) == TRUE, ISNEW() == FALSE),
+AND(
+    ISCHANGED( StageName) == TRUE,ISNEW() == FALSE, 
+    NOT(AND(
+        TEXT(PRIORVALUE(StageName))=&apos;Pre-DO&apos;, TEXT(StageName)=&apos;DO Issuance&apos;
+    ))
+), 
+AND( 
+ISCHANGED( Sub_Stage__c )== TRUE , 
+ISNEW() == FALSE,
+ NOT(OR(TEXT(Sub_Stage__c)=&apos;DO Generation&apos;,TEXT(Sub_Stage__c)=&apos;DO Issued&apos;,TEXT(Sub_Stage__c)=&apos;CPC Verification&apos;,TEXT(Sub_Stage__c)= &apos;IBT Processing&apos;,TEXT(Sub_Stage__c)= &apos;Reject Review&apos;,TEXT(Sub_Stage__c)= &apos;Deviation&apos;))
+),
+AND( ISCHANGED( Branch__c )== TRUE , ISNEW() == FALSE)
+))
+)
+))</errorConditionFormula>
+    <errorMessage>LA-ERR-10 : These Fields are uneditable Lead Id, BE Code, MMFSL Executive Name, Application Id, Loan Created Date
+These fields are uneditable for CPC User and Sales - Branch, Probability , Opportunity name , Account name ,Close Date, Stage , Sub Stage</errorMessage>
+</ValidationRule>

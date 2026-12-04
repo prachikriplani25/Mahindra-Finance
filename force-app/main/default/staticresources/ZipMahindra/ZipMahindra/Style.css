@@ -1,0 +1,13 @@
+body { 
+    /*background-image: url("backgroundMahindra.png");*/
+    /*background-position:center;*/
+    /*left: 0in; top:0in; z-index:0*/
+}
+
+td{
+
+Border:0.5px #D80028 solid;
+Width:50%;
+border-collapse: collapse;
+
+}

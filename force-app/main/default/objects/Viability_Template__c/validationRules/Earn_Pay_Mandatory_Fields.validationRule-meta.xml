@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Earn_Pay_Mandatory_Fields</fullName>
+    <active>false</active>
+    <description>To validate if all the mandatory fields are populated if Customer Segment is Earn &amp; Pay</description>
+    <errorConditionFormula>AND(
+        NOT( $Setup.Bypass_Validation_Rules__c.Viability_Template_Validation_Rules__c
+        ),
+        ISPICKVAL(Customer_Segment_Type__c, &apos;Earn &amp; Pay&apos;),
+        OR(
+       
+    
+        ISBLANK(Vehicle_Route_or_Application_Deployment__c),
+        ISBLANK(TEXT(Viability_Parameter__c)),
+        ISNULL(No_of_Days_Vehicle_Operating_in_a_month__c),
+        ISNULL(Average_Usage_as_per_viability_parameter__c),
+        ISNULL(Rate_as_per_viability_parameter__c),
+        ISNULL(Fuel_Expenses__c),
+        ISNULL(Driver_Staff_Expenses__c),
+        ISNULL(Motor_Tax_permit_Insurance__c),
+        ISNULL(Tyre_and_Maintenance_Expense__c),
+        ISNULL(Other_Expenses__c),
+        ISBLANK(TEXT(No_of_months_operating_in_a_year__c)),
+        LEN(PD_Outcome__c) &lt;= 0,
+        ISBLANK(TEXT(Number_of_family_members__c)),
+        ISBLANK(TEXT(Number_of_earning_family_members__c)),
+
+
+Average_Usage_as_per_viability_parameter__c &lt; 0,
+Average_Usage_as_per_viability_parameter__c &gt; 24,
+Rate_as_per_viability_parameter__c &lt; 0,
+Fuel_Expenses__c &lt; 0,
+Driver_Staff_Expenses__c &lt; 0,
+Motor_Tax_permit_Insurance__c &lt; 0,
+Tyre_and_Maintenance_Expense__c &lt; 0,
+Other_Expenses__c &lt; 0
+
+
+
+)
+
+
+        )</errorConditionFormula>
+    <errorMessage>VT-ERR-07:Deployment,Vehicle Route,Viability Param,No of days opt,Avg usage per Viability(Should be &lt;=24),Rate per Viability,Fuel Exp,DriverStaff Exp,Motor Tax Permit,Tyre/Maint. Exp,Other Exp,No of mth opt,Personal Fields is mandatory</errorMessage>
+</ValidationRule>

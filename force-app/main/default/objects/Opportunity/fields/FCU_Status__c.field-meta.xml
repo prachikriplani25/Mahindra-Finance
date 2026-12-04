@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Status__c</fullName>
+    <label>RCU Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>FCU Sampled</fullName>
+                <default>false</default>
+                <label>RCU Sampled</label>
+            </value>
+            <value>
+                <fullName>FCU Approved</fullName>
+                <default>false</default>
+                <label>RCU Approved</label>
+            </value>
+            <value>
+                <fullName>FCU Rejected</fullName>
+                <default>false</default>
+                <label>RCU Rejected</label>
+            </value>
+            <value>
+                <fullName>FCU Screened</fullName>
+                <default>false</default>
+                <label>RCU Screened</label>
+            </value>
+            <value>
+                <fullName>FCU Send Back</fullName>
+                <default>false</default>
+                <label>RCU Send Back</label>
+            </value>
+            <value>
+                <fullName>FCU Positive</fullName>
+                <default>false</default>
+                <label>RCU Positive</label>
+            </value>
+            <value>
+                <fullName>FCU Approval In Progress</fullName>
+                <default>false</default>
+                <label>RCU Approval In Progress</label>
+            </value>
+            <value>
+                <fullName>FCU Send Back by Approver</fullName>
+                <default>false</default>
+                <label>RCU Send Back by Approver</label>
+            </value>
+            <value>
+                <fullName>RCU Sent Back to Vendor</fullName>
+                <default>false</default>
+                <label>RCU Sent Back to Vendor</label>
+            </value>
+            <value>
+                <fullName>Withdraw by BE</fullName>
+                <default>false</default>
+                <label>Withdraw by BE</label>
+            </value>
+            <value>
+                <fullName>Approved</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Approved</label>
+            </value>
+            <value>
+                <fullName>Rejected</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Rejected</label>
+            </value>
+            <value>
+                <fullName>Send Back</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Send Back</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

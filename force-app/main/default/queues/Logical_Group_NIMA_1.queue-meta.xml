@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesIncludeBosses>true</doesIncludeBosses>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>Logical Group NIMA-1</name>
+    <queueMembers>
+        <users>
+            <user>testcpcuser8@mmfsl.com</user>
+        </users>
+    </queueMembers>
+    <queueRoutingConfig>Skill_Based_Case_Routing</queueRoutingConfig>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

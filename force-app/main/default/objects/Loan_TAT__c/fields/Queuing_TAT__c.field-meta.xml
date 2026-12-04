@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Queuing_TAT__c</fullName>
+    <description>This field holds minimum Queuing TAT amongst all current cases belong to touchpoint.</description>
+    <externalId>false</externalId>
+    <label>Queuing TAT</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

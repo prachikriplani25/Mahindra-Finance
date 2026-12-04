@@ -1,0 +1,571 @@
+<apex:page showHeader="false" sidebar="false" renderAs="pdf" standardStylesheets="false" applyBodyTag="false" applyHtmlTag="false" controller="Form60Controller" action="{!getWrapperData}">
+<head>
+ <apex:stylesheet value="{!URLFOR($Resource.Form60Styling)}"/>
+
+  <div class="center" style="margin:3px;font-size : 12px">
+    <p>Income-tax Rules, 1962</p>
+    <h3>FORM NO. 60</h3>
+    <p>[See second proviso to rule 114B]</p>
+    <p>Form for declaration to be filed by an individual or a person (not being a company or firm) who does not have a permanent account number and who enters into any transaction specified in rule 114B</p>
+  </div>
+   
+    </head>
+    <body style="font-size : 12px" >
+         <!-- style="margin:3px;font-family:Arial Unicode MS;font-size : 12px" -->
+            <table>
+ 
+ 
+    <tr>
+        <td style="width:5%;border-bottom: none;" align = "center">1</td>
+       <td style="width:15%">{!$Label.First_Name}</td>
+        <td style="width:100%;" class="custom-background">{!form60Details.firstName}</td>
+     </tr>
+      <tr>
+           <td style="width:5%;border-top: none;border-bottom: none;"></td>
+       <td style="width:10%">{!$Label.Middle_Name}</td>
+             <td style="width:100%;" class="custom-background">{!form60Details.middleName}</td>
+      </tr>
+        <tr>
+           <td style="width:5%;border-top: none;border-bottom: none;"></td>
+       <td style="width:10%">{!$Label.Surname}</td>
+               <td style="width:100%;" class="custom-background">{!form60Details.LastName}</td>
+      </tr>
+
+        </table>
+        <table>
+            
+      
+    <tr>
+      <td style="width:5%" align = "center">2</td>
+      <td style="width:45%;border-right:none">{!$Label.Date_of_Birth_Incorporation_of_declarant}</td>
+         <td colspan="6" style="border:none"></td>
+       <apex:repeat value="{!form60Details.dob}" var="dt">
+           <td style="width:2%">{!dt}</td>
+       </apex:repeat>
+     
+    </tr>
+        </table>
+        <table>
+            
+        
+    <tr>
+      <td style="width:5%" align = "center">3</td>
+      <td style="width:100%">{!$Label.Father_s_Name_in_case_of_individual}</td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                 <td style="width:5%"></td>
+           <td style="width:15%">{!$Label.First_Name}</td>
+        <td style="width:100%;" class="custom-background">{!form60Details.fatherSpouseFirstName}</td>
+                </tr>
+            <tr>
+                  <td style="width:5%"></td>
+         <td style="width:15%">{!$Label.Middle_Name}</td>
+        <td style="width:100%;" class="custom-background">{!form60Details.fatherSpouseMiddleName}</td>
+            </tr>
+            <tr>
+                  <td style="width:5%"></td>
+         <td style="width:15%">{!$Label.Surname}</td>
+        <td style="width:100%;" class="custom-background">{!form60Details.fatherSpouseLastName}</td>
+        </tr>
+        </table>
+        <table>
+            
+           <tr>
+      <td style="width:5%;border-bottom: none;" align = "center">4</td>
+      <td style="width:45%">{!$Label.Flat_Room_No}</td>
+      <td style="width:5%;border-bottom: none;" align = "center">5</td>
+      <td style="width:45%">{!$Label.Floor_No}</td>
+       </tr>
+           
+        </table>
+        <table>
+            
+        <tr class="blank_row">
+                 <td style="width:5%;border-top: none;"> </td>
+                 <td style="width:45%;height:45%;" class="custom-background">{!form60Details.flatRoomNo}</td>
+                 <td style="width:5%;border-top: none;"> </td>
+                 <td style="width:45%;height:45%;" class="custom-background">{!form60Details.floorNo}</td>
+            </tr>
+        </table>
+        <table>
+            
+       
+     <tr>
+      <td style="width:5%;border-bottom: none;" align = "center">6</td>
+      <td style="width:45%">{!$Label.Name_of_premises}</td>
+      <td style="width:5%;border-bottom: none;" align = "center">7</td>
+         <td style="width:45%">{!$Label.Block_Name_No}</td>
+       </tr>
+        </table>
+          <table>
+            
+        <tr  class="blank_row">
+                  <td style="width:5%;border-top: none;"> </td>
+                 <td style="width:45%;" class="custom-background">{!form60Details.nameOfPremises}</td>
+                 <td style="width:5%;border-top: none;"> </td>
+                 <td style="width:45%;" class="custom-background"></td>
+            </tr>
+        </table>
+        <table>
+            
+       
+    <tr>
+      <td style="width:5%;border-bottom: none;" align = "center">8</td>
+        <td style="width:45%">{!$Label.Road_Street_Lane}</td>
+      <td style="width:5%;border-bottom: none;" align = "center">9</td>
+        <td style="width:45%">{!$Label.Area_Locality}</td>
+       </tr>
+        </table>
+  <table>
+            
+        <tr  class="blank_row">
+                  <td style="width:5%;border-top: none;"> </td>
+                 <td style="width:45%;" class="custom-background"></td>
+                 <td style="width:5%;border-top: none;"> </td>
+                 <td style="width:45%;" class="custom-background"></td>
+            </tr>
+        </table>
+<table>
+    
+   
+            
+   <tr>
+      <td style="width:5%;border-bottom: none;" align = "center">10</td>
+       <td style="width:45%">{!$Label.Town_City}</td>
+      <td style="width:5%;border-bottom: none;" align = "center">11</td>
+        <td style="width:20%">{!$Label.District}</td>
+        <td style="width:5%;border-bottom: none;" align = "center">12</td>
+        <td style="width:20%">{!$Label.State}</td>
+       </tr>
+        </table>
+        <table>
+            
+        <tr  class="blank_row">
+                  <td style="width:5%;border-top: none;"> </td>
+                 <td style="width:45%;" class="custom-background">{!form60Details.city}</td>
+                 <td style="width:5%;border-top: none;"> </td>
+                 <td style="width:20%;" class="custom-background">{!form60Details.district}</td>
+              <td style="width:5%;border-top: none;"> </td>
+             <td style="width:20%;" class="custom-background">{!form60Details.state}</td>
+            </tr>
+        </table>  
+        <table>
+            
+ <tr>
+      <td style="width:5%;border-bottom: none;" align = "center">13</td>
+       <td style="width:20%">{!$Label.Pin_code}</td>
+      <td style="width:5%;border-bottom: none;" align = "center">14</td>
+        <td style="width:45%">{!$Label.Telephone_Number_with_STD_code}</td>
+        <td style="width:5%;border-bottom: none;" align = "center">15</td>
+        <td style="width:20%">{!$Label.Mobile_Number}</td>
+       </tr>            
+        </table>
+         <table>
+            
+        <tr  class="blank_row">
+                  <td style="width:5%;border-top: none;"> </td>
+                 <td style="width:20%;" class="custom-background">{!form60Details.pincode}</td>
+                 <td style="width:5%;border-top: none;"> </td>
+                 <td style="width:45%;" class="custom-background">{!form60Details.telephoneNo}</td>
+              <td style="width:5%;border-top: none;"> </td>
+             <td style="width:20%;" class="custom-background">{!form60Details.mobileNo}</td>
+            </tr>
+        </table>  
+  <table>
+        <tr>
+        <td style="width:5%" align = "center">16</td>
+       <td style="width: 30%">{!$Label.Amount_of_transaction_Rs}</td>
+        <td style="width:100%;" class="custom-background">{!form60Details.amountOfTransaction}</td>
+     </tr>
+        </table>
+        <table>
+     <tr>
+      <td style="width:5%" align = "center">17</td>
+      <td style="width:45%;border-right:none">{!$Label.Date_of_transaction}</td>
+         <td colspan="6" style="border:none"></td>
+       <apex:repeat value="{!form60Details.dateOfTransaction}" var="dt">
+           <td style="width:2%">{!dt}</td>
+       </apex:repeat>
+     
+    </tr>
+        </table>
+    <table>
+          <tr>
+        <td style="width:5%" align = "center">18</td>
+       <td style="width:80%">{!$Label.Number_of_persons_involved_in_the_transaction}</td>
+        <td style="width:100%;" class="custom-background"></td>
+     </tr>
+        </table>   
+     <table>
+          <tr>
+        <td style="width:5%" align = "center">19</td>
+       <td style="width:100%">{!$Label.Mode_of_transaction_Online_transfer} 
+          <div class="checkbox-container">
+           
+         <span>&nbsp;{!$Label.Online_transfer}</span>
+           </div>
+              </td> 
+           
+     </tr>
+        </table>  
+     <table>
+          <tr>
+        <td style="width:5%" align = "center">20</td>
+       <td style="width:50%">{!$Label.Aadhaar_Number_issued_by_UIDAI_if_available}</td>
+        <td style="width:100%;" class="custom-background">{!form60Details.aadharNo}</td>
+     </tr>
+        </table>   
+        
+       <table>
+       <tr>
+      <td style="width:5.9%" align = "center">21</td>
+      <td style="width:45%;border-right:none">{!$Label.Pan_Not_Generated}</td>
+      <td colspan="6" style="border:none"></td>
+        <td style="width:2%"></td>
+        <td style="width:2%"></td>
+        <td style="width:2%"></td>
+        <td style="width:2%"></td>
+        <td style="width:2%"></td>
+        <td style="width:2%"></td>
+        <td style="width:2%"></td>
+        <td style="width:2%"></td>
+       
+    </tr>
+        </table>
+   
+
+  <table>
+      
+      
+    <tr>
+      <td style="width:5%" align = "center">22</td>
+      <td style="width:100%">{!$Label.PAN_Not_Applied}</td>
+    </tr>
+        </table>
+        <table>
+            
+       <tr>
+           <td style="width:5%"></td>
+            <td style="width:5%" align = "center">a</td>
+       <td style="width:25%">{!$Label.Agricultural_income_Rs}</td>
+             <td style="width:100%;" class="custom-background">{!form60Details.agricultureIncome}</td>
+      </tr>
+              <tr>
+           <td style="width:5%"></td>
+            <td style="width:5%" align = "center">b</td>
+       <td style="width:29%">{!$Label.Other_than_agricultural_income_Rs}</td>
+             <td style="width:100%;" class="custom-background">{!form60Details.income}</td>
+      </tr>
+            
+        </table>
+       
+       
+        <table>
+            
+     
+    <tr>
+      <td style="width:5%" align = "center">23</td>
+      <td style="width:24%">{!$Label.Details_of_document_being_produced_in_support_of_identity_in_Column_1}</td>
+        <td style="width:23.75%" align = "center">{!form60Details.identityDocumentCode}</td>
+           <td style="width:23.75%" align = "center">{!form60Details.documentIdentificationNumber}</td>
+           <td style="width:23.75%" align = "center">{!form60Details.identityIssuingAuthority}</td>
+    </tr>
+     <tr>
+      <td style="width:5%" align = "center">24</td>
+      <td style="width:24%">{!$Label.Details_of_document_being_produced_in_support_of_address_in_Columns_4_to_13}</td>
+          <td style="width:23.75%" align = "center">{!form60Details.addressDocumentCode}</td>
+           <td style="width:23.75%" align = "center">{!form60Details.documentAddressNumber}</td>
+           <td style="width:23.75%" align = "center">{!form60Details.addressIssuingAuthority}</td>
+    </tr>
+   
+             </table>
+         <br/>
+        <br/>
+         <div align="center">
+   
+    <h3><b>Verification</b></h3>
+        </div>
+
+
+  <p>
+      I,<span style = "width: 200px;" class="custom-background">{!form60Details.firstName} &nbsp; {!form60Details.middleName} &nbsp; {!form60Details.lastName} &nbsp;</span> do hereby declare that what is stated above is true to the best of my knowledge and belief. I further declare that I do not have a Permanent Account Number and my/our estimated total income (including income of spouse, minor child, etc. as per section 64 of Income-tax Act, 1961) computed in accordance with the provisions of Income-tax Act, 1961 for the financial year in which the above transaction is held will be less than the maximum amount not chargeable to tax.
+  </p>
+
+  <p>
+      Verified today, the <span class="custom-background">{!form60Details.strDay} &nbsp;</span>day of <span class="custom-background">{!form60Details.strMonth} &nbsp; </span> 20<span class="custom-background">{!form60Details.strYear}</span>
+  </p>
+
+        <p>Place:<span class="custom-background"> &nbsp;{!form60Details.city}&nbsp; </span></p><p align="right">
+        
+        (Signature of declarant)</p> 
+  
+  <p>
+   <b> Note:</b>
+    <br/>1. Before signing the declaration, the declarant should satisfy himself that the information furnished in this form is true, correct and complete in all respects. Any person making a false statement in the declaration shall be liable to prosecution under section 277 of the Income-tax Act, 1961 and on conviction be punishable:
+    <br/>
+       <br/>
+        
+     &nbsp;  &nbsp;  <i> (i)</i> in a case where tax sought to be evaded exceeds twenty-five lakh rupees, with rigorous imprisonment which shall not be less than six months but which may extend to seven years and with fine;
+    <br/>  <br/> &nbsp;  &nbsp;<i>(ii)</i> in any other case, with rigorous imprisonment which shall not be less than three months but which may extend to two years and with fine.
+    <br/>
+    <br/>2. The person accepting the declaration shall not accept the declaration where the amount of income of the nature referred to in item 22b exceeds the maximum amount which is not chargeable to tax unless PAN is applied for and column 21 is duly filled.
+    <br/>
+    <br/><b>Instruction:</b>
+    <br/>(1) Documents which can be produced in support of identity and address (not required if applied for PAN and item 20 is filled):
+  </p>
+
+  <table>
+    <tr>
+      <td align = "center">Sl.</td>
+      <td  align = "center">Nature of Document</td>
+      <td  align = "center">Document Code</td>
+      <td  align = "center">Proof of Identity</td>
+      <td  align = "center">Proof of Address</td>
+    </tr>
+      <tr>
+          <th class="fontBold">A</th>
+          <th class="fontBold">For Individuals and HUF</th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+    <tr>
+      <td align = "center">1.</td>
+      <td>AADHAR card</td>
+      <td align = "center"><b>01</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+       <tr>
+      <td align = "center">2.</td>
+      <td> Bank/Post office passbook bearing photograph of the person</td>
+      <td align = "center"><b>02</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+    <tr>
+      <td align = "center">3.</td>
+      <td>Elector’s photo identity card</td>
+      <td align = "center"><b>03</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+       <tr>
+      <td align = "center">4.</td>
+           <td>Ration/Public Distribution System card bearing photograph of the person</td>
+      <td align = "center"><b>04</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+    <tr>
+      <td align = "center">5.</td>
+      <td>Driving License</td>
+      <td align = "center"><b>05</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+    <tr>
+      <td align = "center">6.</td>
+      <td>Passport</td>
+      <td align = "center"><b>06</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+    <tr>
+      <td align = "center">7.</td>
+      <td>Pensioner Photo card</td>
+      <td align = "center"><b>07</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+      <tr>
+      <td align = "center">8.</td>
+      <td>National Rural Employment Guarantee Scheme (NREGS) Job card</td>
+      <td align = "center"><b>08</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+         <tr>
+      <td align = "center">9.</td>
+      <td>Caste of Domicile certificate bearing photo of the person</td>
+      <td align = "center"><b>09</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+           <tr>
+      <td align = "center">10.</td>
+      <td>Certificate of identity/address signed by a Member of Parliament or Member of Legislative Assembly or Municipal Councillor or a Gazetted Officer as per annexure A
+prescribed in Form 49A</td>
+      <td align = "center"><b>10</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+          <tr>
+      <td align = "center">11.</td>
+      <td>Certificate from employer as per annexure B prescribed in Form 49A</td>
+      <td align = "center"><b>11</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+    <tr>
+      <td align = "center">12.</td>
+      <td>Kisan passbook bearing photo</td>
+      <td align = "center"><b>12</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">No</td>
+    </tr>
+    <tr>
+      <td align = "center">13.</td>
+      <td>Arm’s license</td>
+      <td align = "center"><b>13</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">No</td>
+    </tr>
+       <tr>
+      <td align = "center">14.</td>
+      <td>Central Government Health Scheme /Ex-servicemen Contributory Health Scheme</td>
+      <td align = "center"><b>14</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">No</td>
+    </tr>
+         <tr>
+      <td align = "center">15.</td>
+      <td>Photo identity card issued by the government./Public Sector Undertaking</td>
+      <td align = "center"><b>15</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">No</td>
+    </tr>
+          <tr>
+      <td align = "center">16.</td>
+      <td>Electricity bill (Not more than 3 months old)</td>
+      <td align = "center"><b>16</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+           <tr>
+      <td align = "center">17.</td>
+      <td>Landline Telephone bill (Not more than 3 months old)</td>
+      <td align = "center"><b>17</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+         <tr>
+      <td align = "center">18.</td>
+      <td>Water bill (Not more than 3 months old)</td>
+      <td align = "center"><b>18</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+        <tr>
+      <td align = "center">19.</td>
+            <td>Consumer gas card/book or piped gas bill (Not more than 3 months old)</td>
+      <td align = "center"><b>19</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+        <tr>
+      <td align = "center">20.</td>
+            <td>Bank Account Statement (Not more than 3 months old)</td>
+      <td align = "center"><b>20</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+         <tr>
+      <td align = "center">21.</td>
+            <td>Credit Card Statement (Not more than 3 months old)</td>
+      <td align = "center"><b>21</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+       <tr>
+      <td align = "center">22.</td>
+            <td>Depository Account Statement (Not more than 3 months old)</td>
+      <td align = "center"><b>22</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+       <tr>
+      <td align = "center">23.</td>
+            <td>Property registration document</td>
+      <td align = "center"><b>23</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+        <tr>
+      <td align = "center">24.</td>
+            <td>Allotment letter of accomodation from Government</td>
+      <td align = "center"><b>24</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+          <tr>
+      <td align = "center">25.</td>
+            <td>Passport of spouse bearing name of the person</td>
+      <td align = "center"><b>25</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+           <tr>
+      <td align = "center">26.</td>
+            <td>Property tax payment receipt (Not more than one year old)</td>
+      <td align = "center"><b>26</b></td>
+      <td align = "center">No</td>
+      <td align = "center">Yes</td>
+    </tr>
+        <tr>
+          <th><style class="fontBold">B</style></th>
+          <th><style class="fontBold">For Association of persons (Trusts)</style></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+          <tr>
+          <td></td>
+          <td> Copy of trust deed or copy of certificate of registration issued by Charity Commissioner</td>
+      <td align = "center"><b>27</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+        <tr>
+          <th><style class="fontBold">C</style></th>
+          <th><style class="fontBold">For Association of persons (other than Trusts) or Body of Individuals or Local authority or
+Artificial Juridical Person)</style></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+          <tr>
+          <td></td>
+          <td> Copy of Agreement or copy of certificate of registration issued by Charity commissioner or Registrar of Cooperative society or any other competent authority or any other document originating from any Central or State Government Department establishing identity and address of
+such person.</td>
+      <td align = "center"><b>28</b></td>
+      <td align = "center">Yes</td>
+      <td align = "center">Yes</td>
+    </tr>
+  </table>
+
+  <p>
+      (2) In case of a transaction in the name of a Minor, any of the above mentioned
+documents as proof of Identity and Address of any of parents/guardians of such minor shall be deemed to be the proof of identity and address for the minor
+declarant, and the declaration should be signed by the parent/guardian.
+    </p><p>
+    
+    
+(3) For HUF any document in the name of Karta of HUF is required.
+</p><p>
+    
+   
+(4) In case the transaction is in the name of more than one person the total number of
+persons should be mentioned in Sl. No. 18 and the total amount of transaction is to
+be filled in Sl. No. 16.
+     </p>  <p>
+         
+
+In case the estimated total income in column 22b exceeds the maximum amount not chargeable to tax the person should apply for PAN, fill out item 21 and furnish proof of
+submission of application.
+      </p>
+                
+    </body>
+</apex:page>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>From_To_Date_and_percentage_are_required</fullName>
+    <active>true</active>
+    <description>From/To date and Percentage are required when Installment Type is Graded installment/Rental and Graded Based On is Step-up/Step-down percentage based or Principal percentage recovery</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Installment_Payment_Validation_Rules__c),
+ISPICKVAL( Repayment_Detail__r.Installment_Type__c , &apos;Graded installment/Rental&apos;),
+
+NOT(ISPICKVAL( Repayment_Detail__r.Graded_Based_On__c , &apos;Installment percentage recovery&apos;)),
+NOT(ISPICKVAL( Repayment_Detail__r.Graded_Based_On__c , &apos;Installment amount&apos;)),
+OR(
+ISBLANK( From__c ), ISBLANK( To__c ), ISNULL( Percentage__c )))</errorConditionFormula>
+    <errorMessage>IPS-ERR-04 : From/To Installment and Percentage are required when Installment Type is Graded installment/Rental and Graded Based On is Step-up/Step-down percentage based or Principal percentage recovery</errorMessage>
+</ValidationRule>

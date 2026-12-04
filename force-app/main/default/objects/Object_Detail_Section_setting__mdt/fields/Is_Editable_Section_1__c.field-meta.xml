@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Editable_Section_1__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field will be used to identify if this section needs to be editable or not.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Is Editable Section 1</label>
+    <type>Checkbox</type>
+</CustomField>

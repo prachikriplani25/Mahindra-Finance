@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Withdraw_Reason_Field_Validation</fullName>
+    <active>true</active>
+    <description>To validate the Withdraw Reason field when Stage is Withdrawn</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Loan_Application_Validation_Rules__c),
+CONTAINS($CustomMetadata.App_Constants__mdt.Opportunity_Record_Types.Value__c, RecordType.DeveloperName), 
+ ISPICKVAL(StageName ,&apos;Withdrawn&apos;),
+ ISBLANK(TEXT( Withdraw_Rejection_Reason__c )),
+ ISBLANK(Withdraw_Comment__c)
+  
+)</errorConditionFormula>
+    <errorMessage>LA-ERR-05 : Withdraw Reason, Withdraw Comment cannot be blank if the stage is Withdrawn</errorMessage>
+</ValidationRule>

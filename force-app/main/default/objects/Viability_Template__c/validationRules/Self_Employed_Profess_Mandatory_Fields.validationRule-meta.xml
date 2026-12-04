@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Self_Employed_Profess_Mandatory_Fields</fullName>
+    <active>false</active>
+    <description>To validate if all the mandatory fields are populated if Customer Segment is Self Employed - Professional</description>
+    <errorConditionFormula>AND(
+        NOT( $Setup.Bypass_Validation_Rules__c.Viability_Template_Validation_Rules__c
+        ),
+        ISPICKVAL(Customer_Segment_Type__c, &apos;SelfEmployedProfessional&apos;),
+        OR(
+      
+        ISBLANK(TEXT(Industry_Type__c)),
+        ISNULL(Total_Experience__c),
+      
+        LEN(PD_Outcome__c) &lt;= 0,
+        ISBLANK(TEXT(Number_of_family_members__c)),
+        ISBLANK(TEXT(Number_of_earning_family_members__c))
+
+        )
+
+
+        )</errorConditionFormula>
+    <errorMessage>VT-ERR-10:Total Experience,PD Outcome,No of Family Members and No of earned Family Members,Industry Type is mandatory</errorMessage>
+</ValidationRule>

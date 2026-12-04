@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Category__c</fullName>
+    <description>Helps identify the category of integrations which drives the visibility. For instance, bureau results are only visible for UW, dedupe results are available for CPA &amp; UW etc.</description>
+    <label>Category</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Account Mandate Registration</fullName>
+                <default>false</default>
+                <label>Account Mandate Registration</label>
+            </value>
+            <value>
+                <fullName>Asset Authentication</fullName>
+                <default>false</default>
+                <label>Asset Authentication</label>
+            </value>
+            <value>
+                <fullName>Asset Verification</fullName>
+                <default>false</default>
+                <label>Asset Verification</label>
+            </value>
+            <value>
+                <fullName>Bureau</fullName>
+                <default>false</default>
+                <label>Bureau</label>
+            </value>
+            <value>
+                <fullName>Digilocker</fullName>
+                <default>false</default>
+                <label>Digilocker</label>
+            </value>
+            <value>
+                <fullName>Digital Essentials</fullName>
+                <default>false</default>
+                <label>Digital Essentials</label>
+            </value>
+            <value>
+                <fullName>Email Verification</fullName>
+                <default>false</default>
+                <label>Email Verification</label>
+            </value>
+            <value>
+                <fullName>Employment Authentication</fullName>
+                <default>false</default>
+                <label>Employment Authentication</label>
+            </value>
+            <value>
+                <fullName>Fraud Check</fullName>
+                <default>false</default>
+                <label>Fraud Check</label>
+            </value>
+            <value>
+                <fullName>ID Verification</fullName>
+                <default>false</default>
+                <label>ID Verification</label>
+            </value>
+            <value>
+                <fullName>Income Verification</fullName>
+                <default>false</default>
+                <label>Income Verification</label>
+            </value>
+            <value>
+                <fullName>KYC Businesses</fullName>
+                <default>false</default>
+                <label>KYC Businesses</label>
+            </value>
+            <value>
+                <fullName>KYC Retail</fullName>
+                <default>false</default>
+                <label>KYC Retail</label>
+            </value>
+            <value>
+                <fullName>OCR</fullName>
+                <default>false</default>
+                <label>OCR</label>
+            </value>
+            <value>
+                <fullName>Utility Bills</fullName>
+                <default>false</default>
+                <label>Utility Bills</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Query_Verification_Trigger__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Used to enable/disable Query/Verification Trigger</description>
+    <label>Query/Verification Trigger</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

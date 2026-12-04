@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_IHM_Validation_Required__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is used to identify whether we need to validate the loan charge against the charge payment on IHM receipt.</description>
+    <label>Is IHM Validation Required</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

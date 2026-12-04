@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Applicant__c</fullName>
+    <description>This field is used to capture the Applicant with which the Dedupe Match Result is associated with.</description>
+    <label>Applicant</label>
+    <referenceTo>Applicant__c</referenceTo>
+    <relationshipLabel>Dedupe Match Results</relationshipLabel>
+    <relationshipName>Dedupe_Match_Results</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_Statewise_eStamp__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This is used to disable statewise estamp and use default TN</description>
+    <label>Disable Statewise eStamp</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

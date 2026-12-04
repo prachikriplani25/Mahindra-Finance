@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Do_Issuance_Date__c</fullName>
+    <description>This is created as a part of MT-14123, This field store the date for the DO issuance for the LMS against Related Loan Application.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Do Issuance Date</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

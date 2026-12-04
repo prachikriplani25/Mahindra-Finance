@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disabl_Parent_Vertical_Mismatch_Validatn__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This Setting is used to Enable/Disable Parent Vertical Mismatch Validation</description>
+    <label>Disable Parent VerticalMismatch Validatn</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

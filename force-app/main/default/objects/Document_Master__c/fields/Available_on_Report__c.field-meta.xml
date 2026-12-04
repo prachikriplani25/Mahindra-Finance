@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Available_on_Report__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This flag is used to mark if the document is available under report or not</description>
+    <label>Available on Report</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

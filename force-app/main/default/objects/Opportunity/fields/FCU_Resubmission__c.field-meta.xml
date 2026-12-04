@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Resubmission__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>this field is created to add Resubmission and reset once the application is updated. This field is used in FCU Field update flow to check the application.</description>
+    <label>RCU Resubmission</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

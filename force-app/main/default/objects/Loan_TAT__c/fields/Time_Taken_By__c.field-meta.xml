@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Time_Taken_By__c</fullName>
+    <description>This field is created to hold the values of Time Taken By personas for the TAT Calculation</description>
+    <label>Time Taken By</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>FCU Queue</fullName>
+                <default>false</default>
+                <label>FCU Queue</label>
+            </value>
+            <value>
+                <fullName>FCU Sampler</fullName>
+                <default>false</default>
+                <label>FCU Sampler</label>
+            </value>
+            <value>
+                <fullName>FCU Vendor</fullName>
+                <default>false</default>
+                <label>FCU Vendor</label>
+            </value>
+            <value>
+                <fullName>FCU Manager</fullName>
+                <default>false</default>
+                <label>FCU Manager</label>
+            </value>
+            <value>
+                <fullName>FCU Approver</fullName>
+                <default>false</default>
+                <label>FCU Approver</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

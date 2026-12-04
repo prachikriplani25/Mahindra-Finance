@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FES_Fields_Validation</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Viability_Template_Validation_Rules__c),
+$CustomMetadata.App_Constants__mdt.FES_Opportunity_Record_Types.Value__c = Applicant__r.Loan__r.RecordType.DeveloperName,
+OR(
+ISNULL( TEXT( Mitigants__c )),
+ISNULL(  Total_Monthly_Income__c ),
+ISNULL(  Total_Land_Holding_in_Acres__c  ),
+ISNULL( TEXT( Viability_Parameter__c )),
+ISNULL( TEXT( Agricultural_Seasons__c ))
+)
+)</errorConditionFormula>
+    <errorMessage>The following fields are required: Mitigants, Total Monthly Income, Viability Parameter, Total Land Holding (in Acres), Agricultural Seasons</errorMessage>
+</ValidationRule>

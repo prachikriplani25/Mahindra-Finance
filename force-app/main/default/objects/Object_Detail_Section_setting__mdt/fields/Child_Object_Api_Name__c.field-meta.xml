@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Child_Object_Api_Name__c</fullName>
+    <description>Contains the Child Object Api Name which need to be displayed on Parent Details section</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Note :- Do not Enter data if field set is from parent Object itself</inlineHelpText>
+    <label>Child Object Api Name</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

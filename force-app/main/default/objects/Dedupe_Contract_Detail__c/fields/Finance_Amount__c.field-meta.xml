@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Finance_Amount__c</fullName>
+    <description>This field is created as part of UDBTEY-3891. This field will hold Finance Amount details for particular contract.</description>
+    <externalId>false</externalId>
+    <label>Loan Amount</label>
+    <precision>12</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

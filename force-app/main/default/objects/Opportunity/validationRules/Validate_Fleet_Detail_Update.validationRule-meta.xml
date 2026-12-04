@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Fleet_Detail_Update</fullName>
+    <active>true</active>
+    <description>Allows Fleet Details to be updated only by the assigned Credit Approver after L1 approval; blocks all other updates.</description>
+    <errorConditionFormula>AND(
+    /* Any fleet field is changed */
+    OR(
+        ISCHANGED(Total_Fleet_Owned__c),
+        ISCHANGED(Total_Fleet_Financed__c),
+        ISCHANGED(Deemed_Free_vehicles__c),
+        ISCHANGED(Vehicles_Added_Last_12_Month__c),
+        ISCHANGED(Proposed_Vehicles__c)
+    ),
+
+    /* NOT allowed user or status */
+    NOT(
+        AND(Credit_Approver__c = $User.Id)
+    )
+)</errorConditionFormula>
+    <errorMessage>You don&apos;t have access to edit fleet details</errorMessage>
+</ValidationRule>

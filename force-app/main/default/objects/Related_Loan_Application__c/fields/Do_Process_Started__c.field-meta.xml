@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Do_Process_Started__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This is added as part of MT-14284 to check if The process for Do Generation is started</description>
+    <label>Do Process Started</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

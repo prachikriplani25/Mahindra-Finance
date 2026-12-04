@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Asset_Cost_Field_Validation</fullName>
+    <active>true</active>
+    <description>To validate the Asset Cost Field</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Loan_Asset_Validation_Rules__c),
+TEXT(Loan__r.Contract_Type__c) = &apos;New&apos;,
+Asset_Cost__c &lt;= 0
+)</errorConditionFormula>
+    <errorMessage>LA-ERR-01 : Loan Asset Cost should be greater than 0</errorMessage>
+</ValidationRule>

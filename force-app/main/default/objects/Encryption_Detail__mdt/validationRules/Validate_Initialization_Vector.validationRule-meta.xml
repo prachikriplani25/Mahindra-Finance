@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Initialization_Vector</fullName>
+    <active>true</active>
+    <description>To validate Initialization Vector incase if we need to use Managed IV</description>
+    <errorConditionFormula>AND(NOT(Managed_IV__c), ISBLANK(Initialization_Vector__c))</errorConditionFormula>
+    <errorMessage>Initialization Vector cannot be blank if Managed IV is not marked as true</errorMessage>
+</ValidationRule>

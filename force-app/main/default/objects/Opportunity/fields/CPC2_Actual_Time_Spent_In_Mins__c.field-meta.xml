@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CPC2_Actual_Time_Spent_In_Mins__c</fullName>
+    <defaultValue>0</defaultValue>
+    <description>This field is created as part of MT-8156. This field is Sum of actual time spent on each CPC case including QC for the current submission of CPC2 touchpoint</description>
+    <externalId>false</externalId>
+    <label>CPC2 Actual Time Spent In Mins</label>
+    <precision>10</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

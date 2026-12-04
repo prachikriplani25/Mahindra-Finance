@@ -1,0 +1,298 @@
+<apex:page standardcontroller="Rule_Driver__c" extensions="RuleConfiguratorController" 
+           docType="html-5.0" applyHtmlTag="true" applyBodyTag="false" lightningStylesheets="true">
+    
+    <html>
+        <head>
+            <title>Rule Configurator</title>
+            
+            <script>
+            
+            function highlightElement(element){
+                element.style.borderColor  = 'RED'; 
+                element.innerHTML = 'Parenthesis mismatch';
+            }
+            
+            function removeHiglightElement(element){
+                element.style.borderColor  = ''; 
+            }
+            
+            function checkParenthesis(element){
+                let ele = element.value;
+                let stackLst = [];
+                for(let i=0;i<ele.length;i++){
+                    let lastItem =stackLst.length > 0 ? stackLst[stackLst.length - 1] : '';
+                    if(ele[i] == '('){
+                        stackLst.push(ele[i]);
+                    }else if(lastItem == '(' && ele[i] == ')'){
+                        stackLst.pop();
+                    }
+                    
+                }
+                let value = stackLst.length > 0? highlightElement(element) : removeHiglightElement(element);
+            }
+            </script>
+            <apex:includeScript value="https://code.jquery.com/jquery-1.9.1.js" />
+            <apex:includeScript value="https://code.jquery.com/ui/1.10.3/jquery-ui.js" />
+        </head>
+        <style>
+            .squeeze {
+            overflow: auto;
+            height: auto;
+            min-width:5rem !important;
+            }
+            
+            .spinnerBg{
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            background-color: #000;
+            opacity: 0.2;
+            z-index: 999999;
+            }
+            .spinner{
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            background-image: url("/img/loading32.gif");
+            background-size: 16px;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center;
+            z-index: 9999999;
+            opacity: 1;
+            }
+        </style>
+        
+        <body>
+            <apex:actionStatus id="spinnerStatus">    
+                <apex:facet name="start">
+                    <div class="spinnerBg" />
+                    <div class="spinner" />
+                </apex:facet>
+            </apex:actionStatus>
+            <div style="float:right">
+                <apex:outputLink rendered="{!IF(stdControllerId != NULL, TRUE, FALSE)}" value="/{!stdControllerId}" id="theLink" target="_blank">Go to detail page</apex:outputLink>
+			</div>
+            <apex:form styleClass="slds-form" id="theForm">
+                 <apex:pageMessages id="errorIdTop"/>
+                <apex:actionRegion >
+                    <apex:pageBlock title="Rule Configurator Utility" mode="new" id="theblock" >
+                        <apex:pageBlockSection title="Step 1 : Select basic criteria" columns="2" Id="section1" >
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Effective Start Date" for="start_date"/>
+                                <apex:inputField value="{!ruleDriverObj.Effective_From__c}" id="start_date" styleClass="dateClass" required="true"/> 
+                            </apex:pageBlockSectionItem>
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Effective End Date" for="end_date"/>
+                                <apex:inputField value="{!ruleDriverObj.Effective_To__c}" id="end_date" styleClass="dateClass" required="true"/> 
+                            </apex:pageBlockSectionItem>
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Configuration For" for="configuring_for"/>
+                                <apex:inputField value="{!ruleDriverObj.Configuring_For__c}" id="end_date" styleClass="dateClass"/> 
+                            </apex:pageBlockSectionItem>
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Match Criteria" for="match_criteria"/>
+                                <apex:inputField value="{!ruleDriverObj.Match_Criteria__c }" id="match_criteria"/> 
+                            </apex:pageBlockSectionItem> 
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Filter Condition" for="logical_expression"/>
+                                <apex:inputField value="{!ruleDriverObj.Logical_Expression__c }" id="logical_expression" onblur="checkParenthesis(this);"/> 
+                            </apex:pageBlockSectionItem> 
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Target Value" for="taget_value"/>
+                                <apex:inputField value="{!ruleDriverObj.Target_Value__c }" id="targetValue"/> 
+                            </apex:pageBlockSectionItem> 
+                        </apex:pageBlockSection>
+                        <apex:pageBlockSection title="Step 2 : Select additional criteria" columns="3" Id="sectionAdvanced">
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Customer Category" for="customer_category"/>
+                                <apex:inputField value="{!ruleDriverObj.Customer_Category__c}" id="customer_category"/> 
+                            </apex:pageBlockSectionItem>
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Asset Category" for="asset_category"/>
+                                <apex:inputField value="{!ruleDriverObj.Asset_Category__c}" id="asset_category"/> 
+                            </apex:pageBlockSectionItem>
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Employment Category" for="employment_category"/>
+                                <apex:inputField value="{!ruleDriverObj.Employment_Category__c}" id="employment_category"/> 
+                            </apex:pageBlockSectionItem>
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Residence Type" for="residence_type"/>
+                                <apex:inputField value="{!ruleDriverObj.Residence_Type__c}" id="residence_type"/> 
+                            </apex:pageBlockSectionItem> 
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Territory" for="territory"/>
+                                <apex:inputField value="{!ruleDriverObj.Territory__c}" id="territory"/> 
+                            </apex:pageBlockSectionItem> 
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Product" for="product"/>
+                                <apex:inputField value="{!ruleDriverObj.Product__c}" id="product"/> 
+                            </apex:pageBlockSectionItem> 
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Process Stage" for="process_stage"/>
+                                <apex:inputField value="{!ruleDriverObj.Process_Stage__c}" id="process_stage"/> 
+                            </apex:pageBlockSectionItem> 
+                        </apex:pageBlockSection>
+                        
+                        
+                        <apex:pageBlockSection title="Step 3 : Select the Object" columns="2" Id="section2">
+                            <apex:pageBlockSectionItem >
+                                <apex:outputLabel value="Object" />
+                                <apex:outputPanel styleclass="requiredInput" style="display:block">
+                                    <div class="requiredBlock"></div>
+                                    <apex:actionRegion >
+                                        <apex:SelectList value="{!ruleDriverObj.Object_Name__c}" 
+                                                         label="Object" required="true" size="1" id="selectPick" styleClass="form-control objectSelectList"
+                                                         disabled="{!isEditMode}">
+                                            <apex:actionSupport event="onchange" action="{!initiateRelatedObjectDetails}" reRender="filterId,outcomePanel" status="spinnerStatus">
+                                                <apex:param name="objectName" value="{!ruleDriverObj.Object_Name__c}"/>
+                                            </apex:actionSupport>   
+                                            <apex:selectOptions value="{!allObjects}"></apex:selectOptions>
+                                            
+                                        </apex:SelectList>
+                                    </apex:actionRegion>
+                                </apex:outputPanel>
+                            </apex:pageBlockSectionItem>
+                        </apex:pageBlockSection> 
+                        <!--</apex:pageBlockSection> -->
+                        <apex:pageBlockSection title="Step 4 : Configure the rules" columns="2" Id="section3">
+                            
+                            <apex:pageBlockSectionItem >
+                                <apex:outputPanel id="filterId">
+                                    <apex:actionRegion >
+                                        <apex:variable var="index" value="{!1}" />
+                                        <apex:pageBlockTable columnsWidth="100px, 100px" styleClass="squeeze" value="{!definationLst}" var="ruleDef" id="PanelArea" styleclass="table table-bordered table-striped">
+                                            
+                                            <apex:column headerClass="width2perc" headerValue="Action" style="text-align:center;width:10px;">
+                                                
+                                                <apex:commandLink status="spinnerStatus" action="{!deleteRow}" rendered="{!AND(definationLst.size >= 1)}" reRender="filterId,errorId,outcomePanel" style="text-decoration:none;font-size:15px">
+                                                    <span class="slds-icon_container null slds-icon__svg--default">
+                                                        <img  src="{!URLFOR($Resource.RuleConfigutionResource,'resource/deleteButton.png')}" height="20px" />
+                                                        
+                                                    </span>
+                                                    <apex:param value="{!index}" name="rowIndex" assignTo="{!rowdelIndex}" />
+                                                </apex:commandLink>
+                                                <apex:commandLink action="{!addRows}" rendered="{!AND(definationLst.size >= 1)}" reRender="filterId,errorId,outcomePanel" 
+                                                                  style="text-decoration:none;font-size:15px" status="spinnerStatus">
+                                                    <span class="slds-icon_container null slds-icon__svg--default">
+                                                        <img  src="{!URLFOR($Resource.RuleConfigutionResource,'resource/addButton.jpeg')}" height="20px" />
+                                                    </span>
+                                                </apex:commandLink>
+                                                
+                                            </apex:column> 
+                                            <apex:column headerClass="width2perc" headerValue="Sequence" style="text-align:center;width:5px;">
+                                                <outputtext>{!index}</outputtext>
+                                                <!--<apex:inputHidden value="{!index}" html-class="form-control"/> -->
+                                            </apex:column>
+                                            <apex:column headerClass="width2perc" headerValue="Field" style="text-align:center;width:20px;">
+                                                <apex:SelectList id="thisrowfieldname" value="{!ruleDef.Subject_Field__c}" styleClass="form-control" size="1" onchange="populateFieldType(this.value,{!index})">
+                                                    <apex:selectOptions value="{!selectField}"></apex:selectOptions>
+                                                    <apex:selectOptions value="{!selectFieldFirst}"></apex:selectOptions>
+                                                    <apex:selectOptions value="{!selectFieldSecond}"></apex:selectOptions>
+                                                    <apex:selectOptions value="{!selectFieldThird}"></apex:selectOptions>
+                                                </apex:SelectList>
+                                            </apex:column>
+                                            <apex:column headerClass="width2perc" headerValue="Operator" style="text-align:center;width:20px;">
+                                                
+                                                <apex:inputField value="{!ruleDef.Rule_Condition__c}" html-class="form-control" styleClass="form-control" style="width:100%">
+                                                    <apex:actionSupport event="onchange" reRender="filterId" status="spinnerStatus"></apex:actionSupport> 
+                                                </apex:inputField>
+                                                
+                                            </apex:column>
+                                            <apex:column headerClass="width2perc" headerValue="Type" style="text-align:center;width:20px;">
+                                                <apex:inputField value="{!ruleDef.Value_Field__c }" html-class="form-control" styleClass="form-control" style="width:100%">
+                                                    <apex:actionSupport event="onchange" reRender="filterId" status="spinnerStatus"></apex:actionSupport> 
+                                                </apex:inputField>
+                                                
+                                            </apex:column>
+                                            <apex:column headerClass="width2perc" headerValue="Value" style="text-align:center;width:20px;">
+                                                <apex:inputText rendered="{!AND(ruleDef.Value_Field__c == 'Value',ruleDef.Rule_Condition__c != 'Between')}" id="selectValueRHS" value="{!ruleDef.Attribute_Fixed_Value__c}" html-class="form-control" styleClass="form-control" style="width:100%"/>
+                                                <apex:SelectList rendered="{!AND(ruleDef.Value_Field__c == 'Field',ruleDef.Rule_Condition__c != 'Between')}" id="selectFieldRHS" value="{!ruleDef.Attribute_Fixed_Value__c}" styleClass="form-control" size="1" onchange="populateFieldType(this.value,{!index})">
+                                                    <apex:selectOptions value="{!selectField}"></apex:selectOptions>
+                                                    <apex:selectOptions value="{!selectFieldFirst}"></apex:selectOptions>
+                                                    <apex:selectOptions value="{!selectFieldSecond}"></apex:selectOptions>
+                                                    <apex:selectOptions value="{!selectFieldThird}"></apex:selectOptions>
+                                                </apex:SelectList>										 
+                                            </apex:column>
+                                            
+                                            <apex:column headerClass="width2perc" headerValue="Lower Limit" style="text-align:center;width:20px;">
+                                                <apex:inputText rendered="{!ruleDef.Rule_Condition__c == 'Between'}" value="{!ruleDef.Attribute_Lower_Limit__c }" html-class="form-control" styleClass="form-control" style="width:100%"/>                                    </apex:column>
+                                            <apex:column headerClass="width2perc" headerValue="Upper Limit" style="text-align:center;width:20px;">
+                                                <apex:inputText rendered="{!ruleDef.Rule_Condition__c == 'Between'}" value="{!ruleDef.Attribute_Upper_Limit__c }" html-class="form-control" styleClass="form-control" style="width:100%"/>
+                                            </apex:column>
+                                            <apex:column > 
+                                                <apex:variable var="index" value="{!index+1}" />
+                                                <!--<apex:inputHidden value="{!index}" html-class="form-control"/> -->
+                                            </apex:column>
+                                        </apex:pageBlockTable>
+                                        
+                                    </apex:actionRegion>
+                                </apex:outputPanel>
+                            </apex:pageBlockSectionItem>
+                        </apex:pageBlockSection> 
+                        <!--</apex:pageBlockSection> -->
+                        
+                        
+                        <apex:pageBlockSection title="Step 5 : Define outcomes for each rule defination" columns="2" Id="section4">
+                            <apex:pageBlockSectionItem dataStyle="min-width:10rem !important" >
+                                <apex:outputPanel id="outcomePanel" styleClass="squeeze">
+                                    <apex:actionRegion >
+                                        <apex:variable var="index" value="{!1}" />
+                                        <apex:pageBlockTable styleClass="squeeze" value="{!definationLst}" var="ruleDef" id="PanelArea" styleclass="table table-bordered table-striped">
+                                            <apex:column headerClass="width2perc" headerValue="Action" style="text-align:center;width:10px;">
+                                            </apex:column> 
+                                            
+                                            <apex:column headerClass="width2perc" headerValue="Sequence" style="text-align:center;width:5px;">
+                                                <outputtext>{!index}</outputtext>
+                                                <!--<apex:inputHidden value="{!index}" html-class="form-control"/> -->
+                                            </apex:column>
+                                            
+                                            
+                                            <apex:column headerClass="width2perc" headerValue="Target Value" style="text-align:center;width:20px;">
+                                                <apex:inputText value="{!ruleDef.Target_Owner__c}" html-class="form-control" styleClass="form-control" style="width:100%"/>
+                                            </apex:column>
+                                            <apex:column headerClass="width2perc" headerValue="Target Object" style="text-align:center;width:20px;">
+                                                <apex:SelectList value="{!ruleDef.Target_Object__c}" 
+                                                                 label="Object" required="true" size="1" id="selectPick" styleClass="form-control" >
+                                                    <apex:selectOptions value="{!allObjectsSelect}"></apex:selectOptions>
+                                                </apex:SelectList> 
+                                                <!--<apex:inputText value="{!ruleDef.Target_Object__c}" html-class="form-control" styleClass="form-control" style="width:100%"/> -->
+                                            </apex:column>
+                                            <apex:column headerClass="width2perc" headerValue="Target Record Type" style="text-align:center;width:20px;">
+                                                <apex:inputText value="{!ruleDef.Target_Object_Record_Type__c}" html-class="form-control" styleClass="form-control" style="width:100%"/>
+                                            </apex:column>
+                                            
+                                            <apex:column > 
+                                                <apex:variable var="index" value="{!index+1}" />
+                                                <!--<apex:inputHidden value="{!index}" html-class="form-control"/> -->
+                                            </apex:column>
+                                        </apex:pageBlockTable>
+                                    </apex:actionRegion>
+                                </apex:outputPanel>
+                            </apex:pageBlockSectionItem>
+                        </apex:pageBlockSection> 
+                        <div style="text-align:center">
+                            <apex:commandButton action="{!saveData}" value="Save" status="spinnerStatus"/>
+                            <apex:commandButton action="{!cancel}" value="Cancel" status="spinnerStatus"/>
+                        </div>
+                        
+                        
+                    </apex:pageBlock>
+                </apex:actionRegion>
+                <apex:pageMessages id="errorIdBottom"/>
+                
+            </apex:form>
+            
+        </body>
+        <script>
+        $(window).load(function (){
+            var d = new Date();
+            var vdate =  d.getFullYear();
+            $("#calYearPicker").html('')
+            for(var i=vdate; i<= vdate+50; i++){
+                $("#calYearPicker").append("<option value= '"+ i +"'>"+i+"</option>")
+            }
+        });
+        </script>
+    </html>
+</apex:page>

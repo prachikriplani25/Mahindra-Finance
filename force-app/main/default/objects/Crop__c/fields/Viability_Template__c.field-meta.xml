@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Viability_Template__c</fullName>
+    <description>This field indicates the Link between Viability Template and Crop.</description>
+    <inlineHelpText>This field indicates the Link between Viability Template and Crop.</inlineHelpText>
+    <label>Income Assessment</label>
+    <referenceTo>Viability_Template__c</referenceTo>
+    <relationshipLabel>Crops</relationshipLabel>
+    <relationshipName>Crops</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

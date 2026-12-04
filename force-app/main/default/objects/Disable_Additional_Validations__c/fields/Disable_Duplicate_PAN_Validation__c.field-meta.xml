@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_Duplicate_PAN_Validation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field will help to disable Duplicate PAN Validation (MT-14675)</description>
+    <label>Disable Duplicate PAN Validation</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Escalated_Since__c</fullName>
+    <description>This field is created as part of UDBTEY-3288, it calculates how many days have been passed since Loan Application is escalated</description>
+    <externalId>false</externalId>
+    <formula>TODAY() -  (DO_Issuance_Date__c  + VALUE($Label.Escalation_TAT) )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Escalated Since (Days)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

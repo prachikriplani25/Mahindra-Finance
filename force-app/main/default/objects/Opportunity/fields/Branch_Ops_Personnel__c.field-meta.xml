@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Branch_Ops_Personnel__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Field is to store branch ops personnel for physical verification.</description>
+    <label>Branch Ops Personnel</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Loan_Applications</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

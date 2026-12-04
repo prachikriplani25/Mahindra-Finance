@@ -1,0 +1,196 @@
+<apex:page applyHtmlTag="false" showHeader="false" applyBodyTag="false" renderAs="pdf"
+    controller="TelePDReportController">
+    <head>
+        <style type="text/CSS">
+            @page {
+                margin-right: 0;
+                margin-top: 0.05in;
+                margin-left: 0;
+                padding-right: 0;
+                padding-left: 0;
+                padding-top: 0;
+
+                @bottom-left {
+                    content: element(footer);
+                }
+            }
+
+            body {
+                font-family: sans-serif;
+                font-size: 14px;
+            }
+
+            div.footer {
+                display: block;
+                background-color: #E1E0E0;
+                height: 100%;
+                position: running(footer);
+            }
+
+            .footerStyle {
+                font-size: 12px;
+                color: #313133;
+                text-align: center;
+            }
+
+            .headingClass {
+                color: #D80028;
+                font-weight: bold;
+                font-size: 20px;
+                text-align: center;
+            }
+
+            .applicationHeading {
+                color: #2e2d2d;
+                font-size: 15px;
+                font-weight: bold;
+                padding-top: 5px;
+                text-align: center;
+            }
+
+            .reportContent {
+                padding: 5%;
+                padding-top: 1%;
+            }
+
+            .applicantBlock {
+                margin-top: 2%;
+            }
+
+            .applicantHeading {
+                background: #d9d7d7;
+                font-weight: bold;
+                padding: 0.8%;
+                page-break-after: avoid;
+            }
+
+            .telePDTable {
+                border-collapse: collapse;
+                width: 100%;
+            }
+
+            .telePDTable td {
+                border: 0.5px solid #bdbdbd;
+                padding: 4px;
+                vertical-align: top;
+                white-space: pre-wrap;
+                word-wrap: break-word;
+            }
+
+            .telePDTable tr {
+                page-break-inside: avoid;
+            }
+
+            .fieldLabel {
+                font-weight: bold;
+                width: 25%;
+            }
+
+            .fieldValue {
+                width: 25%;
+            }
+
+            .alternateRow {
+                background-color: #f2f2f2;
+            }
+
+            .noData {
+                border: 0.5px solid #bdbdbd;
+                margin-top: 2%;
+                padding: 1%;
+                text-align: center;
+            }
+        </style>
+    </head>
+
+    <body>
+        <img src="{!$Resource.Group9}" width="100%" height="100%"
+            style="position: fixed; background-repeat: repeat; left: 0; top: 0; z-index: 0" />
+
+        <div class="footer footerStyle">
+            <div style="border: 2px #D6002B solid; width: 100%;"></div>
+            <apex:image url="{!$Resource.LocationImage}" />
+            &nbsp; Branch Address: {!branchAddress}
+            &nbsp;&nbsp;
+            <apex:image url="{!$Resource.PhoneImage}" /> {!$Label.Toll_Free_Number}
+            &nbsp;&nbsp;
+            <apex:image url="{!$Resource.WebsiteImage}" /> Website: {!$Label.Website}
+        </div>
+
+        <div style="float: right;">
+            <apex:image url="{!$Resource.PdfMahindraLogo}" />
+        </div>
+
+        <br />
+        <br />
+
+        <div>
+            <apex:image url="{!$Resource.redPath}"
+                style="position: fixed; background-repeat: repeat; left: 0; z-index: 0" />
+        </div>
+
+        <div class="headingClass">Tele PD Report</div>
+        <div class="applicationHeading">
+            Application ID: {!loanApplication.Application_Id__c}
+        </div>
+
+        <div class="reportContent">
+            <apex:repeat value="{!applicants}" var="applicant">
+                <div class="applicantBlock">
+                    <div class="applicantHeading">
+                        {!applicant.Applicant_Type__c}: {!applicant.Name}
+                    </div>
+
+                    <table class="telePDTable">
+                        <tr>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Customer_Segment_as_per_Tele_PD__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Customer_Segment_as_per_Tele_PD__c}" /></td>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Additional_Remarks_1__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Additional_Remarks_1__c}" /></td>
+                        </tr>
+                        <tr class="alternateRow">
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Additional_Remarks_2__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Additional_Remarks_2__c}" /></td>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Completed__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Completed__c}" /></td>
+                        </tr>
+                        <tr>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Current_Residence__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Current_Residence__c}" /></td>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Done_With__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Done_With__c}" /></td>
+                        </tr>
+                        <tr class="alternateRow">
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Family_Background__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Family_Background__c}" /></td>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Observation_Status__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Observation_Status__c}" /></td>
+                        </tr>
+                        <tr>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Other_Income_Sources__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Other_Income_Sources__c}" /></td>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Overall_Final_Remarks__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Overall_Final_Remarks__c}" /></td>
+                        </tr>
+                        <tr class="alternateRow">
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_PD_Type_c__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_PD_Type_c__c}" /></td>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Permanent_Address_Details__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Permanent_Address_Details__c}" /></td>
+                        </tr>
+                        <tr>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Remarks_History__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Remarks_History__c}" /></td>
+                            <td class="fieldLabel">{!$ObjectType.Applicant__c.fields.Tele_PD_Stablity_In_case_of_Rented__c.Label}</td>
+                            <td class="fieldValue"><apex:outputField value="{!applicant.Tele_PD_Stablity_In_case_of_Rented__c}" /></td>
+                        </tr>
+                    </table>
+                </div>
+            </apex:repeat>
+
+            <apex:outputPanel rendered="{!applicants.size == 0}">
+                <div class="noData">No applicant Tele PD data found.</div>
+            </apex:outputPanel>
+        </div>
+    </body>
+</apex:page>

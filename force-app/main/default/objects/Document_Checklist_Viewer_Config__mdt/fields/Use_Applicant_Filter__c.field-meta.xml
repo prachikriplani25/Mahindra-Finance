@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Use_Applicant_Filter__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>When enabled, the component fetches the file from the linked Loan Application and filters by the applicant on the Document Checklist.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Use Applicant Filter</label>
+    <type>Checkbox</type>
+</CustomField>

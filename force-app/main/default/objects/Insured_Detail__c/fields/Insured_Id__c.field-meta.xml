@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insured_Id__c</fullName>
+    <description>This is field is created as a part of 6156</description>
+    <displayFormat>I-{0000}</displayFormat>
+    <externalId>true</externalId>
+    <label>Insured Id</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>AutoNumber</type>
+</CustomField>

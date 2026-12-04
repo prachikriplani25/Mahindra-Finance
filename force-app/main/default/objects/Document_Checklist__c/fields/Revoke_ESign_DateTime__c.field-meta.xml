@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Revoke_ESign_DateTime__c</fullName>
+    <description>This field will be used to store date time of revoke eSign</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Revoke ESign DateTime</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

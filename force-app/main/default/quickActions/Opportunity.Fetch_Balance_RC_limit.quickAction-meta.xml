@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This button will fetch RC limits from RC limit module in LMS++ for the dealer based on input parameters within SFDC application.</description>
+    <flowDefinition>Call_RC_Limit_API</flowDefinition>
+    <label>Fetch RC limit</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

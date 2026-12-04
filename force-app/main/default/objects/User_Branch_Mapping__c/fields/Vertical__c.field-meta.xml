@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vertical__c</fullName>
+    <description>stores the valve for vertical of loan Application</description>
+    <label>Vertical</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BRE</fullName>
+                <default>false</default>
+                <label>BRE</label>
+            </value>
+            <value>
+                <fullName>BAU</fullName>
+                <default>false</default>
+                <label>BAU</label>
+            </value>
+            <value>
+                <fullName>BLM</fullName>
+                <default>false</default>
+                <label>BLM</label>
+            </value>
+            <value>
+                <fullName>BFE</fullName>
+                <default>false</default>
+                <label>BFE</label>
+            </value>
+            <value>
+                <fullName>BCV</fullName>
+                <default>false</default>
+                <label>BCV</label>
+            </value>
+            <value>
+                <fullName>BPL</fullName>
+                <default>false</default>
+                <label>BPL</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

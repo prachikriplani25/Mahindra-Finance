@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CPC_PD_AI_Final_Outcome__c</fullName>
+    <description>This field is created as part of MT-10973. This field will hold accuracy value of Final Outcome from AI for CPC - Pre-DO from AI.</description>
+    <label>Final Outcome from AI for CPC - Pre-DO</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Need Manual Verification</fullName>
+                <default>false</default>
+                <label>Need Manual Verification</label>
+            </value>
+            <value>
+                <fullName>Completed</fullName>
+                <default>false</default>
+                <label>Completed</label>
+            </value>
+            <value>
+                <fullName>AI Call Initiated</fullName>
+                <default>false</default>
+                <label>AI Call Initiated</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Asset_Category__c</fullName>
+    <description>This field signifies the category of asset</description>
+    <label>Asset Category</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Entry Level</fullName>
+                <default>false</default>
+                <label>Entry Level</label>
+            </value>
+            <value>
+                <fullName>Luxury Asset</fullName>
+                <default>false</default>
+                <label>Luxury Asset</label>
+            </value>
+            <value>
+                <fullName>Mid Level Asset</fullName>
+                <default>false</default>
+                <label>Mid Level Asset</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>From_Date_Validation</fullName>
+    <active>true</active>
+    <description>From Date cannot be less than today&apos;s date</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Delegate_Approval_Validation_Rules__c),
+ From_Date_Time__c &lt; NOW(),
+   ISPICKVAL(Status__c, &apos;Active&apos;) 
+)</errorConditionFormula>
+    <errorMessage>AE-ERR-01 : From Date Time Cannot be less than current time</errorMessage>
+</ValidationRule>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Employment_Income_Details_QC_Send_Back__c</fullName>
+    <description>This field will have QC send back picklist values for Employment/Income Details</description>
+    <label>Employment/Income Details QC Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agreed With CPC</fullName>
+                <default>false</default>
+                <label>Agreed With CPC</label>
+            </value>
+            <value>
+                <fullName>Land_Holding_In_Applicant_Name__c</fullName>
+                <default>false</default>
+                <label>Land Holding Applicant&apos;s Name (In Acres)</label>
+            </value>
+            <value>
+                <fullName>Land_Holding_in_Family_Name_Acres__c</fullName>
+                <default>false</default>
+                <label>Land Holding In Family&apos;s Name (In Acres)</label>
+            </value>
+            <value>
+                <fullName>Land_Details_in_Acres__c</fullName>
+                <default>false</default>
+                <label>Land Details(in Acres)</label>
+            </value>
+            <value>
+                <fullName>Total_Land_Holding_in_Acres__c</fullName>
+                <default>false</default>
+                <label>Total Land Holding (in Acres)</label>
+            </value>
+            <value>
+                <fullName>Estimated_Annual_Surplus__c</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Estimated Annual Surplus</label>
+            </value>
+            <value>
+                <fullName>Gross_Obligations__c</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Gross Annual Obligations</label>
+            </value>
+            <value>
+                <fullName>Gross_Monthly_Surplus__c</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Gross Monthly Surplus</label>
+            </value>
+            <value>
+                <fullName>Industry_Type__c</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Industry Type</label>
+            </value>
+            <value>
+                <fullName>Total_years_in_Profession__c</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Total Years In Profession</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

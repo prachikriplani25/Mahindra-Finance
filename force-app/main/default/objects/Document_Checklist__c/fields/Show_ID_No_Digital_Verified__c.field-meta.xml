@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Show_ID_No_Digital_Verified__c</fullName>
+    <description>added to maintain visibility of Id No Digital Verified Field</description>
+    <formula>IF(
+AND(
+CONTAINS(Document_Name__c, &quot;E-PDF&quot;),
+OR(
+ISPICKVAL(Applicant__r.Constitution__c, &quot;Individual&quot;),
+ISPICKVAL(Applicant__r.Constitution__c, &quot;Non-Individual&quot;),
+ISPICKVAL(Applicant__r.Constitution__c, &quot;Sole Proprietor&quot;),
+Loan__r.RecordType.Name = &quot;Personal Loan&quot;
+)
+),
+FALSE,
+AND(
+(Digitally_Verified__c=TRUE),
+OR(
+CONTAINS(Document_Name__c, &quot;UDYAM Registration Certificate&quot;),
+CONTAINS(Document_Name__c, &quot;POI&quot;),
+CONTAINS(Document_Name__c, &quot;POA&quot;),
+CONTAINS(Document_Name__c, &quot;Additional Address Proof&quot;),
+CONTAINS(Document_Name__c, &quot;Banking Document&quot;)
+)
+)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Show ID No Digital Verified ?</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

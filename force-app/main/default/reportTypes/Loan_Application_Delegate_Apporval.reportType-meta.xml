@@ -1,0 +1,2744 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>Opportunity</baseObject>
+    <category>opportunities</category>
+    <deployed>true</deployed>
+    <description>This Report Type is created to check for the delegation approval on loan application.</description>
+    <join>
+        <join>
+            <outerJoin>false</outerJoin>
+            <relationship>Loan_Approval_Comments__r</relationship>
+        </join>
+        <outerJoin>false</outerJoin>
+        <relationship>Approvals__r</relationship>
+    </join>
+    <label>Loan Application : Delegate Apporval</label>
+    <sections>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Opportunity ID</displayNameOverride>
+            <field>Id</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Account Name</displayNameOverride>
+            <field>Account</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Opportunity Record Type</displayNameOverride>
+            <field>RecordType</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Private</displayNameOverride>
+            <field>IsPrivate</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <displayNameOverride>Opportunity Name</displayNameOverride>
+            <field>Name</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Description</displayNameOverride>
+            <field>Description</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Stage</displayNameOverride>
+            <field>StageName</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Stage Sort Order</displayNameOverride>
+            <field>StageSortOrder</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Amount</displayNameOverride>
+            <field>Amount</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Probability (%)</displayNameOverride>
+            <field>Probability</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Expected Revenue</displayNameOverride>
+            <field>ExpectedRevenue</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Quantity</displayNameOverride>
+            <field>TotalOpportunityQuantity</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Close Date</displayNameOverride>
+            <field>CloseDate</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Type</displayNameOverride>
+            <field>Type</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Next Step</displayNameOverride>
+            <field>NextStep</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lead Source</displayNameOverride>
+            <field>LeadSource</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Closed</displayNameOverride>
+            <field>IsClosed</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Won</displayNameOverride>
+            <field>IsWon</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Forecast Category</displayNameOverride>
+            <field>ForecastCategoryName</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Primary Campaign Source</displayNameOverride>
+            <field>Campaign</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Has Line Item</displayNameOverride>
+            <field>HasOpportunityLineItem</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Price Book</displayNameOverride>
+            <field>Pricebook2</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Opportunity Owner</displayNameOverride>
+            <field>Owner</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created Date</displayNameOverride>
+            <field>CreatedDate</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created By</displayNameOverride>
+            <field>CreatedBy</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified Date</displayNameOverride>
+            <field>LastModifiedDate</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified By</displayNameOverride>
+            <field>LastModifiedBy</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Activity</displayNameOverride>
+            <field>LastActivityDate</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Push Count</displayNameOverride>
+            <field>PushCount</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Stage Change Date</displayNameOverride>
+            <field>LastStageChangeDate</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Contact</displayNameOverride>
+            <field>Contact</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Primary Partner Account</displayNameOverride>
+            <field>PrimaryPartnerAccount</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Partner Account</displayNameOverride>
+            <field>PartnerAccount</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Synced Quote</displayNameOverride>
+            <field>SyncedQuote</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Contract</displayNameOverride>
+            <field>Contract</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ABM Code</displayNameOverride>
+            <field>ABM_Code__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ABM Contact Number</displayNameOverride>
+            <field>ABM_Contact_Number__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ABM E-mail</displayNameOverride>
+            <field>ABM_E_mail__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ABM Name</displayNameOverride>
+            <field>ABM_Name__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Agreement Date</displayNameOverride>
+            <field>Agreement_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Agreement Value</displayNameOverride>
+            <field>Agreement_Value__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Application Id</displayNameOverride>
+            <field>Application_Id__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Application Number</displayNameOverride>
+            <field>Application_Number__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approval Status</displayNameOverride>
+            <field>Approval_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Are Sendback Remarks Staged?</displayNameOverride>
+            <field>Are_Sendback_Remarks_Staged__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BE Code</displayNameOverride>
+            <field>BE_Code__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BE Contact Number</displayNameOverride>
+            <field>BE_Contact_Number__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BE Disbursement Remarks</displayNameOverride>
+            <field>BE_Disbursement_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BE E-mail</displayNameOverride>
+            <field>BE_E_mail__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BE Resubmission Remarks</displayNameOverride>
+            <field>BE_Resubmission_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BRE Trigger Count</displayNameOverride>
+            <field>BRE_Trigger_Count__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BRE Trigger Reason</displayNameOverride>
+            <field>BRE_Trigger_Reason__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BRE Trigger</displayNameOverride>
+            <field>BRE_Trigger__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Balance Transfer</displayNameOverride>
+            <field>Balance_Transfer__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Branch Ops Personnel</displayNameOverride>
+            <field>Branch_Ops_Personnel__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Physical Document Status</displayNameOverride>
+            <field>Branch_Ops_Verification_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Branch</displayNameOverride>
+            <field>Branch__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>CPC Dedupe Tasks Status</displayNameOverride>
+            <field>CPC_Dedupe_Tasks_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>CPC Disbursement Task Status</displayNameOverride>
+            <field>CPC_Disbursement_Task_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>CPC Post Sanction Task Status</displayNameOverride>
+            <field>CPC_Post_Sanction_Task_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>CPC Pre-DO Verification Task Status</displayNameOverride>
+            <field>CPC_Pre_DO_Verification_Task_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>CPC Send Back Remarks</displayNameOverride>
+            <field>CPC_Send_Back_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>CPC TVR Task Status</displayNameOverride>
+            <field>CPC_TVR_Task_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Campaign ID &amp; Name</displayNameOverride>
+            <field>Campaign_ID_Name__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cash Flow Collectible</displayNameOverride>
+            <field>Cash_Flow_Collectible__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cash Flow Details CPC Remarks</displayNameOverride>
+            <field>Cash_Flow_Details_CPCRemarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cash Flow Details Send Back</displayNameOverride>
+            <field>Cash_Flow_Details_SendBack__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Contract Type</displayNameOverride>
+            <field>Contract_Type__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approval Status</displayNameOverride>
+            <field>Credit_Approval_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approver</displayNameOverride>
+            <field>Credit_Approver__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Days</displayNameOverride>
+            <field>Credit_Days__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Underwriting</displayNameOverride>
+            <field>Credit_Underwriting__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>DO Issuance DateTime</displayNameOverride>
+            <field>DO_Issuance_DateTime__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>DO Issuance Date</displayNameOverride>
+            <field>DO_Issuance_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>DO Number</displayNameOverride>
+            <field>DO_Number__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Application Created Date</displayNameOverride>
+            <field>DateTimeCreated__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Dealer Subvention</displayNameOverride>
+            <field>Dealer_Subvention__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Dedupe Check Result</displayNameOverride>
+            <field>Dedupe_Check_Result__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Disbursement Hold Amount</displayNameOverride>
+            <field>Disbursement_Hold_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Disbursement Mode</displayNameOverride>
+            <field>Disbursement_Mode__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Disbursement To</displayNameOverride>
+            <field>Disbursement_To__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Disbursement Type Validation</displayNameOverride>
+            <field>Disbursement_Type_Validation__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Disbursement Type</displayNameOverride>
+            <field>Disbursement_Type__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Discovery Completed</displayNameOverride>
+            <field>Discovery_Completed__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Division</displayNameOverride>
+            <field>Division__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Documents CPC Remarks</displayNameOverride>
+            <field>Documents_CPCRemarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Documents Send Back</displayNameOverride>
+            <field>Documents_SendBack_PreDO__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Documents Send Back</displayNameOverride>
+            <field>Documents_SendBack__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>EMI Due Date</displayNameOverride>
+            <field>EMI_Dues_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>EMI Frequency</displayNameOverride>
+            <field>EMI_Frequency__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>EMI Start Date</displayNameOverride>
+            <field>EMI_Start_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Escalated To</displayNameOverride>
+            <field>Escalated_To__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Escalated?</displayNameOverride>
+            <field>Escalated__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Gross Asset Cost</displayNameOverride>
+            <field>FCU_Gross_Asset_Cost__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Gross Finance Amount</displayNameOverride>
+            <field>FCU_Gross_Finance_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Manager Remarks</displayNameOverride>
+            <field>FCU_Manager_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Manager</displayNameOverride>
+            <field>FCU_Manager__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Resubmission</displayNameOverride>
+            <field>FCU_Resubmission__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Sampled Status Captured By</displayNameOverride>
+            <field>FCU_Sampled_Status_Captured_By__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Sampled Status Captured On</displayNameOverride>
+            <field>FCU_Sampled_Status_Captured_On__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Sampled Status</displayNameOverride>
+            <field>FCU_Sampled_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Sampler Remarks</displayNameOverride>
+            <field>FCU_Sampler_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Sampler</displayNameOverride>
+            <field>FCU_Sampler__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Status</displayNameOverride>
+            <field>FCU_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Sampler TAT in Minutes</displayNameOverride>
+            <field>FCU_TAT_for_sampler__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Vendor Remarks</displayNameOverride>
+            <field>FCU_Vendor_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Vendor</displayNameOverride>
+            <field>FCU_Vendor__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FOS Stage</displayNameOverride>
+            <field>FOS_Stage__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Vendor TAT in Hours</displayNameOverride>
+            <field>FUC_TAT_for_Vendor__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>GST State</displayNameOverride>
+            <field>GST_State__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Group Exposure</displayNameOverride>
+            <field>Group_Exposure__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Hold Disbursement</displayNameOverride>
+            <field>Hold_Disbursement__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Archived</displayNameOverride>
+            <field>Is_Archived__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Final Approval</displayNameOverride>
+            <field>Is_Final_Approval__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Post-Sanction Resubmitted</displayNameOverride>
+            <field>Is_PostSanction_Resubmitted__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Pre-DO Resubmitted</displayNameOverride>
+            <field>Is_PreDO_Resubmitted__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>LMS Disbursal ID</displayNameOverride>
+            <field>LMS_Disbursal_ID__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>LMS Integration Status</displayNameOverride>
+            <field>LMS_Integration_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified Date</displayNameOverride>
+            <field>LastModifiedDate__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lead Source Code &amp; Name</displayNameOverride>
+            <field>Lead_Code_Name__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lead Id</displayNameOverride>
+            <field>Lead_Id__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lead Source Type</displayNameOverride>
+            <field>Lead_Source_Type__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loan Account Number</displayNameOverride>
+            <field>Loan_Account_Number__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loan Asset</displayNameOverride>
+            <field>Loan_Asset__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loan Sanction Date</displayNameOverride>
+            <field>Loan_Sanction_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loss Reason</displayNameOverride>
+            <field>Loss_Reason__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>MMFSL Executive Name</displayNameOverride>
+            <field>MMFSL_Executive_Name__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Manual TVR</displayNameOverride>
+            <field>Manual_TVR__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Margin Amount Details CPC Remarks</displayNameOverride>
+            <field>Margin_Amount_Details_CPCRemarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Margin Amount Details Send Back</displayNameOverride>
+            <field>Margin_Amount_Details_SendBack__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Margin Amount</displayNameOverride>
+            <field>Margin_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Margin Collectible</displayNameOverride>
+            <field>Margin_Collectible__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Margin to Dealer</displayNameOverride>
+            <field>Margin_to_Dealer__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Margin to MMFSL</displayNameOverride>
+            <field>Margin_to_MMFSL__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Name as per Lead</displayNameOverride>
+            <field>Name_as_per_Lead__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>New Business Unit Name</displayNameOverride>
+            <field>New_Business_Unit_Name__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Number of Asset</displayNameOverride>
+            <field>Number_of_Asset__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Physical Doc Non Submission Age</displayNameOverride>
+            <field>Physical_Document_Recieved_Age__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Physical File Submission Branch</displayNameOverride>
+            <field>Physical_File_Submission_Branch__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Physical Verification Completion Date</displayNameOverride>
+            <field>Physical_Verification_Completion_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Physical Verification Submission Date</displayNameOverride>
+            <field>Physical_Verification_Submission_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Pre-Approved</displayNameOverride>
+            <field>Pre_Approved__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Primary Applicant</displayNameOverride>
+            <field>Primary_Applicant__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Profile Check?</displayNameOverride>
+            <field>Profile_Check__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ROI Analysis Completed</displayNameOverride>
+            <field>ROI_Analysis_Completed__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Repayment Mode</displayNameOverride>
+            <field>Repayment_Mode__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested Loan Amount</displayNameOverride>
+            <field>Requested_Loan_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Retry Count</displayNameOverride>
+            <field>Retry_Count__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Retry Integration?</displayNameOverride>
+            <field>Retry_LMS_Integration__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>SLA Duration</displayNameOverride>
+            <field>SLA_Duration__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sanction Priority</displayNameOverride>
+            <field>Sanction_Priority__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sanctioned Loan Amount</displayNameOverride>
+            <field>Sanctioned_Loan_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Secondary Lead Source Code &amp; Name</displayNameOverride>
+            <field>Secondary_Lead_Source_Code_Name__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Secondary Lead Source Type</displayNameOverride>
+            <field>Secondary_Lead_Source_Type__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Secondary Lead Source</displayNameOverride>
+            <field>Secondary_Lead_Source__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Vertical/Sector</displayNameOverride>
+            <field>Sector__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Stamp Duty</displayNameOverride>
+            <field>Stamp_Duty__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Stamping Done By</displayNameOverride>
+            <field>Stamping_Done_By__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>TA Adjustment Enquiry ID</displayNameOverride>
+            <field>TA_Adjustment_Enquiry_ID__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>TA Ageing</displayNameOverride>
+            <field>TA_Ageing__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is TA Dealer ?</displayNameOverride>
+            <field>TA_Dealer__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>TA Ref Balance</displayNameOverride>
+            <field>TA_Ref_Balance__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>TA Ref No</displayNameOverride>
+            <field>TA_Ref_No__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>TVR Comments</displayNameOverride>
+            <field>TVR_Comments__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>TVR Data</displayNameOverride>
+            <field>TVR_Data__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>TVR Hold Reason</displayNameOverride>
+            <field>TVR_Hold_Reason__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loan Tenure (in months)</displayNameOverride>
+            <field>Tenure__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Invoice Amount</displayNameOverride>
+            <field>Total_Invoice_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Vehicle De-Dupe Response</displayNameOverride>
+            <field>Vehicle_DeDupe_Response__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Withdraw Comment</displayNameOverride>
+            <field>Withdraw_Comment__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>eSignature Type</displayNameOverride>
+            <field>eSignature_Type__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Asset finance Amount</displayNameOverride>
+            <field>Asset_finance_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BRE Offer EMI</displayNameOverride>
+            <field>BRE_Offer_EMI__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Add-On Insurance Finance Amount</displayNameOverride>
+            <field>Insurance_Premium__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loan Asset Cost</displayNameOverride>
+            <field>Loan_Asset_Cost__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offer EMI</displayNameOverride>
+            <field>Offer_EMI__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Add-On Asset Finance Amount</displayNameOverride>
+            <field>Total_Add_On_Finance_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Add-on-Asset Cost</displayNameOverride>
+            <field>Total_Add_on_Asset_Cost__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Charges</displayNameOverride>
+            <field>Total_Charges__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total IHM Amount</displayNameOverride>
+            <field>Total_IHM_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Asset LTV (%)</displayNameOverride>
+            <field>Asset_LTV__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Escalated Since (Days)</displayNameOverride>
+            <field>Escalated_Since__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Gross Amount</displayNameOverride>
+            <field>Gross_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Gross Asset Cost</displayNameOverride>
+            <field>Gross_Asset_Cost__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Gross Finance Amount</displayNameOverride>
+            <field>Gross_Finance_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Gross LTV (%)</displayNameOverride>
+            <field>Gross_LTV__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Current User BranchOps?</displayNameOverride>
+            <field>Is_Current_User_BranchOps__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Net Disbursement Amount</displayNameOverride>
+            <field>Net_Disbursement_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Payment Date</displayNameOverride>
+            <field>Payment_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>State</displayNameOverride>
+            <field>State__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sub Stage</displayNameOverride>
+            <field>Sub_Stage__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>TA Ref Net Adj Amount</displayNameOverride>
+            <field>TA_Ref_Net_Adj_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Cash Flow</displayNameOverride>
+            <field>Total_Cash_Flow__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total IHM</displayNameOverride>
+            <field>Total_IHM__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Withdraw/Rejection Reason</displayNameOverride>
+            <field>Withdraw_Rejection_Reason__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Manager of L1</displayNameOverride>
+            <field>Manager_of_L1__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Current Overdue</displayNameOverride>
+            <field>Current_Overdue__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Financer Name</displayNameOverride>
+            <field>Financer_Name__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Vintage of Loan</displayNameOverride>
+            <field>Vintage_of_Loan__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Disbursement TC Code</displayNameOverride>
+            <field>Disbursement_TC_Code__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Ownership Proof</displayNameOverride>
+            <field>Ownership_Proof__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lead Source</displayNameOverride>
+            <field>Lead_Source__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Branch Ops Comments</displayNameOverride>
+            <field>Branch_Ops_Comments__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cash Flow Details QC Remarks</displayNameOverride>
+            <field>Cash_Flow_Details_QCRemarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cash Flow Details QC Send Back</displayNameOverride>
+            <field>Cash_Flow_Details_QC_SendBack__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Verified</displayNameOverride>
+            <field>Deferral_Deviation_Sanction_Verified__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Documents QC Remarks</displayNameOverride>
+            <field>Documents_QCRemarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Documents QC Send Back</displayNameOverride>
+            <field>Documents_QC_SendBack__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Documents QC Send Back</displayNameOverride>
+            <field>Documents_QC_Send_Back_PreDO__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>EStamp Available</displayNameOverride>
+            <field>EStamp_Available__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Margin Amount Details QC Remarks</displayNameOverride>
+            <field>Margin_Amount_Details_QC_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Margin Amount Details QC Send Back</displayNameOverride>
+            <field>Margin_Amount_Details_QC_SendBack__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Need Investigation on QC Comment</displayNameOverride>
+            <field>Need_Investigation_on_QC_Comment__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Need Investigation on QC</displayNameOverride>
+            <field>Need_Investigation_on_QC__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>QC Required?</displayNameOverride>
+            <field>QC_Required__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>QC Skipped Reason</displayNameOverride>
+            <field>QC_Skipped_Reason__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>QC Skipped</displayNameOverride>
+            <field>QC_Skipped__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>QC Status</displayNameOverride>
+            <field>QC_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sherlock Case Id</displayNameOverride>
+            <field>Sherlock_Case_Id__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sherlock Customer ID</displayNameOverride>
+            <field>Sherlock_Customer_ID__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sherlock_Decision</displayNameOverride>
+            <field>Sherlock_Decision__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sherlock Integration Status</displayNameOverride>
+            <field>Sherlock_Integration_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Stamp Duty Arbitration Value</displayNameOverride>
+            <field>Stamp_Duty_Arbitration_Value__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Stamp Duty State Code</displayNameOverride>
+            <field>Stamp_Duty_State_Code__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Stamp Duty Without Arbitration</displayNameOverride>
+            <field>Stamp_Duty_Without_Arbitration__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>TVR Hold Remarks</displayNameOverride>
+            <field>TVR_Hold_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Interest rate</displayNameOverride>
+            <field>Interest_rate__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ByPassValidationRule</displayNameOverride>
+            <field>ByPassValidationRule__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FOIR</displayNameOverride>
+            <field>FOIR__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>RC Limit Status</displayNameOverride>
+            <field>RC_Limit_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Vertical Business</displayNameOverride>
+            <field>Vehicle_Type__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>RC Limit Check Date</displayNameOverride>
+            <field>RC_Limit_Check_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>RC Limit Aging</displayNameOverride>
+            <field>RC_Limit_Aging__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Pre-DO Validation Remarks</displayNameOverride>
+            <field>Pre_DO_Validation_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Pre-DO Validation Send Back</displayNameOverride>
+            <field>Pre_DO_Validation_Send_Back__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Disbursement Details CPC Remarks</displayNameOverride>
+            <field>Disbursement_Details_CPC_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Disbursement Details Send Back</displayNameOverride>
+            <field>Disbursement_Details_Send_Back__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lead Date</displayNameOverride>
+            <field>Lead_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Hold Disbursement Amount</displayNameOverride>
+            <field>Hold_Disbursement_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ABM Approval Comments</displayNameOverride>
+            <field>ABM_Approval_Comments__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Approved Date/Time</displayNameOverride>
+            <field>Approved_Date_Time__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Notification to Webslate</displayNameOverride>
+            <field>FCU_Application_Sent_to_Webslate__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Approver TAT</displayNameOverride>
+            <field>FCU_TAT_for_Approver__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Repayment Account From</displayNameOverride>
+            <field>Repayment_Account_From__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Asset Units</displayNameOverride>
+            <field>Asset_Units__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Is Approver Available</displayNameOverride>
+            <field>FCU_Is_Approver_Available__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sherlock Rule Description</displayNameOverride>
+            <field>Sherlock_Rule_Description__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Resolution TAT</displayNameOverride>
+            <field>FCU_Resolution_TAT__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Resubmission Date/Time</displayNameOverride>
+            <field>FCU_Resubmission_Date_Time__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Skipped?</displayNameOverride>
+            <field>FCU_Skipped__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Old FCU Status</displayNameOverride>
+            <field>Old_FCU_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Environment</displayNameOverride>
+            <field>Environment__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Vendor TAT</displayNameOverride>
+            <field>FCU_Vendor_TAT__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Location Tagged</displayNameOverride>
+            <field>Location_Tagged__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Sampler Assignment TAT</displayNameOverride>
+            <field>FCU_Sampler_Assignment_TAT__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Vendor TAT Burst</displayNameOverride>
+            <field>Vendor_TAT_Burst__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Process for the Application</displayNameOverride>
+            <field>Process_for_the_Application__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Source</displayNameOverride>
+            <field>Source__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Change in Repayment Account</displayNameOverride>
+            <field>Change_in_Repayment_Account__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Minimum Instalment</displayNameOverride>
+            <field>Minimum_Instalment__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Number of Instalments Pending in Count</displayNameOverride>
+            <field>Number_of_Instalments_Pending_Count__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Number of Instalments Pending in Months</displayNameOverride>
+            <field>Number_of_Instalments_Pending_Months__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Parent Closure Value</displayNameOverride>
+            <field>Parent_Closure_Value__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Parent IRR</displayNameOverride>
+            <field>Parent_IRR__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Parent Loan Repayment Frequency</displayNameOverride>
+            <field>Parent_Loan_Repayment_Frequency__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested rate</displayNameOverride>
+            <field>Requested_rate__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Asset Cost</displayNameOverride>
+            <field>Total_Asset_Cost__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Finance Amount</displayNameOverride>
+            <field>Total_Finance_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Dealer_End_Date</displayNameOverride>
+            <field>RC_Dealer_End_Date__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Limit Amount</displayNameOverride>
+            <field>RC_Limit_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Limit Count</displayNameOverride>
+            <field>RC_Limit_Count__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Limit Days</displayNameOverride>
+            <field>RC_Limit_Days__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Utilisation Amount</displayNameOverride>
+            <field>RC_Utilisation_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Utilisation Count</displayNameOverride>
+            <field>RC_Utilisation_Count__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Utilisation Days</displayNameOverride>
+            <field>RC_Utilisation_Days__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Current User Approver?</displayNameOverride>
+            <field>Is_Current_User_Approver__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Hold Disbursement Type</displayNameOverride>
+            <field>Hold_Disbursement_Type__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Parent / Child Adjustment Amount</displayNameOverride>
+            <field>Parent_Child_Adjustment_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Approver</displayNameOverride>
+            <field>FCU_Approver__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Parent Contract Number</displayNameOverride>
+            <field>Parent_Contract_Number__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>SOH (Stock on Hand)</displayNameOverride>
+            <field>SOH_Stock_on_Hand__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Vertical</displayNameOverride>
+            <field>FCU_Vertical__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Old FCU Sampled Status</displayNameOverride>
+            <field>Old_FCU_Sampled_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sherlock Status</displayNameOverride>
+            <field>Sherlock_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Hold Disbursement Percentage</displayNameOverride>
+            <field>Hold_Disbursement_Percentage__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Documents CPC Remarks</displayNameOverride>
+            <field>Documents_CPCRemarks_PreDO__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Documents QC Remarks</displayNameOverride>
+            <field>Documents_QCRemarks_PreDO__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Pre-DO Validation Success?</displayNameOverride>
+            <field>Pre_DO_Validation_Success__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ECC Parent Instalment Frequency</displayNameOverride>
+            <field>ECC_Parent_Instalment_Frequency__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ECC Parent Instalment Amount</displayNameOverride>
+            <field>ECC_Parent_Instalment_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ECC Parent Sanction Amount</displayNameOverride>
+            <field>ECC_Parent_Sanction_Amount__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Parent Contract Branch</displayNameOverride>
+            <field>Parent_Contract_Branch__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Parent Contract Status</displayNameOverride>
+            <field>Parent_Contract_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>PreDO Validation Retry Count</displayNameOverride>
+            <field>PreDO_Validation_Retry_count__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>parent contract vertical</displayNameOverride>
+            <field>parent_contract_vertical__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCU Resubmission Flag</displayNameOverride>
+            <field>FCU_Resubmission_Flag__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Circle</displayNameOverride>
+            <field>Circle__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Dedupe Rerun</displayNameOverride>
+            <field>Is_Dedupe_Rerun__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Risk Categorisation API Triggered?</displayNameOverride>
+            <field>Risk_Categorisation_API_Triggered__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Post Sanction Validation Send Back</displayNameOverride>
+            <field>Post_Sanction_Additional_Send_Back__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Post Sanction Validation CPC Remarks</displayNameOverride>
+            <field>Post_Sanction_Validation_CPC_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Update_API_Counter__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Application_CPC_TAT_In_Hours__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Timble_Integration_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Timble_File_URL__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Timble_Document_URL__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Timble_Document_Checklist__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>UW_Profile_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>UW_Tele_Verification_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>UW_PD_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>UW_Income_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>UW_Asset_and_Loan_Details_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>UW_Banking_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>UW_Exposure_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Pre_Do_AI_Outcome__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Is_Multi_Asset__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Is_Non_Indiividual__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>PL_Product_Type__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Application_Processed_By_AI__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>CLMS_Application_Id__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>RCU_Manager_Send_Back_Reason__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>BE_SAP_Code__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Source_System__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Loan_Discovery_Decision__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Loan_Discovery_Decision_Reason__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Loan_Application_RCU_AI_Remarks__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Loan_Application_RCU_AI_Verified__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Green_Scorecard__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>WL_Product_Type__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>GreenScoreCard_Green__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Lead_Sub_Source__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Parivartan_ID__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Push_PDD_Integration_Status__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Withdrawn_Continuation_Formula__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>cKYC_Employee_Designation__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>cKYC_Employee_CKYC_ID__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Service_Branch__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Surrender_MLS__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Surrender_MAS__c</field>
+            <table>Opportunity</table>
+        </columns>
+        <masterLabel>Loan Applications</masterLabel>
+    </sections>
+    <sections>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approval ID</displayNameOverride>
+            <field>Id</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Owner</displayNameOverride>
+            <field>Owner</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <displayNameOverride>Name</displayNameOverride>
+            <field>Name</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created Date</displayNameOverride>
+            <field>CreatedDate</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created By</displayNameOverride>
+            <field>CreatedBy</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified Date</displayNameOverride>
+            <field>LastModifiedDate</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified By</displayNameOverride>
+            <field>LastModifiedBy</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approval Escalation Trigger Time</displayNameOverride>
+            <field>Approval_Escalation_Trigger_Time__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approval Id</displayNameOverride>
+            <field>Approval_Id__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approval Status</displayNameOverride>
+            <field>Approval_Status__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved Annual Interest Rate</displayNameOverride>
+            <field>Approved_Annual_Interest_Rate__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved By</displayNameOverride>
+            <field>Approved_By__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved Date</displayNameOverride>
+            <field>Approved_Date__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved Documentation Charges</displayNameOverride>
+            <field>Approved_Documentation_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved LTV</displayNameOverride>
+            <field>Approved_LTV__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved Processing Charges</displayNameOverride>
+            <field>Approved_Processing_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved Sanctioned Loan Amount</displayNameOverride>
+            <field>Approved_Sanctioned_Loan_Amount__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved Service Charges</displayNameOverride>
+            <field>Approved_Service_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved Stamp Duty fees</displayNameOverride>
+            <field>Approved_Stamp_Duty_fees__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved Tenure</displayNameOverride>
+            <field>Approved_Tenure__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approver</displayNameOverride>
+            <field>Approver__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sales Approving Authority Level</displayNameOverride>
+            <field>Approving_Authority_Level__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BE Sanction Remarks</displayNameOverride>
+            <field>BE_Sanction_Remarks__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cash Accrual/PAT Norms</displayNameOverride>
+            <field>Cash_Accrual_PAT_Norms__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Comments</displayNameOverride>
+            <field>Comments__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Manual Underwriting</displayNameOverride>
+            <field>Credit_Underwriting__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Creditor Turnover Days</displayNameOverride>
+            <field>Creditor_Turnover_Days__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Current Ratio</displayNameOverride>
+            <field>Current_Ratio__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Current User</displayNameOverride>
+            <field>Current_User__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Debt Equity</displayNameOverride>
+            <field>Debt_Equity__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Debt Service Coverage Ratio</displayNameOverride>
+            <field>Debt_Service_Coverage_Ratio__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Debtor Turnover Days</displayNameOverride>
+            <field>Debtor_Turnover_Days__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Deviations &amp; Conditions</displayNameOverride>
+            <field>Deviations_Conditions__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Disbursement Resubmission Flag</displayNameOverride>
+            <field>Disbursement_Resubmission_Flag__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Escalate To</displayNameOverride>
+            <field>Escalate_To__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Fixed Asset Turnover Ratio</displayNameOverride>
+            <field>Fixed_Asset_Turnover_Ratio__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Free Assets to Total Assets</displayNameOverride>
+            <field>Free_Assets_to_Total_Assets__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Free to Fleet Ratio (FFR) %</displayNameOverride>
+            <field>Free_to_Fleet_Ratio_FFR__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Interest Coverage Ratio</displayNameOverride>
+            <field>Interest_Coverage_Ratio__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Escalated ?</displayNameOverride>
+            <field>Is_Escalated__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Leverage</displayNameOverride>
+            <field>Leverage__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Liquidity Ratio</displayNameOverride>
+            <field>Liquidity_Ratio__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Maximum Vehicles Funded</displayNameOverride>
+            <field>Maximum_Vehicles_Funded__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Net Profit 2 years</displayNameOverride>
+            <field>Net_Profit_2_years__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Net Worth to Net Sales</displayNameOverride>
+            <field>Net_Worth_to_Net_Sales__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered Annual Interest Rate</displayNameOverride>
+            <field>Offered_Annual_Interest_Rate__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered Documentation Charges</displayNameOverride>
+            <field>Offered_Documentation_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered LTV</displayNameOverride>
+            <field>Offered_LTV__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered Processing Charges</displayNameOverride>
+            <field>Offered_Processing_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered Sanctioned Loan Amount</displayNameOverride>
+            <field>Offered_Sanctioned_Loan_Amount__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered Service Charges</displayNameOverride>
+            <field>Offered_Service_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered Stamp Duty fees</displayNameOverride>
+            <field>Offered_Stamp_Duty_fees__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered Tenure</displayNameOverride>
+            <field>Offered_Tenure__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Pre- funding Fleet addition in 12 month</displayNameOverride>
+            <field>Pre_funding_Fleet_addition_in_12_month__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Previous Referred To</displayNameOverride>
+            <field>Previous_Referred_To__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Referred To</displayNameOverride>
+            <field>Referred_To__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested Annual Interest Rate</displayNameOverride>
+            <field>Requested_Annual_Interest_Rate__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested Documentation Charges</displayNameOverride>
+            <field>Requested_Documentation_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested LTV</displayNameOverride>
+            <field>Requested_LTV__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested Processing Charges</displayNameOverride>
+            <field>Requested_Processing_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested Sanctioned Loan Amount</displayNameOverride>
+            <field>Requested_Sanctioned_Loan_Amount__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested Service Charges</displayNameOverride>
+            <field>Requested_Service_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested Stamp Duty fees</displayNameOverride>
+            <field>Requested_Stamp_Duty_fees__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested Tenure</displayNameOverride>
+            <field>Requested_Tenure__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Require Approver Action ?</displayNameOverride>
+            <field>Require_Approver_Action__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Return to Capital Employed</displayNameOverride>
+            <field>Return_to_Capital_Employed__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Stage</displayNameOverride>
+            <field>Stage__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sub-Stage</displayNameOverride>
+            <field>Sub_Stage__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Tag</displayNameOverride>
+            <field>Tag__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Approved Charges</displayNameOverride>
+            <field>Total_Approved_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Asset Turnover Ratio</displayNameOverride>
+            <field>Total_Asset_Turnover_Ratio__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Offered Charges</displayNameOverride>
+            <field>Total_Offered_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Requested Charges</displayNameOverride>
+            <field>Total_Requested_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Type</displayNameOverride>
+            <field>Type__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved Cash Handling Charge</displayNameOverride>
+            <field>Approved_Cash_Handling_Charge__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered Cash Handling Charge</displayNameOverride>
+            <field>Offered_Cash_Handling_Charge__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested Cash Handling Charge</displayNameOverride>
+            <field>Requested_Cash_Handling_Charge__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Approving Authority Level</displayNameOverride>
+            <field>Credit_Approving_Authority_Level__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>L1 Credit Underwriter</displayNameOverride>
+            <field>L1_Credit_Underwriter__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Branch name</displayNameOverride>
+            <field>Branch_name__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loan Amount</displayNameOverride>
+            <field>Loan_Amount__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>State</displayNameOverride>
+            <field>State__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Vertical</displayNameOverride>
+            <field>Vertical__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved RC Deposit Charges</displayNameOverride>
+            <field>Approved_RC_Deposit_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approved Valuation Charges</displayNameOverride>
+            <field>Approved_Valuation_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered RC Deposit Charges</displayNameOverride>
+            <field>Offered_RC_Deposit_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Offered Valuation Charges</displayNameOverride>
+            <field>Offered_Valuation_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested RC Deposit Charges</displayNameOverride>
+            <field>Requested_RC_Deposit_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Requested Valuation Charges</displayNameOverride>
+            <field>Requested_Valuation_Charges__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>L1 Reviewed CAM Report On</displayNameOverride>
+            <field>L1_Reviewed_CAM_Report_On__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Level (CAD Limit)</displayNameOverride>
+            <field>Credit_Level_CAD_Limit__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sales level (CAD limit)</displayNameOverride>
+            <field>Sales_level_CAD_limit__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Previous Approval Status</displayNameOverride>
+            <field>Old_Approval_Status__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Final Credit Approving Authority Level</displayNameOverride>
+            <field>Highest_Credit_Approving_Authority_Level__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Final Sales Approving Authority Level</displayNameOverride>
+            <field>Highest_Sales_Approving_Authority_Level__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Approver Level</displayNameOverride>
+            <field>Current_Approver_Level__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Event Reason</displayNameOverride>
+            <field>Event_Reason__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Event</displayNameOverride>
+            <field>Event__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Assigned_Highest_Credit_User__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Assigned_Highest_Sales_User__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>BE_SAP_Code__c</field>
+            <table>Opportunity.Approvals__r</table>
+        </columns>
+        <masterLabel>Approvals</masterLabel>
+    </sections>
+    <sections>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loan Approval Comments ID</displayNameOverride>
+            <field>Id</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <displayNameOverride>Loan Approval Comments Name</displayNameOverride>
+            <field>Name</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created Date</displayNameOverride>
+            <field>CreatedDate</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created By</displayNameOverride>
+            <field>CreatedBy</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified Date</displayNameOverride>
+            <field>LastModifiedDate</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified By</displayNameOverride>
+            <field>LastModifiedBy</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Action</displayNameOverride>
+            <field>Action__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Comments</displayNameOverride>
+            <field>Comments__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Delegation Amount</displayNameOverride>
+            <field>Credit_Delegation_Amount__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Delegation For</displayNameOverride>
+            <field>Credit_Delegation_For__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>From User Level</displayNameOverride>
+            <field>From_User_Level__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Original Approver</displayNameOverride>
+            <field>From_User__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loan RFD Credit Delegation Amount</displayNameOverride>
+            <field>Loan_RFD_Credit_Delegation_Amount__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loan</displayNameOverride>
+            <field>Loan__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Process Instance ID</displayNameOverride>
+            <field>Process_Instance_ID__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>RFD Credit Delegation For</displayNameOverride>
+            <field>RFD_Credit_Delegation_For__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Scheme</displayNameOverride>
+            <field>Scheme__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>To User Level</displayNameOverride>
+            <field>To_User_Level__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Delegated Approver</displayNameOverride>
+            <field>To_User__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Type</displayNameOverride>
+            <field>Type__c</field>
+            <table>Opportunity.Approvals__r.Loan_Approval_Comments__r</table>
+        </columns>
+        <masterLabel>Loan Approval Comments</masterLabel>
+    </sections>
+</ReportType>

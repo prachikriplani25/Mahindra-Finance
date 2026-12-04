@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sanction_Priority__c</fullName>
+    <description>This field signifies the loan application sanction priority</description>
+    <label>Sanction Priority</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sanction 1</fullName>
+                <default>false</default>
+                <label>Sanction 1</label>
+            </value>
+            <value>
+                <fullName>Sanction 2</fullName>
+                <default>false</default>
+                <label>Sanction 2</label>
+            </value>
+            <value>
+                <fullName>Sanction 3</fullName>
+                <default>false</default>
+                <label>Sanction 3</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

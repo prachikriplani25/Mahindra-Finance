@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_Rate_Mismatch_Validation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is used to control the rate mismatch validation.</description>
+    <label>Disable Rate Mismatch Validation</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

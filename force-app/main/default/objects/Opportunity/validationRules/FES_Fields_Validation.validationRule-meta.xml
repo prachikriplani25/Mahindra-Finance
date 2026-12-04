@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FES_Fields_Validation</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Loan_Application_Validation_Rules__c),
+$CustomMetadata.App_Constants__mdt.FES_Opportunity_Record_Types.Value__c = RecordType.DeveloperName,
+OR(
+ ISNULL( TEXT(Financer_Name__c)),
+IF(TEXT(Financer_Name__c)=&apos;Other Financer&apos;,
+  OR(ISNULL(TEXT(Vintage_of_Loan__c)), ISNULL( TEXT(Current_Overdue__c))),false
+
+),
+ ISNULL(TEXT(Ownership_Proof__c))  
+)
+)</errorConditionFormula>
+    <errorMessage>The following fields are required: Financer Name, Ownership Proof, and If Financer Name is &apos;Other Financer&apos; then Vintage of loan and Current Overdue are also required Fields</errorMessage>
+</ValidationRule>

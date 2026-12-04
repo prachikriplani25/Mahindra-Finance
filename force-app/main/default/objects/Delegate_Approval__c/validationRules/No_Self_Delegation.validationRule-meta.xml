@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Self_Delegation</fullName>
+    <active>true</active>
+    <description>This is to avoid setting up delegation for Same user in To and From User fields.</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Delegate_Approval_Validation_Rules__c),
+From_User__c = To_User__c  
+)</errorConditionFormula>
+    <errorDisplayField>To_User__c</errorDisplayField>
+    <errorMessage>To User cannot be same as From User. Please select different user.</errorMessage>
+</ValidationRule>

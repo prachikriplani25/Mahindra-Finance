@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BRE_Trigger_Reason__c</fullName>
+    <label>BRE Trigger Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Send for Offer check</fullName>
+                <default>false</default>
+                <label>Send for Offer check</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Fields_only_Sampler_can_Edit</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT($Setup.Bypass_Validation_Rules__c.FCU_Loan_Application_Validation_Rules__c),
+OR(RecordType.DeveloperName ==&apos;OneApp&apos;,RecordType.DeveloperName ==&apos;Vehicle_Loan&apos;),
+OR(ISCHANGED( FCU_Sampler_Remarks__c ),
+ISCHANGED( Profile_Check__c )),
+$User.Id != FCU_Sampler__r.Id )</errorConditionFormula>
+    <errorMessage>The following fields can be updated by FCU sampler only: FCU Sampler Remark, Profile Check</errorMessage>
+</ValidationRule>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Role_By_Job_Contract__c</fullName>
+    <description>This is the role of use based on work contract</description>
+    <externalId>false</externalId>
+    <formula>If( Contains(&apos;SBH&apos;,Work_Contract__c), &apos;SBM&apos;,
+IF(Contains(&apos;ELMV,ELMVNM,BECNM,LREC,NLMV,PPEAS,EOAS,PSEAS,BEAS,PDSA,PULEAS,FREC,EFES,SFES,EFREF,SBH - FES,ERPV,EBDC,EREF,EREF,EREFC,RREC,EKAMREF,EMAN,ELMV,3WDRE,E3WR,3WREC,E3WRTVS,DSA,EDMT,BRH,CRM,EFES-FD,EFES-SD&apos;, Work_Contract__c), &apos;BE&apos;,
+If( Contains(&apos;DOAS,DLMV,DLMVNM,DFES,DREF,D3WR,DDMT,DCVRL,DCVR,DOCV,DOCE,DFES-FD,DFES-SD&apos;,Work_Contract__c), &apos;DM&apos;,
+If( Contains(&apos;COAS,CLMV,CFES,CREF,CSOT,CDMT,RBCH,CCVRL,COCV,CFES-FD,CFES-SD&apos;,Work_Contract__c), &apos;CH&apos;,
+If( Contains(&apos;AOAS,ALMVNM,ALMV,ACLMV,AFED,AREF,AKEMREF,AREFC,A3WR,ADMT,RBCM,ACVRL,ACVR,AOCV,AOCE,AFED-FD,AFED-SD&apos;,Work_Contract__c), &apos;ABM&apos;,
+If( Contains(&apos;PHPOCL,PHFES,PROAS,PRLMV,NSMSBR,NSMFDI,NSMDB,NSMSP,NSMSOT,NSMLMM,NSMM,NSMPV,NSMNM,NSMDMT,PHDMT,NSMUT&apos;,Work_Contract__c), &apos;PH&apos;,
+If( Contains(&apos;BHOAS,BHLMV,BHFES,BHREF,BHSOT,BHDMT,BHBB,PHOAS,NSMREF,NSMLSR&apos;,Work_Contract__c), &apos;BH&apos;,
+If( Contains(&apos;HOZ&apos;,Work_Contract__c), &apos;MD&apos;,
+If( Contains(&apos;CBOWB,HO&apos;,Work_Contract__c), &apos;CBO&apos;,
+If( Contains(&apos;CMCRVL,MTT,VLCM,VLCCM&apos;,Work_Contract__c), &apos;C1&apos;,
+If( Contains(&apos;VLACM,CVCR,CVACM&apos;,Work_Contract__c), &apos;C2&apos;,
+If( Contains(&apos;RMCRVL,CVRCM,RMCVCR&apos;,Work_Contract__c), &apos;C3&apos;,
+If( Contains(&apos;VLNCM&apos;,Work_Contract__c), &apos;C4&apos;,
+If( Contains(&apos;HUWPP,CVNCM&apos;,Work_Contract__c), &apos;C5&apos;,
+Work_Contract__c))))))))))))))</formula>
+    <label>Role</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

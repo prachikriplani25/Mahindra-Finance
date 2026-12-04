@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fleet_Radio_With_Deemed_Free__c</fullName>
+    <description>This field is a part of User Story DN-278. It calculates the percentage of fleet vehicles that are free of finance, including deemed free vehicles, relative to the total fleet owned.</description>
+    <formula>(Deemed_Free_vehicles__c + Total_Fleet_Free_Of_Finance__c) / Total_Fleet_Owned__c</formula>
+    <label>Curr. Free Fleet Ratio (%) Incl. Deemed</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

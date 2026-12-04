@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Final_BRE_Deviation_Condition__c</fullName>
+    <description>This field signifies whether the deviation/condition related to Final BRE</description>
+    <formula>BRE_Output__r.Final_BRE_Output__c</formula>
+    <label>Final BRE Deviation Condition</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

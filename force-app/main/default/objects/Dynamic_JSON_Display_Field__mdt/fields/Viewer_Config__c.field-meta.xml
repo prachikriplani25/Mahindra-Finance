@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Viewer_Config__c</fullName>
+    <description>Links this field configuration to a Document_Checklist_Viewer_Config__mdt parent record. Used by the docChecklistResponseViewer component to load fields for a specific Document Master.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Viewer Config</label>
+    <referenceTo>Document_Checklist_Viewer_Config__mdt</referenceTo>
+    <relationshipLabel>Display Fields</relationshipLabel>
+    <relationshipName>Display_Fields</relationshipName>
+    <required>false</required>
+    <type>MetadataRelationship</type>
+    <unique>false</unique>
+</CustomField>

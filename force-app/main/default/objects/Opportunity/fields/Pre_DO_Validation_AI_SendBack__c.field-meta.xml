@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pre_DO_Validation_AI_SendBack__c</fullName>
+    <description>This field is created as part of MT-10973, used to capture Pre-DO Verification Send Back by AI.</description>
+    <label>Pre-DO Validation AI Send Back</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>RC Limit Unavailable</fullName>
+                <default>false</default>
+                <label>RC Limit Unavailable</label>
+            </value>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>Executive and Parent Contract Branch Mismatch</fullName>
+                <default>false</default>
+                <label>Executive and Parent Contract Branch Mismatch</label>
+            </value>
+            <value>
+                <fullName>Executive and Parent Contract Vertical Mismatch</fullName>
+                <default>false</default>
+                <label>Executive and Parent Contract Vertical Mismatch</label>
+            </value>
+            <value>
+                <fullName>Contract Type Mismatch</fullName>
+                <default>false</default>
+                <label>Contract Type Mismatch</label>
+            </value>
+            <value>
+                <fullName>Eligibility Validation Failed</fullName>
+                <default>false</default>
+                <label>Eligibility Validation Failed</label>
+            </value>
+            <value>
+                <fullName>Eligibility API Error</fullName>
+                <default>false</default>
+                <label>Eligibility API Error</label>
+            </value>
+            <value>
+                <fullName>Closure Value Mismatch</fullName>
+                <default>false</default>
+                <label>Closure Value Mismatch</label>
+            </value>
+            <value>
+                <fullName>PCL API Error</fullName>
+                <default>false</default>
+                <label>PCL API Error</label>
+            </value>
+            <value>
+                <fullName>Vertical Mismatch</fullName>
+                <default>false</default>
+                <label>Vertical Mismatch</label>
+            </value>
+            <value>
+                <fullName>SOH Mismatch</fullName>
+                <default>false</default>
+                <label>SOH Mismatch</label>
+            </value>
+            <value>
+                <fullName>ECC API Error</fullName>
+                <default>false</default>
+                <label>ECC API Error</label>
+            </value>
+            <value>
+                <fullName>First EMI Invalid Date</fullName>
+                <default>false</default>
+                <label>First EMI Invalid Date</label>
+            </value>
+            <value>
+                <fullName>Group Exposure API Error</fullName>
+                <default>false</default>
+                <label>Group Exposure API Error</label>
+            </value>
+            <value>
+                <fullName>One or more CIF from the contract falls under &gt;89 days Aging, NPA, or BADDEBT bucket.</fullName>
+                <default>false</default>
+                <label>One or more CIF from the contract falls under &gt;89 days Aging, NPA, or BADDEBT bucket.</label>
+            </value>
+            <value>
+                <fullName>The date of Sanction date and contract creation date must be within 60 days of each other.</fullName>
+                <default>false</default>
+                <label>The date of Sanction date and contract creation date must be within 60 days of each other.</label>
+            </value>
+            <value>
+                <fullName>Rate Mismatch</fullName>
+                <default>false</default>
+                <label>Rate Mismatch</label>
+            </value>
+            <value>
+                <fullName>Engine number/Chassis No./Registration No. already exists in live contract.</fullName>
+                <default>false</default>
+                <label>Engine number/Chassis No./Registration No. already exists in live contract.</label>
+            </value>
+            <value>
+                <fullName>Unable to verify asset details at this time. Please retry or contact support.</fullName>
+                <default>false</default>
+                <label>Unable to verify asset details at this time. Please retry or contact support.</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hold_Reason__c</fullName>
+    <label>Hold Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>PDD Pending (Invoice, Insurance)</fullName>
+                <default>false</default>
+                <label>PDD Pending (Invoice, Insurance)</label>
+            </value>
+            <value>
+                <fullName>RC Pending</fullName>
+                <default>false</default>
+                <label>RC Pending</label>
+            </value>
+            <value>
+                <fullName>Delivery Challan Pending</fullName>
+                <default>false</default>
+                <label>Delivery Challan Pending</label>
+            </value>
+            <value>
+                <fullName>Genset Installation Report</fullName>
+                <default>false</default>
+                <label>Genset Installation Report</label>
+            </value>
+            <value>
+                <fullName>Body Funding Case</fullName>
+                <default>false</default>
+                <label>Body Funding Case</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

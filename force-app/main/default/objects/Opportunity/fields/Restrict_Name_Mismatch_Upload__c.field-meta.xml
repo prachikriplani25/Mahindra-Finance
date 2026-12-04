@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Name_Mismatch_Upload__c</fullName>
+    <description>PL-2111: Shared upload restriction flag for PQXPL loans whose linked primary applicant has a received PAN, KYC or Banking name match score below 80%. eSign is excluded for now. False when the Primary Applicant lookup is blank. Upload controls are implemented separately.</description>
+    <formula>AND(
+    ISPICKVAL(PL_Product_Type__c, &quot;PQXPL&quot;),
+    NOT(ISBLANK(Primary_Applicant__c)),
+    Primary_Applicant__r.Name_Match_Below_80__c
+)</formula>
+    <label>Restrict Name Mismatch Upload</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Make_Manufacturer__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>To map the model with manufacturer</description>
+    <label>Make/Manufacturer</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Models</relationshipLabel>
+    <relationshipName>Models</relationshipName>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

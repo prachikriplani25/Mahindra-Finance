@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Query_Verification__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field signifies the associated Query Verification</description>
+    <label>Query Verification</label>
+    <referenceTo>Query_Verification__c</referenceTo>
+    <relationshipLabel>Document Checklists</relationshipLabel>
+    <relationshipName>Document_Checklists</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

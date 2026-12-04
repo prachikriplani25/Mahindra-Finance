@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Application_TAT__c</fullName>
+    <description>This field is sum of all Case&apos;s CASE TAT field.</description>
+    <label>Application TAT</label>
+    <summarizedField>Loan_TAT__c.Case_TAT__c</summarizedField>
+    <summaryForeignKey>Loan_TAT__c.Loan__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eSign_Status__c</fullName>
+    <description>This field is used to track esign status</description>
+    <label>eSign Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Initiated</fullName>
+                <default>false</default>
+                <label>Initiated</label>
+            </value>
+            <value>
+                <fullName>eSigned - Add to DMS</fullName>
+                <default>false</default>
+                <label>eSigned - Add to DMS</label>
+            </value>
+            <value>
+                <fullName>Completed</fullName>
+                <default>false</default>
+                <label>Completed</label>
+            </value>
+            <value>
+                <fullName>eSign - Failed</fullName>
+                <default>false</default>
+                <label>eSign - Failed</label>
+            </value>
+            <value>
+                <fullName>DMS - Failed</fullName>
+                <default>false</default>
+                <label>DMS - Failed</label>
+            </value>
+            <value>
+                <fullName>eSign - In Progress</fullName>
+                <default>false</default>
+                <label>eSign - In Progress</label>
+            </value>
+            <value>
+                <fullName>Not Initiated</fullName>
+                <default>false</default>
+                <label>Not Initiated</label>
+            </value>
+            <value>
+                <fullName>eSign Get DMS Failed - Retry</fullName>
+                <default>false</default>
+                <label>eSign Get DMS Failed - Retry</label>
+            </value>
+            <value>
+                <fullName>eSign Add DMS Failed - Retry</fullName>
+                <default>false</default>
+                <label>eSign Add DMS Failed - Retry</label>
+            </value>
+            <value>
+                <fullName>MMFSL Sign</fullName>
+                <default>false</default>
+                <label>MMFSL Sign</label>
+            </value>
+            <value>
+                <fullName>eSign Revoked</fullName>
+                <default>false</default>
+                <label>eSign Revoked</label>
+            </value>
+            <value>
+                <fullName>eSign Revoked - Failed</fullName>
+                <default>false</default>
+                <label>eSign Revoked - Failed</label>
+            </value>
+            <value>
+                <fullName>Signed by Mahindra Finance</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Signed by Mahindra Finance</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

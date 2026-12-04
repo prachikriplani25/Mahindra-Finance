@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mitigants__c</fullName>
+    <description>This field is created as part of UT-1000.This field captures the mitigating factors considered for the individual&apos;s income source, selected from a predefined list of options.</description>
+    <label>Mitigants</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agriculture - Farming</fullName>
+                <default>false</default>
+                <label>Agriculture - Farming</label>
+            </value>
+            <value>
+                <fullName>SENP - Business Proof</fullName>
+                <default>false</default>
+                <label>SENP - Business Proof</label>
+            </value>
+            <value>
+                <fullName>SENP - ITR upload</fullName>
+                <default>false</default>
+                <label>SENP - ITR upload</label>
+            </value>
+            <value>
+                <fullName>Agriculture - Non Farming</fullName>
+                <default>false</default>
+                <label>Agriculture - Non Farming</label>
+            </value>
+            <value>
+                <fullName>Salary Income</fullName>
+                <default>false</default>
+                <label>Salary Income</label>
+            </value>
+            <value>
+                <fullName>RC - Previous Vehicle Owned</fullName>
+                <default>false</default>
+                <label>RC - Previous Vehicle Owned</label>
+            </value>
+            <value>
+                <fullName>High Bureau Score</fullName>
+                <default>false</default>
+                <label>High Bureau Score</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

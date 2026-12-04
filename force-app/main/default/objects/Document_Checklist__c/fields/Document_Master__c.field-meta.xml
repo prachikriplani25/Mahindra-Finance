@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document_Master__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>Reference to document master. Used to identify the type of the document that is being uploaded from external sources</description>
+    <label>Document Master</label>
+    <referenceTo>Document_Master__c</referenceTo>
+    <relationshipLabel>Document Checklists</relationshipLabel>
+    <relationshipName>Document_Checklists</relationshipName>
+    <required>true</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

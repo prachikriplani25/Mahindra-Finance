@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Asset_Usage__c</fullName>
+    <description>This field signifies the Asset Usage.</description>
+    <label>Asset Usage</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Commercial</fullName>
+                <default>false</default>
+                <label>Commercial</label>
+            </value>
+            <value>
+                <fullName>Personal</fullName>
+                <default>false</default>
+                <label>Personal</label>
+            </value>
+            <value>
+                <fullName>Demo Vehicle</fullName>
+                <default>false</default>
+                <label>Demo Vehicle</label>
+            </value>
+            <value>
+                <fullName>PRIVATE-CAPTIVE</fullName>
+                <default>false</default>
+                <label>PRIVATE-CAPTIVE</label>
+            </value>
+            <value>
+                <fullName>COMMERCIAL-CAPTIVE</fullName>
+                <default>false</default>
+                <label>COMMERCIAL-CAPTIVE</label>
+            </value>
+            <value>
+                <fullName>COMMERCIAL- INDIVIDUAL</fullName>
+                <default>false</default>
+                <label>COMMERCIAL- INDIVIDUAL</label>
+            </value>
+            <value>
+                <fullName>PRIVATE-INDIVIDUAL</fullName>
+                <default>false</default>
+                <label>PRIVATE-INDIVIDUAL</label>
+            </value>
+            <value>
+                <fullName>PRIVATE-CORPORATE</fullName>
+                <default>false</default>
+                <label>PRIVATE-CORPORATE</label>
+            </value>
+            <value>
+                <fullName>COMMERCIAL-CORPORATE</fullName>
+                <default>false</default>
+                <label>COMMERCIAL-CORPORATE</label>
+            </value>
+            <value>
+                <fullName>Agricultural</fullName>
+                <default>false</default>
+                <label>Agricultural</label>
+            </value>
+            <value>
+                <fullName>Agri Cum Haulage</fullName>
+                <default>false</default>
+                <label>Agri Cum Haulage</label>
+            </value>
+            <value>
+                <fullName>Haulage</fullName>
+                <default>false</default>
+                <label>Haulage</label>
+            </value>
+            <value>
+                <fullName>COMMERCIAL-MARKET-LOAD</fullName>
+                <default>false</default>
+                <label>COMMERCIAL-MARKET-LOAD</label>
+            </value>
+            <value>
+                <fullName>COMMERCIAL-CONTRACTUAL</fullName>
+                <default>false</default>
+                <label>COMMERCIAL-CONTRACTUAL</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Category__c</fullName>
+    <description>Document category - used primarily for reporting</description>
+    <label>Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>KYC Documents</fullName>
+                <default>false</default>
+                <label>KYC Documents</label>
+            </value>
+            <value>
+                <fullName>Income Documents</fullName>
+                <default>false</default>
+                <label>Income Documents</label>
+            </value>
+            <value>
+                <fullName>Customer Photo</fullName>
+                <default>false</default>
+                <label>Customer Photo</label>
+            </value>
+            <value>
+                <fullName>Bank Statements</fullName>
+                <default>false</default>
+                <label>Bank Statements</label>
+            </value>
+            <value>
+                <fullName>Consent Documents</fullName>
+                <default>false</default>
+                <label>Consent Documents</label>
+            </value>
+            <value>
+                <fullName>Bureau Documents</fullName>
+                <default>false</default>
+                <label>Bureau Documents</label>
+            </value>
+            <value>
+                <fullName>Sanction Documents</fullName>
+                <default>false</default>
+                <label>Sanction Documents</label>
+            </value>
+            <value>
+                <fullName>Income proof Documents</fullName>
+                <default>false</default>
+                <label>Income proof Documents</label>
+            </value>
+            <value>
+                <fullName>Income Assessment Documents</fullName>
+                <default>false</default>
+                <label>Income Assessment Documents</label>
+            </value>
+            <value>
+                <fullName>Business Proof Documents</fullName>
+                <default>false</default>
+                <label>Business Proof Documents</label>
+            </value>
+            <value>
+                <fullName>Customer Profile Documents</fullName>
+                <default>false</default>
+                <label>Customer Profile Documents</label>
+            </value>
+            <value>
+                <fullName>Asset Related Documents</fullName>
+                <default>false</default>
+                <label>Asset Related Documents</label>
+            </value>
+            <value>
+                <fullName>PSL Documents</fullName>
+                <default>false</default>
+                <label>PSL Documents</label>
+            </value>
+            <value>
+                <fullName>Loan Related Documents</fullName>
+                <default>false</default>
+                <label>Loan Related Documents</label>
+            </value>
+            <value>
+                <fullName>Repayment Documents</fullName>
+                <default>false</default>
+                <label>Repayment Documents</label>
+            </value>
+            <value>
+                <fullName>FD Documents</fullName>
+                <default>false</default>
+                <label>FD Documents</label>
+            </value>
+            <value>
+                <fullName>Other Documents</fullName>
+                <default>false</default>
+                <label>Other Documents</label>
+            </value>
+            <value>
+                <fullName>Insurance Documents</fullName>
+                <default>false</default>
+                <label>Insurance Documents</label>
+            </value>
+            <value>
+                <fullName>FCU</fullName>
+                <default>false</default>
+                <label>FCU</label>
+            </value>
+            <value>
+                <fullName>Asset Inspection</fullName>
+                <default>false</default>
+                <label>Asset Inspection</label>
+            </value>
+            <value>
+                <fullName>CANDO Valuation Report</fullName>
+                <default>false</default>
+                <label>CANDO Valuation Report</label>
+            </value>
+            <value>
+                <fullName>External Valuation Report</fullName>
+                <default>false</default>
+                <label>External Valuation Report</label>
+            </value>
+            <value>
+                <fullName>Soft Valuation Report</fullName>
+                <default>false</default>
+                <label>Soft Valuation Report</label>
+            </value>
+            <value>
+                <fullName>Property Documents</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Property Documents</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

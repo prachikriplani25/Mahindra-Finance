@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LMS_Contract_Type__c</fullName>
+    <description>This field  is used to determine the appropriate product code for an Internal_BT_Refinance contract, based on its closure value.
+To derive the mapping for PL Journey different products.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>This field  is used to determine the appropriate product code for an Internal_BT_Refinance contract, based on its closure value.
+To derive the mapping for PL Journey different products.</inlineHelpText>
+    <label>LMS Contract Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Internal Refinance</fullName>
+                <default>true</default>
+                <label>Internal Refinance</label>
+            </value>
+            <value>
+                <fullName>Internal Balance Transfer</fullName>
+                <default>false</default>
+                <label>Internal Balance Transfer</label>
+            </value>
+            <value>
+                <fullName>SAL PL</fullName>
+                <default>false</default>
+                <label>SAL PL</label>
+            </value>
+            <value>
+                <fullName>XPL</fullName>
+                <default>false</default>
+                <label>XPL</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

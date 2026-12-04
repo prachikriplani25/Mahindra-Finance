@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Manager_Remarks_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT($Setup.Bypass_Validation_Rules__c.FCU_Loan_Application_Validation_Rules__c),
+				OR(RecordType.DeveloperName ==&apos;OneApp&apos;,RecordType.DeveloperName ==&apos;Vehicle_Loan&apos;),
+				ISCHANGED(FCU_Manager_Remarks__c),
+				$User.Id != FCU_Manager__r.Id)</errorConditionFormula>
+    <errorMessage>FCU Manager Remarks can only be updated by FCU Manager.</errorMessage>
+</ValidationRule>

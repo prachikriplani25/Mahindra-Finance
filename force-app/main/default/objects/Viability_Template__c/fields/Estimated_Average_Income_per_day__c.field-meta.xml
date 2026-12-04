@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Estimated_Average_Income_per_day__c</fullName>
+    <description>This field is used to capture Estimated Average Income per day</description>
+    <externalId>false</externalId>
+    <formula>Rate_as_per_viability_parameter__c  *  Average_Usage_as_per_viability_parameter__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Rate As Per Viability Parameter * Average Usage As Per Viability Parameter</inlineHelpText>
+    <label>Estimated Average Income (Per Day)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

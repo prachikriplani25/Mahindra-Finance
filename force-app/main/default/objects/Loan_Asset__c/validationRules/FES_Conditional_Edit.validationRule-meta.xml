@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FES_Conditional_Edit</fullName>
+    <active>false</active>
+    <errorConditionFormula>OR( AND(TEXT(Asset_Delivered__c) &lt;&gt;  &apos;Yes&apos;, ISCHANGED( Registration_No__c ) ),AND(TEXT(Tractor_ownership__c) &lt;&gt;  &apos;Yes&apos;, ISCHANGED( Tractor_Registered__c)))</errorConditionFormula>
+    <errorMessage>You can not edit Registration No. until Asset Delivered is marked as &apos;Yes&apos;/
+You can not edit Tractor Registered until Tractor ownership is marked as &apos;Yes&apos;</errorMessage>
+</ValidationRule>

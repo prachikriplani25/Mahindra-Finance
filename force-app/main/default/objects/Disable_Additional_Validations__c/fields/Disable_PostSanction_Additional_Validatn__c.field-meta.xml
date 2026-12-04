@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_PostSanction_Additional_Validatn__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is used to disable Overall Post Sanction (Repayment and SOH) Validations</description>
+    <label>Disable PostSanction Additional Validatn</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

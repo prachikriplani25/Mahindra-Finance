@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TAT_Configure__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>TAT Configure</label>
+    <referenceTo>TAT_Configure__mdt</referenceTo>
+    <relationshipLabel>TAT Field Mappings</relationshipLabel>
+    <relationshipName>TAT_Field_Mappings</relationshipName>
+    <required>true</required>
+    <type>MetadataRelationship</type>
+    <unique>false</unique>
+</CustomField>

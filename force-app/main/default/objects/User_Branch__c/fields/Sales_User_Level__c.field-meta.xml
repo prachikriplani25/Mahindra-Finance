@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sales_User_Level__c</fullName>
+    <description>This field is to get the level of sales user</description>
+    <externalId>false</externalId>
+    <formula>User_Level__c</formula>
+    <label>Sales User Level</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Graded_Based_On__c</fullName>
+    <label>Non-Equated Based On</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Installment percentage recovery</fullName>
+                <default>false</default>
+                <label>Installment percentage recovery</label>
+            </value>
+            <value>
+                <fullName>Principal percentage recovery</fullName>
+                <default>false</default>
+                <label>Principal percentage recovery</label>
+            </value>
+            <value>
+                <fullName>Installment amount</fullName>
+                <default>false</default>
+                <label>Installment amount</label>
+            </value>
+            <value>
+                <fullName>Step-up/Step-down percentage based</fullName>
+                <default>false</default>
+                <label>Step-up/Step-down percentage based</label>
+            </value>
+            <value>
+                <fullName>3</fullName>
+                <default>false</default>
+                <label>Step Up Percentage Based</label>
+            </value>
+            <value>
+                <fullName>5</fullName>
+                <default>false</default>
+                <label>Installment Percentage Based</label>
+            </value>
+            <value>
+                <fullName>4</fullName>
+                <default>false</default>
+                <label>Principal Percentage Based</label>
+            </value>
+            <value>
+                <fullName>6</fullName>
+                <default>false</default>
+                <label>Installment Amount Based</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

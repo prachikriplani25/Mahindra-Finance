@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Application_Stage__c</fullName>
+    <description>This is used for report to show stage of application either sanctioned, do issued or pre-sanction</description>
+    <externalId>false</externalId>
+    <formula>If(OR(ISPICKVAL(StageName, &apos;Post Sanction&apos;), ISPICKVAL(StageName, &apos;Pre-DO&apos;)) ,&apos;Sanctioned&apos;,
+       (If(AND(ISPICKVAL(StageName, &apos;DO Issuance&apos;), NOT(ISPICKVAL(Sub_Stage__c, &apos;DO Issued&apos;))) ,&apos;Sanctioned&apos;,
+		if(AND(ISPICKVAL(StageName, &apos;DO Issuance&apos;), (ISPICKVAL(Sub_Stage__c, &apos;DO Issued&apos;))), &apos;DO Issued&apos;,
+			&apos;Pre-Sanction&apos;))))</formula>
+    <label>Application Stage</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BRE_Offer_EMI__c</fullName>
+    <description>This field will roll up Instalments from BRE Output</description>
+    <label>BRE Offer EMI</label>
+    <summarizedField>BRE_Output__c.Instalment__c</summarizedField>
+    <summaryForeignKey>BRE_Output__c.Loan__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

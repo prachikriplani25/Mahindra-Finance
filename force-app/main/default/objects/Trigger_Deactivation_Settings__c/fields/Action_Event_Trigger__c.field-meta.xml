@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Action_Event_Trigger__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This is a checkbox for Action_Event__e trigger</description>
+    <label>Action Event Trigger</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

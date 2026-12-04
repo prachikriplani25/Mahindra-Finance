@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parameter_Type__c</fullName>
+    <description>This field is created to store and fetch the value based on these Parameter</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Parameter Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>PepCustomer</fullName>
+                <default>true</default>
+                <label>PepCustomer</label>
+            </value>
+            <value>
+                <fullName>NonFaceToFaceCustomers</fullName>
+                <default>false</default>
+                <label>NonFaceToFaceCustomers</label>
+            </value>
+            <value>
+                <fullName>Country</fullName>
+                <default>false</default>
+                <label>Country</label>
+            </value>
+            <value>
+                <fullName>CustomerType</fullName>
+                <default>false</default>
+                <label>CustomerType</label>
+            </value>
+            <value>
+                <fullName>Product</fullName>
+                <default>false</default>
+                <label>Product</label>
+            </value>
+            <value>
+                <fullName>Occupation</fullName>
+                <default>false</default>
+                <label>Occupation</label>
+            </value>
+            <value>
+                <fullName>NOB</fullName>
+                <default>false</default>
+                <label>NOB</label>
+            </value>
+            <value>
+                <fullName>AnnualIncome</fullName>
+                <default>false</default>
+                <label>AnnualIncome</label>
+            </value>
+            <value>
+                <fullName>Source System</fullName>
+                <default>false</default>
+                <label>Source System</label>
+            </value>
+            <value>
+                <fullName>Entity Type</fullName>
+                <default>false</default>
+                <label>Entity Type</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

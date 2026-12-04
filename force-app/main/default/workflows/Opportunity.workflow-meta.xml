@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>FCU_Loan_Application_Skipped</fullName>
+        <description>FCU Loan Application Skipped</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>ksundaramoorthy@salesforce.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>Approval_Email_Templates/FCU_Loan_Application_Skipped</template>
+    </alerts>
+    <alerts>
+        <fullName>Loan_Application_Approved</fullName>
+        <description>Loan Application Approved</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Credit_Approver__c</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>Approval_Email_Templates/Manual_Underwriter_Approved</template>
+    </alerts>
+    <alerts>
+        <fullName>Loan_Application_Escalated</fullName>
+        <description>Loan Application Escalated</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Escalated_To__c</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>Approval_Email_Templates/Loan_Application_Approval</template>
+    </alerts>
+    <alerts>
+        <fullName>Loan_Application_Rejected</fullName>
+        <description>Loan Application Rejected</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Credit_Approver__c</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>Approval_Email_Templates/Manual_Underwriter_Rejected</template>
+    </alerts>
+    <alerts>
+        <fullName>Loan_Application_Sent_Back</fullName>
+        <description>Loan Application Sent Back</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Credit_Approver__c</field>
+            <type>userLookup</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>Approval_Email_Templates/Manual_Underwriter_Send_Back</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Credit_Approval_Status</fullName>
+        <field>Credit_Approval_Status__c</field>
+        <literalValue>Approved</literalValue>
+        <name>Credit Approval Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>FCU_Approval_In_Progress</fullName>
+        <field>FCU_Status__c</field>
+        <literalValue>FCU Approval In Progress</literalValue>
+        <name>FCU Approval In Progress</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Reject_Approval_Status</fullName>
+        <field>Credit_Approval_Status__c</field>
+        <literalValue>Rejected</literalValue>
+        <name>Reject Approval Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Action_Time</fullName>
+        <field>Underwriter_approved_date_and_time__c</field>
+        <formula>NOW()</formula>
+        <name>Update Action Time</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Approved_time</fullName>
+        <field>Approved_Date_Time__c</field>
+        <formula>NOW()</formula>
+        <name>Update Approved time</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_FCU_Status</fullName>
+        <description>This is created to Update FCU Status when the loan application is approved</description>
+        <field>FCU_Status__c</field>
+        <literalValue>FCU Approved</literalValue>
+        <name>Update FCU Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_FCU_Status_Rejected</fullName>
+        <description>This is created to update the FCU Status, when the loan application is Rejected</description>
+        <field>FCU_Status__c</field>
+        <literalValue>FCU Rejected</literalValue>
+        <name>Update FCU Status Rejected</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+</Workflow>

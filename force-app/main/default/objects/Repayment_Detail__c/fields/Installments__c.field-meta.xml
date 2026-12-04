@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Installments__c</fullName>
+    <description>This is a roll up summary field used to store the count of no of EMI.
+Used for: Sole Proprietor, PV</description>
+    <label>Installments</label>
+    <summaryFilterItems>
+        <field>Repayment_Schedule__c.Is_Active__c</field>
+        <operation>equals</operation>
+        <value>True</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Repayment_Schedule__c.Repayment_Detail__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

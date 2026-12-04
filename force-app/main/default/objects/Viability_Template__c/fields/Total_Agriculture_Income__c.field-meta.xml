@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Agriculture_Income__c</fullName>
+    <description>The sum of Total Rabi Income, Total Kharif Income, Total Zaid Income</description>
+    <formula>Total_Kharif_Income__c + Total_Rabi_Income__c + Total_Zaid_Income__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total Agriculture Income</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

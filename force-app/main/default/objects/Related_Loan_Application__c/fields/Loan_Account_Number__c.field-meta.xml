@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Account_Number__c</fullName>
+    <caseSensitive>false</caseSensitive>
+    <description>This is created as a part of MT-14123, Stores the LAN number of application which are part of Multi Asset.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <externalId>true</externalId>
+    <label>Loan Account Number</label>
+    <length>19</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

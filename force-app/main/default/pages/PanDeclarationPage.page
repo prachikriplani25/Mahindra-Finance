@@ -1,0 +1,181 @@
+<apex:page controller="PanDeclarationController" 
+    renderAs="pdf" 
+    showHeader="false" 
+    sidebar="false"
+    applyHtmlTag="false"
+    applyBodyTag="false" 
+    doctype="html-5.0"
+>
+
+    <head>
+        <style type="text/css">
+            @page {
+                size: A4; /* Set paper size */
+                margin: 0.8cm; /* Adjust margins */
+            }
+            body { 
+                font-family: 'Arial Unicode MS', Helvetica, sans-serif; 
+                font-size: 10pt;
+                line-height: 1.4;
+            }
+            .header-info {
+                float: right;
+                width: 50%;
+                text-align: right;
+            }
+            .subject-line {
+                font-weight: bold;
+                margin: 20px 0 15px 0;
+                text-decoration: underline;
+            }
+            .content-p {
+                margin: 10px 0;
+            }
+            .mismatch-table {
+                width: 100%;
+                border-collapse: collapse; /* Essential for PDF table borders */
+                margin: 15px 0;
+            }
+            .mismatch-table th, .mismatch-table td {
+                border: 1px solid #000;
+                padding: 8px 10px;
+                text-align: left;
+                vertical-align: top;
+            }
+            .mismatch-table th {
+                background-color: #f0f0f0;
+                font-weight: bold;
+            }
+            .signature-area {
+                padding-top: 20px;
+                width: 250px;
+                text-align: left;
+                margin-left: auto;
+            }
+            .enclosures {
+                margin-top: 30px;
+            }
+            .underline-field {
+                border-bottom: 1px solid #000;
+                display: inline-block;
+                min-width: 100px;
+                padding: 0 5px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <table width="100%">
+            <tr>
+                <td style="width: 50%;">
+                    To<br/>
+                    The Manager<br/>
+                    Mahindra &amp; Mahindra Financial Services Ltd
+                </td>
+                <td style="width: 50%; text-align: right;">
+                    Date: <span class="underline-field"><apex:outputText value="{0,date,dd/MM/yyyy}" style="font-weight: normal;"><apex:param value="{!TODAY()}"/></apex:outputText></span>
+                </td>
+            </tr>
+        </table>
+        
+        <div class="subject-line">
+            Subject: Declaration for Mismatch/Partial Match in Personal Details from NSDL records.
+        </div>
+
+        <p class="content-p">
+            Dear Sir/Ma'am
+        </p>
+
+        <p class="content-p">
+            I, <span class="underline-field">
+                <apex:outputText value="{!IF(NOT(ISBLANK(Applicant.Applicant_Full_Name__c)), Applicant.Applicant_Full_Name__c, Applicant.Name)}" style="font-weight: bold;"/> 
+            </span>, 
+            son/daughter/wife of <span class="underline-field">
+                <apex:outputText value="{!IF(
+                    AND(NOT(ISBLANK(Applicant.Father_Name__c)), NOT(ISBLANK(Applicant.Spouse_Name__c))),
+                    Applicant.Father_Name__c & ' / ' & Applicant.Spouse_Name__c,
+                    IF(NOT(ISBLANK(Applicant.Father_Name__c)), Applicant.Father_Name__c, Applicant.Spouse_Name__c)
+                )}"/>
+            </span>, 
+            holding PAN Availability <span class="underline-field">
+                <apex:outputText value="{!Applicant.PAN_ID__c }"/>
+            </span>, 
+            residing at <span class="underline-field" style="min-width: 400px;">
+                <apex:outputText value="{!currentAddress}"/>
+            </span>, 
+            hereby declare that my personal details as retrieved from the NSDL database/records do not fully match with the details provided by me for availing loan from Mahindra &amp; Mahindra Financial services limited.
+        </p>
+        
+        <p class="content-p" style="font-weight: bold;">
+            The discrepancies are as follows:
+        </p>
+
+        <table class="mismatch-table">
+            <thead>
+                <tr>
+                    <th width="20%">Details</th>
+                    <th width="40%">Details as per NSDL records</th>
+                    <th width="40%">Details as per my records (Correct details)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Name as per PAN</td>
+                    <td><apex:outputText value="{!Applicant.Name_as_per_PAN__c}"/></td>
+                    <td><apex:outputText value="{!IF(NOT(ISBLANK(Applicant.Applicant_Full_Name__c)), Applicant.Applicant_Full_Name__c, Applicant.Name)}"/></td>
+                </tr>
+                <tr>
+                    <td>DOB as per PAN</td>
+                    <td>
+                        <apex:outputText value="{0,date,dd/MM/yy}">
+                            <apex:param value="{!Applicant.DOB_as_per_PAN__c}"/>
+                        </apex:outputText>
+                    </td>
+                    <td>
+                        <apex:outputText value="{0,date,dd/MM/yy}">
+                            <apex:param value="{!Applicant.Date_of_Birth__c}"/>
+                        </apex:outputText>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Father Name as per PAN</td>
+                    <td><apex:outputText value="{!Applicant.Father_Name_as_per_PAN__c}"/></td>
+                    <td><apex:outputText value="{!Applicant.Father_Name__c}"/></td>
+                </tr>
+                <tr>
+                    <td>Spouse Name as per PAN</td>
+                    <td><apex:outputText value="{!Applicant.Spouse_Name_as_per_PAN__c}"/></td>
+                    <td><apex:outputText value="{!Applicant.Spouse_Name__c}"/></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="content-p">
+            I hereby confirm that the details provided by me in this declaration are true, correct, and supported by the attached documentary evidence. I undertake full responsibility for the accuracy of my submitted details and request you to process my application based on the supporting documents provided.
+        </p>
+
+        <p class="content-p">
+            Further, I agree to indemnify and keep indemnified Mahindra &amp; Mahindra Financial Services Limited, and its officers, employees, and representatives against any claims, losses, liabilities, damages, or expenses that may arise due to any misrepresentation, incorrect information, or discrepancy in the personal details provided by me.
+        </p>
+
+        <p class="content-p">
+            I hereby acknowledge that I shall be solely responsible for any legal, financial, or other consequences resulting from this declaration.
+        </p>
+
+        <div style="float: left;">
+            <div class="signature-area">
+                Signature
+            </div>
+            <p style="text-align: left; margin-top: 10px;">
+                Name of the Applicant: <span style="font-weight: bold;"><apex:outputText value="{!IF(NOT(ISBLANK(Applicant.Applicant_Full_Name__c)), Applicant.Applicant_Full_Name__c, Applicant.Name)}"/></span>
+            </p>
+        </div>
+        <div style="clear: both;"></div>
+
+        <div class="enclosures">
+            <p style="font-weight: bold; text-decoration: underline;">Enclosures:</p>
+            [List of supporting documents, e.g., PAN card, Aadhaar card, Passport, etc.]
+        </div>
+        
+    </body>
+</apex:page>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Related_Loan_Application__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This is created as a part of MT-14123, This links the IHM Receipts with the additional loan applications created against main application for multi asset.</description>
+    <label>Related Loan Application</label>
+    <referenceTo>Related_Loan_Application__c</referenceTo>
+    <relationshipLabel>IHM Receipts</relationshipLabel>
+    <relationshipName>IHM_Receipts</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Land_Holding_in_Family_Name_Acres__c</fullName>
+    <description>As part of Unification, This field is merged in Landholding in Applicant/Family Name field.  Hence this field is no longer used.</description>
+    <externalId>false</externalId>
+    <label>Land Holding In Family&apos;s Name (In Acres)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

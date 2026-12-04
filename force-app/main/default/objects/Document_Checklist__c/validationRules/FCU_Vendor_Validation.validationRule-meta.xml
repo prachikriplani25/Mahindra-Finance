@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Vendor_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(  ISBLANK(Loan__r.FCU_Vendor__c  ) ,false , AND(NOT( $Setup.Bypass_Validation_Rules__c.FCU_Document_Checklist_Validation_Rules__c ), $User.Id !=  Loan__r.FCU_Vendor__c, OR(ISCHANGED( FCU_Sampled_Status__c ) , ISCHANGED( Vendor_Document_Remarks__c ))))</errorConditionFormula>
+    <errorMessage>Only FCU Vendor can edit FCU Sampled Status and Vendor Document Remarks</errorMessage>
+</ValidationRule>

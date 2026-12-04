@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insert_Debug_Records__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Allow to insert the record in Log object or not from debug method</description>
+    <inlineHelpText>Check this to insert a record in Log object from debug method</inlineHelpText>
+    <label>Insert Debug Records?</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

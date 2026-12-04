@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Sampler_Can_not_be_change</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT($Setup.Bypass_Validation_Rules__c.FCU_Loan_Application_Validation_Rules__c),
+OR(RecordType.DeveloperName ==&apos;OneApp&apos;,RecordType.DeveloperName ==&apos;Vehicle_Loan&apos;),
+ISCHANGED(  FCU_Sampler__c ),
+OR($User.Id ==  FCU_Manager__c, $User.Id ==   FCU_Vendor__c, $User.Id ==  Credit_Approver__c, $User.Id == FCU_Approver__c ) )</errorConditionFormula>
+    <errorMessage>You are not allowed to change the FCU Sampler Field</errorMessage>
+</ValidationRule>

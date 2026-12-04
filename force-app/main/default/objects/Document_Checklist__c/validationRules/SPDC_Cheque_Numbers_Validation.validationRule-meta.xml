@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SPDC_Cheque_Numbers_Validation</fullName>
+    <active>true</active>
+    <description>validation for cheque number field for SPDC Entry</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Document_Checklist_Validation_Rules__c),
+(NOT(ISBLANK(Number_Of_Cheques_Branch_Ops__c))),
+(Number_Of_Cheques_Branch_Ops__c  &gt; 3 )
+)</errorConditionFormula>
+    <errorDisplayField>Number_Of_Cheques_Branch_Ops__c</errorDisplayField>
+    <errorMessage>DC-ERR-4: Number of cheques can&apos;t be greater then number of cheques provided by BE</errorMessage>
+</ValidationRule>

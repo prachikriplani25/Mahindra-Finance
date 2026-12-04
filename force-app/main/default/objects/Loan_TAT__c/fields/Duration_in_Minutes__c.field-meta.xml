@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Duration_in_Minutes__c</fullName>
+    <description>Indicates the duration spent in an application stage in minutes (actual difference in from &amp; to times without accounting for business hours or holidays)</description>
+    <externalId>false</externalId>
+    <formula>ABS((To__c - From__c )*24*60)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Duration in Minutes</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

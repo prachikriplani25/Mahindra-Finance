@@ -1,0 +1,402 @@
+<apex:page sidebar="false" showHeader="false"  renderas="advanced_pdf" applyHtmlTag="false" controller="ACHFormController" action="{!getWrapperData}">
+    <head> 
+        
+		<style>
+            @page {
+            margin-right:0.0in;
+            margin-left:0.0in;
+            padding-right:0.0in;
+            padding-left:0.0in;
+            padding-top:0.0in;        
+            }
+			.outerDiv{
+                width:8in;
+                height:3.6667in;
+                border: 1px solid;
+                font-family: Sans-serif;
+                font-size:10px;
+                line-height:1;
+			}
+            .cellTable{
+                width:3.5%;
+                height:24px;
+            	border: 1px solid #bbbbbb;
+            }
+            .widthClass{
+    			width:1% ;       
+            }
+            .dateColumn{
+            	width:2%; 
+            	height: 10px; 
+            	border: 1px solid #bbbbbb; 
+                color:#222;
+            	text-align:center;
+            }
+            .boxtd{
+            	width:12%; 
+            	border: 1px solid #bbbbbb;
+            	border-collapse: collapse;
+            }
+            .checkboxtd{
+            	width:7%;
+            	border: 1px solid #bbbbbb;
+            }
+            .checkBoxColumn{
+            	width:20%;
+                font-size: 10px;
+            }
+            .accountNumberColumn{
+            	width:3%;
+            	border: 1px solid #bbbbbb;
+            }
+            .nameColumn{
+            	width:15%; 
+                font-size : 10px;
+            	color: #222;
+            }
+            .signatureColumn{
+            	width:17%;
+                font-size : 10px;
+            	color: #bbbbbb;
+            
+            }
+            .referenceColumn{
+            	width:30%;
+            	border: 1px solid #bbbbbb;
+            }
+            .frequencyColumn{
+            		width:3%; 
+            		border: 1px solid #bbbbbb;
+            		border-collapse : collapse;
+            }
+            .frequencyTick{
+            	width:4%;	
+                font-size:8px;
+            }
+		 </style>
+        
+    </head> 
+    
+    <body>
+        <!-- Page 1-->
+        <!-- Form Details -->
+        <div class="outerDiv" >
+            <table style="border-collapse:collapse; margin-top:1%; margin-right:1%; margin-left:20%;">
+                <tr>
+                    <!--<td style="width:30%;"> </td>-->
+                    <td style="width:10%;" >
+                        UMRN
+                    </td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    <td Class="cellTable"></td>
+                    
+                  
+                    <td class="widthClass"> </td>
+                    <td style="width:2%;">Date</td>
+                   <apex:repeat value="{!achDetails.currentDate}" var="endDate">
+                       <td class="dateColumn">{!endDate}</td>
+                    </apex:repeat>
+                </tr>
+                
+            </table>
+            <table>
+            <tr>
+            <td style="width:20%;"> <apex:image url="{!$Resource.PdfMahindraLogo}" height="12px"/> </td>
+               </tr> </table>
+            <table style="margin-left:20%;">
+                <tr>
+                    <td style="width:7%; height:20px">
+                        Utility Code 
+                    </td>
+                    <td style="width:20%; border: 1px solid #bbbbbb; border-collapse: collapse;">  
+                        {!achDetails.utilityCode}
+                    </td> 
+                    <td colspan="6" class="boxtd">  
+                        <table cellspacing="0" style="padding:1%;">
+                            <tr>
+                                <td class="checkboxtd">
+                                    <apex:image url="{!$Resource.TickMark}" height="16" width="16"/>
+                                </td>
+                                <td class="checkBoxColumn">Create</td>
+                                <td class="checkboxtd"></td>
+                                <td class="checkBoxColumn">Modify</td>
+                                <td class="checkboxtd"></td>
+                                <td class="checkBoxColumn">Cancel</td>
+                            </tr>
+                        </table>
+                    </td> 
+                </tr>
+            </table>
+            <table style="width:100%;">
+                <tr>
+                    <td style="width:15%;">
+                        Sponsor Bank 
+                    </td> 
+                    <td class="widthClass"></td>
+                    <td style="border: 1px solid #bbbbbb; border-collapse: collapse;">  
+                       {!achDetails.sponsorName}
+                    </td> 
+                    <td class="widthClass"></td>
+                    <td>
+                        I/We authorize
+                    </td>                    
+                    <td style="border: 1px solid #bbbbbb; border-collapse: collapse;">
+                        {!$Label.To_Authorize}
+                    </td>                    
+                </tr>
+            </table>
+            <table style="margin-bottom:0.5%; margin-top:0.25%; Border-collapse:collapse;">
+                <tr> 
+                    <td style="width:15%">
+                        To debit (tick) 
+                    </td>
+					                    
+                    <td style="width:12%; border: 1px solid #bbbbbb; border-collapse: collapse; font-size : 10px">
+                        {!achDetails.accountType}
+                    </td>
+                    <td style="width:2%;">
+                    </td>    
+                    <td style="width:17%;">
+                        Bank a/c Number
+                    </td> 
+                    <apex:repeat value="{!achDetails.accountNumber}" var="acc">
+                        <td class="accountNumberColumn">{!acc}</td>
+                    </apex:repeat>
+                    <td class="accountNumberColumn"></td>
+                    <td class="accountNumberColumn"></td>
+                    <td class="accountNumberColumn"></td>
+                </tr>
+            </table>
+            <table style="Border-collapse:collapse; margin-right:0.5%; margin-bottom:0.25%">
+                <tr> 
+                    <td style="width:8%;">
+                        With Bank 
+                    </td>                    
+                    <td style="width:30%; border: 1px solid #bbbbbb; border-collapse: collapse;">
+                       {!achDetails.bankName} 
+                    </td> 
+                    <td class="widthClass"></td>
+                    <td class="widthClass">
+                        IFSC/MICR
+                    </td> 
+                    <apex:repeat value="{!achDetails.ifscCode}" var="ifsc">
+                        <td style="width:2%; height: 10px; border: 1px solid #bbbbbb;">{!ifsc}</td>
+                    </apex:repeat>
+                </tr>
+            </table>
+            <table style="margin-right:0.25%; margin-bottom:0.25%;">
+                <tr> 
+                    <td style="width:13%;">
+                        an amount of Rupees
+                    </td>  
+                    <td style="width:30%; border: 1px solid #bbbbbb; border-collapse: collapse;">
+                        {!achDetails.amountInWords}
+                    </td> 
+                    <td class="widthClass"></td>
+                    <td style="width:14%; border: 1px solid #bbbbbb; border-collapse: collapse; vertical-align:top;">
+                        <apex:image url="{!$Resource.Indian_Rupee_ACHForm}" width="16" height="16"/>
+                        <apex:outputText rendered="true" value="{!achDetails.emiAmount}">
+                        </apex:outputText> 
+                    </td>   
+                </tr>
+            </table>
+
+            <!--Section for Debit Type & Frequecy Columns-->
+            <table style="margin-bottom:0.25%; width:100%;">
+                <tr> 
+                    <!-- Debit Type Section -->
+                    <td style="width:13%; font-weight:bold; vertical-align:top; padding-top:2px; white-space:nowrap;">
+                        <u>Debit Type</u>
+                    </td>                    
+
+                    <td style="width:3%; vertical-align:top; padding-top:2px;">
+                        <div style="width:14px; height:14px; border: 1px solid #bbbbbb;"></div>
+                    </td>
+                    <td style="width:10%; font-size:8px; vertical-align:top; padding-top:3px; white-space:nowrap;">Fixed Amount</td>
+
+                    <td style="width:3%; vertical-align:top; padding-top:2px;">
+                        <div style="width:14px; height:14px; border: 1px solid #bbbbbb;">
+                            <apex:image url="{!$Resource.TickMark}" height="14" width="14"/>
+                        </div>
+                    </td>
+                    <td style="width:13%; font-size:8px; vertical-align:top; padding-top:3px; white-space:nowrap;">Maximum Amount</td>
+                    
+                    <!-- Frequency Section -->
+                    <td style="width:9%; font-weight:bold; vertical-align:top; padding-top:2px; white-space:nowrap;">
+                        <u>Frequency</u>
+                    </td>                    
+
+                    <td style="width:49%; vertical-align:top;">
+                        <table style="width:100%; border-collapse: separate; border-spacing: 0px 1px;">
+                            <!-- Row 1 -->
+                            <tr>
+                                <td style="width:5%;">
+                                    <div style="width:14px; height:14px; border: 1px solid #bbbbbb;">
+                                        <apex:image url="{!$Resource.TickMark}" height="14" width="14" rendered="{!achDetails.repaymentFrequency=='7'}"/>
+                                    </div>
+                                </td>
+                                <td style="font-size:8px; width:18%; vertical-align:middle; white-space:nowrap;">Daily</td>
+                                
+                                <td style="width:5%;">
+                                    <div style="width:14px; height:14px; border: 1px solid #bbbbbb;">
+                                        <apex:image url="{!$Resource.TickMark}" height="14" width="14" rendered="{!achDetails.repaymentFrequency=='8'}"/>
+                                    </div>
+                                </td>
+                                <td style="font-size:8px; width:18%; vertical-align:middle; white-space:nowrap;">Weekly</td>
+                                
+                                <td style="width:5%;">
+                                    <div style="width:14px; height:14px; border: 1px solid #bbbbbb;">
+                                        <apex:image url="{!$Resource.TickMark}" height="14" width="14" rendered="{!achDetails.repaymentFrequency=='3'}"/>
+                                    </div>
+                                </td>
+                                <td style="font-size:8px; width:22%; vertical-align:middle; white-space:nowrap;">Bi - Monthly</td>
+                                
+                                <td style="width:5%;">
+                                    <div style="width:14px; height:14px; border: 1px solid #bbbbbb;">
+                                        <apex:image url="{!$Resource.TickMark}" height="14" width="14" rendered="{!achDetails.repaymentFrequency=='2'}"/>
+                                    </div>
+                                </td>
+                                <td style="font-size:8px; width:22%; vertical-align:middle; white-space:nowrap;">Monthly</td>
+                            </tr>
+                            <!-- Row 2 -->
+                            <tr>
+                                <td style="width:5%;">
+                                    <div style="width:14px; height:14px; border: 1px solid #bbbbbb;">
+                                        <apex:image url="{!$Resource.TickMark}" height="14" width="14" rendered="{!achDetails.repaymentFrequency=='4'}"/>
+                                    </div>
+                                </td>
+                                <td style="font-size:8px; vertical-align:middle; white-space:nowrap;">Quarterly</td>
+                                
+                                <td style="width:5%;">
+                                    <div style="width:14px; height:14px; border: 1px solid #bbbbbb;">
+                                        <apex:image url="{!$Resource.TickMark}" height="14" width="14" rendered="{!achDetails.repaymentFrequency=='5'}"/>
+                                    </div>
+                                </td>
+                                <td style="font-size:8px; vertical-align:middle; white-space:nowrap;">Half-Yearly</td>
+                                
+                                <td style="width:5%;">
+                                    <div style="width:14px; height:14px; border: 1px solid #bbbbbb;">
+                                        <apex:image url="{!$Resource.TickMark}" height="14" width="14" rendered="{!achDetails.repaymentFrequency=='1'}"/>
+                                    </div>
+                                </td>
+                                <td style="font-size:8px; vertical-align:middle; white-space:nowrap;">Annually</td>
+                                
+                                <td style="width:5%;">
+                                    <div style="width:14px; height:14px; border: 1px solid #bbbbbb;"></div>
+                                </td>
+                                <td style="font-size:8px; vertical-align:middle; white-space:nowrap;">As and When presented</td>
+                            </tr>
+                        </table>
+                    </td> 
+                </tr>
+            </table>
+
+            <table style="width:100%; margin-right:1%;">
+                <tr> 
+                    <td style="width:12%">
+                        Reference 1
+                    </td>                    
+                    <td class="referenceColumn">
+                       {!achDetails.applicationNumber} 
+                    </td> 
+                    <td style="width:12%">
+                        Reference 2
+                    </td>                    
+                    <td class="referenceColumn">
+                    </td>
+                </tr>
+            </table>
+
+            <p style="font-size:8px; text-align:left; margin:1px 0.5%;">
+                1. I agree for the debit of mandate processing charges by the bank whom I am authorizing to debit my account as per latest schedule of charges of the bank.
+                2. This is to confirm that the declaration has been carefully read, understood &amp; made by me/us. I am authorising the user entity/Corporate to debit my account, based on the instruction as agreed and signed by me.
+                3. I have understood that I am authorized to cancel/amend this mandate by appropriately communicating the cancellation / amendment request to the user entity / corporate or the bank where I have authorized the debit.
+                4. We understand and accept that in case transaction(s) initiated against this mandate (within period of mandate) is/are rejected due to insufficient funds or such other reason as permitted under applicable law, action may be taken against me/us under applicable law (including Negotiable Instruments Act).
+            </p>
+
+            <p style="font-size:8px; text-align:left; margin:1px 0.5%; color:red; font-weight:bold;">
+                Maximum period of validity of this
+                mandate is 40 years only.
+            </p>
+
+            <table style="width:100%;">
+                <tr>
+                    <td style="width:5%"> 
+                        From 
+                    </td>
+                    <td style="width:80%;">
+                        <table>
+                            
+                            <tr>
+                                <apex:repeat value="{!achDetails.emiStartDate}" var="emiDate">
+                        			<td style="width:9%; height:10px; border: 1px solid #bbbbbb; color:#222; text-align:center;">{!emiDate}</td>
+                    			</apex:repeat>
+                            </tr>
+                        </table> 
+                    </td>
+                </tr>
+            </table>
+            <table style="width:100%; margin-bottom:0.25%">
+                <tr>
+                    <td style="width:5%;"> 
+                        To 
+                    </td>
+                    <td style="width:80%">
+                        <table>
+                            <tr>
+                                <apex:repeat value="{!achDetails.emiEndDate}" var="endDate">
+                        			<td style="width:9%; height:10px; border:1px solid #bbbbbb; color:#222; text-align:center;">{!endDate}</td>
+                    			</apex:repeat>
+                            </tr>
+                        </table> 
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-bottom:0.25%;">
+                <tr> 
+                   
+                    <td style="width:35%"></td>
+                    <td class="signatureColumn"> _______________________
+                    </td>
+                    <td class="signatureColumn"> _______________________
+                    </td>
+                    <td class="signatureColumn"> _______________________
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-top:-4px;">
+                <tr>
+                    <td style="width:15%">
+                        Phone No.
+                    </td>
+                    <td style="width:20%; border: 1px solid #bbbbbb; border-collapse:collapse;">  
+                       {!achDetails.applicantMobileNumber} 
+                    </td> 
+                    <td class="widthClass">1</td>
+                    <td class="nameColumn"><u>{!achDetails.applicantName}</u></td>
+                    <td class="widthClass">2</td>
+                    <td class="nameColumn">_______________________ </td>
+                    <td class="widthClass">3</td>
+                    <td class="nameColumn">_______________________ </td>
+                </tr>
+            </table> 
+        </div>
+    </body> 
+</apex:page>

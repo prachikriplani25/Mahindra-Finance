@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opportunity_Team_Member_Trigger__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field to control the execution of OpportunityTeamMember Trigger trigger</description>
+    <label>Opportunity Team Member Trigger</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

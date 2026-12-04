@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Application__c</fullName>
+    <description>This field indicates Master Detail Relationship with Opportunity Object</description>
+    <label>Loan Application</label>
+    <referenceTo>Opportunity</referenceTo>
+    <relationshipLabel>Parent/Child Contract Details</relationshipLabel>
+    <relationshipName>Parent_Child_Contract_Details</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

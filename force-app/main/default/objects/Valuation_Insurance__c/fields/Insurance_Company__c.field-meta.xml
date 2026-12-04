@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insurance_Company__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Field created as part of a CR to replace the existing Insurance Company Name text field so that the values are master driven in FOS as well as SFDC - Created under MT-7070</description>
+    <label>Insurance Company</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>Generic_Master__c.Type__c</field>
+            <operation>equals</operation>
+            <value>Insurance_Company_Master</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Generic_Master__c</referenceTo>
+    <relationshipLabel>Valuations &amp; Insurances</relationshipLabel>
+    <relationshipName>Valuations_Insurances</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

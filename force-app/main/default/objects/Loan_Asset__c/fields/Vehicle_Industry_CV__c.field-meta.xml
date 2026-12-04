@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vehicle_Industry_CV__c</fullName>
+    <description>This is field is created as part of MT-10995, to store Vehicle Industry CV values</description>
+    <label>Vehicle Industry CV</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agriculture and Allied Industries</fullName>
+                <default>false</default>
+                <label>Agriculture and Allied Industries</label>
+            </value>
+            <value>
+                <fullName>Automobiles &amp; Auto Components</fullName>
+                <default>false</default>
+                <label>Automobiles &amp; Auto Components</label>
+            </value>
+            <value>
+                <fullName>Aviation &amp; Ports</fullName>
+                <default>false</default>
+                <label>Aviation &amp; Ports</label>
+            </value>
+            <value>
+                <fullName>Cement, Metal, Steel etc.</fullName>
+                <default>false</default>
+                <label>Cement, Metal, Steel etc.</label>
+            </value>
+            <value>
+                <fullName>Engineering and Capital Goods</fullName>
+                <default>false</default>
+                <label>Engineering and Capital Goods</label>
+            </value>
+            <value>
+                <fullName>Municipal &amp; Utility Services</fullName>
+                <default>false</default>
+                <label>Municipal &amp; Utility Services</label>
+            </value>
+            <value>
+                <fullName>Mining</fullName>
+                <default>false</default>
+                <label>Mining</label>
+            </value>
+            <value>
+                <fullName>Oil and Gas</fullName>
+                <default>false</default>
+                <label>Oil and Gas</label>
+            </value>
+            <value>
+                <fullName>Infrastructure &amp; Construction</fullName>
+                <default>false</default>
+                <label>Infrastructure &amp; Construction</label>
+            </value>
+            <value>
+                <fullName>Consumer Durables</fullName>
+                <default>false</default>
+                <label>Consumer Durables</label>
+            </value>
+            <value>
+                <fullName>Ecommerce &amp; logistics</fullName>
+                <default>false</default>
+                <label>Ecommerce &amp; logistics</label>
+            </value>
+            <value>
+                <fullName>Education - Colleges &amp; Schools</fullName>
+                <default>false</default>
+                <label>Education - Colleges &amp; Schools</label>
+            </value>
+            <value>
+                <fullName>Retail &amp; FMCG</fullName>
+                <default>false</default>
+                <label>Retail &amp; FMCG</label>
+            </value>
+            <value>
+                <fullName>Healthcare &amp; Pharmaceuticals</fullName>
+                <default>false</default>
+                <label>Healthcare &amp; Pharmaceuticals</label>
+            </value>
+            <value>
+                <fullName>Hardware</fullName>
+                <default>false</default>
+                <label>Hardware</label>
+            </value>
+            <value>
+                <fullName>Manufacturing</fullName>
+                <default>false</default>
+                <label>Manufacturing</label>
+            </value>
+            <value>
+                <fullName>Power</fullName>
+                <default>false</default>
+                <label>Power</label>
+            </value>
+            <value>
+                <fullName>Railways</fullName>
+                <default>false</default>
+                <label>Railways</label>
+            </value>
+            <value>
+                <fullName>Banking &amp; Financial Services</fullName>
+                <default>false</default>
+                <label>Banking &amp; Financial Services</label>
+            </value>
+            <value>
+                <fullName>IT/BPO/KPO Service</fullName>
+                <default>false</default>
+                <label>IT/BPO/KPO Service</label>
+            </value>
+            <value>
+                <fullName>Textile</fullName>
+                <default>false</default>
+                <label>Textile</label>
+            </value>
+            <value>
+                <fullName>Media and Entertainment</fullName>
+                <default>false</default>
+                <label>Media and Entertainment</label>
+            </value>
+            <value>
+                <fullName>Real Estate</fullName>
+                <default>false</default>
+                <label>Real Estate</label>
+            </value>
+            <value>
+                <fullName>Renewable Energy</fullName>
+                <default>false</default>
+                <label>Renewable Energy</label>
+            </value>
+            <value>
+                <fullName>Retail</fullName>
+                <default>false</default>
+                <label>Retail</label>
+            </value>
+            <value>
+                <fullName>Telecommunications</fullName>
+                <default>false</default>
+                <label>Telecommunications</label>
+            </value>
+            <value>
+                <fullName>Tourism and Hospitality</fullName>
+                <default>false</default>
+                <label>Tourism and Hospitality</label>
+            </value>
+            <value>
+                <fullName>Passenger Transportation</fullName>
+                <default>false</default>
+                <label>Passenger Transportation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cash_Flow_Details_AI_SendBack_PreDO__c</fullName>
+    <description>This field is created as part of MT-10973. This field will hold Send Back information from AI for Cash Flow Details section on loan application (Pre-DO).</description>
+    <label>Cash Flow Details AI Send Back (Pre-DO)</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>Processing Charges</fullName>
+                <default>false</default>
+                <label>Processing Charges</label>
+            </value>
+            <value>
+                <fullName>Documentation Charges</fullName>
+                <default>false</default>
+                <label>Documentation Charges</label>
+            </value>
+            <value>
+                <fullName>Stamp Duty Fee</fullName>
+                <default>false</default>
+                <label>Stamp Duty Fee</label>
+            </value>
+            <value>
+                <fullName>MLS Premium</fullName>
+                <default>false</default>
+                <label>MLS Premium</label>
+            </value>
+            <value>
+                <fullName>MAS Premium</fullName>
+                <default>false</default>
+                <label>MAS Premium</label>
+            </value>
+            <value>
+                <fullName>Advance EMI</fullName>
+                <default>false</default>
+                <label>Advance EMI</label>
+            </value>
+            <value>
+                <fullName>Additional</fullName>
+                <default>false</default>
+                <label>Additional</label>
+            </value>
+            <value>
+                <fullName>Total Cash Flow</fullName>
+                <default>false</default>
+                <label>Total Cash Flow</label>
+            </value>
+            <value>
+                <fullName>Cash Flow Collectible</fullName>
+                <default>false</default>
+                <label>Cash Flow Collectible</label>
+            </value>
+            <value>
+                <fullName>Total IHM</fullName>
+                <default>false</default>
+                <label>Total IHM</label>
+            </value>
+            <value>
+                <fullName>RC Deposit Charges</fullName>
+                <default>false</default>
+                <label>RC Deposit Charges</label>
+            </value>
+            <value>
+                <fullName>Valuation Charges</fullName>
+                <default>false</default>
+                <label>Valuation Charges</label>
+            </value>
+            <value>
+                <fullName>Motor Vehicle Insurance</fullName>
+                <default>false</default>
+                <label>Motor Vehicle Insurance</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

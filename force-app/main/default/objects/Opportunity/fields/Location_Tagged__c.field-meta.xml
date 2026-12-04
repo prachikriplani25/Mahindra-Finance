@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Location_Tagged__c</fullName>
+    <description>This field is used for the FCU vendor and values will be captured from screen flow</description>
+    <label>Location Tagged</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Within City Limits</fullName>
+                <default>false</default>
+                <label>Within City Limits</label>
+            </value>
+            <value>
+                <fullName>OGL 1</fullName>
+                <default>false</default>
+                <label>OGL 1</label>
+            </value>
+            <value>
+                <fullName>OGL 2</fullName>
+                <default>false</default>
+                <label>OGL 2</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

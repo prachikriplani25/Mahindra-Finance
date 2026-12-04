@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>GreenScoreCard_Green__c</fullName>
+    <description>This formula checks if the loan application&apos;s scorecard is Green, which helps sort the list view.</description>
+    <externalId>false</externalId>
+    <formula>IF((ISBLANK(Green_Scorecard__c) &amp;&amp; CreatedDate &lt; DATETIMEVALUE(&apos;2026-09-22 21:00:00&apos;)),
+  IF(TEXT(StageName) = &apos;Sanction&apos; &amp;&amp; 
+     TEXT(Sub_Stage__c) = &apos;Deviation&apos; &amp;&amp;
+     TEXT(Approval_Status__c) != &apos;Approved&apos; &amp;&amp; TEXT(Approval_Status__c) != &apos;Rejected&apos;, 
+     &apos;Others&apos;, 
+     &apos;&apos;
+  ),
+  IF(Green_Scorecard__c = &apos;Green&apos;, &apos;Green&apos;, &apos;Non-Green&apos;)
+)</formula>
+    <label>Green Priority</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

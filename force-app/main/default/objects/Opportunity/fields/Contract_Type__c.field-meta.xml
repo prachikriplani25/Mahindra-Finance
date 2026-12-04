@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Type__c</fullName>
+    <label>Contract Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>New</fullName>
+                <default>false</default>
+                <label>New</label>
+            </value>
+            <value>
+                <fullName>3</fullName>
+                <default>false</default>
+                <label>Refinance</label>
+            </value>
+            <value>
+                <fullName>2</fullName>
+                <default>false</default>
+                <label>USED</label>
+            </value>
+            <value>
+                <fullName>4</fullName>
+                <default>false</default>
+                <label>SECOND HAND</label>
+            </value>
+            <value>
+                <fullName>Sale_Purchase</fullName>
+                <default>false</default>
+                <label>Sale Purchase</label>
+            </value>
+            <value>
+                <fullName>External_Refinance</fullName>
+                <default>false</default>
+                <label>External Refinance</label>
+            </value>
+            <value>
+                <fullName>Internal_BT_Refinance</fullName>
+                <default>false</default>
+                <label>Internal Balance Transfer / Refinance</label>
+            </value>
+            <value>
+                <fullName>XPL</fullName>
+                <default>false</default>
+                <label>XPL</label>
+            </value>
+            <value>
+                <fullName>SALPL</fullName>
+                <default>false</default>
+                <label>SAL PL</label>
+            </value>
+            <value>
+                <fullName>1</fullName>
+                <default>false</default>
+                <label>New/Old</label>
+            </value>
+            <value>
+                <fullName>Suvidha PQ</fullName>
+                <default>false</default>
+                <label>Suvidha PQ</label>
+            </value>
+            <value>
+                <fullName>PQXPL</fullName>
+                <default>false</default>
+                <label>PQXPL</label>
+            </value>
+            <value>
+                <fullName>SuvidhaPQ</fullName>
+                <default>false</default>
+                <label>SuvidhaPQ</label>
+            </value>
+            <value>
+                <fullName>SUVIDHA_PQ</fullName>
+                <default>false</default>
+                <label>SUVIDHA_PQ</label>
+            </value>
+            <value>
+                <fullName>SALPL_Web</fullName>
+                <default>false</default>
+                <label>SALPL Web</label>
+            </value>
+            <value>
+                <fullName>EPL</fullName>
+                <default>false</default>
+                <label>EPL</label>
+            </value>
+            <value>
+                <fullName>New Funding</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Funding</label>
+            </value>
+            <value>
+                <fullName>Top-up</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Top-up</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

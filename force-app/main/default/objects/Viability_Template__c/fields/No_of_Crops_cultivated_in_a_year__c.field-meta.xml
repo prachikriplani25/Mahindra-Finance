@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_of_Crops_cultivated_in_a_year__c</fullName>
+    <description>This field is used to capture the No of Crops cultivated in a year</description>
+    <externalId>false</externalId>
+    <label>No Of Crops Cultivated (In A year)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Loan_Application_Fields_Changes</fullName>
+    <active>true</active>
+    <description>This Validation rule is to block Update in required fields in FCU</description>
+    <errorConditionFormula>IF( ByPassValidationRule__c , FALSE,IF( AND(NOT($Setup.Bypass_Validation_Rules__c.FCU_Loan_Application_Validation_Rules__c),OR(RecordType.DeveloperName ==&apos;OneApp&apos;,RecordType.DeveloperName ==&apos;Vehicle_Loan&apos;), OR($Profile.Name ==&apos;FCU OneApp Salesforce User&apos;, $Profile.Name ==&apos;FCU Portal User&apos;)), OR(ISCHANGED(Lead_Id__c), ISCHANGED(Branch__c), ISCHANGED(BE_Code__c), ISCHANGED(MMFSL_Executive_Name__c), ISCHANGED(DateTimeCreated__c), ISCHANGED(StageName), ISCHANGED(Sub_Stage__c), ISCHANGED(Name), ISCHANGED(Application_Id__c)), false))</errorConditionFormula>
+    <errorMessage>APP-ERR01-FCU: Lead Id, Branch, BE Code, MMFSL Executive Name, Loan Created Date, Stage, Sub Stage, Loan Application Name, Application Id fields are not allowed to be edited.</errorMessage>
+</ValidationRule>

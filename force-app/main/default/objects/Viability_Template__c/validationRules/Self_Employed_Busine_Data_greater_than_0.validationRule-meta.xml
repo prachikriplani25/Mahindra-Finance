@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Self_Employed_Busine_Data_greater_than_0</fullName>
+    <active>false</active>
+    <description>To validate if the value is greater than 0</description>
+    <errorConditionFormula>AND(
+ISPICKVAL(Customer_Segment_Type__c, &apos;SelfEmployedBusiness&apos;),
+NOT( $Setup.Bypass_Validation_Rules__c.Viability_Template_Validation_Rules__c
+),
+OR(
+Gross_Obligations__c &lt;= 0 ,
+Gross_Income_Self_Employed__c &lt;= 0,
+Net_Annual_Income_Self_Employed__c &lt; 0 
+
+)
+)</errorConditionFormula>
+    <errorMessage>VT-ERR-02 : Gross Obligations, Gross Income  and Net Income cannot be less than 0 or equal to 0</errorMessage>
+</ValidationRule>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This permission set provide access to VF Pages to FCU users</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>FCU OneApp VF Page Access</label>
+    <pageAccesses>
+        <apexPage>DocumentViewer</apexPage>
+        <enabled>true</enabled>
+    </pageAccesses>
+    <pageAccesses>
+        <apexPage>DocumentViewerHtmlPage</apexPage>
+        <enabled>true</enabled>
+    </pageAccesses>
+    <pageAccesses>
+        <apexPage>FCUDocumentView</apexPage>
+        <enabled>true</enabled>
+    </pageAccesses>
+    <pageAccesses>
+        <apexPage>LoanApplicationForm</apexPage>
+        <enabled>true</enabled>
+    </pageAccesses>
+</PermissionSet>

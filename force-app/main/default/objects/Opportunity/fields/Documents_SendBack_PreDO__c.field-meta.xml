@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Documents_SendBack_PreDO__c</fullName>
+    <description>This field is created as part of UDBTEY-8950. This field will hold documents send back for Pre-DO Stage.</description>
+    <label>Documents Send Back</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>Application Form</fullName>
+                <default>false</default>
+                <label>Application Form</label>
+            </value>
+            <value>
+                <fullName>Sanction Letter</fullName>
+                <default>false</default>
+                <label>Sanction Letter</label>
+            </value>
+            <value>
+                <fullName>Loan Agreement</fullName>
+                <default>false</default>
+                <label>Loan Agreement</label>
+            </value>
+            <value>
+                <fullName>Signature Verification proof</fullName>
+                <default>false</default>
+                <label>Signature Verification proof</label>
+            </value>
+            <value>
+                <fullName>ACH form</fullName>
+                <default>false</default>
+                <label>ACH form</label>
+            </value>
+            <value>
+                <fullName>Docket</fullName>
+                <default>false</default>
+                <label>Docket</label>
+            </value>
+            <value>
+                <fullName>MMR</fullName>
+                <default>false</default>
+                <label>MMR</label>
+            </value>
+            <value>
+                <fullName>Physical ACH Mandate</fullName>
+                <default>false</default>
+                <label>Physical ACH Mandate</label>
+            </value>
+            <value>
+                <fullName>Post Dated Cheque</fullName>
+                <default>false</default>
+                <label>Post Dated Cheque</label>
+            </value>
+            <value>
+                <fullName>Security Post Dated Cheque</fullName>
+                <default>false</default>
+                <label>Security Post Dated Cheque</label>
+            </value>
+            <value>
+                <fullName>RTO Kit</fullName>
+                <default>false</default>
+                <label>RTO Kit</label>
+            </value>
+            <value>
+                <fullName>FI Report - Current Address</fullName>
+                <default>false</default>
+                <label>FI Report - Current Address</label>
+            </value>
+            <value>
+                <fullName>FI Report - Permanent Address</fullName>
+                <default>false</default>
+                <label>FI Report - Permanent Address</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

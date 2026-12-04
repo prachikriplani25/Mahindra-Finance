@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Previous_Record_Update__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field signifies whether the value to be fetched from the New record to Old record</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Previous Record Update ?</label>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Viability_Parameter__c</fullName>
+    <description>This field is used to capture the Viability Parameter</description>
+    <label>Viability Parameter</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>KMS</fullName>
+                <default>false</default>
+                <label>KMS</label>
+            </value>
+            <value>
+                <fullName>Hours</fullName>
+                <default>false</default>
+                <label>Hours</label>
+            </value>
+            <value>
+                <fullName>Trip</fullName>
+                <default>false</default>
+                <label>Trip</label>
+            </value>
+            <value>
+                <fullName>Acres</fullName>
+                <default>false</default>
+                <label>Acres</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

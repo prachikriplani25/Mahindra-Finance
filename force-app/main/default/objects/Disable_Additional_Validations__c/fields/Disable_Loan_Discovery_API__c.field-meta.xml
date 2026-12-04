@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_Loan_Discovery_API__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This setting is used to Enable/Disable the Loan Discovery API</description>
+    <inlineHelpText>This setting is used to Enable/Disable the Loan Discovery API</inlineHelpText>
+    <label>Disable Loan Discovery API</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

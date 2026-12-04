@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>View_Document__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( NOT( ISBLANK(DMS_Identifier__c ) ) , If(ISPickval(Content_Type__c,&apos;text/html&apos;), HYPERLINK(LEFT($Api.Partner_Server_URL_260, FIND( &apos;/services&apos;, $Api.Partner_Server_URL_260))+&apos;apex/DocumentViewerHtmlPage?id=&apos;+Id,&quot;Click Here&quot;,&quot;_blank&quot;), HYPERLINK(LEFT($Api.Partner_Server_URL_260, FIND( &apos;/services&apos;, $Api.Partner_Server_URL_260))+&apos;apex/DocumentViewer?recordId=&apos;+Id,&quot;Click Here&quot;,&quot;_blank&quot;)), IF( NOT( ISBLANK(GCP_Identifier__c ) ) , If(ISPickval(Content_Type__c,&apos;text/html&apos;), HYPERLINK(LEFT($Api.Partner_Server_URL_260, FIND( &apos;/services&apos;, $Api.Partner_Server_URL_260))+&apos;apex/DocumentViewerHtmlPage?id=&apos;+Id,&quot;Click Here&quot;,&quot;_blank&quot;), HYPERLINK(LEFT($Api.Partner_Server_URL_260, FIND( &apos;/services&apos;, $Api.Partner_Server_URL_260))+&apos;apex/DocumentViewer?recordId=&apos;+Id,&quot;Click Here&quot;,&quot;_blank&quot;)),&apos;&apos;))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>View Document</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

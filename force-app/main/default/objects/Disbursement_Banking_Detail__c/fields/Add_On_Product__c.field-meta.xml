@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Add_On_Product__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This is used to store related banking details for add-on</description>
+    <label>Add-On Product</label>
+    <referenceTo>Add_On_Product__c</referenceTo>
+    <relationshipLabel>Disbursement Banking Details</relationshipLabel>
+    <relationshipName>Disbursement_Banking_Details</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Mitigant_Remarks_Length</fullName>
+    <active>true</active>
+    <description>Restricts Mitigant Remarks to the configurable character limit stored in App Constant Metadata (Mitigant_Remarks_Max_Length).</description>
+    <errorConditionFormula>AND(
+    NOT($Setup.Bypass_Validation_Rules__c.DeviationsConditions_Validation_Rules__c),
+    NOT(ISBLANK(Mitigant_Remarks__c)),
+    LEN(Mitigant_Remarks__c) &gt; VALUE($CustomMetadata.App_Constants__mdt.Mitigant_Remarks_Max_Length.Value__c)
+)</errorConditionFormula>
+    <errorMessage>DC-ERR-3: Mitigant Remarks has exceeded the maximum allowed limit of 200 characters. Please shorten the remarks to proceed.</errorMessage>
+</ValidationRule>

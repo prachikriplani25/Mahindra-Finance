@@ -1,0 +1,650 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Type__c</fullName>
+    <description>This field is used to capture further information related to Income source</description>
+    <label>Customer Sub-Segment</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Pensionr</fullName>
+                <default>false</default>
+                <label>Pensioner</label>
+            </value>
+            <value>
+                <fullName>Doctor</fullName>
+                <default>false</default>
+                <label>Doctor</label>
+            </value>
+            <value>
+                <fullName>CACSCWA</fullName>
+                <default>false</default>
+                <label>CA/CS/ICWA</label>
+            </value>
+            <value>
+                <fullName>Engineer</fullName>
+                <default>false</default>
+                <label>Engineer</label>
+            </value>
+            <value>
+                <fullName>Advocate</fullName>
+                <default>false</default>
+                <label>Advocate</label>
+            </value>
+            <value>
+                <fullName>Arcitect</fullName>
+                <default>false</default>
+                <label>Architect</label>
+            </value>
+            <value>
+                <fullName>Trader</fullName>
+                <default>false</default>
+                <label>Trader</label>
+            </value>
+            <value>
+                <fullName>Manftrer</fullName>
+                <default>false</default>
+                <label>Manufacturer</label>
+            </value>
+            <value>
+                <fullName>Serprovi</fullName>
+                <default>false</default>
+                <label>Service Provider</label>
+            </value>
+            <value>
+                <fullName>NIP</fullName>
+                <default>false</default>
+                <label>NIP</label>
+            </value>
+            <value>
+                <fullName>FarmerLO</fullName>
+                <default>false</default>
+                <label>Farmer(Land Owner)</label>
+            </value>
+            <value>
+                <fullName>FarmerRL</fullName>
+                <default>false</default>
+                <label>Farmer(Rented Land)</label>
+            </value>
+            <value>
+                <fullName>Dairy</fullName>
+                <default>false</default>
+                <label>Dairy</label>
+            </value>
+            <value>
+                <fullName>Fishery</fullName>
+                <default>false</default>
+                <label>Fishery</label>
+            </value>
+            <value>
+                <fullName>Poultry</fullName>
+                <default>false</default>
+                <label>Poultry</label>
+            </value>
+            <value>
+                <fullName>Aliedser</fullName>
+                <default>false</default>
+                <label>Allied services</label>
+            </value>
+            <value>
+                <fullName>DCO</fullName>
+                <default>false</default>
+                <label>DCO</label>
+            </value>
+            <value>
+                <fullName>FTB</fullName>
+                <default>false</default>
+                <label>FTB</label>
+            </value>
+            <value>
+                <fullName>Retail</fullName>
+                <default>false</default>
+                <label>Retail</label>
+            </value>
+            <value>
+                <fullName>Stratgic</fullName>
+                <default>false</default>
+                <label>Strategic</label>
+            </value>
+            <value>
+                <fullName>Othersal</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Police</fullName>
+                <default>false</default>
+                <label>Police</label>
+            </value>
+            <value>
+                <fullName>POEmp</fullName>
+                <default>false</default>
+                <label>Post Office Employee</label>
+            </value>
+            <value>
+                <fullName>Unorgsec</fullName>
+                <default>false</default>
+                <label>Unorganised Sector Employee</label>
+            </value>
+            <value>
+                <fullName>DlrEmp</fullName>
+                <default>false</default>
+                <label>Dealer Employee</label>
+            </value>
+            <value>
+                <fullName>MMGEmp</fullName>
+                <default>false</default>
+                <label>M&amp;M Group Employee</label>
+            </value>
+            <value>
+                <fullName>MMFSLEMP</fullName>
+                <default>false</default>
+                <label>MMFSL Employee</label>
+            </value>
+            <value>
+                <fullName>TRNGOEMP</fullName>
+                <default>false</default>
+                <label>Trust/NGO Employee</label>
+            </value>
+            <value>
+                <fullName>Othprof</fullName>
+                <default>false</default>
+                <label>Others Professional</label>
+            </value>
+            <value>
+                <fullName>StockBr</fullName>
+                <default>false</default>
+                <label>Stock Broker</label>
+            </value>
+            <value>
+                <fullName>BMSupplr</fullName>
+                <default>false</default>
+                <label>Building/Construction Material Supplier</label>
+            </value>
+            <value>
+                <fullName>REAgent</fullName>
+                <default>false</default>
+                <label>Real Estate Builder/Agent</label>
+            </value>
+            <value>
+                <fullName>TourTOpe</fullName>
+                <default>false</default>
+                <label>Tours and travel operator</label>
+            </value>
+            <value>
+                <fullName>Agency</fullName>
+                <default>false</default>
+                <label>Agency</label>
+            </value>
+            <value>
+                <fullName>Contrctr</fullName>
+                <default>false</default>
+                <label>Contractor</label>
+            </value>
+            <value>
+                <fullName>Minning</fullName>
+                <default>false</default>
+                <label>Minning</label>
+            </value>
+            <value>
+                <fullName>Shopownr</fullName>
+                <default>false</default>
+                <label>Shop Owner</label>
+            </value>
+            <value>
+                <fullName>Transprt</fullName>
+                <default>false</default>
+                <label>Transporter</label>
+            </value>
+            <value>
+                <fullName>Rentownr</fullName>
+                <default>false</default>
+                <label>Rent Owner</label>
+            </value>
+            <value>
+                <fullName>Moneylnd</fullName>
+                <default>false</default>
+                <label>Money Lender</label>
+            </value>
+            <value>
+                <fullName>HoWife</fullName>
+                <default>false</default>
+                <label>Housewife</label>
+            </value>
+            <value>
+                <fullName>Student</fullName>
+                <default>false</default>
+                <label>Student</label>
+            </value>
+            <value>
+                <fullName>LSFarmer</fullName>
+                <default>false</default>
+                <label>Live Stock (Animal) Farmer</label>
+            </value>
+            <value>
+                <fullName>OthrAgri</fullName>
+                <default>false</default>
+                <label>Other Agri Profile</label>
+            </value>
+            <value>
+                <fullName>CashSal</fullName>
+                <default>false</default>
+                <label>Cash Salaried</label>
+            </value>
+            <value>
+                <fullName>SalCart</fullName>
+                <default>false</default>
+                <label>Salary Certificate</label>
+            </value>
+            <value>
+                <fullName>NoProof</fullName>
+                <default>false</default>
+                <label>Salary proof not available but salary credits in bank statement</label>
+            </value>
+            <value>
+                <fullName>GovtEmp</fullName>
+                <default>false</default>
+                <label>Govt Employee</label>
+            </value>
+            <value>
+                <fullName>PvtEmp</fullName>
+                <default>false</default>
+                <label>Corporate/Private Employee</label>
+            </value>
+            <value>
+                <fullName>OtherBus</fullName>
+                <default>false</default>
+                <label>Others Business</label>
+            </value>
+            <value>
+                <fullName>OthersEP</fullName>
+                <default>false</default>
+                <label>Others Earn And Pay</label>
+            </value>
+            <value>
+                <fullName>UNSECAGY</fullName>
+                <default>false</default>
+                <label>Unregistered Security Agencies</label>
+            </value>
+            <value>
+                <fullName>COLLAGCY</fullName>
+                <default>false</default>
+                <label>Collection Agency</label>
+            </value>
+            <value>
+                <fullName>ARMDLR</fullName>
+                <default>false</default>
+                <label>Arms Dealer</label>
+            </value>
+            <value>
+                <fullName>POLTCN</fullName>
+                <default>false</default>
+                <label>Politician</label>
+            </value>
+            <value>
+                <fullName>LCLPVFN</fullName>
+                <default>false</default>
+                <label>Local private financier</label>
+            </value>
+            <value>
+                <fullName>RTOAGNT</fullName>
+                <default>false</default>
+                <label>RTO Agent</label>
+            </value>
+            <value>
+                <fullName>MLTMRK</fullName>
+                <default>false</default>
+                <label>Multi level Marketing</label>
+            </value>
+            <value>
+                <fullName>PLCNIPS</fullName>
+                <default>false</default>
+                <label>Police - Non IPS</label>
+            </value>
+            <value>
+                <fullName>STNDBTH</fullName>
+                <default>false</default>
+                <label>Standalone STD/PCO/Xerox booth</label>
+            </value>
+            <value>
+                <fullName>STMPVSEC</fullName>
+                <default>false</default>
+                <label>Small time private security agency</label>
+            </value>
+            <value>
+                <fullName>SMNBCAGY</fullName>
+                <default>false</default>
+                <label>Small non-branded courier agency</label>
+            </value>
+            <value>
+                <fullName>FRINAGCY</fullName>
+                <default>false</default>
+                <label>Freash insurance agent of Private insurance co</label>
+            </value>
+            <value>
+                <fullName>COMAGNT</fullName>
+                <default>false</default>
+                <label>Commission agent</label>
+            </value>
+            <value>
+                <fullName>EMDSADLR</fullName>
+                <default>false</default>
+                <label>Employee of DSA/Dealer</label>
+            </value>
+            <value>
+                <fullName>ADHSPCRT</fullName>
+                <default>false</default>
+                <label>Advocate except High/Supremen court</label>
+            </value>
+            <value>
+                <fullName>MDJOURN</fullName>
+                <default>false</default>
+                <label>Media journalist/Reporter/Editor</label>
+            </value>
+            <value>
+                <fullName>HMGUARD</fullName>
+                <default>false</default>
+                <label>Home Guard</label>
+            </value>
+            <value>
+                <fullName>LTTRYSLR</fullName>
+                <default>false</default>
+                <label>Lottery seller</label>
+            </value>
+            <value>
+                <fullName>FRORSTER</fullName>
+                <default>false</default>
+                <label>Forester</label>
+            </value>
+            <value>
+                <fullName>CBLTVOPR</fullName>
+                <default>false</default>
+                <label>Cable TV Operator</label>
+            </value>
+            <value>
+                <fullName>LCLMBPVN</fullName>
+                <default>false</default>
+                <label>Local mobile phone vendor</label>
+            </value>
+            <value>
+                <fullName>BARLQRON</fullName>
+                <default>false</default>
+                <label>Bar/Liquor shop owner</label>
+            </value>
+            <value>
+                <fullName>LDSBTY</fullName>
+                <default>false</default>
+                <label>Ladies beauty parlor</label>
+            </value>
+            <value>
+                <fullName>SRVNTCOK</fullName>
+                <default>false</default>
+                <label>Servant/cook/sweeper, etc</label>
+            </value>
+            <value>
+                <fullName>EMPPRP</fullName>
+                <default>false</default>
+                <label>Employee of Proprietorship</label>
+            </value>
+            <value>
+                <fullName>EMPLP</fullName>
+                <default>false</default>
+                <label>Employee of Partnership/LLP firm</label>
+            </value>
+            <value>
+                <fullName>NONE</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>CHARACC</fullName>
+                <default>false</default>
+                <label>Chartered Accountant</label>
+            </value>
+            <value>
+                <fullName>COMPSEC</fullName>
+                <default>false</default>
+                <label>Company Secretary</label>
+            </value>
+            <value>
+                <fullName>DRVRCMOW</fullName>
+                <default>false</default>
+                <label>Driver Cum Owner</label>
+            </value>
+            <value>
+                <fullName>BLLNJEWL</fullName>
+                <default>false</default>
+                <label>Bullion/Gold Jewellery</label>
+            </value>
+            <value>
+                <fullName>FAMER</fullName>
+                <default>false</default>
+                <label>Farmer</label>
+            </value>
+            <value>
+                <fullName>RBRFARM</fullName>
+                <default>false</default>
+                <label>Rubber Farming</label>
+            </value>
+            <value>
+                <fullName>SERCLTR</fullName>
+                <default>false</default>
+                <label>Sericulture</label>
+            </value>
+            <value>
+                <fullName>OTHALAGP</fullName>
+                <default>false</default>
+                <label>Other Allied Agri Profile</label>
+            </value>
+            <value>
+                <fullName>ALAGCLT</fullName>
+                <default>false</default>
+                <label>Allied Agriculturist</label>
+            </value>
+            <value>
+                <fullName>INVSTR</fullName>
+                <default>false</default>
+                <label>Investor</label>
+            </value>
+            <value>
+                <fullName>FLTOPRSM</fullName>
+                <default>false</default>
+                <label>Fleet Operator - Small</label>
+            </value>
+            <value>
+                <fullName>FLTOPRME</fullName>
+                <default>false</default>
+                <label>Fleet Operator - Medium</label>
+            </value>
+            <value>
+                <fullName>FLTOPRLA</fullName>
+                <default>false</default>
+                <label>Fleet Operator - Large</label>
+            </value>
+            <value>
+                <fullName>URSECAGY</fullName>
+                <default>false</default>
+                <label>Unregistered Security Agencies (SEB)</label>
+            </value>
+            <value>
+                <fullName>COLNAGCY</fullName>
+                <default>false</default>
+                <label>Collection Agency (SEB)</label>
+            </value>
+            <value>
+                <fullName>ARMDELR</fullName>
+                <default>false</default>
+                <label>Arms Dealer (SEB)</label>
+            </value>
+            <value>
+                <fullName>LCLPVFNC</fullName>
+                <default>false</default>
+                <label>Local private financier (SEB)</label>
+            </value>
+            <value>
+                <fullName>RTOAGENT</fullName>
+                <default>false</default>
+                <label>RTO Agent (SEB)</label>
+            </value>
+            <value>
+                <fullName>MLTLVMRK</fullName>
+                <default>false</default>
+                <label>Multi level Marketing (SEB)</label>
+            </value>
+            <value>
+                <fullName>PLCNOIPS</fullName>
+                <default>false</default>
+                <label>Police - Non IPS (SEB)</label>
+            </value>
+            <value>
+                <fullName>STNBOOTH</fullName>
+                <default>false</default>
+                <label>Standalone STD/PCO/Xerox booth (SEB)</label>
+            </value>
+            <value>
+                <fullName>STMPVAGC</fullName>
+                <default>false</default>
+                <label>Small time private security agency (SEB)</label>
+            </value>
+            <value>
+                <fullName>SMBCAGC</fullName>
+                <default>false</default>
+                <label>Small non-branded courier agency (SEB)</label>
+            </value>
+            <value>
+                <fullName>FRINSAGN</fullName>
+                <default>false</default>
+                <label>Freash insurance agent of Private insurance co (SEB)</label>
+            </value>
+            <value>
+                <fullName>COMSNAGN</fullName>
+                <default>false</default>
+                <label>Commission agent (SEB)</label>
+            </value>
+            <value>
+                <fullName>EMPDLR</fullName>
+                <default>false</default>
+                <label>Employee of DSA/Dealer (SEB)</label>
+            </value>
+            <value>
+                <fullName>ADCTHISP</fullName>
+                <default>false</default>
+                <label>Advocate except High/Supremen court (SEB)</label>
+            </value>
+            <value>
+                <fullName>MDJORNL</fullName>
+                <default>false</default>
+                <label>Media journalist/Reporter/Editor (SEB)</label>
+            </value>
+            <value>
+                <fullName>HOMGRD</fullName>
+                <default>false</default>
+                <label>Home Guard (SEB)</label>
+            </value>
+            <value>
+                <fullName>LTRYSLR</fullName>
+                <default>false</default>
+                <label>Lottery seller (SEB)</label>
+            </value>
+            <value>
+                <fullName>FORESTR</fullName>
+                <default>false</default>
+                <label>Forester (SEB)</label>
+            </value>
+            <value>
+                <fullName>CBLTVOP</fullName>
+                <default>false</default>
+                <label>Cable TV Operator (SEB)</label>
+            </value>
+            <value>
+                <fullName>LCLMOBIL</fullName>
+                <default>false</default>
+                <label>Local mobile phone vendor (SEB)</label>
+            </value>
+            <value>
+                <fullName>BRLQR</fullName>
+                <default>false</default>
+                <label>Bar/Liquor shop owner (SEB)</label>
+            </value>
+            <value>
+                <fullName>LDBTYPLR</fullName>
+                <default>false</default>
+                <label>Ladies beauty parlor (SEB)</label>
+            </value>
+            <value>
+                <fullName>SRVNTSW</fullName>
+                <default>false</default>
+                <label>Servant/cook/sweeper, etc (SEB)</label>
+            </value>
+            <value>
+                <fullName>NNE</fullName>
+                <default>false</default>
+                <label>None (SEB)</label>
+            </value>
+            <value>
+                <fullName>DOCTR</fullName>
+                <default>false</default>
+                <label>Doctor (Salaried)</label>
+            </value>
+            <value>
+                <fullName>CACSICWA</fullName>
+                <default>false</default>
+                <label>CA/CS/ICWA (Salaried)</label>
+            </value>
+            <value>
+                <fullName>ENGGINR</fullName>
+                <default>false</default>
+                <label>Engineer (Salaried)</label>
+            </value>
+            <value>
+                <fullName>ADVOCT</fullName>
+                <default>false</default>
+                <label>Advocate (Salaried)</label>
+            </value>
+            <value>
+                <fullName>ARCHTCT</fullName>
+                <default>false</default>
+                <label>Architect (Salaried)</label>
+            </value>
+            <value>
+                <fullName>OTHERPRO</fullName>
+                <default>false</default>
+                <label>Others Professional (Salaried)</label>
+            </value>
+            <value>
+                <fullName>Pensionn</fullName>
+                <default>false</default>
+                <label>Pensioner (SEB)</label>
+            </value>
+            <value>
+                <fullName>EMPPROP</fullName>
+                <default>false</default>
+                <label>Employee of Proprietorship (SEB)</label>
+            </value>
+            <value>
+                <fullName>EMPLLP</fullName>
+                <default>false</default>
+                <label>Employee of Partnership/LLP firm (SEB)</label>
+            </value>
+            <value>
+                <fullName>PLTCN</fullName>
+                <default>false</default>
+                <label>Politician (SEB)</label>
+            </value>
+            <value>
+                <fullName>FTU</fullName>
+                <default>false</default>
+                <label>FTU</label>
+            </value>
+            <value>
+                <fullName>FLTOPR</fullName>
+                <default>false</default>
+                <label>Fleet Operator</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Physical_Signed__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is created as part of UDBTEY-3223, it stores whether this document is physically signed and will be sent from FOS. Used in both PV,Sole Prop</description>
+    <label>Is Physical Signed?</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

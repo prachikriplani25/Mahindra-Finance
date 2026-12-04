@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Employment_Income_Details_SendBack__c</fullName>
+    <description>This field is Created as part of UDBTEY-1874.This field will have send back picklist values for Employment/Income Details</description>
+    <label>Employment/Income Details Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>Land_Holding_In_Applicant_Name__c</fullName>
+                <default>false</default>
+                <label>Land Holding Applicant&apos;s Name (In Acres)</label>
+            </value>
+            <value>
+                <fullName>Land_Holding_in_Family_Name_Acres__c</fullName>
+                <default>false</default>
+                <label>Land Holding In Family&apos;s Name (In Acres)</label>
+            </value>
+            <value>
+                <fullName>Land_Details_in_Acres__c</fullName>
+                <default>false</default>
+                <label>Land Details(in Acres)</label>
+            </value>
+            <value>
+                <fullName>Total_Land_Holding_in_Acres__c</fullName>
+                <default>false</default>
+                <label>Total Land Holding (in Acres)</label>
+            </value>
+            <value>
+                <fullName>Estimated_Yield_quintals_per_acre__c</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Estimated Yield (Quintals Per Acre)</label>
+            </value>
+            <value>
+                <fullName>Gross_Income__c</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Gross Annual Income</label>
+            </value>
+            <value>
+                <fullName>Net_Income__c</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Net Annual Income</label>
+            </value>
+            <value>
+                <fullName>Total_Estimated_Expenses__c</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Total Estimated Expenses</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

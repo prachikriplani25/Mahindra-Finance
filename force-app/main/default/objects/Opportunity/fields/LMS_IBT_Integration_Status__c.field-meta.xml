@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LMS_IBT_Integration_Status__c</fullName>
+    <description>This field is used to capture the IBT Integration API Status.</description>
+    <label>LMS IBT Integration Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Closure API Success</fullName>
+                <default>false</default>
+                <label>Closure API Success</label>
+            </value>
+            <value>
+                <fullName>Closure API Error</fullName>
+                <default>false</default>
+                <label>Closure API Error</label>
+            </value>
+            <value>
+                <fullName>Closure API Not Applicable</fullName>
+                <default>false</default>
+                <label>Closure API Not Applicable</label>
+            </value>
+            <value>
+                <fullName>NOC Hold API Success</fullName>
+                <default>false</default>
+                <label>NOC Hold API Success</label>
+            </value>
+            <value>
+                <fullName>NOC Hold API Error</fullName>
+                <default>false</default>
+                <label>NOC Hold API Error</label>
+            </value>
+            <value>
+                <fullName>NOC Hold API Not Applicable</fullName>
+                <default>false</default>
+                <label>NOC Hold API Not Applicable</label>
+            </value>
+            <value>
+                <fullName>RJV API Success</fullName>
+                <default>false</default>
+                <label>RJV API Success</label>
+            </value>
+            <value>
+                <fullName>RJV API Error</fullName>
+                <default>false</default>
+                <label>RJV API Error</label>
+            </value>
+            <value>
+                <fullName>RJV API Not Applicable</fullName>
+                <default>false</default>
+                <label>RJV API Not Applicable</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

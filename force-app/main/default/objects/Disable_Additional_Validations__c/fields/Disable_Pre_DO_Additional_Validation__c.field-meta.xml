@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_Pre_DO_Additional_Validation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field will disable overall all Pre-DO Additional Validations.</description>
+    <label>Disable Pre-DO Additional Validation</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

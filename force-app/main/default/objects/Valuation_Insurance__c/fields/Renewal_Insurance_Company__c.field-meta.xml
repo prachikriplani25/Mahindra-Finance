@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Renewal_Insurance_Company__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field is created to capture the new details for renewal of Insurance</description>
+    <label>Renewal Insurance Company</label>
+    <referenceTo>Generic_Master__c</referenceTo>
+    <relationshipLabel>Valuations &amp; Insurances (Renewal Insurance Company)</relationshipLabel>
+    <relationshipName>Valuations_Insurances1</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

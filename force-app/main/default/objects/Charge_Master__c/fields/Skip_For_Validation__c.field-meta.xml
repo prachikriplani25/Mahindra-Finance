@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Skip_For_Validation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>When checked, loan charges linked to this charge master are skipped during charge validation.</description>
+    <label>Skip For Validation</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

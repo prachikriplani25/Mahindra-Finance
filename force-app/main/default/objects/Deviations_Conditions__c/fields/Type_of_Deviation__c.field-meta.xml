@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_of_Deviation__c</fullName>
+    <description>This field is created as part of UDBTEY-12335. FOS will send Type of Deviation in this field.</description>
+    <label>Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BRE_DEVIATION</fullName>
+                <default>false</default>
+                <label>BRE Deviation</label>
+            </value>
+            <value>
+                <fullName>CPV_GEO_TAG</fullName>
+                <default>false</default>
+                <label>CPV Geo Tag</label>
+            </value>
+            <value>
+                <fullName>DISBURSEMENT</fullName>
+                <default>false</default>
+                <label>Disbursement</label>
+            </value>
+            <value>
+                <fullName>REPAYMENT_MODE</fullName>
+                <default>false</default>
+                <label>Repayment Mode</label>
+            </value>
+            <value>
+                <fullName>NON_PSL</fullName>
+                <default>false</default>
+                <label>Non-PSL</label>
+            </value>
+            <value>
+                <fullName>DOC_DEVIATION</fullName>
+                <default>false</default>
+                <label>Document Deviation</label>
+            </value>
+            <value>
+                <fullName>DEFERRAL</fullName>
+                <default>false</default>
+                <label>Document Deferral</label>
+            </value>
+            <value>
+                <fullName>NO_MLS</fullName>
+                <default>false</default>
+                <label>MLS Not Added</label>
+            </value>
+            <value>
+                <fullName>NO_MAS</fullName>
+                <default>false</default>
+                <label>MAS Not Added</label>
+            </value>
+            <value>
+                <fullName>NO_BANK_ACCOUNT</fullName>
+                <default>false</default>
+                <label>No Bank Account Available</label>
+            </value>
+            <value>
+                <fullName>HOLD_DISBURSE</fullName>
+                <default>false</default>
+                <label>Hold Disbursement</label>
+            </value>
+            <value>
+                <fullName>ASSET_INSP_DEF</fullName>
+                <default>false</default>
+                <label>Asset Inspection Deferral</label>
+            </value>
+            <value>
+                <fullName>NON_DMT_SEC_PAYOUT</fullName>
+                <default>false</default>
+                <label>Non DMT Secondary Payout</label>
+            </value>
+            <value>
+                <fullName>DMT_DEALER_PAYOUT</fullName>
+                <default>false</default>
+                <label>DMT Dealer Payout</label>
+            </value>
+            <value>
+                <fullName>Manual Deviation</fullName>
+                <default>false</default>
+                <label>Manual Deviation</label>
+            </value>
+            <value>
+                <fullName>GST_NOT_ACTIVE</fullName>
+                <default>false</default>
+                <label>GST_NOT_ACTIVE</label>
+            </value>
+            <value>
+                <fullName>BANK_RATE_DEVIATION</fullName>
+                <default>false</default>
+                <label>Bank Rate Below Threshold</label>
+            </value>
+            <value>
+                <fullName>TAX_FITNESS_VALIDITY_EXPIRED</fullName>
+                <default>false</default>
+                <label>Tax or Fitness Validity expired</label>
+            </value>
+            <value>
+                <fullName>LOAN_DISCOVERY</fullName>
+                <default>false</default>
+                <label>LOAN_DISCOVERY</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

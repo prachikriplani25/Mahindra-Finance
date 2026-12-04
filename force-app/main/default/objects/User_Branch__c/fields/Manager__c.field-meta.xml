@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Manager__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field is created as part of UDBTEY-4136 and will hold the immediate manager record of user</description>
+    <label>Manager</label>
+    <referenceTo>User_Branch__c</referenceTo>
+    <relationshipName>User_Branches</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

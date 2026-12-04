@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Send_Back_Reason__c</fullName>
+    <label>Send Back Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Addition of Co borrower / Guarantor required</fullName>
+                <default>false</default>
+                <label>Addition of Co borrower / Guarantor required</label>
+            </value>
+            <value>
+                <fullName>CIBIL related Clarification /Documentation required</fullName>
+                <default>false</default>
+                <label>CIBIL related Clarification /Documentation required</label>
+            </value>
+            <value>
+                <fullName>Income / Viability sheet not present</fullName>
+                <default>false</default>
+                <label>Income / Viability sheet not present</label>
+            </value>
+            <value>
+                <fullName>FI Report / FI Photos not available</fullName>
+                <default>false</default>
+                <label>FI Report / FI Photos not available</label>
+            </value>
+            <value>
+                <fullName>Changes in Loan, Asset Details or Scheme code</fullName>
+                <default>false</default>
+                <label>Changes in Loan, Asset Details or Scheme code</label>
+            </value>
+            <value>
+                <fullName>Vehicle Quotation / Valuation not available</fullName>
+                <default>false</default>
+                <label>Vehicle Quotation / Valuation not available</label>
+            </value>
+            <value>
+                <fullName>Bank statement</fullName>
+                <default>false</default>
+                <label>Bank statement</label>
+            </value>
+            <value>
+                <fullName>Change in Tenure, LTV or IRR</fullName>
+                <default>false</default>
+                <label>Change in Tenure, LTV or IRR</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Asset Inspection report not filled</fullName>
+                <default>false</default>
+                <label>Asset Inspection report not filled</label>
+            </value>
+            <value>
+                <fullName>Sales- PF changes</fullName>
+                <default>false</default>
+                <label>Sales- PF changes</label>
+            </value>
+            <value>
+                <fullName>Sales- ROI changes</fullName>
+                <default>false</default>
+                <label>Sales- ROI changes</label>
+            </value>
+            <value>
+                <fullName>Sales-Payout Changes</fullName>
+                <default>false</default>
+                <label>Sales-Payout Changes</label>
+            </value>
+            <value>
+                <fullName>Sales-Cross sell Changes</fullName>
+                <default>false</default>
+                <label>Sales-Cross sell Changes</label>
+            </value>
+            <value>
+                <fullName>Sales -Others Send back</fullName>
+                <default>false</default>
+                <label>Sales -Others Send back</label>
+            </value>
+            <value>
+                <fullName>Credit Reject</fullName>
+                <default>false</default>
+                <label>Credit Reject</label>
+            </value>
+            <value>
+                <fullName>Customer not available for tele PD</fullName>
+                <default>false</default>
+                <label>Customer not available for tele PD</label>
+            </value>
+            <value>
+                <fullName>Current salary statement</fullName>
+                <default>false</default>
+                <label>Current salary statement</label>
+            </value>
+            <value>
+                <fullName>Change in address</fullName>
+                <default>false</default>
+                <label>Change in address</label>
+            </value>
+            <value>
+                <fullName>Personal Discussion pending – customer is not contactable</fullName>
+                <default>false</default>
+                <label>Personal Discussion pending – customer is not contactable</label>
+            </value>
+            <value>
+                <fullName>OAS or mailer approval is pending</fullName>
+                <default>false</default>
+                <label>OAS or mailer approval is pending</label>
+            </value>
+            <value>
+                <fullName>Permanent address verification pending</fullName>
+                <default>false</default>
+                <label>Permanent address verification pending</label>
+            </value>
+            <value>
+                <fullName>Data entry change</fullName>
+                <default>false</default>
+                <label>Data entry change</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

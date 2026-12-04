@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesIncludeBosses>true</doesIncludeBosses>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>QC Logical Group 2</name>
+    <queueMembers>
+        <users>
+            <user>kidrat.jagruti@mahindra.com</user>
+        </users>
+    </queueMembers>
+    <queueRoutingConfig>QC_Case_Routing</queueRoutingConfig>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

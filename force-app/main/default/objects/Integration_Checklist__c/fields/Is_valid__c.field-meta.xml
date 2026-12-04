@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_valid__c</fullName>
+    <description>This field will be false when the FCU Sampled status is blank for remaining all the checklist this will be true</description>
+    <formula>IF(ISPICKVAL(Approval__r.Type__c, &quot;OneApp Underwriting&quot;), true, IF(Loan__r.RecordType.DeveloperName ==&apos;OneApp&apos;, IF(ISBLANK(TEXT(Loan__r.FCU_Status__c)),false,true), true))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Is valid</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Document_Checklist</fullName>
+    <active>true</active>
+    <label>FCU Document Checklist</label>
+    <picklistValues>
+        <picklist>Approval_Status__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submitted</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Approving_Authority_Level__c</picklist>
+        <values>
+            <fullName>L1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>L2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>L3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>L4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>L5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>L6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>L7</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Category__c</picklist>
+        <values>
+            <fullName>Asset Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Asset Related Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bank Statements</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bureau Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Business Proof Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CANDO Valuation Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consent Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Photo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Profile Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>External Valuation Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FCU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FD Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Income Assessment Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Income Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Income proof Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Insurance Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KYC Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Loan Related Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PSL Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repayment Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sanction Documents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soft Valuation Report</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Content_Type__c</picklist>
+        <values>
+            <fullName>Doc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Image</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PDf</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>application%2Fpdf</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>image%2Fjpeg</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>image%2Fpng</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>text%2Fhtml</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Deferral_Reason__c</picklist>
+        <values>
+            <fullName>Customer will apply for document %26 provide</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Documents awaited from issuing authority</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Present Documents are expired</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Deviated_Reason__c</picklist>
+        <values>
+            <fullName>Document Not Available</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Document_Generation_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DMS - Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DO QR Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Document Generation - Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Initiated</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Document_Verification_Status__c</picklist>
+        <values>
+            <fullName>Verified Bad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Verified Good</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>FCU_Sampled_Status__c</picklist>
+        <values>
+            <fullName>Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Negative</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Positive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Refer to Credit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Risk Alert</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>FCU_Status__c</picklist>
+        <values>
+            <fullName>Hold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sampled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Screen</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_Password_Protected__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LMS_Status__c</picklist>
+        <values>
+            <fullName>Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Success</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Physical_Copy_Verification_Status__c</picklist>
+        <values>
+            <fullName>Deferred</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Discrepant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not applicable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not received</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Verified</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SPDC_Entry_Checker_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Send Back</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Stage__c</picklist>
+        <values>
+            <fullName>Add eStamp to DMS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Applicants eSign Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Applicants eSign InProgress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Applicants eSign Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Document Generated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Document Generation Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initiated Document Generation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initiated Mahindra Representative eSign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mahindra Representative eSign Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mahindra Representative eSign InProgress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eSign Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eSign to DMS Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eStamp Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eStamp Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eStamp Initiated</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Deferred</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Received</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Verified</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waived</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sub_Category__c</picklist>
+        <values>
+            <fullName>Aadhaar Card</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Additional Address Proof</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Additional Income Proof</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Application Form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Attachment Letter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bank Statement 1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bank statement 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bureau Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Photo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DOB Proof</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DOGH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Declaration Form%28for FD Lien%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drivers License</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Driving License</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EPFO Passbook</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FD Lien Form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FD Receipt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FD lien Letter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Form 60</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Funds transfer %2F cheque transfer confirmation receipt for FD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Income Proof-ITR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Income Proof-Salary slip</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Land Document</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Last 3 Months Salary Slips</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Last 6 Months Bank Statements</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Loan Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MAS Form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MLS Form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MMR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motor Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Name %26 Address Undertaking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OHP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Old RC Copy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PAN Card</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>POA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>POI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Passport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Physical ACH Mandate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proforma Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RC Copy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RTO Kit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sanction Letter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security Post Dated Cheque</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shop %26 Establishment License</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Signature Verification proof</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voter Id</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Uploaded_by__c</picklist>
+        <values>
+            <fullName>Credit User</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales User</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eSign_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DMS - Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eSign - Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eSign - In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eSign Add DMS Failed - Retry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eSign Get DMS Failed - Retry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eSigned - Add to DMS</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eStamp_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DMS - Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eStamp - Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eStamp Add DMS Failed - Retry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eStamp Get DMS Failed - Retry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eStamped - Add to DMS</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

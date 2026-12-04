@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Downward__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field indicate if User is allowed to Select Lower Hierarchy User</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Downward</label>
+    <type>Checkbox</type>
+</CustomField>

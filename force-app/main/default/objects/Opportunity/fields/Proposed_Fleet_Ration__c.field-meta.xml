@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Proposed_Fleet_Ration__c</fullName>
+    <description>This field is a part of User Story DN-278.It calculates the projected percentage of fleet vehicles that will be free of finance, including deemed free vehicles and proposed vehicles, relative to the total projected fleet size.</description>
+    <formula>(Total_Fleet_Free_Of_Finance__c + Deemed_Free_vehicles__c) / (Total_Fleet_Owned__c + Proposed_Vehicles__c)</formula>
+    <label>Proposed Free Fleet Ratio Inc. Proposed</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

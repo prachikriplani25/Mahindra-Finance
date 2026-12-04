@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Stage__c</fullName>
+    <label>Sub Stage</label>
+    <required>true</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>StageName</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Consent Triggered</fullName>
+                <default>false</default>
+                <label>Consent Triggered</label>
+            </value>
+            <value>
+                <fullName>Consent Received</fullName>
+                <default>false</default>
+                <label>Consent Received</label>
+            </value>
+            <value>
+                <fullName>Application Generation</fullName>
+                <default>false</default>
+                <label>Application Generation</label>
+            </value>
+            <value>
+                <fullName>eKYC</fullName>
+                <default>false</default>
+                <label>eKYC</label>
+            </value>
+            <value>
+                <fullName>cKYC</fullName>
+                <default>false</default>
+                <label>cKYC</label>
+            </value>
+            <value>
+                <fullName>Manual KYC</fullName>
+                <default>false</default>
+                <label>Manual KYC</label>
+            </value>
+            <value>
+                <fullName>Data Entry</fullName>
+                <default>false</default>
+                <label>Data Entry</label>
+            </value>
+            <value>
+                <fullName>Dedupe</fullName>
+                <default>false</default>
+                <label>Dedupe</label>
+            </value>
+            <value>
+                <fullName>Bureau</fullName>
+                <default>false</default>
+                <label>Bureau</label>
+            </value>
+            <value>
+                <fullName>Fraud check</fullName>
+                <default>false</default>
+                <label>Fraud check</label>
+            </value>
+            <value>
+                <fullName>Offer generation</fullName>
+                <default>false</default>
+                <label>Offer generation</label>
+            </value>
+            <value>
+                <fullName>Change Request</fullName>
+                <default>false</default>
+                <label>Change Request</label>
+            </value>
+            <value>
+                <fullName>Banking details</fullName>
+                <default>false</default>
+                <label>Banking details</label>
+            </value>
+            <value>
+                <fullName>Income Details - ITR</fullName>
+                <default>false</default>
+                <label>Income Details - ITR</label>
+            </value>
+            <value>
+                <fullName>Credit decision</fullName>
+                <default>false</default>
+                <label>Credit decision</label>
+            </value>
+            <value>
+                <fullName>Deviation</fullName>
+                <default>false</default>
+                <label>Deviation</label>
+            </value>
+            <value>
+                <fullName>RCU and CPV</fullName>
+                <default>false</default>
+                <label>RCU and CPV</label>
+            </value>
+            <value>
+                <fullName>Credit approval</fullName>
+                <default>false</default>
+                <label>Credit approval</label>
+            </value>
+            <value>
+                <fullName>DDE</fullName>
+                <default>false</default>
+                <label>DDE</label>
+            </value>
+            <value>
+                <fullName>CPC Data entry</fullName>
+                <default>false</default>
+                <label>CPC Data entry</label>
+            </value>
+            <value>
+                <fullName>CPC Verification</fullName>
+                <default>false</default>
+                <label>CPC Verification</label>
+            </value>
+            <value>
+                <fullName>Document Generation</fullName>
+                <default>false</default>
+                <label>Document Generation</label>
+            </value>
+            <value>
+                <fullName>E-sign/stamping</fullName>
+                <default>false</default>
+                <label>E-sign/stamping</label>
+            </value>
+            <value>
+                <fullName>Disbursement Initiation</fullName>
+                <default>false</default>
+                <label>Disbursement Initiation</label>
+            </value>
+            <value>
+                <fullName>Mandate registration</fullName>
+                <default>false</default>
+                <label>Mandate registration</label>
+            </value>
+            <value>
+                <fullName>CPC Authorization</fullName>
+                <default>false</default>
+                <label>CPC Authorization</label>
+            </value>
+            <value>
+                <fullName>DO Generation</fullName>
+                <default>false</default>
+                <label>DO Generation</label>
+            </value>
+            <value>
+                <fullName>Withdrawn Applications</fullName>
+                <default>false</default>
+                <label>Withdrawn Applications</label>
+            </value>
+            <value>
+                <fullName>Rejected by Underwriter</fullName>
+                <default>false</default>
+                <label>Rejected by Underwriter</label>
+            </value>
+            <value>
+                <fullName>Validation</fullName>
+                <default>false</default>
+                <label>Validation</label>
+            </value>
+            <value>
+                <fullName>DO Issued</fullName>
+                <default>false</default>
+                <label>DO Issued</label>
+            </value>
+            <value>
+                <fullName>QC Audit</fullName>
+                <default>false</default>
+                <label>QC Audit</label>
+            </value>
+            <value>
+                <fullName>App to App dedupe</fullName>
+                <default>false</default>
+                <label>App to App dedupe</label>
+            </value>
+            <value>
+                <fullName>Triangulation check</fullName>
+                <default>false</default>
+                <label>Triangulation check</label>
+            </value>
+            <value>
+                <fullName>Exposure check</fullName>
+                <default>false</default>
+                <label>Exposure check</label>
+            </value>
+            <value>
+                <fullName>Scorecard</fullName>
+                <default>false</default>
+                <label>Scorecard</label>
+            </value>
+            <value>
+                <fullName>Auto-Cancelled</fullName>
+                <default>false</default>
+                <label>Auto-Cancelled</label>
+            </value>
+            <value>
+                <fullName>Reject Review</fullName>
+                <default>false</default>
+                <label>Reject Review</label>
+            </value>
+            <value>
+                <fullName>IBT Processing</fullName>
+                <default>false</default>
+                <label>IBT Processing</label>
+            </value>
+            <value>
+                <fullName>System Verification 1</fullName>
+                <default>false</default>
+                <label>System Verification 1</label>
+            </value>
+            <value>
+                <fullName>Disbursement In Progress</fullName>
+                <default>false</default>
+                <label>Disbursement In Progress</label>
+            </value>
+            <value>
+                <fullName>Disbursement Done</fullName>
+                <default>false</default>
+                <label>Disbursement Done</label>
+            </value>
+            <value>
+                <fullName>Parent Contract Closure</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Parent Contract Closure</label>
+            </value>
+            <value>
+                <fullName>Validation Failed</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Validation Failed</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>DO Issuance</controllingFieldValue>
+            <valueName>DO Generation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>DO Issuance</controllingFieldValue>
+            <valueName>DO Issued</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>DO Issuance</controllingFieldValue>
+            <valueName>IBT Processing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Withdrawn</controllingFieldValue>
+            <valueName>Withdrawn Applications</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Login</controllingFieldValue>
+            <valueName>Consent Triggered</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Login</controllingFieldValue>
+            <valueName>Consent Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Login</controllingFieldValue>
+            <valueName>Application Generation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cancelled</controllingFieldValue>
+            <valueName>Auto-Cancelled</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC</controllingFieldValue>
+            <valueName>eKYC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC</controllingFieldValue>
+            <valueName>cKYC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>KYC</controllingFieldValue>
+            <valueName>Manual KYC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quick Data entry 1</controllingFieldValue>
+            <controllingFieldValue>Income Assessment</controllingFieldValue>
+            <valueName>Data Entry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quick Data entry 1</controllingFieldValue>
+            <valueName>Dedupe</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quick Data entry 1</controllingFieldValue>
+            <valueName>Bureau</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quick Data entry 1</controllingFieldValue>
+            <controllingFieldValue>Sanction</controllingFieldValue>
+            <valueName>Fraud check</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quick Data entry 1</controllingFieldValue>
+            <valueName>App to App dedupe</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quick Data entry 1</controllingFieldValue>
+            <valueName>Triangulation check</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quick Data entry 1</controllingFieldValue>
+            <valueName>Exposure check</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quick Data entry 1</controllingFieldValue>
+            <valueName>Scorecard</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sanction</controllingFieldValue>
+            <valueName>Offer generation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sanction</controllingFieldValue>
+            <valueName>Change Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sanction</controllingFieldValue>
+            <valueName>Credit decision</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sanction</controllingFieldValue>
+            <valueName>Deviation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sanction</controllingFieldValue>
+            <valueName>RCU and CPV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sanction</controllingFieldValue>
+            <controllingFieldValue>Post Sanction</controllingFieldValue>
+            <valueName>Rejected by Underwriter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sanction</controllingFieldValue>
+            <controllingFieldValue>Post Sanction</controllingFieldValue>
+            <valueName>Reject Review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sanction</controllingFieldValue>
+            <valueName>System Verification 1</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Income Verification</controllingFieldValue>
+            <valueName>Banking details</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Income Verification</controllingFieldValue>
+            <valueName>Income Details - ITR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Disbursement</controllingFieldValue>
+            <valueName>Disbursement In Progress</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Disbursement</controllingFieldValue>
+            <valueName>Disbursement Done</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Post Sanction</controllingFieldValue>
+            <valueName>DDE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Post Sanction</controllingFieldValue>
+            <valueName>CPC Data entry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Post Sanction</controllingFieldValue>
+            <controllingFieldValue>Pre-DO</controllingFieldValue>
+            <valueName>CPC Verification</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Post Sanction</controllingFieldValue>
+            <valueName>Document Generation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Post Sanction</controllingFieldValue>
+            <valueName>E-sign/stamping</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Post Sanction</controllingFieldValue>
+            <controllingFieldValue>Pre-DO</controllingFieldValue>
+            <valueName>QC Audit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pre-DO</controllingFieldValue>
+            <valueName>Validation</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

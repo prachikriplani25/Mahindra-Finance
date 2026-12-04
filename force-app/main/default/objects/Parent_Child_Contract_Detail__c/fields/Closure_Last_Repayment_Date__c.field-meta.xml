@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Closure_Last_Repayment_Date__c</fullName>
+    <description>This is created as a part of MT-13425</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Closure Date/ Last repayment date</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

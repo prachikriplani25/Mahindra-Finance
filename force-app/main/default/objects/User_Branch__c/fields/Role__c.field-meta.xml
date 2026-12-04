@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Role__c</fullName>
+    <description>This field is created as part of UDBTEY-4136 to hold the role name of user linked with the branch</description>
+    <label>Role</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Business Executive</fullName>
+                <default>false</default>
+                <label>Business Executive</label>
+            </value>
+            <value>
+                <fullName>Area Business Manager</fullName>
+                <default>false</default>
+                <label>Area Business Manager</label>
+            </value>
+            <value>
+                <fullName>Deputy Manager</fullName>
+                <default>false</default>
+                <label>Deputy Manager</label>
+            </value>
+            <value>
+                <fullName>Product Head</fullName>
+                <default>false</default>
+                <label>Product Head</label>
+            </value>
+            <value>
+                <fullName>Business Head</fullName>
+                <default>false</default>
+                <label>Business Head</label>
+            </value>
+            <value>
+                <fullName>Circle Head</fullName>
+                <default>false</default>
+                <label>Circle Head</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

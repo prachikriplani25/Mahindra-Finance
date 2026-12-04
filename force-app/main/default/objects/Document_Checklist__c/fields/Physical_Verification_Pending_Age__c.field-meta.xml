@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Physical_Verification_Pending_Age__c</fullName>
+    <description>This field is used to capture physical document not received since.</description>
+    <externalId>false</externalId>
+    <formula>IF(IsPickVal(Physical_Copy_Verification_Status__c, &apos;Deferred&apos;),  Deferred_Document_Age__c ,  Loan__r.Physical_Document_Recieved_Age__c )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Physical Verification Pending Age</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

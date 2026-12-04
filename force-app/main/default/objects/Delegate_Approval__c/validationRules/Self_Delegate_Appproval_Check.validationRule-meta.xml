@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Self_Delegate_Appproval_Check</fullName>
+    <active>true</active>
+    <description>This validation rule check if the user is allow to create delegate approval for other users or he can only create it for himself</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Delegate_Approval_Validation_Rules__c),
+NOT(OR($Permission.Delegate_Approval_Admin, From_User__c = $User.Id))    
+)</errorConditionFormula>
+    <errorMessage>You cannot create the delegate approval for other users.</errorMessage>
+</ValidationRule>

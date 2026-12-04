@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Asset_Details_QC_Send_Back__c</fullName>
+    <description>This field will have QC send back picklist values for Loan Asset Details Section.</description>
+    <label>Loan Asset Details QC Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agreed With CPC</fullName>
+                <default>false</default>
+                <label>Agreed With CPC</label>
+            </value>
+            <value>
+                <fullName>Name</fullName>
+                <default>false</default>
+                <label>Loan Asset Name</label>
+            </value>
+            <value>
+                <fullName>Dealer_Broker_Name__c</fullName>
+                <default>false</default>
+                <label>Dealer/Broker Name</label>
+            </value>
+            <value>
+                <fullName>Add_on_Asset_Requirement__c</fullName>
+                <default>false</default>
+                <label>Add on Asset Requirement</label>
+            </value>
+            <value>
+                <fullName>Dealer_Location__c</fullName>
+                <default>false</default>
+                <label>Dealer_Location__c</label>
+            </value>
+            <value>
+                <fullName>Asset_Cost__c</fullName>
+                <default>false</default>
+                <label>Asset Cost (ex showroom)</label>
+            </value>
+            <value>
+                <fullName>Dealer_Broker_Code__c</fullName>
+                <default>false</default>
+                <label>Partner Name &amp; Code</label>
+            </value>
+            <value>
+                <fullName>Asset_Finance_Amount__c</fullName>
+                <default>false</default>
+                <label>Asset Finance Amount</label>
+            </value>
+            <value>
+                <fullName>Implement_Sub_Type__c</fullName>
+                <default>false</default>
+                <label>Implement Sub-Type</label>
+            </value>
+            <value>
+                <fullName>Asset_Delivered__c</fullName>
+                <default>false</default>
+                <label>Asset Delivered</label>
+            </value>
+            <value>
+                <fullName>Manufacturing_Month__c</fullName>
+                <default>false</default>
+                <label>Manufacturing Month</label>
+            </value>
+            <value>
+                <fullName>Registration_No__c</fullName>
+                <default>false</default>
+                <label>Registration No</label>
+            </value>
+            <value>
+                <fullName>Valuation_Details</fullName>
+                <default>false</default>
+                <label>Valuation Details</label>
+            </value>
+            <value>
+                <fullName>Owners_Name_as_per_VAHAN__c</fullName>
+                <default>false</default>
+                <label>Owner name</label>
+            </value>
+            <value>
+                <fullName>Manufacturing_Year__c</fullName>
+                <default>false</default>
+                <label>Manufacturing Year</label>
+            </value>
+            <value>
+                <fullName>Chassis_No__c</fullName>
+                <default>false</default>
+                <label>Chassis number</label>
+            </value>
+            <value>
+                <fullName>Engine_No__c</fullName>
+                <default>false</default>
+                <label>Engine Number</label>
+            </value>
+            <value>
+                <fullName>Hypothecated_To__c</fullName>
+                <default>false</default>
+                <label>Hypothecated To</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

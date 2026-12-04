@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Log_Level__c</fullName>
+    <description>This field is used to define log level</description>
+    <label>Log Level</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Logs</fullName>
+                <default>false</default>
+                <label>No Logs</label>
+            </value>
+            <value>
+                <fullName>Log with Request and Response</fullName>
+                <default>true</default>
+                <label>Log with Request and Response</label>
+            </value>
+            <value>
+                <fullName>Log without Request and Response</fullName>
+                <default>false</default>
+                <label>Log without Request and Response</label>
+            </value>
+            <value>
+                <fullName>Log with Request</fullName>
+                <default>false</default>
+                <label>Log with Request</label>
+            </value>
+            <value>
+                <fullName>Log with Response</fullName>
+                <default>false</default>
+                <label>Log with Response</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

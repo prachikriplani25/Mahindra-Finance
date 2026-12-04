@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Dedupe_Match_Result_Fields_Changes</fullName>
+    <active>true</active>
+    <description>This Validation rule is to block Update in required fields in FCU</description>
+    <errorConditionFormula>IF( AND(RecordType.DeveloperName==&apos;FCU_Dedupe_Match_Result&apos;, NOT( $Setup.Bypass_Validation_Rules__c.FCU_Dedupe_Match_Result_Validation_Rules__c ), OR($Profile.Name ==&apos;FCU OneApp Salesforce User&apos;, $Profile.Name ==&apos;FCU Portal User&apos;) ),OR(ISCHANGED( Applicant__c ), ISCHANGED(Name)), false)</errorConditionFormula>
+    <errorMessage>APP-ERR01-FCU: Name, and Applicant fields are not allowed to be edited.</errorMessage>
+</ValidationRule>

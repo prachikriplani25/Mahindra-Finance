@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Number_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Document_Checklist_Validation_Rules__c),
+AND(
+NOT( ISBLANK( SPDC_Account_Number__c )),
+OR( NOT(AND(LEN( SPDC_Account_Number__c ) &gt;= 5,LEN( SPDC_Account_Number__c ) &lt;= 15 )), 
+NOT( ISNUMBER( SPDC_Account_Number__c )))))</errorConditionFormula>
+    <errorDisplayField>SPDC_Account_Number__c</errorDisplayField>
+    <errorMessage>DC-ERR-2: Account Number can be Number Type and of length minimum 5 and maximum 15</errorMessage>
+</ValidationRule>

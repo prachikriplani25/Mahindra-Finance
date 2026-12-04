@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Vertical__c</fullName>
+    <label>RCU Vertical</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BSO</fullName>
+                <default>false</default>
+                <label>SOT LOANS</label>
+            </value>
+            <value>
+                <fullName>BLM</fullName>
+                <default>false</default>
+                <label>CAR LOANS</label>
+            </value>
+            <value>
+                <fullName>BFE</fullName>
+                <default>false</default>
+                <label>FES</label>
+            </value>
+            <value>
+                <fullName>BAU</fullName>
+                <default>false</default>
+                <label>Automotive</label>
+            </value>
+            <value>
+                <fullName>BCV</fullName>
+                <default>false</default>
+                <label>CV</label>
+            </value>
+            <value>
+                <fullName>BDM</fullName>
+                <default>false</default>
+                <label>Direct Marketing</label>
+            </value>
+            <value>
+                <fullName>BRE</fullName>
+                <default>false</default>
+                <label>Pre-Owned Car Loans</label>
+            </value>
+            <value>
+                <fullName>B2W</fullName>
+                <default>false</default>
+                <label>Two Wheeler</label>
+            </value>
+            <value>
+                <fullName>BPL</fullName>
+                <default>false</default>
+                <label>Personal Loan</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

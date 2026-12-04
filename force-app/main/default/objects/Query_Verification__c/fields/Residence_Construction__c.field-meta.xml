@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Residence_Construction__c</fullName>
+    <description>This field is created as part of UT-1000.This field describes the type of construction of the residence</description>
+    <label>Residence Construction</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>KACHA</fullName>
+                <default>false</default>
+                <label>Kacha</label>
+            </value>
+            <value>
+                <fullName>SEMI_PAKKA</fullName>
+                <default>false</default>
+                <label>Semi Pakka</label>
+            </value>
+            <value>
+                <fullName>PAKKA</fullName>
+                <default>false</default>
+                <label>Pakka</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

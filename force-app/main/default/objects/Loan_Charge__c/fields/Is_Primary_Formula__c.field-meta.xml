@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Primary_Formula__c</fullName>
+    <description>This field is created to identify the primary loan charge in case of Multi Asset.</description>
+    <formula>IF( OR(ISNULL(Related_Loan_Application__c), IsBlank(Related_Loan_Application__c)), true, false)</formula>
+    <label>Is Primary (Formula)</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Next_retry__c</fullName>
+    <description>this will calculate next retry time for the API.</description>
+    <formula>LastModifiedDate + ( (Retry_Interval__c *  Retry_Count__c) / 1440 )</formula>
+    <inlineHelpText>Next retry time for the API</inlineHelpText>
+    <label>Next retry</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

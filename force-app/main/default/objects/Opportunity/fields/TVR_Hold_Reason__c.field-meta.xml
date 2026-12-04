@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TVR_Hold_Reason__c</fullName>
+    <description>This field created as part of UDBTEY-2729 to capture the TVR hold reason</description>
+    <label>TVR Hold Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Applicant Not Reachable/Not Available</fullName>
+                <default>false</default>
+                <label>Applicant Not Reachable/Not Available</label>
+            </value>
+            <value>
+                <fullName>Co-Applicant Not Reachable/Not Available</fullName>
+                <default>false</default>
+                <label>Co-Applicant Not Reachable/Not Available</label>
+            </value>
+            <value>
+                <fullName>Guarantor Not Reachable/Not Available</fullName>
+                <default>false</default>
+                <label>Guarantor Not Reachable/Not Available</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

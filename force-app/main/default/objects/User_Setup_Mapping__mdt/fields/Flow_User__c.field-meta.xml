@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Flow_User__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Mark true to make user as Flow user (Permission to use Screen flows)</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Mark true to make user as Flow user (Permission to use Screen flows)</inlineHelpText>
+    <label>Flow User</label>
+    <type>Checkbox</type>
+</CustomField>

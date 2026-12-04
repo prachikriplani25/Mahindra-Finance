@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Location_Accessibility__c</fullName>
+    <description>This field is created as part of UT-1000.This field indicates the access to the residence</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Location Accessibility</label>
+    <length>400</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>4</visibleLines>
+</CustomField>

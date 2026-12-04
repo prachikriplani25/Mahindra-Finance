@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salaried_Data_greater_than_0</fullName>
+    <active>false</active>
+    <description>To validate if the value is greater than 0</description>
+    <errorConditionFormula>AND(
+ISPICKVAL(Customer_Segment_Type__c, &apos;Salaried&apos;),
+NOT( $Setup.Bypass_Validation_Rules__c.Viability_Template_Validation_Rules__c
+),
+OR(
+ Annual_Salary_Income__c  &lt;= 0,
+ISBLANK(Annual_Salary_Income__c)
+
+)
+)</errorConditionFormula>
+    <errorMessage>VT-ERR-03 : Annual Salary Income cannot be less than or equal to 0</errorMessage>
+</ValidationRule>

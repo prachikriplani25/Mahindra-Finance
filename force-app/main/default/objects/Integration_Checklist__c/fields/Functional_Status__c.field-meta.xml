@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Functional_Status__c</fullName>
+    <description>Used to capture statuses for multi-step interfaces (OR) interfaces that aren&apos;t considered complete without user&apos;s input. For instance, dedupe interfaces need confirmation of user results before calling them &apos;complete&apos;</description>
+    <label>Functional Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Integration_Status</valueSetName>
+    </valueSet>
+</CustomField>

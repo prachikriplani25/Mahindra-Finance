@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Created as part of UDBTEY-1856, UDBTEY-2236. On Click of this button, Loan Application will simply flow back to FOS as there is no correction in any Data or Document</description>
+    <flowDefinition>CPC_Proceed</flowDefinition>
+    <label>Proceed</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

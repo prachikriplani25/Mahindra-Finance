@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Query_Verification_Id__c</fullName>
+    <description>This field will be used as an unique identifier by the external system</description>
+    <displayFormat>QV-{0000000}</displayFormat>
+    <externalId>true</externalId>
+    <label>Query &amp; Verification Id</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>AutoNumber</type>
+</CustomField>
