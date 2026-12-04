@@ -240,7 +240,7 @@ public without sharing class LMSProcessInstrumentCreationHandler extends Integra
         }
         else{
             comPDCMandateDetail =null;
-        }     
+        }  
         repaymentDetail.commonPdcMandateDetail =  comPDCMandateDetail;
         
         return repaymentDetail;
