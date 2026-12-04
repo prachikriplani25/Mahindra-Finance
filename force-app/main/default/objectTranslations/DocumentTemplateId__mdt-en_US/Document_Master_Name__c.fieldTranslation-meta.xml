@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Document Master Name --></label>
+    <name>Document_Master_Name__c</name>
+    <picklistValues>
+        <masterLabel>Combined Document</masterLabel>
+        <translation><!-- Combined Document --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Combined Persona Document</masterLabel>
+        <translation><!-- Combined Persona Document --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

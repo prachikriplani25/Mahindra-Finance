@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Industry --></label>
+    <name>Industry__c</name>
+    <picklistValues>
+        <masterLabel>Agriculture &amp; Allied activity</masterLabel>
+        <translation><!-- Agriculture &amp; Allied activity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Apparels</masterLabel>
+        <translation><!-- Apparels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Automobiles &amp; Auto Components</masterLabel>
+        <translation><!-- Automobiles &amp; Auto Components --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Automotive Industry</masterLabel>
+        <translation><!-- Automotive Industry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aviation &amp; Ports</masterLabel>
+        <translation><!-- Aviation &amp; Ports --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>B2B Service Providers</masterLabel>
+        <translation><!-- B2B Service Providers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banking &amp; Financial Services</masterLabel>
+        <translation><!-- Banking &amp; Financial Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Beauty Parlour - ladies</masterLabel>
+        <translation><!-- Beauty Parlour - ladies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Beverages</masterLabel>
+        <translation><!-- Beverages --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Broadline/ Multiline</masterLabel>
+        <translation><!-- Broadline/ Multiline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cement, Metal, Steel etc.</masterLabel>
+        <translation><!-- Cement, Metal, Steel etc. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chemicals</masterLabel>
+        <translation><!-- Chemicals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Computers</masterLabel>
+        <translation><!-- Computers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construction &amp; Engineering Firms</masterLabel>
+        <translation><!-- Construction &amp; Engineering Firms --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construction &amp; Hardware</masterLabel>
+        <translation><!-- Construction &amp; Hardware --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consumer Durables</masterLabel>
+        <translation><!-- Consumer Durables --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Containers &amp; Packaging</masterLabel>
+        <translation><!-- Containers &amp; Packaging --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dry cleaning</masterLabel>
+        <translation><!-- Dry cleaning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>E-commerce &amp; Courier</masterLabel>
+        <translation><!-- E-commerce &amp; Courier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Educational Institution</masterLabel>
+        <translation><!-- Educational Institution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Electronics</masterLabel>
+        <translation><!-- Electronics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Embroidery</masterLabel>
+        <translation><!-- Embroidery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Energy &amp; Utilities</masterLabel>
+        <translation><!-- Energy &amp; Utilities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engineering and Capital Goods</masterLabel>
+        <translation><!-- Engineering and Capital Goods --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Entertainment &amp; Leisure</masterLabel>
+        <translation><!-- Entertainment &amp; Leisure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Equipment servicing</masterLabel>
+        <translation><!-- Equipment servicing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Event &amp; Catering</masterLabel>
+        <translation><!-- Event &amp; Catering --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FILMANDTELEVISIONINDUSTRY</masterLabel>
+        <translation><!-- FILMANDTELEVISIONINDUSTRY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FMCG</masterLabel>
+        <translation><!-- FMCG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Financial Institution &amp; Services</masterLabel>
+        <translation><!-- Financial Institution &amp; Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Flour Mill</masterLabel>
+        <translation><!-- Flour Mill --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food &amp; Beverage</masterLabel>
+        <translation><!-- Food &amp; Beverage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food Processing</masterLabel>
+        <translation><!-- Food Processing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food Products</masterLabel>
+        <translation><!-- Food Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food Services</masterLabel>
+        <translation><!-- Food Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>From existing building</masterLabel>
+        <translation><!-- From existing building --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>From proposed property</masterLabel>
+        <translation><!-- From proposed property --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GOVT SECTOR</masterLabel>
+        <translation><!-- GOVT SECTOR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Garments Ironing</masterLabel>
+        <translation><!-- Garments Ironing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gen Indl Services</masterLabel>
+        <translation><!-- Gen Indl Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gold purification</masterLabel>
+        <translation><!-- Gold purification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Government &amp; Public Sector</masterLabel>
+        <translation><!-- Government &amp; Public Sector --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hardware Equipment</masterLabel>
+        <translation><!-- Hardware Equipment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Health Care Organization</masterLabel>
+        <translation><!-- Health Care Organization --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Healthcare</masterLabel>
+        <translation><!-- Healthcare --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Healthcare &amp; Pharma</masterLabel>
+        <translation><!-- Healthcare &amp; Pharma --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Healthcare Providers</masterLabel>
+        <translation><!-- Healthcare Providers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hospitality &amp; Travel Business</masterLabel>
+        <translation><!-- Hospitality &amp; Travel Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hostels</masterLabel>
+        <translation><!-- Hostels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Household Products</masterLabel>
+        <translation><!-- Household Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT/BPO/KPO Service</masterLabel>
+        <translation><!-- IT/BPO/KPO Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industrial equipment</masterLabel>
+        <translation><!-- Industrial equipment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Infrastructure &amp; Construction</masterLabel>
+        <translation><!-- Infrastructure &amp; Construction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Institutions &amp; Trusts</masterLabel>
+        <translation><!-- Institutions &amp; Trusts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Institutions/Organisation</masterLabel>
+        <translation><!-- Institutions/Organisation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance</masterLabel>
+        <translation><!-- Insurance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance Provider Tele Communication companies</masterLabel>
+        <translation><!-- Insurance Provider Tele Communication companies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Iron Fabrication Work -Welding</masterLabel>
+        <translation><!-- Iron Fabrication Work -Welding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Iron and other metals</masterLabel>
+        <translation><!-- Iron and other metals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jewellery</masterLabel>
+        <translation><!-- Jewellery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jewellery - gold</masterLabel>
+        <translation><!-- Jewellery - gold --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lab - Medical</masterLabel>
+        <translation><!-- Lab - Medical --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Large Enterprises</masterLabel>
+        <translation><!-- Large Enterprises --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Laundry &amp; Cleaning</masterLabel>
+        <translation><!-- Laundry &amp; Cleaning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Legal Services &amp; Law Firms</masterLabel>
+        <translation><!-- Legal Services &amp; Law Firms --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Light and sound Renting</masterLabel>
+        <translation><!-- Light and sound Renting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing &amp; Industrial Companies</masterLabel>
+        <translation><!-- Manufacturing &amp; Industrial Companies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing Supply</masterLabel>
+        <translation><!-- Manufacturing Supply --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marriage Halls</masterLabel>
+        <translation><!-- Marriage Halls --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Media</masterLabel>
+        <translation><!-- Media --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Media &amp; Entertainment Business</masterLabel>
+        <translation><!-- Media &amp; Entertainment Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Medium Enterprises</masterLabel>
+        <translation><!-- Medium Enterprises --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Metals</masterLabel>
+        <translation><!-- Metals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mining</masterLabel>
+        <translation><!-- Mining --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Municipal &amp; Utility Services</masterLabel>
+        <translation><!-- Municipal &amp; Utility Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NGOs &amp; Trust</masterLabel>
+        <translation><!-- NGOs &amp; Trust --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non Durables</masterLabel>
+        <translation><!-- Non Durables --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non Store Retail</masterLabel>
+        <translation><!-- Non Store Retail --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oil and Gas</masterLabel>
+        <translation><!-- Oil and Gas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Packaged water supply</masterLabel>
+        <translation><!-- Packaged water supply --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Paints</masterLabel>
+        <translation><!-- Paints --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Paper</masterLabel>
+        <translation><!-- Paper --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Paper and plastic</masterLabel>
+        <translation><!-- Paper and plastic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passenger Transportation</masterLabel>
+        <translation><!-- Passenger Transportation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pawn broking  20kept on reserved for uncollected dues</masterLabel>
+        <translation><!-- Pawn broking  20kept on reserved for uncollected dues --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Petroleum Products</masterLabel>
+        <translation><!-- Petroleum Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Photo studio</masterLabel>
+        <translation><!-- Photo studio --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Photographic &amp; Allied Products</masterLabel>
+        <translation><!-- Photographic &amp; Allied Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plastics</masterLabel>
+        <translation><!-- Plastics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Power</masterLabel>
+        <translation><!-- Power --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Printing</masterLabel>
+        <translation><!-- Printing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Professional &amp; Trade Associations</masterLabel>
+        <translation><!-- Professional &amp; Trade Associations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Professional Services</masterLabel>
+        <translation><!-- Professional Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Railways</masterLabel>
+        <translation><!-- Railways --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Real estate Agencies</masterLabel>
+        <translation><!-- Real estate Agencies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reliance Industries</masterLabel>
+        <translation><!-- Reliance Industries --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Renewable Energy</masterLabel>
+        <translation><!-- Renewable Energy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rental of Cooking Vessels Shamiyanas and Related items</masterLabel>
+        <translation><!-- Rental of Cooking Vessels Shamiyanas and Related items --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rentals</masterLabel>
+        <translation><!-- Rentals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Research Institution</masterLabel>
+        <translation><!-- Research Institution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail &amp; Distribution</masterLabel>
+        <translation><!-- Retail &amp; Distribution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail &amp; Ecommerce</masterLabel>
+        <translation><!-- Retail &amp; Ecommerce --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rubber</masterLabel>
+        <translation><!-- Rubber --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SERVICE COMMUNICATION</masterLabel>
+        <translation><!-- SERVICE COMMUNICATION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SERVICE INDUSTRY</masterLabel>
+        <translation><!-- SERVICE INDUSTRY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SERVICES BUSINESS</masterLabel>
+        <translation><!-- SERVICES BUSINESS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SERVICES TRANSPORT SERVICES</masterLabel>
+        <translation><!-- SERVICES TRANSPORT SERVICES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SHIPPING</masterLabel>
+        <translation><!-- SHIPPING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMEs</masterLabel>
+        <translation><!-- SMEs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Saloon</masterLabel>
+        <translation><!-- Saloon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scrap</masterLabel>
+        <translation><!-- Scrap --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Software</masterLabel>
+        <translation><!-- Software --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Speciality</masterLabel>
+        <translation><!-- Speciality --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Supply Chain &amp; Procurement Companies</masterLabel>
+        <translation><!-- Supply Chain &amp; Procurement Companies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRADING INDUNTRY</masterLabel>
+        <translation><!-- TRADING INDUNTRY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tailors</masterLabel>
+        <translation><!-- Tailors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Technology &amp; software development firms</masterLabel>
+        <translation><!-- Technology &amp; software development firms --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Telecommunications</masterLabel>
+        <translation><!-- Telecommunications --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Textile</masterLabel>
+        <translation><!-- Textile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Textiles</masterLabel>
+        <translation><!-- Textiles --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tourism and Hospitality</masterLabel>
+        <translation><!-- Tourism and Hospitality --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transport</masterLabel>
+        <translation><!-- Transport --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transportation &amp; Logistics</masterLabel>
+        <translation><!-- Transportation &amp; Logistics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transportation Logistics</masterLabel>
+        <translation><!-- Transportation Logistics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transports</masterLabel>
+        <translation><!-- Transports --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Travels</masterLabel>
+        <translation><!-- Travels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warehousing</masterLabel>
+        <translation><!-- Warehousing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Waste Paper</masterLabel>
+        <translation><!-- Waste Paper --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Watch Repair</masterLabel>
+        <translation><!-- Watch Repair --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Water Proofing Work</masterLabel>
+        <translation><!-- Water Proofing Work --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Work shops</masterLabel>
+        <translation><!-- Work shops --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

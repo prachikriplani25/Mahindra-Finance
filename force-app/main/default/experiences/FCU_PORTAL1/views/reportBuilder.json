@@ -1,0 +1,33 @@
+{
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "c83657bf-d8cc-449c-b491-093131f463d8",
+  "label" : "Report Builder",
+  "regions" : [ {
+    "id" : "4d6316a1-892a-41ee-a467-5393fa663a1e",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:reportBuilder",
+      "id" : "081c1e98-7335-43ef-96a2-d41a8b45cb49",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "54d29406-e00d-4d61-8d4a-cf8a873792d9",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "767fdf63-8929-42c9-b3b0-3d67db820b8a",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "createreport"
+}

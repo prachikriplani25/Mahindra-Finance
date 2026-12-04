@@ -1,0 +1,39 @@
+<aura:component implements="flexipage:availableForRecordHome,force:hasRecordId,force:hasSObjectName" controller="IntegrationContainerController">
+    <aura:attribute name="responseWrapper" type="Object"/>
+    <aura:attribute name="isOwner" type="Boolean"/>
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <aura:handler name="refreshEvent" event="c:RefreshIntegrationContainerEvent" action="{!c.doInit}"/>
+
+    <div>
+        <aura:if isTrue="{!v.responseWrapper.noRecords}">
+            <article class="slds-box slds-timeline__item_details slds-theme_shade slds-m-top_x-small slds-m-horizontal_xx-small slds-p-around_medium" aria-hidden="false">
+                <div>
+                    <p>You don't have any interfaces at this stage</p>
+                </div>
+            </article>
+        </aura:if>
+        <aura:if isTrue="{!not(empty(v.responseWrapper.commonStatusRecords))}">
+            <div class="slds-p-bottom_medium slds-text-heading_small slds-text-align_center">Common Integrations</div>
+            <ul class="slds-timeline">
+                <aura:iteration var="response" items="{!v.responseWrapper.commonStatusRecords}" indexVar="itemIndex">
+                    <c:IntegrationStatusEntries responseVar="{!response}" recordId="{!response.Loan__c}" isOwner="{!v.isOwner}"></c:IntegrationStatusEntries>
+                </aura:iteration>
+            </ul>
+        </aura:if>
+        <aura:iteration var="wrap" items="{!v.responseWrapper.individualStatusRecords}" indexVar="wrapIndex">
+            <aura:if isTrue="{!not(empty(wrap.statusRecords))}">
+                <aura:if isTrue="{!wrap.objectName == 'Opportunity'}">
+                    <div class="slds-p-bottom_medium slds-text-heading_small slds-text-align_center">
+                        <!--lightning:formattedUrl value="{!'/' + wrap.recordId}" tooltip="" label="{!wrap.recordName}" target="_blank" /-->
+                    </div>
+                </aura:if>
+    
+                <ul class="slds-timeline">
+                    <aura:iteration var="response" items="{!wrap.statusRecords}" indexVar="itemIndex">
+                        <c:IntegrationStatusEntries responseVar="{!response}" recordId="{!wrap.recordId}" isOwner="{!v.isOwner}"></c:IntegrationStatusEntries>
+                    </aura:iteration>
+                </ul>
+            </aura:if>
+        </aura:iteration>
+    </div>
+</aura:component>

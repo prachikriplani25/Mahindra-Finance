@@ -1,0 +1,78 @@
+<template>
+    <template if:true={isError}>
+        <div class="slds-box slds-theme_shade slds-theme_alert-texture">
+            <div class="slds-text-heading_large slds-text-align_center slds-text-color_error">Something went wrong.
+                Please refresh the browser.</div>
+            <div class="slds-align_absolute-center">Error Description: {error}</div>
+        </div>
+    </template>
+    <template if:false={isError}>
+        <template if:true={isLoaded}>
+            <lightning-card title="Reports" icon-name="standard:report">
+                <lightning-layout horizontal-align="space" class="slds-grid slds-wrap">
+                    <lightning-layout-item padding="around-small" class="slds-col slds-size_12-of-12">
+                        <lightning-combobox name="Applicant_Type" label="Applicant Type" value={defaultValue}
+                            placeholder="Select field label" options={fieldsInfo} onchange={handleApplicantChange}>
+                        </lightning-combobox>
+                    </lightning-layout-item>
+                    <lightning-layout-item class="slds-p-left_small slds-size_12-of-12">
+                        <c-document-checklist-table sobject-api-name="Document_Checklist__c" record-id={recordId}
+                            field-set-name="Master_Document_Checklist_Report" related-field-api-name="Loan__c"
+                            filter-conditions={filterCondition} sorted-by="Document_Master__r.Order__c"
+                            dont-show-header=true></c-document-checklist-table>
+                    </lightning-layout-item>
+                    <lightning-layout-item class="slds-p-left_small slds-size_12-of-12">
+                        <div class="slds-col slds-size_4-of-12">
+                            <a class="slds-button" title="SOA Report" onclick={showSOAReports}>
+                                <span class="slds-icon_container slds-icon-standard-report">
+                                    <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+                                        <use xlink:href="/_slds/icons/standard-sprite/svg/symbols.svg#report"></use>
+                                    </svg>
+                                </span>
+                                <span class="slds-m-left_x-small">SOA Report</span>
+                            </a>
+                        </div>
+                    </lightning-layout-item>
+                <lightning-layout-item class="slds-p-left_small slds-size_12-of-12">
+                    <div class="slds-col slds-size_6-of-12">
+                        <a class="slds-button" title="SOA Report" onclick={showInternalExposureDetails}>
+                            <span class="slds-icon_container slds-icon-standard-report">
+                                <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+                                    <use xlink:href="/_slds/icons/standard-sprite/svg/symbols.svg#report"></use>
+                                </svg>
+                            </span>
+                            <span class="slds-m-left_x-small">Internal Exposure Details</span>
+                        </a>
+                    </div>
+                </lightning-layout-item>
+                <template if:false={hidePlReports}>
+                <lightning-layout-item class="slds-p-left_small slds-size_12-of-12">
+                    <div class="slds-col slds-size_6-of-12">
+                        <a class="slds-button" title="Asset Dedupe Report" onclick={showAssetDedupeReport}>
+                            <span class="slds-icon_container slds-icon-standard-report">
+                                <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+                                    <use xlink:href="/_slds/icons/standard-sprite/svg/symbols.svg#report"></use>
+                                </svg>
+                            </span>
+                            <span class="slds-m-left_x-small">Asset Dedupe Report</span>
+                        </a>
+                    </div>
+                </lightning-layout-item>
+                <lightning-layout-item class="slds-p-left_small slds-size_12-of-12">
+                    <div class="slds-col slds-size_4-of-12">
+                        <a class="slds-button" title="GST Report" onclick={showGSTReport}>
+                            <span class="slds-icon_container slds-icon-standard-report">
+                                <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+                                    <use xlink:href="/_slds/icons/standard-sprite/svg/symbols.svg#report"></use>
+                                </svg>
+                            </span>
+                            <span class="slds-m-left_x-small">GST Report</span>
+                        </a>
+                    </div>
+                </lightning-layout-item>
+                </template>
+                </lightning-layout>
+            </lightning-card>
+        </template>
+    </template>
+</template>

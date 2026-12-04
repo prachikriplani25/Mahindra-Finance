@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Contract Type --></label>
+    <name>Contract_Type__c</name>
+    <picklistValues>
+        <masterLabel>EPL</masterLabel>
+        <translation><!-- EPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>External Refinance</masterLabel>
+        <translation><!-- External Refinance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Internal Balance Transfer / Refinance</masterLabel>
+        <translation><!-- Internal Balance Transfer / Refinance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New</masterLabel>
+        <translation><!-- New --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New/Old</masterLabel>
+        <translation><!-- New/Old --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PQXPL</masterLabel>
+        <translation><!-- PQXPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Refinance</masterLabel>
+        <translation><!-- Refinance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SAL PL</masterLabel>
+        <translation><!-- SAL PL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SALPL Web</masterLabel>
+        <translation><!-- SALPL Web --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SECOND HAND</masterLabel>
+        <translation><!-- SECOND HAND --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SUVIDHA_PQ</masterLabel>
+        <translation><!-- SUVIDHA_PQ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sale Purchase</masterLabel>
+        <translation><!-- Sale Purchase --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Suvidha PQ</masterLabel>
+        <translation><!-- Suvidha PQ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SuvidhaPQ</masterLabel>
+        <translation><!-- SuvidhaPQ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>USED</masterLabel>
+        <translation><!-- USED --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>XPL</masterLabel>
+        <translation><!-- XPL --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

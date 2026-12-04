@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <description>To call the IBT Closure API Queueable.</description>
+        <name>Invoke_IBT_Closure_API_Queueable_Class</name>
+        <label>Invoke IBT Closure API Queueable Class</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>EnqueueJobFlowInvocable</actionName>
+        <actionType>apex</actionType>
+        <flowTransactionModel>Automatic</flowTransactionModel>
+        <inputParameters>
+            <name>className</name>
+            <value>
+                <stringValue>InvokeIBTClosureAPIQueueable</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>loanId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>EnqueueJobFlowInvocable</nameSegment>
+        <offset>0</offset>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>This flow is used to initiate the IBT Integration. Created as part of MT-12252.</description>
+    <environments>Default</environments>
+    <interviewLabel>Loan Application : Invoke IBT Integration {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Loan Application : Invoke IBT Integration API</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterLogic>1 AND 2</filterLogic>
+        <filters>
+            <field>StageName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>DO Issuance</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Sub_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>IBT Processing</stringValue>
+            </value>
+        </filters>
+        <object>Opportunity</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <scheduledPaths>
+            <connector>
+                <targetReference>Invoke_IBT_Closure_API_Queueable_Class</targetReference>
+            </connector>
+            <pathType>AsyncAfterCommit</pathType>
+        </scheduledPaths>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Document Checklist</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Document Checklists</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Branch Ops View --></label>
+        <name>Branch_Ops_View</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Deferred Document Checklist View --></label>
+        <name>Deferred_Document_Checklist_View</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- DocumentGenerationResponse --></label>
+        <name>DocumentGenerationResponse</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Document Split View --></label>
+        <name>Document_Split_View</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- ESignResponse --></label>
+        <name>ESignResponse</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- EStampResponse --></label>
+        <name>EStampResponse</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Master Document Checklist Report --></label>
+        <name>Master_Document_Checklist_Report</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Report Organizer --></label>
+        <name>Report_Organizer</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- SuperApp Esign Initate Request Callback --></label>
+        <name>SuperApp_Esign_Initate_Request_Callback</name>
+    </fieldSets>
+    <layouts>
+        <layout>Document Checklist Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- DMS --></label>
+            <section>DMS</section>
+        </sections>
+        <sections>
+            <label><!-- FCU --></label>
+            <section>FCU</section>
+        </sections>
+        <sections>
+            <label><!-- Physical Verification --></label>
+            <section>Physical Verification</section>
+        </sections>
+        <sections>
+            <label><!-- Statuses --></label>
+            <section>Statuses</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Document Checklist Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- DMS --></label>
+            <section>DMS</section>
+        </sections>
+        <sections>
+            <label><!-- FCU --></label>
+            <section>FCU</section>
+        </sections>
+        <sections>
+            <label><!-- Physical Verification --></label>
+            <section>Physical Verification</section>
+        </sections>
+        <sections>
+            <label><!-- Statuses --></label>
+            <section>Statuses</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <label><!-- Document Checklist --></label>
+        <name>Document_Checklist</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- FCU Document Checklist --></label>
+        <name>FCU_Document_Checklist</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- DC-ERR-3: Only alphabetic characters (A-Z) are allowed --></errorMessage>
+        <name>Account_Holders_Name_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- DC-ERR-2: Account Number can be Number Type and of length minimum 5 and maximum 15 --></errorMessage>
+        <name>Account_Number_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- DC-ERR-1: Content Type is mandatory if DMS Identifier is not blank --></errorMessage>
+        <name>Content_Type_is_Mandatory</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- DC-ERR-5: Deferral Till Date should be greater than today&apos;s date --></errorMessage>
+        <name>Deferral_Till_Date_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: Document Master and Loan Application fields are not allowed to be edited. --></errorMessage>
+        <name>FCU_Document_Checklist_Fields_Changes</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only FCU Sampler can Edit Document Checklist --></errorMessage>
+        <name>FCU_Sampler_Edit</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only FCU Vendor can edit FCU Sampled Status and Vendor Document Remarks --></errorMessage>
+        <name>FCU_Vendor_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- DC-ERR-4: Number of cheques can&apos;t be greater then number of cheques provided by BE --></errorMessage>
+        <name>SPDC_Cheque_Numbers_Validation</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- View_Verification_Response --></label>
+        <name>View_Verification_Response</name>
+    </webLinks>
+</CustomObjectTranslation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>External_Id__c</fullName>
+    <displayFormat>BRU-{00000000}</displayFormat>
+    <externalId>true</externalId>
+    <inlineHelpText>This field signifies the unique External Id.</inlineHelpText>
+    <label>External Id</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>AutoNumber</type>
+</CustomField>

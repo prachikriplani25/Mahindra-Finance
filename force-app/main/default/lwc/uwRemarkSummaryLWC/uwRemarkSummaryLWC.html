@@ -1,0 +1,54 @@
+<template>
+    <!-- <lightning-card> -->
+        <header class="slds-align_absolute-center">
+            <h2 class="slds-card__header-title" style="font-size:1.1rem">
+                <span>Under-Writter Remark Summary</span>
+            </h2>
+        </header>
+        <lightning-layout multiple-rows="true" class="filter-layout">
+            <template for:each={rows} for:item="row" for:index="index">
+                <lightning-layout-item flexibility="auto" size="11" key={row.id}>
+                    <lightning-layout multiple-rows="true" class="filter-layout">
+                        <lightning-layout-item padding='around-small' flexibility="auto" size="3">
+                            <lightning-combobox
+                                name={row.name}
+                                label="Section Name"
+                                value={row.name}
+                                placeholder="Select Feild"
+                                options={row.options}
+                                data-index={index}
+                                onchange={handleDropDownChange}
+                                disabled={row.disableName} ></lightning-combobox>
+                        </lightning-layout-item>
+                        <lightning-layout-item padding='around-small' flexibility="auto" size="7">
+                            <lightning-textarea label="UW Remarks" name="editableView" value={row.value} data-index={index} 
+                            readonly={row.isReadOnly} disabled={row.remarkDisabled} placeholder="Enter Remarks" onchange={handleChange}></lightning-textarea>
+                        </lightning-layout-item>
+                        <lightning-layout-item padding='around-small' flexibility="auto" size="2"
+                            style="padding-top: 4%;" key={row.id}>
+                            <lightning-button-icon name="editRow" size="4"
+                                icon-name="utility:edit" alternative-text="Edit" class="slds-m-left_xx-small"
+                                data-id={row.id} data-index={index} title="Edit" onclick={handleEditRow} disabled={row.editDisable}
+                                style=" float: inline-start; "></lightning-button-icon>
+                            <lightning-button-icon name="deleteRow" size="4"
+                                icon-name="utility:delete" alternative-text="Delete" class="slds-m-left_xx-small"
+                                data-id={row.id} data-index={index} title="Delete" onclick={handleDeleteRow} disabled={row.disableDelete}
+                                style=" float: inline-start; "></lightning-button-icon>
+                            <lightning-button-icon name="addButton" size="4" 
+                                icon-name="utility:add" alternative-text="Add" class="slds-m-left_xx-small"
+                                data-id={row.id} data-index={index} title="Add" onclick={handleAddRow} disabled={disableAddRowButton}
+                                style=" float: inline-start; "></lightning-button-icon>
+                        </lightning-layout-item>
+                    </lightning-layout>
+                </lightning-layout-item>
+            </template>
+            <lightning-layout-item class='slds-align_absolute-center' padding='around-small' flexibility="auto" size="12">
+                <lightning-button name="saveButton" label="Save"
+                    title="Save Action" onclick={handleSave} variant="success" class="slds-m-left_x-small" disabled={disableSaveButton}></lightning-button>
+
+                <lightning-button name="cancelButton" label="Cancel"
+                    title="Cancel Action" onclick={handleCancel} variant="destructive" class="slds-m-left_x-small" disabled={disableCancelButton}></lightning-button>
+            </lightning-layout-item>
+        </lightning-layout>
+    <!-- </lightning-card> -->
+</template>

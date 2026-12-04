@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Personal &amp; Contact Details CPC Remarks --></label>
+    <name>Personal_Contact_Details_CPC_Remarks__c</name>
+</CustomFieldTranslation>

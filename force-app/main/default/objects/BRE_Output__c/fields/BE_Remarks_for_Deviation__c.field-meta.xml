@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BE_Remarks_for_Deviation__c</fullName>
+    <description>This field is created as part of UDBTEY-12335. This field will hold BE Remarks for Deviation.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>BE Remarks for Deviation</label>
+    <length>1000</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

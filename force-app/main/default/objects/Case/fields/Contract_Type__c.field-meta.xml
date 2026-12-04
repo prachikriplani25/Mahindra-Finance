@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Type__c</fullName>
+    <description>This field signifies the contract type of the Loan Application</description>
+    <externalId>false</externalId>
+    <formula>CASE(TEXT(Loan_Application__r.Contract_Type__c), &quot;New&quot;, &quot;New&quot;,&quot;1&quot;, &quot;New/Old&quot;, &quot;2&quot;, &quot;USED&quot;, &quot;3&quot;, &quot;Refinance&quot;, &quot;4&quot;, &quot;SECOND HAND&quot;,
+&quot;Sale_Purchase&quot;, &quot;Sale Purchase&quot;, &quot;External_Refinance&quot;, &quot;External Refinance&quot;, &quot;Internal_BT_Refinance&quot;, &quot;Internal Balance Transfer / Refinance&quot;,&quot;&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Contract Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

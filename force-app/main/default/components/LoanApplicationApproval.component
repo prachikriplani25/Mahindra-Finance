@@ -1,0 +1,58 @@
+<apex:component controller="LoanApprovalController" access="global">
+ 
+    <!-- Get values from email template -->
+    <apex:attribute name="opportunityId" assignTo="{!loanId}" description="This is the opportunity Id passed from the email template." type="Id"/>
+    <apex:attribute name="opportunityName" description="This is the opportunity Name passed from the email template." type="String" />
+    
+    <html>
+        
+        <body>
+          
+            <!-- List of contacts on the account -->
+            <apex:repeat value="{!Approvals}" var="appr" id="theRepeat">
+                
+                <br/>
+                Please find below details for the case:
+                <br/>
+                
+                <b>1) Application Number : </b> &nbsp; {!appr.Loan__r.Application_Id__c}
+                 <br/>
+
+                <b>1) Customer Name: </b> &nbsp; {!strApplicantName}
+                 <br/>
+               
+                <b>2) Asset Name: </b> &nbsp; {!strAssetName}
+                 <br/>
+                
+                <b>3) Loan Amount: </b> &nbsp; {!appr.Loan__r.Requested_Loan_Amount__c}
+                 <br/>
+               
+                <b>4) Contract Type: </b> &nbsp; {!appr.Loan__r.Contract_Type__c}
+                
+                 <br/>
+               
+                <b>5) Branch: </b> &nbsp; {!appr.Loan__r.Branch__r.Name} &nbsp; &amp; &nbsp; {!appr.Loan__r.Branch__r.Branch_Code__c}
+                 <br/>
+                
+                <b>6) Executive Name &amp; Code: </b> &nbsp; {!appr.Loan__r.MMFSL_Executive_Name__c} &nbsp; &amp; &nbsp; {!appr.Loan__r.BE_Code__c}
+               
+               
+                <apex:outputpanel rendered="{!appr.Approval_Status__c == 'Refer'}">
+                      <br/>
+                  <b>7) Referred By Name &amp; code :</b> &nbsp; {!appr.Loan__r.Credit_Approver__r.Name} &nbsp; &amp; &nbsp; {!appr.Loan__r.Credit_Approver__r.SAP_ID__c}
+                   
+                </apex:outputpanel>
+              
+                   <apex:outputpanel rendered="{!appr.Approval_Status__c == 'Referred Comments'}">
+                         <br/>
+                  <b>7) Comments:</b>{!strComments}
+                       
+                </apex:outputpanel>
+                 <br/>
+               
+                Case Link - {!opportunityLink}
+
+            </apex:repeat>
+        </body>
+    </html>
+</apex:component>

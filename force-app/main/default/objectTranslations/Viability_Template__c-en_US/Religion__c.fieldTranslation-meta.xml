@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Religion --></label>
+    <name>Religion__c</name>
+    <picklistValues>
+        <masterLabel>BUDDHIST</masterLabel>
+        <translation><!-- BUDDHIST --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CHRISTIAN</masterLabel>
+        <translation><!-- CHRISTIAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hindu</masterLabel>
+        <translation><!-- Hindu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>JEW</masterLabel>
+        <translation><!-- JEW --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jain</masterLabel>
+        <translation><!-- Jain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MUSLIM</masterLabel>
+        <translation><!-- MUSLIM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOT AVAILABLE</masterLabel>
+        <translation><!-- NOT AVAILABLE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PARSI</masterLabel>
+        <translation><!-- PARSI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SIKH</masterLabel>
+        <translation><!-- SIKH --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

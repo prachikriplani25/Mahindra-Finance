@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Body_Type__c</fullName>
+    <description>The field signifies the body type</description>
+    <label>Body Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Body</fullName>
+                <default>false</default>
+                <label>Body</label>
+            </value>
+            <value>
+                <fullName>Open Truck Body</fullName>
+                <default>false</default>
+                <label>Open Truck Body</label>
+            </value>
+            <value>
+                <fullName>Tipper Body</fullName>
+                <default>false</default>
+                <label>Tipper Body</label>
+            </value>
+            <value>
+                <fullName>Flat Bed Trailor</fullName>
+                <default>false</default>
+                <label>Flat Bed Trailor</label>
+            </value>
+            <value>
+                <fullName>Side Wall Trailor</fullName>
+                <default>false</default>
+                <label>Side Wall Trailor</label>
+            </value>
+            <value>
+                <fullName>Tip Trailor</fullName>
+                <default>false</default>
+                <label>Tip Trailor</label>
+            </value>
+            <value>
+                <fullName>Container Body</fullName>
+                <default>false</default>
+                <label>Container Body</label>
+            </value>
+            <value>
+                <fullName>Tanker Body</fullName>
+                <default>false</default>
+                <label>Tanker Body</label>
+            </value>
+            <value>
+                <fullName>Bullet Tanker Body</fullName>
+                <default>false</default>
+                <label>Bullet Tanker Body</label>
+            </value>
+            <value>
+                <fullName>Bus Body</fullName>
+                <default>false</default>
+                <label>Bus Body</label>
+            </value>
+            <value>
+                <fullName>Ambulance Body</fullName>
+                <default>false</default>
+                <label>Ambulance Body</label>
+            </value>
+            <value>
+                <fullName>School Bus body</fullName>
+                <default>false</default>
+                <label>School Bus body</label>
+            </value>
+            <value>
+                <fullName>Bulker Body</fullName>
+                <default>false</default>
+                <label>Bulker Body</label>
+            </value>
+            <value>
+                <fullName>Refrigerated Container</fullName>
+                <default>false</default>
+                <label>Refrigerated Container</label>
+            </value>
+            <value>
+                <fullName>Open load body</fullName>
+                <default>false</default>
+                <label>Open load body</label>
+            </value>
+            <value>
+                <fullName>Box/container body</fullName>
+                <default>false</default>
+                <label>Box/container body</label>
+            </value>
+            <value>
+                <fullName>Cash van</fullName>
+                <default>false</default>
+                <label>Cash van</label>
+            </value>
+            <value>
+                <fullName>Food trucks</fullName>
+                <default>false</default>
+                <label>Food trucks</label>
+            </value>
+            <value>
+                <fullName>Poultry/fishery truck body</fullName>
+                <default>false</default>
+                <label>Poultry/fishery truck body</label>
+            </value>
+            <value>
+                <fullName>Caravan</fullName>
+                <default>false</default>
+                <label>Caravan</label>
+            </value>
+            <value>
+                <fullName>Safari</fullName>
+                <default>false</default>
+                <label>Safari</label>
+            </value>
+            <value>
+                <fullName>Crane body</fullName>
+                <default>false</default>
+                <label>Crane body</label>
+            </value>
+            <value>
+                <fullName>Service body</fullName>
+                <default>false</default>
+                <label>Service body</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

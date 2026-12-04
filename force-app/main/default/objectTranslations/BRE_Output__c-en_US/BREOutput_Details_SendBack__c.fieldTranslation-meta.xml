@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- BRE Output Details Send Back --></label>
+    <name>BREOutput_Details_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>Documentation Charge</masterLabel>
+        <translation><!-- Documentation Charge --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Processing Fee</masterLabel>
+        <translation><!-- Processing Fee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stamp Duty</masterLabel>
+        <translation><!-- Stamp Duty --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

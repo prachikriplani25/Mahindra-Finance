@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Applicant Document Viewer</masterLabel>
+    <description>Displays JSON response verification cards for an Applicant record. Configure File Name, Setting Name, and Response Count in App Builder.</description>
+    <targets>
+        <target>lightning__RecordPage</target>
+        <target>lightning__AppPage</target>
+        <target>lightning__HomePage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__RecordPage">
+            <property name="cardTitle"
+                      type="String"
+                      label="Card Title (optional)"
+                      description="Heading shown on the card. Defaults to File Name when blank." />
+            <property name="fileName"
+                      type="String"
+                      label="File Name"
+                      description="Title of the Salesforce File to load. e.g. AML or KYC Verification" />
+            <property name="settingName"
+                      type="String"
+                      label="Setting Name"
+                      description="Dynamic_JSON_Display_Field__mdt Config_Name__c value. e.g. AML or KYC_Verification" />
+            <property name="responseCount"
+                      type="String"
+                      label="Response Count"
+                      datasource="1,2,3,4,5"
+                      default="2"
+                      description="Maximum number of response versions to display side-by-side." />
+            <property name="displayColumns"
+                      type="String"
+                      label="Display Columns (per card)"
+                      datasource="1,2"
+                      default="1"
+                      description="Number of label/value columns inside each version card." />
+            <property name="showEmptyValues"
+                      type="Boolean"
+                      label="Show Empty Values"
+                      default="false"
+                      description="When enabled, fields with null or empty values are also shown." />
+            <supportedFormFactors>
+                <supportedFormFactor type="Large"/>
+                <supportedFormFactor type="Small"/>
+            </supportedFormFactors>
+        </targetConfig>
+        <targetConfig targets="lightning__AppPage,lightning__HomePage">
+            <property name="cardTitle"       type="String"  label="Card Title (optional)" />
+            <property name="fileName"        type="String"  label="File Name"
+                      description="Title of the Salesforce File to load." />
+            <property name="settingName"     type="String"  label="Setting Name"
+                      description="Dynamic_JSON_Display_Field__mdt Config_Name__c value." />
+            <property name="responseCount"   type="String"  label="Response Count" datasource="1,2,3,4,5" default="2" />
+            <property name="displayColumns"  type="String"  label="Display Columns (per card)" datasource="1,2" default="1" />
+            <property name="showEmptyValues" type="Boolean" label="Show Empty Values" default="false" />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

@@ -1,0 +1,32 @@
+<template>
+        <lightning-card>
+            <template lwc:if={loadError}>
+                <p class="slds-p-horizontal_medium slds-p-bottom_small" role="alert">
+                    Unable to load name match details. Check access to the Applicant record and fields.
+                </p>
+            </template>
+            <div class="slds-scrollable_x slds-p-horizontal_small slds-p-bottom_small">
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_fixed-layout">
+                    <caption class="slds-assistive-text">Applicant name comparisons and match percentages</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Verification Stage</th>
+                            <th scope="col">Offer DB / Reference Name</th>
+                            <th scope="col">Source Name</th>
+                            <th scope="col">Match %</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <template for:each={rows} for:item="row">
+                            <tr key={row.stage}>
+                                <th scope="row" class="slds-cell-wrap">{row.stage}</th>
+                                <td class="slds-cell-wrap">{row.reference}</td>
+                                <td class="slds-cell-wrap">{row.source}</td>
+                                <td>{row.score}</td>
+                            </tr>
+                        </template>
+                    </tbody>
+                </table>
+            </div>
+        </lightning-card>
+</template>

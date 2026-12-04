@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Applies to all BPL product types. Priority at the same approval level: exact Product Type, then All, then Default. No separate product allowlist is required. --></help>
+    <label><!-- Product Type --></label>
+    <name>Product_Type__c</name>
+</CustomFieldTranslation>

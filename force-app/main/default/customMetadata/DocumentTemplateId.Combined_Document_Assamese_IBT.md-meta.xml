@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Combined Document Assamese IBT</label>
+    <protected>false</protected>
+    <values>
+        <field>All_Personas_Template_Id__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Applicant_CoApplicant_Template_Id__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Applicant_Guarantor_Template_Id__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Applicant_Template_Id__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Co_Lending__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Document_Master_Name__c</field>
+        <value xsi:type="xsd:string">Combined Document</value>
+    </values>
+    <values>
+        <field>Filter_Criteria__c</field>
+        <value xsi:type="xsd:string">Consent_Language_Preference__c=&apos;Assamese&apos;</value>
+    </values>
+    <values>
+        <field>Loan_Filter_Criteria__c</field>
+        <value xsi:type="xsd:string">Contract_Type__c = &apos;Internal Balance Transfer / Refinance&apos;</value>
+    </values>
+    <values>
+        <field>Template_Id__c</field>
+        <value xsi:type="xsd:string">69a28e76ae198c240be08a3a</value>
+    </values>
+    <values>
+        <field>Use_Persona_Variants__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+</CustomMetadata>

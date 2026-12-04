@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Bureau Tool Status --></label>
+    <name>Bureau_Tool_Status__c</name>
+    <picklistValues>
+        <masterLabel>INITIATED - SUCCESS</masterLabel>
+        <translation><!-- INITIATED - SUCCESS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INVALIDATED</masterLabel>
+        <translation><!-- INVALIDATED --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INVALIDATED - DATA CHANGE</masterLabel>
+        <translation><!-- INVALIDATED - DATA CHANGE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INVALIDATED - VALIDATION</masterLabel>
+        <translation><!-- INVALIDATED - VALIDATION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOT INITIATED</masterLabel>
+        <translation><!-- NOT INITIATED --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

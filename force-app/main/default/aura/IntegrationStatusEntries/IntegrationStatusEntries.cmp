@@ -1,0 +1,158 @@
+<!--
+  @description       : 
+  @author            : ChangeMeIn@UserSettingsUnder.SFDoc
+  @group             : 
+  @last modified on  : 01-05-2022
+  @last modified by  : ChangeMeIn@UserSettingsUnder.SFDoc
+-->
+<aura:component controller="IntegrationContainerController">
+    <aura:attribute name="responseVar" type="object"/>
+    <aura:attribute name="isExpanded" type="boolean" default="false"/>
+    <aura:attribute name="disableRetry" type="boolean" default="false"/>
+    <aura:attribute name="isOwner" type="boolean"/>
+    
+    <aura:attribute name="isModalOpen" type="boolean" default="false"/>
+    <aura:attribute name="componentContainer" type="list"/>
+    <aura:attribute name="recordId" type="string"/>
+    <aura:attribute name="buttonLabel" type="string"/>
+    <aura:attribute name="displayPEButton" type="boolean" default="false"/>
+    <aura:attribute name="printURL" type="string"/>
+
+    <aura:registerEvent name="refreshEvent" type="c:RefreshIntegrationContainerEvent"/>
+    <lightning:messageChannel type="ClosePopupAndRefresh__c" onMessage="{!c.closePopup}"/>
+    <lightning:messageChannel type="PublishLatestIntegrationStatusId__c" onMessage="{!c.refreshOptions}"/>
+
+    <li>
+        <div aura:id="parent" class="{!v.isExpanded ? 'slds-timeline__item_expandable slds-is-open slds-timeline__item_task' : 
+                                     'slds-timeline__item_expandable slds-timeline__item_task'}">
+            <div class="slds-media">
+                <div class="slds-media__figure">
+                    <button value="{!itemIndex}" onclick="{!c.expandCollapse}" class="slds-button" title="Toggle details" aria-controls="task-item-expanded" aria-expanded="true">
+                        <aura:if isTrue="{!v.isExpanded}">
+                            <lightning:icon iconName="utility:chevrondown" size="xx-small"/>
+                            <aura:set attribute="else">
+                                <lightning:icon iconName="utility:chevronright" size="xx-small"/>
+                            </aura:set>
+                        </aura:if>
+                        <span class="slds-assistive-text">
+                            
+                            <aura:if isTrue="{!v.responseVar.Direction__c =='Inbound'}">
+                               
+                           		{!v.responseVar.Action_Name__c}
+                            <aura:set attribute="else">
+                                {!v.responseVar.Integration_Master__r.User_Friendly_Label__c}
+                            </aura:set>
+                        </aura:if>
+                        </span>
+                    </button>
+                    <div class="slds-icon_container slds-timeline__icon" title="{!v.responseVar.Status__c}">
+                        <aura:if isTrue="{!not(empty(v.responseVar.Status__c))}">
+                            <aura:if isTrue="{!v.responseVar.Status__c == 'Completed'}">
+                            	<lightning:icon iconName="standard:task2" size="x-small"/>
+                            </aura:if>
+                            <aura:if isTrue="{!v.responseVar.Status__c == 'In Progress'}">
+                                <lightning:icon iconName="standard:segments" size="x-small"/>
+                            </aura:if>
+                            <aura:if isTrue="{!v.responseVar.Status__c == 'Pending'}">
+                                <lightning:icon iconName="standard:recent" size="x-small"/>
+                            </aura:if>
+                            <aura:if isTrue="{!v.responseVar.Status__c == ''}">
+                                <lightning:icon iconName="standard:recent" size="x-small"/>
+                            </aura:if>
+                            <aura:if isTrue="{!v.responseVar.Status__c == 'Failed'}">
+                                <lightning:icon iconName="standard:first_non_empty" size="x-small"/>
+                            </aura:if>
+                            <aura:if isTrue="{!v.responseVar.Status__c == 'Missing Pre-requisites'}">
+                                <lightning:icon iconName="standard:canvas" size="x-small"/>
+                            </aura:if>
+                            <aura:set attribute="else">
+                                <lightning:icon iconName="standard:recent" size="x-small"/>
+                            </aura:set>
+                        </aura:if>
+                    </div>
+                    <!--<div class="slds-icon_container slds-timeline__icon" title="Mandatory or Optional">
+                        <aura:if isTrue="{!v.responseVar.Integration_Master__r.Is_Mandatory__c}">
+                            &nbsp;&nbsp;<lightning:icon iconName="utility:warning" variant="error" size="x-small"/>
+                            <aura:set attribute="else">
+                                &nbsp;&nbsp;<lightning:icon iconName="utility:info" variant="warning" size="x-small"/>
+                            </aura:set>
+                        </aura:if>
+                    </div>-->
+                    <!--<div class="slds-icon_container slds-timeline__icon" title="Is External?">
+                        <aura:if isTrue="{!v.responseVar.Integration_Master__r.Is_Fintech_API__c}">
+                            &nbsp;&nbsp;<lightning:icon iconName="utility:price_book_entries" variant="warning" size="x-small"/>
+                            <aura:set attribute="else">
+                                &nbsp;&nbsp;<lightning:icon iconName="utility:like" variant="success" size="x-small"/>
+                            </aura:set>
+                        </aura:if>
+                    </div>-->
+                    <div class="slds-icon_container slds-timeline__icon" title="Is External?">
+                        <aura:if isTrue="{!v.responseVar.Direction__c =='Inbound'}">
+                            &nbsp;&nbsp;<lightning:icon iconName="utility:back" variant="warning" size="x-small"/>
+                            <aura:set attribute="else">
+                                &nbsp;&nbsp;<lightning:icon iconName="utility:forward" variant="warning" size="x-small"/>
+                            </aura:set>
+                        </aura:if>
+                    </div>
+                </div>
+                <div class="slds-media__body">
+                    <a data-integrationid="{!v.responseVar.Id}" onclick="{!c.openPopup}">
+                    <aura:if isTrue="{!v.responseVar.Direction__c =='Inbound'}">
+                               
+                           		{!v.responseVar.Action_Name__c}
+                            <aura:set attribute="else">
+                                {!v.responseVar.Integration_Master__r.User_Friendly_Label__c}
+                            </aura:set>
+                        </aura:if>
+                    </a>
+                    <span style="float:right;margin-left:10px;"> {!v.responseVar.LastModifiedBy.Name}</span>
+ 					<lightning:formattedDateTime style="float:right;" value="{!v.responseVar.Response_Received_At__c}" month="short" day="2-digit" hour="2-digit"  minute="2-digit"/>
+
+                    <article class="slds-box slds-timeline__item_details slds-theme_shade slds-m-top_x-small slds-m-horizontal_xx-small slds-p-around_medium" id="task-item-expanded" aria-hidden="false">
+                        <div>
+                            <span class="slds-text-title slds-p-bottom_x-small">Integration Status</span>
+                            <p>{!v.responseVar.Status__c}</p>
+                        </div>
+                        <div style="padding-top:0.5rem">
+                            <span class="slds-text-title">Related To:</span>
+                            <p>{!v.responseVar.Applicant__r.Name} - {!v.responseVar.Document_Checklist__r.Name}</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+        <aura:if isTrue="{!v.isModalOpen}">
+            <!-- Modal/Popup Box starts here-->
+            <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+                <div aura:id="modalContainer" class="slds-modal__container standardDeviceWidth">
+                    <!-- Modal/Popup Box Header Starts here-->
+                    <header class="slds-modal__header">
+                        <lightning:buttonIcon iconName="utility:close" onclick="{!c.closePopup }" alternativeText="close"
+                            variant="bare-inverse" class="slds-modal__close"/>
+                        <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">{!v.responseVar.Integration_Master__r.User_Friendly_Label__c}</h2>
+                    </header>
+                    <!--Modal/Popup Box Body Starts here-->
+                    <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                        {!v.componentContainer}
+                    </div>
+                    <!--Modal/Popup Box Footer Starts here-->
+                    <footer class="slds-modal__footer">
+                        <aura:if isTrue="{!v.isOwner}">
+                            <aura:if isTrue="{!v.buttonLabel != null}">
+                                <lightning:button variant="brand" label="{!v.buttonLabel}" title="{!v.buttonLabel}" onclick="{!c.retry}" disabled="{!v.disableRetry}"/>
+                            </aura:if>
+                            <aura:if isTrue="{!v.displayPEButton}">
+                                <lightning:button variant="brand" label="Retry with PE" title="Retry with PE" onclick="{!c.retrywithpe}" disabled="{!v.disableRetry}"/>
+                            </aura:if>
+                        </aura:if>
+                        <aura:if isTrue="{!v.responseVar.Integration_Master__r.Allow_User_to_Print_Results__c}">
+                            <lightning:button variant="brand"><a style="text-decoration: none;color: #FFFFFF;" href="{!v.printURL}" target="_blank">Print</a></lightning:button>
+                        </aura:if>
+                        <lightning:button variant="neutral" label="Cancel" title="Cancel" onclick="{!c.closePopup}"/>
+                    </footer>
+                </div>
+            </section>
+            <div class="slds-backdrop slds-backdrop_open"></div>
+        </aura:if>
+    </li>
+</aura:component>

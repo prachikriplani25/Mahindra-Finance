@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This setting is used to enable/disabled Installment Payment Structure validation rules. --></help>
+    <label><!-- Installment Payment Validation Rules --></label>
+    <name>Installment_Payment_Validation_Rules__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <!-- Component API Version -->
+    <apiVersion>58.0</apiVersion>
+    
+    <!-- Component Description -->
+    <description>
+        TVR-specific searchable combobox component for Regional User Search functionality.
+        Provides real-time search, keyboard navigation, and accessibility features.
+        Designed to integrate seamlessly with tvrQuestionair component.
+    </description>
+    
+    <!-- Master Label -->
+    <masterLabel>TVR Searchable Combobox</masterLabel>
+    
+    <!-- Component Targets -->
+    <targets>
+        <target>lightning__AppPage</target>
+        <target>lightning__RecordPage</target>
+        <target>lightning__HomePage</target>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    
+    <!-- Expose in App Builder -->
+    <isExposed>true</isExposed>
+    
+</LightningComponentBundle>

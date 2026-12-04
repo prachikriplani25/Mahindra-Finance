@@ -1,0 +1,30 @@
+.json-detail-form {
+    background: var(--lwc-colorBackgroundAlt, #ffffff);
+}
+
+.json-detail-row {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--lwc-colorBorder, #dddbda);
+}
+
+.json-detail-row_half:nth-child(odd) {
+    padding-right: 1rem;
+}
+
+.json-detail-row_half:nth-child(even) {
+    padding-left: 1rem;
+}
+
+.json-detail-row:last-child {
+    border-bottom: 0;
+}
+
+.json-detail-value {
+    min-height: 1.25rem;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.slds-form-element__label {
+    color: var(--lwc-colorTextLabel, #3e3e3c);
+}

@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CPC_Activity</fullName>
+    <active>true</active>
+    <businessProcess>CPC Activity</businessProcess>
+    <label>CPC Activity</label>
+    <picklistValues>
+        <picklist>BRE_Trigger__c</picklist>
+        <values>
+            <fullName>BRE-1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BRE-2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BRE-3</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Logical_Group__c</picklist>
+        <values>
+            <fullName>CPC Executives</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>LOG 1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LOG 10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LOG 14</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LOG 8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logical_Group_CV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logical_Group_CV_1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logical_Group_CV_2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logical_Group_NIMA_1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logical_Group_NIMA_2</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Origin</picklist>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>System</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Web</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason</picklist>
+        <values>
+            <fullName>Complex functionality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instructions not clear</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User didn%27t attend training</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sector__c</picklist>
+        <values>
+            <fullName>Automotive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BAU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BCV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BFE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BLM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BPL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BRE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BSO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CAR LOANS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Direct Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FES</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Personal Loan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-Owned Car Loans</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOT LOANS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Two Wheeler</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Dedupe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disbursement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Sanction Verification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-DO Verification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SPDC Checker Activity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TVR</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

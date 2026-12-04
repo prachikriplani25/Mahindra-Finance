@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConnectedApp xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>sgour@salesforce.com</contactEmail>
+    <label>Jenkins_mf_fesqa</label>
+    <oauthConfig>
+        <callbackUrl>https://login.salesforce.com/services/oauth2/callback</callbackUrl>
+        <certificate>MIIDKjCCAhICCQD/ytTgP9t9VDANBgkqhkiG9w0BAQsFADBXMQswCQYDVQQGEwJJTjELMAkGA1UECAwCTUgxCzAJBgNVBAcMAk1VMQ4wDAYDVQQKDAVNTVNGTDEOMAwGA1UECwwFTU1GU0wxDjAMBgNVBAMMBU1NRlNMMB4XDTI0MDIwODE2NDAxN1oXDTI1MDIwNzE2NDAxN1owVzELMAkGA1UEBhMCSU4xCzAJBgNVBAgMAk1IMQswCQYDVQQHDAJNVTEOMAwGA1UECgwFTU1TRkwxDjAMBgNVBAsMBU1NRlNMMQ4wDAYDVQQDDAVNTUZTTDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAM+ZFbE4u0ZzBFmvatU2tX4KLsQFSJw9h8gJ6sdr3I25hViErRL/YRI5VFxJLDlNU/yOGeVH5yE0GACtTjGyWjqRAJU67W03QBGI28NQblzk4xcnTl1IMDr+L/1C5xhss+HFH9JPA0WlJaI/dH3ySyenh4TQ+6xah0HEKYAPU2p365ZEgKt4q791FuKf3I6Ol80xjSxG1Xl46KR8IQWvytH00Glcpw7EemmivliOeMW6g9ZMiYushHzuga6uj3tTqtKabRhT6ZniJ8pzdKNKqCZOMYj0veKQaG709BmTnD7/Fbi+ESjfGb7H8UsoB7NJKAR2EaGsGA7mNLUqSaVl9esCAwEAATANBgkqhkiG9w0BAQsFAAOCAQEAG/702T/0unEn4TLkPLtq2JcRR0LHHxTjJN5i5fZleh8uJahXZQlEqZMxkGOlpOexcxHySGAZk2HOpTS0zGyKkpgF6620ThnlHjkNo4FscfZ8mG4f6F3AcBRI3F6qSz+CWKh8aUkKouDkQtEr8aJD7th4Ym/B3m5lB2+YF2yZxXqZTF81QiWm09dUJUjqHUN7Uqfq7TgpM9RiuhWqqi20p+ley2CUX2UyCg3T0uc0wmqcp+rUsH9SK4lNfsDrMKnq2dFkqTYQsGMwMKzflSS09zDImXUPVm4z4VX4QnfzngD3r/LagzMFOBuJSev8reD9DKu5dBFVk8ol7GiVv3yqWg==</certificate>
+        <consumerKey>3MVG9gwxgOelbpo_wfPCjg42K7nro6QsCkpJDt7gadcdEOuqovwxefX9M8NQLR2EUKRykQhyr_B1Yiyp2dWrR</consumerKey>
+        <isAdminApproved>true</isAdminApproved>
+        <isClientCredentialEnabled>false</isClientCredentialEnabled>
+        <isCodeCredentialEnabled>false</isCodeCredentialEnabled>
+        <isCodeCredentialPostOnly>false</isCodeCredentialPostOnly>
+        <isConsumerSecretOptional>false</isConsumerSecretOptional>
+        <isDPopEnabled>false</isDPopEnabled>
+        <isDeviceFlowEnabled>false</isDeviceFlowEnabled>
+        <isEnforceRefreshTokenTTL>false</isEnforceRefreshTokenTTL>
+        <isIntrospectAllTokens>false</isIntrospectAllTokens>
+        <isIpBindingEnabled>false</isIpBindingEnabled>
+        <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+        <isPKImTLSEnabled>false</isPKImTLSEnabled>
+        <isPkceRequired>false</isPkceRequired>
+        <isRefreshTokenRotationEnabled>false</isRefreshTokenRotationEnabled>
+        <isSecretRequiredForRefreshToken>false</isSecretRequiredForRefreshToken>
+        <isSecretRequiredForTokenExchange>false</isSecretRequiredForTokenExchange>
+        <isTokenExchangeEnabled>false</isTokenExchangeEnabled>
+        <scopes>Basic</scopes>
+        <scopes>Api</scopes>
+        <scopes>Web</scopes>
+        <scopes>RefreshToken</scopes>
+    </oauthConfig>
+    <oauthPolicy>
+        <ipRelaxation>ENFORCE</ipRelaxation>
+        <isTokenExchangeFlowEnabled>false</isTokenExchangeFlowEnabled>
+        <refreshTokenPolicy>infinite</refreshTokenPolicy>
+    </oauthPolicy>
+    <profileName>System Administrator</profileName>
+</ConnectedApp>

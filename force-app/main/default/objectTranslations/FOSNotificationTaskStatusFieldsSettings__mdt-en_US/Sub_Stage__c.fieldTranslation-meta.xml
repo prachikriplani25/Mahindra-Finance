@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- his value should be same as Loan Application sub-stage value --></help>
+    <label><!-- Sub Stage --></label>
+    <name>Sub_Stage__c</name>
+    <picklistValues>
+        <masterLabel>CPC Verification</masterLabel>
+        <translation><!-- CPC Verification --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Digital API --></label>
+    <name>Digital_API__c</name>
+    <picklistValues>
+        <masterLabel>EPFO</masterLabel>
+        <translation><!-- EPFO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Form 16</masterLabel>
+        <translation><!-- Form 16 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ITR</masterLabel>
+        <translation><!-- ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Net Banking API</masterLabel>
+        <translation><!-- Net Banking API --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

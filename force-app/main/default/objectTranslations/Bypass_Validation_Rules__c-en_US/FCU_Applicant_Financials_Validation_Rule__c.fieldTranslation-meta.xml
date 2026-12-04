@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- FCU Applicant Financials Validation Rule --></label>
+    <name>FCU_Applicant_Financials_Validation_Rule__c</name>
+</CustomFieldTranslation>

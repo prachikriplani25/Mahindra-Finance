@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Add on Funding --></label>
+    <name>Add_on_Funding__c</name>
+    <picklistValues>
+        <masterLabel>Add on should be part of Gross LTV</masterLabel>
+        <translation><!-- Add on should be part of Gross LTV --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

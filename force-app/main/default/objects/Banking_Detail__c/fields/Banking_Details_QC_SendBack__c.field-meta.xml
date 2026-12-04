@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Banking_Details_QC_SendBack__c</fullName>
+    <description>This field is Created as part of UDBTEY-1860.This field will have send back picklist values for Banking Details Section.</description>
+    <label>Banking Details QC Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agreed With CPC</fullName>
+                <default>false</default>
+                <label>Agreed With CPC</label>
+            </value>
+            <value>
+                <fullName>Bank_details_for__c</fullName>
+                <default>false</default>
+                <label>Bank Details For</label>
+            </value>
+            <value>
+                <fullName>Bank_Name__c</fullName>
+                <default>false</default>
+                <label>Bank Name</label>
+            </value>
+            <value>
+                <fullName>Account_Holders_Name__c</fullName>
+                <default>false</default>
+                <label>Account Holder(s) Name</label>
+            </value>
+            <value>
+                <fullName>Account_Type__c</fullName>
+                <default>false</default>
+                <label>Account Type</label>
+            </value>
+            <value>
+                <fullName>Account_Number__c</fullName>
+                <default>false</default>
+                <label>Account Number</label>
+            </value>
+            <value>
+                <fullName>IFSC_Code__c</fullName>
+                <default>false</default>
+                <label>IFSC Code</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Constitution__c</fullName>
+    <description>This field signifies the constitution of the customer.</description>
+    <label>Constitution</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Indiv</fullName>
+                <default>false</default>
+                <label>Individual</label>
+            </value>
+            <value>
+                <fullName>PROPFERM</fullName>
+                <default>false</default>
+                <label>Sole Proprietor</label>
+            </value>
+            <value>
+                <fullName>PRTFERM</fullName>
+                <default>false</default>
+                <label>Partnership</label>
+            </value>
+            <value>
+                <fullName>NonInd</fullName>
+                <default>false</default>
+                <label>Non Individual</label>
+            </value>
+            <value>
+                <fullName>ARTJUDEN</fullName>
+                <default>false</default>
+                <label>ARTIFICIAL JUDICIAL ENTITY</label>
+            </value>
+            <value>
+                <fullName>NRP</fullName>
+                <default>false</default>
+                <label>NON RESIDENT PERSON</label>
+            </value>
+            <value>
+                <fullName>OTHERS</fullName>
+                <default>false</default>
+                <label>OTHERS - One person company</label>
+            </value>
+            <value>
+                <fullName>LTDLIAPR</fullName>
+                <default>false</default>
+                <label>Limited Liability Partnership</label>
+            </value>
+            <value>
+                <fullName>HUF</fullName>
+                <default>false</default>
+                <label>Hindu Undivided Family</label>
+            </value>
+            <value>
+                <fullName>PVTLTDCO</fullName>
+                <default>false</default>
+                <label>Private Limited Company</label>
+            </value>
+            <value>
+                <fullName>PUBLTDCO</fullName>
+                <default>false</default>
+                <label>Public Limited Company</label>
+            </value>
+            <value>
+                <fullName>GOVTINST</fullName>
+                <default>false</default>
+                <label>Government Institution</label>
+            </value>
+            <value>
+                <fullName>SOCIETY</fullName>
+                <default>false</default>
+                <label>Society</label>
+            </value>
+            <value>
+                <fullName>TRUST</fullName>
+                <default>false</default>
+                <label>Trust</label>
+            </value>
+            <value>
+                <fullName>ASSPER</fullName>
+                <default>false</default>
+                <label>Association of Persons</label>
+            </value>
+            <value>
+                <fullName>LOCAUTH</fullName>
+                <default>false</default>
+                <label>Local Authority</label>
+            </value>
+            <value>
+                <fullName>Sole Proprietor</fullName>
+                <default>false</default>
+                <label>Sole Proprietor OneApp</label>
+            </value>
+            <value>
+                <fullName>Statutory Body</fullName>
+                <default>false</default>
+                <label>Statutory Body OneApp</label>
+            </value>
+            <value>
+                <fullName>Co-operative Society</fullName>
+                <default>false</default>
+                <label>Co-operative Society OneApp</label>
+            </value>
+            <value>
+                <fullName>Self Help Group</fullName>
+                <default>false</default>
+                <label>Self Help Group</label>
+            </value>
+            <value>
+                <fullName>Hindu Undivided Family</fullName>
+                <default>false</default>
+                <label>Hindu Undivided Family OneApp</label>
+            </value>
+            <value>
+                <fullName>Not classified</fullName>
+                <default>false</default>
+                <label>Not classified</label>
+            </value>
+            <value>
+                <fullName>Individual</fullName>
+                <default>false</default>
+                <label>Individual OneApp</label>
+            </value>
+            <value>
+                <fullName>Association of Persons</fullName>
+                <default>false</default>
+                <label>Association of Persons OneApp</label>
+            </value>
+            <value>
+                <fullName>Government Institution</fullName>
+                <default>false</default>
+                <label>Government Institution OneApp</label>
+            </value>
+            <value>
+                <fullName>Local Authority</fullName>
+                <default>false</default>
+                <label>Local Authority OneApp</label>
+            </value>
+            <value>
+                <fullName>Partnership</fullName>
+                <default>false</default>
+                <label>Partnership OneApp</label>
+            </value>
+            <value>
+                <fullName>Private Limited Company</fullName>
+                <default>false</default>
+                <label>Private Limited Company OneApp</label>
+            </value>
+            <value>
+                <fullName>Public Limited Company</fullName>
+                <default>false</default>
+                <label>Public Limited Company OneApp</label>
+            </value>
+            <value>
+                <fullName>Body of Individual</fullName>
+                <default>false</default>
+                <label>Body of Individual OneApp</label>
+            </value>
+            <value>
+                <fullName>OTHJURPE</fullName>
+                <default>false</default>
+                <label>Other Juridical persons</label>
+            </value>
+            <value>
+                <fullName>BODYINDI</fullName>
+                <default>false</default>
+                <label>Body of Individuals</label>
+            </value>
+            <value>
+                <fullName>COOP</fullName>
+                <default>false</default>
+                <label>Co-operative Society</label>
+            </value>
+            <value>
+                <fullName>STATUBOD</fullName>
+                <default>false</default>
+                <label>Statutory Body</label>
+            </value>
+            <value>
+                <fullName>Sole Proprietor / Body of Individual</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Sole Proprietor / Body of Individual</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

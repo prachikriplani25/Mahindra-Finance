@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Banking Details Send Back --></label>
+    <name>Banking_Details_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>Account Holder(s) Name</masterLabel>
+        <translation><!-- Account Holder(s) Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Account Number</masterLabel>
+        <translation><!-- Account Number --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Account Type</masterLabel>
+        <translation><!-- Account Type --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank Details For</masterLabel>
+        <translation><!-- Bank Details For --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank Name</masterLabel>
+        <translation><!-- Bank Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IFSC Code</masterLabel>
+        <translation><!-- IFSC Code --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

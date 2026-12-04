@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Income__c</fullName>
+    <description>MT-14666 :For QDE 1: The declared income provided by the user will be captured and passed into this field. For QDE 2/3: The net annual income will be passed into this field instead.</description>
+    <label>Total Income</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

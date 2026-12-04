@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Vertical/Sector --></label>
+    <name>Sector__c</name>
+    <picklistValues>
+        <masterLabel>All</masterLabel>
+        <translation><!-- All --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BAU</masterLabel>
+        <translation><!-- BAU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BCV</masterLabel>
+        <translation><!-- BCV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BLM</masterLabel>
+        <translation><!-- BLM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOT</masterLabel>
+        <translation><!-- SOT --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

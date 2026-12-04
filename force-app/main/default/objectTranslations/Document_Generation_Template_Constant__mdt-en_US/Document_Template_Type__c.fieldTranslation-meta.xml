@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Document Template Type --></label>
+    <name>Document_Template_Type__c</name>
+    <picklistValues>
+        <masterLabel>Combined Document</masterLabel>
+        <translation><!-- Combined Document --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO Generation</masterLabel>
+        <translation><!-- DO Generation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Agreement</masterLabel>
+        <translation><!-- Loan Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Application Form</masterLabel>
+        <translation><!-- Loan Application Form --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

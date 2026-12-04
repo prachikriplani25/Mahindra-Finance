@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field will hold picklist value for External Id Fields for corresponding object --></help>
+    <label><!-- External Id Field --></label>
+    <name>External_Id_Field__c</name>
+</CustomFieldTranslation>

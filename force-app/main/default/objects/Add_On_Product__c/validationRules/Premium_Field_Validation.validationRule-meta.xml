@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Premium_Field_Validation</fullName>
+    <active>true</active>
+    <description>To validate the Premium Field</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+Premium__c  &lt;= 0
+)</errorConditionFormula>
+    <errorMessage>PR-ERR-02 : Premium should be greater than 0</errorMessage>
+</ValidationRule>

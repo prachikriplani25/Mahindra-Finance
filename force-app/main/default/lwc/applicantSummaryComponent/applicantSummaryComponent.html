@@ -1,0 +1,50 @@
+<template>
+  <div class="slds-text-title_bold slds-p-around_small">RCU Required: {fcuwaiver} | RCU Status: {fcuStatus} | RCU Sampled Status: {fcuSampledStatus}</div>
+
+  <lightning-accordion allow-multiple-sections-open class="slds-text-color_default slds-border_top slds-border_bottom slds-border_left slds-border_right">
+    <lightning-accordion-section name="applicantSummary" icon-name="utility:summary" label="Applicant Summary">
+      
+      <template if:true={tableRows}>
+        <div class="slds-table_container">
+          <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered">
+            <thead>
+              <tr class="slds-line-height_reset">
+                <th scope="col" class="slds-text-title_bold">
+                  <div class="slds-truncate" title="Field Label"></div>
+                </th>
+                <template for:each={applicantColumns} for:item="col">
+                  <th key={col.id} scope="col" class="slds-text-title_bold">
+                    <div class="slds-truncate" title={col.name}>{col.name}</div>
+                  </th>
+                </template>
+              </tr>
+            </thead>
+            <tbody>
+              <template for:each={tableRows} for:item="row">
+                <tr key={row.id} class="slds-hint-parent">
+                  <td data-label="Field Label" class="slds-text-title_bold">
+                    <div class="slds-truncate" title={row.label}>{row.label}</div>
+                  </td>
+                  <template for:each={row.values} for:item="val">
+                    <td key={val.index} data-label={val.type}>
+                      <div class="slds-truncate" title={val.value}>{val.value}</div>
+                    </td>
+                  </template>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+      </template>
+
+      <template if:true={error}>
+        <div class="slds-text-color_error">{errorMessage}</div>
+      </template>
+      <template if:false={tableRows}>
+        <template if:false={error}>
+          <div class="slds-text-body_regular slds-p-vertical_small">No applicant summary available.</div>
+        </template>
+      </template>
+    </lightning-accordion-section>
+  </lightning-accordion>
+</template>

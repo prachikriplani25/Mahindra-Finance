@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Content Type --></label>
+    <name>Content_Type__c</name>
+    <picklistValues>
+        <masterLabel>Doc</masterLabel>
+        <translation><!-- Doc --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Image</masterLabel>
+        <translation><!-- Image --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PDf</masterLabel>
+        <translation><!-- PDf --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>application/pdf</masterLabel>
+        <translation><!-- application/pdf --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eml</masterLabel>
+        <translation><!-- eml --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>image/jpeg</masterLabel>
+        <translation><!-- image/jpeg --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>image/png</masterLabel>
+        <translation><!-- image/png --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>msg</masterLabel>
+        <translation><!-- msg --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>text/html</masterLabel>
+        <translation><!-- text/html --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>xls</masterLabel>
+        <translation><!-- xls --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>xlsx</masterLabel>
+        <translation><!-- xlsx --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

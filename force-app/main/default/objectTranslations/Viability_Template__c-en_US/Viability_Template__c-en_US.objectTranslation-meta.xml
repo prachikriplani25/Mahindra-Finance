@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Income Assessment</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Income Assessments</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Viability SendBack fields --></label>
+        <name>Viability_SendBack_fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- fields to display for Self_Employed_Business --></label>
+        <name>fields_to_display_for_Self_Employed_Busi</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- fields to display on applicants tab --></label>
+        <name>fields_to_display_on_applicants_tab</name>
+    </fieldSets>
+    <layouts>
+        <layout>Agriculture</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Customer Income Profile --></label>
+            <section>Customer Income Profile</section>
+        </sections>
+        <sections>
+            <label><!-- Employee/Income Details --></label>
+            <section>Employee/Income Details</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Personal Discussion --></label>
+            <section>Personal Discussion</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>CPC Agriculture</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Employee/Income Details --></label>
+            <section>Employee/Income Details</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Income Source --></label>
+            <section>Income Source</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Earn &amp; Pay</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Customer Income Profile --></label>
+            <section>Customer Income Profile</section>
+        </sections>
+        <sections>
+            <label><!-- Employee/Income Details --></label>
+            <section>Employee/Income Details</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Personal Discussion --></label>
+            <section>Personal Discussion</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Viability Template</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Salaried</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Customer Income Profile --></label>
+            <section>Customer Income Profile</section>
+        </sections>
+        <sections>
+            <label><!-- Employment/Income Details --></label>
+            <section>Employment/Income Details</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Personal Discussion --></label>
+            <section>Personal Discussion</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Self Employed - Business</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Customer Income Profile --></label>
+            <section>Customer Income Profile</section>
+        </sections>
+        <sections>
+            <label><!-- Employee/Income Details --></label>
+            <section>Employee/Income Details</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Personal Discussion --></label>
+            <section>Personal Discussion</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Self Employed - Professional</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Customer Income Profile --></label>
+            <section>Customer Income Profile</section>
+        </sections>
+        <sections>
+            <label><!-- Employee/Income Details --></label>
+            <section>Employee/Income Details</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Personal Discussion --></label>
+            <section>Personal Discussion</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <label><!-- Agriculture --></label>
+        <name>Agriculture</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- EarnAndPay --></label>
+        <name>Earn_Pay</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is created for FCU One App --></description>
+        <label><!-- FCU Viability Template --></label>
+        <name>FCU_Viability_Template</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Salaried --></label>
+        <name>Salaried</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- SelfEmployedBusiness --></label>
+        <name>Self_Employed_Business</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- SelfEmployedProfessional --></label>
+        <name>Self_Employed_Professional</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is used for udaan application --></description>
+        <label><!-- Viability template_TBD --></label>
+        <name>V_Viability_template_TBD</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-14: No of Family Members should be between 1 to 100 --></errorMessage>
+        <name>Additional_Income_Family_Mem_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-01 : Land Holding In Applicant&apos;s Name,Land Holding in Family&apos;s Name(Acres),Irrigated Land,No of Crops cultivated in a year,Area under crop,Estimated Yield(quintals per acre),Expected Rate(per Quintal) cannot be less than 0 --></errorMessage>
+        <name>Agriculture_Data_greater_than_0</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-06:Land Hold.In Applicant name,Land Hold. in Family Name,Irrigated Land,No Of crops cultivated yearly,Area under Crop,Est. Yield,Expected Rate,Estimated Expenses,Personal Discussion Fields is mandatory --></errorMessage>
+        <name>Agriculture_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-11: Crop Category , Crop Name is mandatory --></errorMessage>
+        <name>Agriculture_Mandatory_Fields_1</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-07:Deployment,Vehicle Route,Viability Param,No of days opt,Avg usage per Viability(Should be &lt;=24),Rate per Viability,Fuel Exp,DriverStaff Exp,Motor Tax Permit,Tyre/Maint. Exp,Other Exp,No of mth opt,Personal Fields is mandatory --></errorMessage>
+        <name>Earn_Pay_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-12: No Of Days Vehicle Operating In A Month should be between 1 to 31 --></errorMessage>
+        <name>Earn_Pay_Mandatory_Fields_1</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: The applicant field is not allowed to be edited. --></errorMessage>
+        <name>FCU_Viability_Template_Fields_Changes</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The following fields are required: Mitigants, Total Monthly Income, Viability Parameter, Total Land Holding (in Acres), Agricultural Seasons --></errorMessage>
+        <name>FES_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This case has been sent back by RCU, please stop processing of this application --></errorMessage>
+        <name>Prevent_CPC_Activity_on_FCU_SendBack</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-14: Send Back and CPC Remarks Fields can only be edited in Post-Sanction Stage --></errorMessage>
+        <name>Restrict_User_to_Edit_PostSanction_field</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-03 : Annual Salary Income cannot be less than or equal to 0 --></errorMessage>
+        <name>Salaried_Data_greater_than_0</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-08:Total Experience,PD Outcome,No of Family Members and No of earned Family Members,Industry Type is mandatory --></errorMessage>
+        <name>Salaried_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-02 : Gross Obligations, Gross Income  and Net Income cannot be less than 0 or equal to 0 --></errorMessage>
+        <name>Self_Employed_Busine_Data_greater_than_0</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-09:Gross Income,Gross Obligations,Net Income,PD Outcome,No of Family Members and No of earned Family Members is mandatory --></errorMessage>
+        <name>Self_Employed_Business_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-10:Total Experience,PD Outcome,No of Family Members and No of earned Family Members,Industry Type is mandatory --></errorMessage>
+        <name>Self_Employed_Profess_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-04 : Total Experience should be greater than 0 and less than Applicant&apos;s age --></errorMessage>
+        <name>Total_Experience_Less_than_Age</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- VT-ERR-05 : Total years in Business/Profession should be greater than 0 and less than Applicant&apos;s age --></errorMessage>
+        <name>Total_years_in_Business_Less_than_Age</name>
+    </validationRules>
+</CustomObjectTranslation>

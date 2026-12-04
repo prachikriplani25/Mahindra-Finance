@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Consent AI Send Back --></label>
+    <name>Consent_AI_Send_Back__c</name>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

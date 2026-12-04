@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Owner__c</fullName>
+    <description>This is created as a part of MT-10678</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Owner</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>FOS</fullName>
+                <default>true</default>
+                <label>FOS</label>
+            </value>
+            <value>
+                <fullName>SF</fullName>
+                <default>false</default>
+                <label>SF</label>
+            </value>
+            <value>
+                <fullName>BE</fullName>
+                <default>false</default>
+                <label>BE</label>
+            </value>
+            <value>
+                <fullName>Mandate</fullName>
+                <default>false</default>
+                <label>Mandate</label>
+            </value>
+            <value>
+                <fullName>OneApp</fullName>
+                <default>false</default>
+                <label>OneApp</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

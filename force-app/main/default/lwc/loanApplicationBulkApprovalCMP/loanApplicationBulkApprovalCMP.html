@@ -1,0 +1,162 @@
+<template>
+    <template if:true={showSpinner}>
+      <div class="spinner-overlay">
+         <lightning-spinner  variant="brand" alternative-text="Processing.."></lightning-spinner>
+      </div>
+   </template>
+<div class="slds-page-header slds-m-bottom_medium">
+        <div class="slds-grid slds-grid_align-spread slds-grid_vertical-align-center">
+            
+            <!-- Left: Title -->
+            <div class="slds-col">
+                <h1 class="slds-text-heading_medium slds-page-header__title">Loan Application Approvals</h1>
+            </div>
+            
+            <!-- Right: Filter and Button -->
+            <div class="slds-col slds-no-flex">
+                <div class="slds-grid slds-grid_vertical-align-center slds-gutters_small">
+                    
+                    <!-- Filter Combobox -->
+                    <div class="slds-col  slds-align-middle">
+                        <div class="slds-form-element">
+                        <div class="slds-grid slds-grid_vertical-align-center slds-gutters_small">
+                            <label class="slds-col"><b>Sort By : </b></label>
+                            <lightning-combobox
+                                name="approvalType"
+                                label="Filter"
+                                value={selectedApprovalType}
+                                placeholder="Select Type"
+                                options={sortOptions}
+                                onchange={handleSortChange}
+                                variant="label-hidden"
+                                class="filter-combo">
+                            </lightning-combobox>
+                            </div>
+                        </div>
+                    </div>
+                     
+                    <!-- Approve Button -->
+                    <div class="slds-col">
+                        <lightning-button 
+                            label="Approve Selected" 
+                            variant="brand" 
+                            onclick={handleBulkApprove}
+                            disabled={isBulkDisabled}>
+                        </lightning-button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+
+  
+         <!-- Header with Approve button -->
+       
+         
+    
+
+
+        <div class="slds-p-around_small">
+            <template if:true={paginatedApplications}>
+                <template for:each={paginatedApplications} for:item="app">
+                    
+                     <lightning-card key={app.loanApplicationId} class="card-shadow-wrap">
+                    <!-- Left: Checkbox -->
+                    <div class="slds-grid slds-grid_vertical-align-center slds-gutters_small">
+                        <div key={app.loanApplicationId} class="slds-col slds-size_1-of-12 slds-p-left_small slds-text-align_center">
+                            <lightning-input 
+                                type="checkbox"
+                                checked={app.isSelected}
+                                data-id={app.loanApplicationId}
+                                onchange={handleRowSelect}>
+                            </lightning-input>
+                        </div>
+                        <div slot="title" class="slds-col slds-size_11-of-12 slds-text-align_left">
+                            <a href={app.applicationLink}
+                            target="_blank" 
+                            class="title-link slds-text-align_left">
+                                {app.applicationId}
+                            </a>
+                        </div>
+                    </div>
+                    <div key={app.loanApplicationId} class="">
+                    <lightning-card key={app.loanApplicationId} class="slds-m-bottom_small ">
+                        <div >
+                            <div class="slds-grid slds-wrap slds-grid_vertical-align-start slds-m-bottom_small">
+
+                                
+
+                                <!-- Middle: Loan details & Child
+                                <div class="slds-col slds-size_2-of-12 slds-p-horizontal_small slds-align_absolute-centre">
+                                    <a href={app.applicationLink} target="_blank">{app.applicationId}</a>
+                                    <div class="slds-text-body_small slds-m-bottom_x-small">
+                                        <b>Approver: {app.loanApplication.Credit_Approver__r.Name}</b>
+                                    </div>
+                                </div> -->
+
+                                <!-- Right: Comment -->
+                                <div class="slds-col slds-size_6-of-12 slds-p-left_small slds-p-right_small slds-align_absolute-centre">
+                                    <div><b>Comment By : {app.lastApproverCommentBy} - Date : {app.lastApproverCommentDate}</b></div>
+                                    <label><b>Last Approver Comment</b></label>
+                                    <lightning-textarea 
+                                    class="full-width-textarea bold-label"
+                                        onchange={handleCommentChange}
+                                        data-id={app.loanApplicationId}
+                                        value={app.lastApproverComment}
+                                        variant="label-hidden"
+                                        read-only
+                                        >
+                                    </lightning-textarea>
+                                </div>
+ 
+                                <!-- Right: Comment -->
+                                <div class="slds-col slds-size_6-of-12 slds-p-right_small slds-align_absolute-centre">
+                                    <label><b>Approver Comment</b></label>
+                                    <lightning-textarea 
+                                    class="full-width-textarea"
+                                        data-id={app.loanApplicationId}
+                                        value={app.comment}
+                                        onchange={handleCommentChange}
+                                        placeholder="Enter comment (20–2000 characters)"
+                                        variant="label-hidden"
+                                        >
+                                    </lightning-textarea>
+                                </div>
+                            </div>
+                            <div class="slds-grid slds-wrap slds-grid_vertical-align-start slds-m-bottom_small">
+                                <!-- Middle: Loan details & Child -->
+                                <div class="slds-col slds-size_12-of-12 slds-p-horizontal_small">
+
+                                    <!-- Wrap child in scrollable container -->
+                                    <div class="child-container slds-box slds-box_xx-small slds-scrollable_x">
+                                        <c-loan-application-bulk-approval-child 
+                                            app-details={app}>
+                                        </c-loan-application-bulk-approval-child>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </lightning-card>
+                    </div>
+                </lightning-card>
+                </template>
+
+                <!-- Pagination -->
+                <div class="slds-m-top_medium slds-align_absolute-center slds-grid slds-grid_align-spread">
+                    <lightning-button label="Previous" onclick={handlePrev} disabled={isFirstPage}></lightning-button>
+                    <div class="slds-text-body_regular">
+                        Page {currentPage} of {totalPages}
+                    </div>
+                    <lightning-button label="Next" onclick={handleNext} disabled={isLastPage}></lightning-button>
+                </div>
+            </template>
+
+            <template if:true={error}>
+                <div class="slds-text-color_error slds-m-top_small">
+                    <lightning-formatted-text value={errorMessage}></lightning-formatted-text>
+                </div>
+            </template>
+        </div>
+   
+</template>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>DocChecklist&amp;ContDocument_DeleteQuery</label>
+    <protected>false</protected>
+    <values>
+        <field>Description__c</field>
+        <value xsi:type="xsd:string">This query is used in DocChecklistAndContDocumentDeletionBatch batch which deletes document checklist without dms identifier and delete file from document checklist where either of the esign, estamp and documetn generation status is completed</value>
+    </values>
+    <values>
+        <field>Name__c</field>
+        <value xsi:type="xsd:string">DocChecklist&amp;ContDocument_DeleteQuery</value>
+    </values>
+    <values>
+        <field>Sort_Order__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Value_Long__c</field>
+        <value xsi:type="xsd:string">SELECT Id, Document_Generation_Status__c, eStamp_Status__c, eSign_Status__c, Loan__r.StageName, DMS_Identifier__c FROM Document_Checklist__c WHERE (Loan__r.StageName = &apos;DO Issuance&apos; AND DMS_Identifier__c = NULL) OR (Document_Generation_Status__c = &apos;Completed&apos; OR eStamp_Status__c =&apos;Completed&apos; OR eSign_Status__c =&apos;Completed&apos;)</value>
+    </values>
+    <values>
+        <field>Value__c</field>
+        <value xsi:nil="true"/>
+    </values>
+</CustomMetadata>

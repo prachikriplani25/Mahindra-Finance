@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Category --></label>
+    <name>Category__c</name>
+    <picklistValues>
+        <masterLabel>Asset Inspection</masterLabel>
+        <translation><!-- Asset Inspection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Related Documents</masterLabel>
+        <translation><!-- Asset Related Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank Statements</masterLabel>
+        <translation><!-- Bank Statements --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bureau Documents</masterLabel>
+        <translation><!-- Bureau Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Proof Documents</masterLabel>
+        <translation><!-- Business Proof Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CANDO Valuation Report</masterLabel>
+        <translation><!-- CANDO Valuation Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consent Documents</masterLabel>
+        <translation><!-- Consent Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Photo</masterLabel>
+        <translation><!-- Customer Photo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Profile Documents</masterLabel>
+        <translation><!-- Customer Profile Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>External Valuation Report</masterLabel>
+        <translation><!-- External Valuation Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU</masterLabel>
+        <translation><!-- FCU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FD Documents</masterLabel>
+        <translation><!-- FD Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Assessment Documents</masterLabel>
+        <translation><!-- Income Assessment Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Documents</masterLabel>
+        <translation><!-- Income Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income proof Documents</masterLabel>
+        <translation><!-- Income proof Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance Documents</masterLabel>
+        <translation><!-- Insurance Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KYC Documents</masterLabel>
+        <translation><!-- KYC Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Related Documents</masterLabel>
+        <translation><!-- Loan Related Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Documents</masterLabel>
+        <translation><!-- Other Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSL Documents</masterLabel>
+        <translation><!-- PSL Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repayment Documents</masterLabel>
+        <translation><!-- Repayment Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanction Documents</masterLabel>
+        <translation><!-- Sanction Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Soft Valuation Report</masterLabel>
+        <translation><!-- Soft Valuation Report --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

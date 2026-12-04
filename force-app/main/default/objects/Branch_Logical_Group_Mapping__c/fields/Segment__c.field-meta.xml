@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Segment__c</fullName>
+    <label>Segment</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Multi Asset - Non-Individual</fullName>
+                <default>false</default>
+                <label>Multi Asset - Non-Individual</label>
+            </value>
+            <value>
+                <fullName>Single Asset - Non-Individual</fullName>
+                <default>false</default>
+                <label>Single Asset - Non-Individual</label>
+            </value>
+            <value>
+                <fullName>Single Asset - Individual</fullName>
+                <default>false</default>
+                <label>Single Asset - Individual</label>
+            </value>
+            <value>
+                <fullName>Multi Asset - Individual</fullName>
+                <default>false</default>
+                <label>Multi Asset - Individual</label>
+            </value>
+            <value>
+                <fullName>All</fullName>
+                <default>false</default>
+                <label>All</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

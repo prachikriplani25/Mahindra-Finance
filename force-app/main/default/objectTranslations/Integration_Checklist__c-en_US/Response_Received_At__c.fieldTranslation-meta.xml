@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Response Received At --></label>
+    <name>Response_Received_At__c</name>
+</CustomFieldTranslation>

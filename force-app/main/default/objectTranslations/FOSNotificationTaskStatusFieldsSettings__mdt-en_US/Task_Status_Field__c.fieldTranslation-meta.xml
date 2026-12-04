@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Task status field API name on Loan Application --></help>
+    <label><!-- Task Status Field --></label>
+    <name>Task_Status_Field__c</name>
+</CustomFieldTranslation>

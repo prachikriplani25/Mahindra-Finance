@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Dedupe Match Result</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Dedupe Match Results</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Dedupe KYC Fields --></label>
+        <name>Dedupe_KYC_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Dedupe Screen Details --></label>
+        <name>Dedupe_Screen_Details</name>
+    </fieldSets>
+    <layouts>
+        <layout>Dedupe Match Result Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Dedupe Match Result Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- This record type is created for FCU One App --></description>
+        <label><!-- FCU Dedupe Match Result --></label>
+        <name>FCU_Dedupe_Match_Result</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is used for udaan application --></description>
+        <label><!-- Dedupe Match Result --></label>
+        <name>V_Dedupe_Match_Result</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: Name, and Applicant fields are not allowed to be edited. --></errorMessage>
+        <name>FCU_Dedupe_Match_Result_Fields_Changes</name>
+    </validationRules>
+</CustomObjectTranslation>

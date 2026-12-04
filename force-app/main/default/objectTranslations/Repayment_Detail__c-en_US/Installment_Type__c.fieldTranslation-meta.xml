@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Installment Type --></label>
+    <name>Installment_Type__c</name>
+    <picklistValues>
+        <masterLabel>Balloon</masterLabel>
+        <translation><!-- Balloon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bullet</masterLabel>
+        <translation><!-- Bullet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customized</masterLabel>
+        <translation><!-- Customized --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Equated</masterLabel>
+        <translation><!-- Equated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Equated installment/Rentals</masterLabel>
+        <translation><!-- Equated installment/Rentals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Graded installment/Rental</masterLabel>
+        <translation><!-- Graded installment/Rental --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Equated</masterLabel>
+        <translation><!-- Non-Equated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Structured</masterLabel>
+        <translation><!-- Structured --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

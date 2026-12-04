@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ECC_Search_Based_On__c</fullName>
+    <description>This field is created as part of MT-1813. This field will store value the parameter basis on which Applicant data was searched.</description>
+    <label>ECC Search Based On</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Customer ID</fullName>
+                <default>false</default>
+                <label>Customer ID</label>
+            </value>
+            <value>
+                <fullName>Contract No.</fullName>
+                <default>false</default>
+                <label>Contract No.</label>
+            </value>
+            <value>
+                <fullName>Mobile No.</fullName>
+                <default>false</default>
+                <label>Mobile No.</label>
+            </value>
+            <value>
+                <fullName>Vehicle Registration No.</fullName>
+                <default>false</default>
+                <label>Vehicle Registration No.</label>
+            </value>
+            <value>
+                <fullName>Engine or Chassis No.</fullName>
+                <default>false</default>
+                <label>Engine or Chassis No.</label>
+            </value>
+            <value>
+                <fullName>Proof of Identity</fullName>
+                <default>false</default>
+                <label>Proof of Identity</label>
+            </value>
+            <value>
+                <fullName>Proof of Address</fullName>
+                <default>false</default>
+                <label>Proof of Address</label>
+            </value>
+            <value>
+                <fullName>Serial Number</fullName>
+                <default>false</default>
+                <label>Serial Number</label>
+            </value>
+            <value>
+                <fullName>PAN Card</fullName>
+                <default>false</default>
+                <label>PAN Card</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

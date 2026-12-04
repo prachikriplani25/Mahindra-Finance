@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_RT</name>
+        <label>Assign RT</label>
+        <locationX>536</locationX>
+        <locationY>443</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.RecordTypeId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_Applicant_s_RecordType.Id</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description>To update the Add-On Product RecordType based on Insurance Category field</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>recordTypeName</name>
+        <dataType>String</dataType>
+        <expression>IF(ISPICKVAL({!$Record.Add_On_Product_Type__c},&apos;Other&apos;),&apos;Other&apos;,&apos;Insurance&apos;)</expression>
+    </formulas>
+    <interviewLabel>Assign {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Assign RecordTypes based on Insurance Category Field</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Applicant_s_RecordType</name>
+        <label>Get Applicant&apos;s RecordType</label>
+        <locationX>536</locationX>
+        <locationY>335</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Assign_RT</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>SobjectType</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Add_On_Product__c</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Name</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordTypeName</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>IsActive</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>RecordType</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>410</locationX>
+        <locationY>48</locationY>
+        <connector>
+            <targetReference>Get_Applicant_s_RecordType</targetReference>
+        </connector>
+        <filterFormula>OR(ISNEW(), AND(NOT(ISNEW()),ISCHANGED({!$Record.Add_On_Product_Type__c})))</filterFormula>
+        <object>Add_On_Product__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+    <triggerOrder>1</triggerOrder>
+</Flow>

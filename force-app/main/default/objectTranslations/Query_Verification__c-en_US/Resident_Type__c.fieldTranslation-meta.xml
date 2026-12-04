@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Resident Type --></label>
+    <name>Resident_Type__c</name>
+    <picklistValues>
+        <masterLabel>Bungalow</masterLabel>
+        <translation><!-- Bungalow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chawl</masterLabel>
+        <translation><!-- Chawl --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Family owned</masterLabel>
+        <translation><!-- Family owned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Flat</masterLabel>
+        <translation><!-- Flat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hut</masterLabel>
+        <translation><!-- Hut --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi Story</masterLabel>
+        <translation><!-- Multi Story --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rented</masterLabel>
+        <translation><!-- Rented --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Row House</masterLabel>
+        <translation><!-- Row House --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self-owned</masterLabel>
+        <translation><!-- Self-owned --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Approval</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Approvals</value>
+    </caseValues>
+    <layouts>
+        <layout>Approval Layout</layout>
+        <sections>
+            <label><!-- Approval Parameters --></label>
+            <section>Approval Parameters</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Ratios --></label>
+            <section>Ratios</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- APPR-ERR-03: AIR should be between 1 to 100 --></errorMessage>
+        <name>AIR_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APPR-ERR-02 : LTV should be between 1 to 100 --></errorMessage>
+        <name>LTV_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APPR-ERR-01 :Tenure ( in months) should be between 1 to 84 --></errorMessage>
+        <name>Tenure_Field_Validation</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Accept --></label>
+        <name>Accept</name>
+    </webLinks>
+</CustomObjectTranslation>

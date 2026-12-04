@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_of_years_in_Registered_address__c</fullName>
+    <description>This field is used to store number of years in Registered Address
+Used For: Sole Proprietor</description>
+    <externalId>false</externalId>
+    <label>No of years in Registered address</label>
+    <precision>2</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

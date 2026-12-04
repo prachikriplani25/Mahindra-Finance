@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Constitution --></label>
+    <name>Constitution__c</name>
+    <picklistValues>
+        <masterLabel>ARTIFICIAL JUDICIAL ENTITY</masterLabel>
+        <translation><!-- ARTIFICIAL JUDICIAL ENTITY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Association of Persons</masterLabel>
+        <translation><!-- Association of Persons --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Association of Persons OneApp</masterLabel>
+        <translation><!-- Association of Persons OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Body of Individual OneApp</masterLabel>
+        <translation><!-- Body of Individual OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Body of Individuals</masterLabel>
+        <translation><!-- Body of Individuals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Co-operative Society</masterLabel>
+        <translation><!-- Co-operative Society --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Co-operative Society OneApp</masterLabel>
+        <translation><!-- Co-operative Society OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Government Institution</masterLabel>
+        <translation><!-- Government Institution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Government Institution OneApp</masterLabel>
+        <translation><!-- Government Institution OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hindu Undivided Family</masterLabel>
+        <translation><!-- Hindu Undivided Family --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hindu Undivided Family OneApp</masterLabel>
+        <translation><!-- Hindu Undivided Family OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Individual</masterLabel>
+        <translation><!-- Individual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Individual OneApp</masterLabel>
+        <translation><!-- Individual OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Limited Liability Partnership</masterLabel>
+        <translation><!-- Limited Liability Partnership --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local Authority</masterLabel>
+        <translation><!-- Local Authority --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local Authority OneApp</masterLabel>
+        <translation><!-- Local Authority OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NON RESIDENT PERSON</masterLabel>
+        <translation><!-- NON RESIDENT PERSON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non Individual</masterLabel>
+        <translation><!-- Non Individual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not classified</masterLabel>
+        <translation><!-- Not classified --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OTHERS - One person company</masterLabel>
+        <translation><!-- OTHERS - One person company --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Juridical persons</masterLabel>
+        <translation><!-- Other Juridical persons --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partnership</masterLabel>
+        <translation><!-- Partnership --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partnership OneApp</masterLabel>
+        <translation><!-- Partnership OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Private Limited Company</masterLabel>
+        <translation><!-- Private Limited Company --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Private Limited Company OneApp</masterLabel>
+        <translation><!-- Private Limited Company OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Public Limited Company</masterLabel>
+        <translation><!-- Public Limited Company --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Public Limited Company OneApp</masterLabel>
+        <translation><!-- Public Limited Company OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self Help Group</masterLabel>
+        <translation><!-- Self Help Group --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Society</masterLabel>
+        <translation><!-- Society --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sole Proprietor</masterLabel>
+        <translation><!-- Sole Proprietor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sole Proprietor OneApp</masterLabel>
+        <translation><!-- Sole Proprietor OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Statutory Body</masterLabel>
+        <translation><!-- Statutory Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Statutory Body OneApp</masterLabel>
+        <translation><!-- Statutory Body OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trust</masterLabel>
+        <translation><!-- Trust --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

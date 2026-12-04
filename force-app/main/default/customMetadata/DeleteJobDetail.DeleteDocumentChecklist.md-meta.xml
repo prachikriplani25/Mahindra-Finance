@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>DeleteDocumentChecklist</label>
+    <protected>false</protected>
+    <values>
+        <field>Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>BatchSize__c</field>
+        <value xsi:type="xsd:double">200.0</value>
+    </values>
+    <values>
+        <field>BypassTrigger__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Criteria__c</field>
+        <value xsi:type="xsd:string">Select Id,CreatedDate From Document_Checklist__c Where (Loan__r.Sub_Stage__c = &apos;DO Issued&apos; and CreatedDate &lt; Last_N_Days:10) OR (CreatedDate &lt; Last_N_Days:10 and Loan__c Not In (&apos;0067200000EhEVtAAN&apos;, &apos;0067200000EhDDKAA3&apos;,&apos;0067200000EhF29AAF&apos;,&apos;0067200000EhD8RAAV&apos;,&apos;0067200000EhCFbAAN&apos;,&apos;0067200000EhFJuAAN&apos;,&apos;0067200000EhHggAAF&apos;,&apos;0067200000EhIHlAAN&apos;,&apos;0067200000EhJ2XAAV&apos;,&apos;0067200000EhF8cAAF&apos;,&apos;0067200000HEu0XAAT&apos;))</value>
+    </values>
+    <values>
+        <field>EmptyRecycleBin__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Object__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Query__c</field>
+        <value xsi:type="xsd:string">Select Id,CreatedDate From Document_Checklist__c Where (Loan__r.Sub_Stage__c = &apos;DO Issued&apos; and CreatedDate &lt; Last_N_Days:10) OR (CreatedDate &lt; Last_N_Days:10 and Loan__c Not In (&apos;0067200000EhEVtAAN&apos;, &apos;0067200000EhDDKAA3&apos;,&apos;0067200000EhF29AAF&apos;,&apos;0067200000EhD8RAAV&apos;,&apos;0067200000EhCFbAAN&apos;,&apos;0067200000EhFJuAAN&apos;,&apos;0067200000EhHggAAF&apos;,&apos;0067200000EhIHlAAN&apos;,&apos;0067200000EhJ2XAAV&apos;,&apos;0067200000EhF8cAAF&apos;,&apos;0067200000HEu0XAAT&apos;))</value>
+    </values>
+    <values>
+        <field>SequenceNumber__c</field>
+        <value xsi:type="xsd:double">14.0</value>
+    </values>
+    <values>
+        <field>SubmittedById__c</field>
+        <value xsi:type="xsd:string">005OW000002BEMfYAO</value>
+    </values>
+    <values>
+        <field>SubmittedBy__c</field>
+        <value xsi:type="xsd:string">Bhavesh Sharma</value>
+    </values>
+    <values>
+        <field>Type__c</field>
+        <value xsi:type="xsd:string">Delete</value>
+    </values>
+</CustomMetadata>

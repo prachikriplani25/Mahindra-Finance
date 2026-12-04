@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type --></label>
+    <name>Type__c</name>
+    <picklistValues>
+        <masterLabel>Array</masterLabel>
+        <translation><!-- Array --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Key-Value Pair</masterLabel>
+        <translation><!-- Key-Value Pair --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Object</masterLabel>
+        <translation><!-- Object --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

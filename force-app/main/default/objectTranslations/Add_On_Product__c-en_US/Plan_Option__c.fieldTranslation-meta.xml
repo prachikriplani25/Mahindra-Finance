@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Plan Option --></label>
+    <name>Plan_Option__c</name>
+    <picklistValues>
+        <masterLabel>Family Floater</masterLabel>
+        <translation><!-- Family Floater --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Individual</masterLabel>
+        <translation><!-- Individual --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

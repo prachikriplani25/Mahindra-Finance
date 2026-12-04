@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Address</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Addresses</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Address Details for Dedupe Match --></label>
+        <name>Address_Details_for_Dedupe_Match</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Address Fields to show on Applicant Detail section --></label>
+        <name>Address_Fields_to_show_on_Applicant_Deta</name>
+    </fieldSets>
+    <layouts>
+        <layout>Address Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>CPC Address Layout</layout>
+        <sections>
+            <label><!-- Address Details --></label>
+            <section>Address Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Address Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- This record type is created for FCU One App --></description>
+        <label><!-- FCU OneApp --></label>
+        <name>FCU_OneApp</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is used for udaan application --></description>
+        <label><!-- Address --></label>
+        <name>V_Address</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- ADD-ERR-09 : These Fields are uneditable Address Line 1 and 2, Communication Address, Pin Code, Residential Ownership, Resident Type, Residential Status --></errorMessage>
+        <name>Address_Uneditable_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: Residence Type, Applicant, Address Line 1, Address Line 2, Residential Status and Communication Address? fields are not allowed to be edited. --></errorMessage>
+        <name>FCU_Address_Fields_Changes</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- ADD-ERR-08 : No. of Years in Registered Address is mandatory if Address Type is Registered Office Address --></errorMessage>
+        <name>No_of_Yrs_in_RegisteredOffice_Required</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- ADD-ERR-02 : Rented Resi cum Office  is applicable only if Customer Segment = &apos;Self Employed - Professional&apos; | &apos;Self Employed - Business&apos; --></errorMessage>
+        <name>Rented_Resi_cum_Office</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- ADD-ERR-10 : Ownership is mandatory If address type is other than Work --></errorMessage>
+        <name>Residence_Ownership_Is_Mandatory</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- ADD-ERR-01 :If Residence Ownership = Rented on the Address record, then at least one of the following fields is mandatory: No. of Years in Current Address or No. of Months in Current Address. --></errorMessage>
+        <name>Residence_Ownership_Rented</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- ADD-ERR-11 : The &apos;Same as Applicant&apos; field can be set as TRUE (checked) only for the Address record created under Co-Applicant. --></errorMessage>
+        <name>Same_as_Applicant_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- ADD-ERR-06 : Residence Type is mandatory in case of Residential (current), Permanent address. --></errorMessage>
+        <name>VR4_Residence_Type_Is_Mandatory</name>
+    </validationRules>
+</CustomObjectTranslation>

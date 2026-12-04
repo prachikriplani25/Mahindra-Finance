@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR4_CIF_Number_Mandatory</fullName>
+    <active>true</active>
+    <description>This validation rule is created as part of LMS Implementation. We are making CIF number mandatory at Post Sanction Stage</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+RecordType.Name !=&apos;Reference&apos;,
+OR(
+AND(
+ISBLANK(CIF_Number__c),
+IsPickVal(Posidex_Output__c, &apos;Exact Match&apos;)
+),
+AND(
+NOT(ISPICKVAL( Entity_Type__c , &apos;Non-Individual&apos;)),
+NOT(ISPICKVAL( Loan__r.Sector__c  , &apos;BPL&apos;)),
+ISPICKVAL(Category__c,&apos;&apos;),
+TEXT(Loan__r.StageName) = &apos;Post Sanction&apos;)
+)
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-28 : CIF Number is mandatory when Posidex Output is Exact Match; Category is mandatory for Individual</errorMessage>
+</ValidationRule>

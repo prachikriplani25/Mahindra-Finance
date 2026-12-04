@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Home Loan</fullName>
+        <default>true</default>
+        <label>Home Loan</label>
+    </customValue>
+    <customValue>
+        <fullName>Gold Loan</fullName>
+        <default>false</default>
+        <label>Gold Loan</label>
+    </customValue>
+    <customValue>
+        <fullName>Education Loan</fullName>
+        <default>false</default>
+        <label>Education Loan</label>
+    </customValue>
+    <customValue>
+        <fullName>Securities</fullName>
+        <default>false</default>
+        <label>Securities</label>
+    </customValue>
+    <customValue>
+        <fullName>Wheels</fullName>
+        <default>false</default>
+        <label>Wheels</label>
+    </customValue>
+    <customValue>
+        <fullName>Personal Loan</fullName>
+        <default>false</default>
+        <label>Personal Loan</label>
+    </customValue>
+    <customValue>
+        <fullName>Business Loan</fullName>
+        <default>false</default>
+        <label>Business Loan</label>
+    </customValue>
+    <description>The portfolio of product categories</description>
+    <masterLabel>Portfolio</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

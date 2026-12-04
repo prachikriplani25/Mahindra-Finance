@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Mitigants --></label>
+    <name>Mitigants__c</name>
+    <picklistValues>
+        <masterLabel>Agriculture - Farming</masterLabel>
+        <translation><!-- Agriculture - Farming --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agriculture - Non Farming</masterLabel>
+        <translation><!-- Agriculture - Non Farming --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>High Bureau Score</masterLabel>
+        <translation><!-- High Bureau Score --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC - Previous Vehicle Owned</masterLabel>
+        <translation><!-- RC - Previous Vehicle Owned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SENP - Business Proof</masterLabel>
+        <translation><!-- SENP - Business Proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SENP - ITR upload</masterLabel>
+        <translation><!-- SENP - ITR upload --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary Income</masterLabel>
+        <translation><!-- Salary Income --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

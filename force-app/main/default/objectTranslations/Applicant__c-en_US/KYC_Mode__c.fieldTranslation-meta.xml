@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- KYC Mode --></label>
+    <name>KYC_Mode__c</name>
+    <picklistValues>
+        <masterLabel>Aadhaar</masterLabel>
+        <translation><!-- Aadhaar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CKYC</masterLabel>
+        <translation><!-- CKYC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DigiLocker</masterLabel>
+        <translation><!-- DigiLocker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Face Auth</masterLabel>
+        <translation><!-- Face Auth --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manual</masterLabel>
+        <translation><!-- Manual --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,242 @@
+<template>
+    <lightning-card variant="narrow" icon-name="standard:opportunity">
+        <template lwc:if={spinner}>
+            <lightning-spinner alternative-text="Loading" variant="branc" size="large" ></lightning-spinner>
+        </template>
+        <h1 slot="title">
+            <template lwc:if={newPageUrl}>
+                Disbursement:  <a href={newPageUrl} >{newPagename}</a>
+            </template>
+        </h1>
+        <!-- template if:false={havePendingCases} >
+            <div class="slds-theme_shade slds-theme_alert-texture">
+                <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small">{label.NO_PENDING_CASE_MESSAGE}</div> 
+            </div>
+        </template --> 
+        <div slot="actions">
+                <lightning-button-group>
+                    <template lwc:if={isWrite}>
+                        <!--<lightning-button label="Send Back" onclick={handleDisbursementSendback} disabled></lightning-button>-->
+                        <lightning-button label="Validate" onclick={handleValidation} disabled={showValidate}></lightning-button>
+                        <lightning-button label="Send Back" onclick={handleDisbursementSendback} disabled ={showProceed}></lightning-button>
+                        <lightning-button label="Proceed" stretch=true onclick={handleConfirmClick} disabled ={showSendback}></lightning-button>
+                    </template>
+                </lightning-button-group>
+            </div>
+        <div class="outerDiv">
+        <c-disbursement-screen-component sobject-api-name="Opportunity" 
+                                        record-id={recordId}
+                                        field-set-name="Disbursement_Fields"
+                                        related-field-api-name="Id"
+                                        label="Loan Application"
+                                        ></c-disbursement-screen-component>
+
+        <!-- Added by Arvind Srivastava User Story:MT-14270(DN-477) 
+        **********************Disbursement To Asset Section*****************
+        -->
+            <div class="slds-section slds-is-open slds-box slds-p-around_none" data-id="disbursementToAsset">
+                <h3 class="slds-section__title">
+                    <button type="button" aria-controls="disbursementToAsset" class="slds-button slds-section__title-action" data-buttonid="disbursementToAsset"
+                        onclick={toggleSection}>
+                        <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                            class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                        <span class="slds-truncate" title="Disbursement To Asset">Disbursement To Asset</span>
+                    </button>
+                </h3>
+                <div class="slds-section__content">
+                    <c-generic-record-form object-api-name="Opportunity" 
+                                        record-id={recordId}
+                                        field-set-name="Disbursement_To_Asset">
+                    </c-generic-record-form>
+                </div>
+            </div>
+
+        <!-- Added by Arvind Srivastava User Story:MT-14270(DN-477) 
+        **********************Disbursement To Body Section*****************
+        -->
+        <template if:true={showDisbursementToBody}>
+            <div class="slds-section slds-is-open slds-box slds-p-around_none" data-id="disbursementBody">
+                <h3 class="slds-section__title">
+                    <button type="button" aria-controls="disbursementBody" class="slds-button slds-section__title-action" data-buttonid="disbursementBody"
+                        onclick={toggleSection}>
+                        <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                            class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                        <span class="slds-truncate" title="Disbursement To Body">Disbursement To Body</span>
+                    </button>
+                </h3>
+                <div class="slds-section__content">
+                    <c-generic-record-form object-api-name="Add_On_Product__c" 
+                                            record-id={addOnProductId}
+                                            field-set-name="Disbursement_to_Body">
+                        </c-generic-record-form>
+                </div>
+            </div>
+        </template>
+
+        <div class="slds-section slds-is-open slds-box slds-p-around_none" data-id="cashFloeDetails">
+            <h3 class="slds-section__title">
+                <button type="button" aria-controls="cashFloeDetails" class="slds-button slds-section__title-action" data-buttonid="cashFloeDetails"
+                    onclick={toggleSection}>
+                    <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                        class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                    <span class="slds-truncate" title="Cash Flow Details">Cash Flow Details</span>
+                </button>
+            </h3>
+            <div class="slds-section__content">
+                <c-related-data-table-view sobject-api-name="Loan_Charge__c" 
+                                        record-id={recordId}
+                                        field-set-name="Disbursement_Fields"
+                                        related-field-api-name="Loan__c"
+                                        filter-conditions="Is_Active__c=true and Is_Primary__c=true"
+                                        ></c-related-data-table-view>
+            </div>
+        </div>
+            <div class="slds-section slds-is-open slds-box slds-p-around_none" data-id="insuranceDetails">
+                <h3 class="slds-section__title">
+                    <button type="button" aria-controls="insuranceDetails" class="slds-button slds-section__title-action" data-buttonid="insuranceDetails"
+                        onclick={toggleSection}>
+                        <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                            class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                        <span class="slds-truncate" title="Insurance">Insurance</span>
+                    </button>
+                </h3>
+                <div class="slds-section__content ">
+                    <c-related-data-table-view sobject-api-name="Add_On_Product__c" 
+                                        record-id={recordId}
+                                        field-set-name="Disbursement_Fields"
+                                        related-field-api-name="Loan__c"
+                                        filter-conditions="recordType.Name='Insurance' AND Is_Active__c = true ">
+                    </c-related-data-table-view>
+                </div>
+        </div>
+
+        <div class="slds-section slds-is-open slds-box slds-p-around_none" data-id="loanAssetDetails">
+            <h3 class="slds-section__title">
+                <button type="button" aria-controls="loanAssetDetails" class="slds-button slds-section__title-action" data-buttonid="loanAssetDetails"
+                    onclick={toggleSection}>
+                    <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                        class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                    <span class="slds-truncate" title="Loan Asset">Loan Asset</span>
+                </button>
+            </h3>
+            <div class="slds-section__content">
+                <c-related-data-table-view sobject-api-name="Loan_Asset__c" 
+                                    record-id={recordId}
+                                    field-set-name="Disbursement_Fields"
+                                    related-field-api-name="Loan__c"
+                                    ></c-related-data-table-view>
+            </div>
+            
+        </div>
+        <!-- Added by Arvind Srivastava User Story:MT-14090(DN-422) -->
+        <template if:true={showMultiAssetDisbursement}>
+            <c-disbursement-screen-component sobject-api-name="Opportunity" 
+                                record-id={recordId}
+                                field-set-name="Multi_Asset_Disbursement"
+                                related-field-api-name="Id"
+                                label="Multi Asset Disbursement Details">
+            </c-disbursement-screen-component>
+        </template>
+<!-- <template if:true={isBankingDetailLoaded}>-->
+        <div class="slds-section slds-is-open slds-box slds-p-around_none" data-id="bankingDetails" >
+            <h3 class="slds-section__title">
+                <button type="button" aria-controls="bankingDetails" class="slds-button slds-section__title-action" data-buttonid="bankingDetails"
+                    onclick={toggleSection}>
+                    <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                        class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                    <span class="slds-truncate" title="Loan Asset">{bankiDetailLabel}</span>
+                </button>
+            </h3>
+            <div class="slds-section__content" >
+                <c-generic-record-form object-api-name="Disbursement_Banking_Detail__c" 
+                                            record-id={bankDisrbursementId.asset}
+                                            field-set-name="Disbursement_Banking_Fields">
+                    </c-generic-record-form>
+                <!-- <c-related-data-table-view sobject-api-name={bankingDetailObjName} 
+                                    record-id={relationshipId}
+                                    field-set-name="Disbursement_Banking_Fields"
+                                    related-field-api-name={bankingDetailRelationName}
+                                    filter-conditions={bankingDetailFilterCondition}
+                                    ></c-related-data-table-view> -->
+            </div>
+        </div>
+       <!-- </template>-->
+
+        <!-- Added by Arvind Srivastava User Story:MT-14270(DN-477) 
+        **********************Body Disbursement Banking Details Section*****************
+        -->
+        <template if:true={showBodyDisbursementBankDetail}>
+            <div class="slds-section slds-is-open slds-box slds-p-around_none" data-id="bodyDisbursementBankDetails">
+                <h3 class="slds-section__title">
+                    <button type="button" aria-controls="bodyDisbursementBankDetails" class="slds-button slds-section__title-action" data-buttonid="bodyDisbursementBankDetails"
+                        onclick={toggleSection}>
+                        <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                            class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                        <span class="slds-truncate" title="Body Disbursement Banking Details">Body Disbursement Banking Details</span>
+                    </button>
+                </h3>
+                <div class="slds-section__content">
+                    <c-generic-record-form object-api-name="Disbursement_Banking_Detail__c" 
+                                            record-id={bankDisrbursementId.bodyFund}
+                                            field-set-name="Disbursement_Banking_Fields">
+                    </c-generic-record-form>
+                </div>
+            </div>
+        </template>
+        
+        <div class="slds-section slds-is-open" data-id="sendbackOptions">
+            <h3 class="slds-section__title">
+                <button type="button" aria-controls="sendbackOptions" class="slds-button slds-section__title-action" data-buttonid="sendbackOptions"
+                    onclick={toggleSection}>
+                    <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                        class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                    <span class="slds-truncate" title="Send Back Option">Send Back Option</span>
+                </button>
+            </h3>
+            <div class="slds-section__content">
+                <lightning-dual-listbox name="SendBack"
+                            label="Send Back Option"
+                            source-label="Available"
+                            selected-label="Selected"
+                            options={SendBackOption}
+                            value={sendbackValue}
+                            onchange={handleSelectAll}
+                            variant = "label-hidden" lwc:if={isWriteSendBack}></lightning-dual-listbox>
+                <lightning-dual-listbox name="SendBack"
+                            label="Send Back Option"
+                            source-label="Available"
+                            selected-label="Selected"
+                            options={SendBackOption}
+                            value={sendbackValue}
+                            variant = "label-hidden"  disabled lwc:else ></lightning-dual-listbox>
+            </div>
+        </div>
+        <div class="slds-section slds-is-open" data-id="sendbackRemarks" >
+            <h3 class="slds-section__title">
+                <button type="button" aria-controls="sendbackRemarks" class="slds-button slds-section__title-action" data-buttonid="sendbackRemarks"
+                    onclick={toggleSection}>
+                    <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                        class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                    <span class="slds-truncate" title="Send Back Remarks">Send Back Remarks</span>
+                </button>
+            </h3>
+            <div class="slds-section__content">
+                <lightning-textarea name="Remarks" label="Send Back Remarks"
+                            value={sendbackremark} onchange={handleRemarks} 
+                            variant = "label-hidden" lwc:if={isWriteRemark}></lightning-textarea>
+                <lightning-textarea name="Remarks" label="Send Back Remarks"
+                            value={sendbackremark}
+                            variant = "label-hidden" lwc:else disabled></lightning-textarea>
+            </div>
+        </div>
+        </div>
+        <div style="text-align:right; margin-right:2%;" lwc:if={isWrite}>
+            <lightning-button-group>
+                 <lightning-button label="Validate" onclick={handleValidation} disabled={showValidate}></lightning-button>
+                 <lightning-button label="Send Back" onclick={handleDisbursementSendback} disabled={showProceed}></lightning-button>
+                <!--<lightning-button label="Send Back" onclick={handleDisbursementSendback} disabled></lightning-button>-->
+                <lightning-button label="Proceed" variant="brand" stretch=true onclick={handleConfirmClick} disabled={showSendback}></lightning-button>
+            </lightning-button-group>
+        </div>
+    </lightning-card>
+</template>

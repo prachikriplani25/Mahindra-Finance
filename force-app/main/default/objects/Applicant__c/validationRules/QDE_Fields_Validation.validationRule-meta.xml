@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>QDE_Fields_Validation</fullName>
+    <active>true</active>
+    <description>To validate QDE fields when Application stage is in &apos;Quick Data entry 1&apos;</description>
+    <errorConditionFormula>AND(
+NOT(ISPICKVAL( Entity_Type__c , &apos;Non-Individual&apos;)),
+NOT($Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+RecordType.Name !=&apos;Reference&apos;,
+NOT(ISPICKVAL(Loan__r.StageName ,&apos;Login&apos;)),
+NOT(ISPICKVAL(Loan__r.StageName ,&apos;KYC&apos;)),
+NOT(AND(Loan__r.IsWon=FALSE,Loan__r.IsClosed =TRUE)),
+OR(
+ISNULL(Date_of_Birth__c),
+ISBLANK(TEXT(Gender__c)),
+ISBLANK(TEXT(Customer_Segment__c)),
+ISNULL(Total_Employment__c),
+ISNULL(Declared_Annual_Gross_Income__c),
+ISNULL(Declared_Annual_Gross_Obligations__c),
+ISBLANK(TEXT(Nationality__c)),
+ISBLANK(TEXT(Politically_Exposed_Person__c))
+)
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-11 : DOB,Gender,Customer Segment,Customer Sub-Segment,Total Employment, Declared Annual Gross Income,Declared Annual Gross Obligations,Nationality,Politically Exposed Person cannot be blank at this Application stage</errorMessage>
+</ValidationRule>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity_Type__c</fullName>
+    <description>This field signifies the type of the activity for the logical group configured</description>
+    <label>Activity Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Dedupe</fullName>
+                <default>false</default>
+                <label>Dedupe</label>
+            </value>
+            <value>
+                <fullName>Disbursement</fullName>
+                <default>false</default>
+                <label>Disbursement</label>
+            </value>
+            <value>
+                <fullName>Post Sanction Verification</fullName>
+                <default>false</default>
+                <label>Post Sanction Verification</label>
+            </value>
+            <value>
+                <fullName>Pre-DO Verification</fullName>
+                <default>false</default>
+                <label>Pre-DO Verification</label>
+            </value>
+            <value>
+                <fullName>SPDC Checker Activity</fullName>
+                <default>false</default>
+                <label>SPDC Checker Activity</label>
+            </value>
+            <value>
+                <fullName>TVR</fullName>
+                <default>false</default>
+                <label>TVR</label>
+            </value>
+            <value>
+                <fullName>All</fullName>
+                <default>false</default>
+                <label>All</label>
+            </value>
+            <value>
+                <fullName>Quality_Control</fullName>
+                <default>false</default>
+                <label>Quality Control</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

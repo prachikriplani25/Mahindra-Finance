@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Additional_Income_Profile_Available__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is created to capture Additional Income Profile Available</description>
+    <label>Additional Income Profile Available</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

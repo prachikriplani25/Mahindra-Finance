@@ -1,0 +1,7 @@
+.bureau-section + .bureau-section {
+    border-top: 1px solid #dddbda;
+}
+
+.slds-text-color_error {
+    word-break: break-word;
+}

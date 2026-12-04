@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Priority Sector Landing CPC Remarks --></label>
+    <name>Priority_Sector_Landing_CPC_Remarks__c</name>
+</CustomFieldTranslation>

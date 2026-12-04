@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Asset Usage --></label>
+    <name>Asset_Usage__c</name>
+    <picklistValues>
+        <masterLabel>Agri Cum Haulage</masterLabel>
+        <translation><!-- Agri Cum Haulage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agricultural</masterLabel>
+        <translation><!-- Agricultural --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COMMERCIAL- INDIVIDUAL</masterLabel>
+        <translation><!-- COMMERCIAL- INDIVIDUAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COMMERCIAL-CAPTIVE</masterLabel>
+        <translation><!-- COMMERCIAL-CAPTIVE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COMMERCIAL-CONTRACTUAL</masterLabel>
+        <translation><!-- COMMERCIAL-CONTRACTUAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COMMERCIAL-CORPORATE</masterLabel>
+        <translation><!-- COMMERCIAL-CORPORATE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COMMERCIAL-MARKET-LOAD</masterLabel>
+        <translation><!-- COMMERCIAL-MARKET-LOAD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commercial</masterLabel>
+        <translation><!-- Commercial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Demo Vehicle</masterLabel>
+        <translation><!-- Demo Vehicle --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Haulage</masterLabel>
+        <translation><!-- Haulage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRIVATE-CAPTIVE</masterLabel>
+        <translation><!-- PRIVATE-CAPTIVE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRIVATE-CORPORATE</masterLabel>
+        <translation><!-- PRIVATE-CORPORATE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRIVATE-INDIVIDUAL</masterLabel>
+        <translation><!-- PRIVATE-INDIVIDUAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Personal</masterLabel>
+        <translation><!-- Personal --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

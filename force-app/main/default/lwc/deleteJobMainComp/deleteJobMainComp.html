@@ -1,0 +1,116 @@
+<template>
+            <lightning-card title="Delete Jobs">
+                <!-- Child component for New Job Creation/existing Job updataion-->
+                <c-modal-box-del-job-creation slot="actions" label="New Job" variant="neutral"></c-modal-box-del-job-creation>
+                <!-- Button to Update the Sequence of the jobs-->
+                <lightning-button label="Reorder Jobs" slot="actions" onclick={updateJobs}></lightning-button>
+                <div >
+                        <!-- Table to show all the jobs-->
+                        <table>
+                        <tr class="slds=table">
+                                <th style="padding:10px;background-color:#fcfbf9;">
+                                        No.
+                                </th>
+                                <th style="padding:10px;background-color:#fcfbf9;">
+                                        Job Name
+                                </th>
+                                <th style="padding:10px;background-color:#fcfbf9; width:25%">
+                                        Query
+                                </th>
+                                <th style="padding:10px;background-color:#fcfbf9;">
+                                        By Pass Trigger
+                                </th>
+                                <th style="padding:10px;background-color:#fcfbf9;">
+                                        Type
+                                </th>
+                                <th style="padding:10px;background-color:#fcfbf9;"> 
+                                        Empty Recycle Bin
+                                </th>
+                                <th style="padding:10px;background-color:#fcfbf9;">
+                                        Active
+                                </th>
+                                <th style="padding:10px;background-color:#fcfbf9;">
+                                        Batch Size
+                                </th>
+                                <th style="padding:10px;background-color:#fcfbf9;">
+                                        Submitted By
+                                </th>
+                                <th style="padding:10px;background-color:#fcfbf9;"></th>
+                            </tr>
+                <template iterator:it={elementList}>
+                    
+                    <tr key={it.value.Id} id={it.value.Id} 
+                    draggable="true" 
+                    ondrop={Drop}
+                    ondragstart={DragStart}
+                    ondragover={DragOver}
+                    class="Items">
+                        <td
+                                style="padding:10px;background-color:#fcfbf9;"
+                                id={it.value.Id}
+                                >
+                                {it.value.SequenceNumber__c}
+                        </td>
+
+                        <td
+                                style="padding:10px;background-color:#fcfbf9;"
+                                id={it.value.Id}
+                                >
+                                {it.value.DeveloperName}
+                        </td>
+                        
+                        <td
+                                style="padding:10px;background-color:#fcfbf9;width:25%"
+                                id={it.value.Id}
+                                >
+                                {it.value.Query__c}
+                        </td>
+                        <td
+                                style="padding:10px;background-color:#fcfbf9;"
+                                id={it.value.Id}
+                                >
+                                <lightning-input type="checkbox" checked={it.value.BypassTrigger__c} disabled></lightning-input>
+                        </td>
+                        <td
+                                style="padding:10px;background-color:#fcfbf9;"
+                                id={it.value.Id}
+                                >
+                                
+                                {it.value.Type__c}
+                        </td>
+                        <td
+                                style="padding:10px;background-color:#fcfbf9;"
+                                id={it.value.Id}
+                                >
+                                <lightning-input type="checkbox" checked={it.value.EmptyRecycleBin__c} disabled></lightning-input>
+                        </td>
+                        <td
+                                style="padding:10px;background-color:#fcfbf9;"
+                                id={it.value.Id}
+                                >
+                                <lightning-input type="checkbox" checked={it.value.Active__c} disabled></lightning-input>
+                        </td>
+                        <td
+                                style="padding:10px;background-color:#fcfbf9;"
+                                id={it.value.Id}
+                                >
+                                {it.value.BatchSize__c}
+                        </td>
+                        <td
+                                style="padding:10px;background-color:#fcfbf9;"
+                                id={it.value.Id}
+                                >
+                                {it.value.SubmittedBy__c}
+                        </td>
+                        <td>
+                                <!-- Child component for New Job Creation/existing Job updataion-->
+                                <c-modal-box-del-job-creation job={it.value} label="Edit" variant="base"></c-modal-box-del-job-creation> / 
+                                <!--Button to execute the Job-->
+                                <lightning-button variant="base" label="Execute" value={it.value}  onclick={executeJob}></lightning-button>
+                        </td>
+                    </tr>
+                </template>
+            </table>
+        </div>
+        </lightning-card>
+</template>

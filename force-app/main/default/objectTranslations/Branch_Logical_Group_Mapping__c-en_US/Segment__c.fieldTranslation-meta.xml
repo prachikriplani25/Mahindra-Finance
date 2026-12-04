@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Segment --></label>
+    <name>Segment__c</name>
+    <picklistValues>
+        <masterLabel>All</masterLabel>
+        <translation><!-- All --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi Asset - Individual</masterLabel>
+        <translation><!-- Multi Asset - Individual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi Asset - Non-Individual</masterLabel>
+        <translation><!-- Multi Asset - Non-Individual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Single Asset - Individual</masterLabel>
+        <translation><!-- Single Asset - Individual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Single Asset - Non-Individual</masterLabel>
+        <translation><!-- Single Asset - Non-Individual --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

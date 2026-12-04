@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>PL Pre-DO Consent Details</label>
+    <protected>false</protected>
+    <values>
+        <field>CPC_QC_Validation_Object_Configuration__c</field>
+        <value xsi:type="xsd:string">PL_CPC_LoanApplication_PreDO</value>
+    </values>
+    <values>
+        <field>Comment_Field_API_Name__c</field>
+        <value xsi:type="xsd:string">Consent_CPC_Remarks_PreDO__c</value>
+    </values>
+    <values>
+        <field>Filter_Condition__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>IsActive__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Multi_Picklist_Field_Api_Name__c</field>
+        <value xsi:type="xsd:string">Consent_Send_Back_PreDO__c</value>
+    </values>
+    <values>
+        <field>Section_Name__c</field>
+        <value xsi:type="xsd:string">Consent Details</value>
+    </values>
+</CustomMetadata>

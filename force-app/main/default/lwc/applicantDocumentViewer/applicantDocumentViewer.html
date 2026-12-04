@@ -1,0 +1,53 @@
+<template>
+    <lightning-card icon-name="utility:contact" title={computedCardTitle}>
+
+        <!-- Loading spinner -->
+        <template if:true={isLoading}>
+            <div class="slds-p-around_medium slds-align_absolute-center">
+                <lightning-spinner alternative-text="Loading" size="small"></lightning-spinner>
+            </div>
+        </template>
+
+        <!-- Error banner -->
+        <template if:true={hasError}>
+            <div class="slds-notify slds-notify_alert slds-alert_error slds-m-around_small" role="alert">
+                <lightning-icon icon-name="utility:error" alternative-text="Error" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                {errorMessage}
+            </div>
+        </template>
+
+        <!-- Missing configuration -->
+        <template if:true={isMissingConfig}>
+            <div class="slds-p-around_medium slds-text-color_weak slds-text-align_center">
+                <lightning-icon icon-name="utility:info" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                Record Id and File Name are required to load verification details.
+            </div>
+        </template>
+
+        <!-- Response version cards side-by-side -->
+        <template if:true={hasVersions}>
+            <div class="card-grid slds-p-around_small">
+                <template for:each={versions} for:item="ver">
+                    <div key={ver.key} class="card-grid-col">
+                        <c-dynamic-json-viewer
+                            card-title={ver.cardTitle}
+                            json-data={ver.detailJson}
+                            setting-name={settingName}
+                            show-empty-values={showEmptyValues}
+                            display-columns={displayColumns}>
+                        </c-dynamic-json-viewer>
+                    </div>
+                </template>
+            </div>
+        </template>
+
+        <!-- No data -->
+        <template if:true={hasNoData}>
+            <div class="no-data-box slds-m-around_small">
+                <lightning-icon icon-name="utility:warning" size="x-small" variant="warning" class="slds-m-right_x-small"></lightning-icon>
+                No {fileName} records found for this applicant.
+            </div>
+        </template>
+
+    </lightning-card>
+</template>

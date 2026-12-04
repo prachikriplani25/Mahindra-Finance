@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approval_Compact_Layout</fullName>
+    <fields>Loan__c</fields>
+    <fields>Approval_Status__c</fields>
+    <fields>Type__c</fields>
+    <fields>Stage__c</fields>
+    <fields>Sub_Stage__c</fields>
+    <label>Approval Compact Layout</label>
+</CompactLayout>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Proof Name --></label>
+    <name>Proof_Name__c</name>
+    <picklistValues>
+        <masterLabel>Aadhaar Card(Preferred)</masterLabel>
+        <translation><!-- Aadhaar Card(Preferred) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Driving Licence</masterLabel>
+        <translation><!-- Driving Licence --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Letter of Allotment from Corp or Gover Body</masterLabel>
+        <translation><!-- Letter of Allotment from Corp or Gover Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NPR</masterLabel>
+        <translation><!-- NPR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NREGA</masterLabel>
+        <translation><!-- NREGA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passpport</masterLabel>
+        <translation><!-- Passpport --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Piped Gas Bill</masterLabel>
+        <translation><!-- Piped Gas Bill --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Postpaid Mobile/Landline Bill</masterLabel>
+        <translation><!-- Postpaid Mobile/Landline Bill --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Property Tax Receipt</masterLabel>
+        <translation><!-- Property Tax Receipt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rent Agreement</masterLabel>
+        <translation><!-- Rent Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Residence/Office Electricity Bill</masterLabel>
+        <translation><!-- Residence/Office Electricity Bill --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Voter ID</masterLabel>
+        <translation><!-- Voter ID --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Water Bill</masterLabel>
+        <translation><!-- Water Bill --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

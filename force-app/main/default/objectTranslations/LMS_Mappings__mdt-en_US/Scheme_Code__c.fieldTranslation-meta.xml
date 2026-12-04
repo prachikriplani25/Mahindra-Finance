@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Provide the scheme code If its different than the product code for the given sector and contract type. --></help>
+    <label><!-- Scheme Code --></label>
+    <name>Scheme_Code__c</name>
+</CustomFieldTranslation>

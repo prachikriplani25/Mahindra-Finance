@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- eSign Status --></label>
+    <name>eSign_Status__c</name>
+    <picklistValues>
+        <masterLabel>Completed</masterLabel>
+        <translation><!-- Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DMS - Failed</masterLabel>
+        <translation><!-- DMS - Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initiated</masterLabel>
+        <translation><!-- Initiated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MMFSL Sign</masterLabel>
+        <translation><!-- MMFSL Sign --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Initiated</masterLabel>
+        <translation><!-- Not Initiated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eSign - Failed</masterLabel>
+        <translation><!-- eSign - Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eSign - In Progress</masterLabel>
+        <translation><!-- eSign - In Progress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eSign Add DMS Failed - Retry</masterLabel>
+        <translation><!-- eSign Add DMS Failed - Retry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eSign Get DMS Failed - Retry</masterLabel>
+        <translation><!-- eSign Get DMS Failed - Retry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eSign Revoked</masterLabel>
+        <translation><!-- eSign Revoked --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eSign Revoked - Failed</masterLabel>
+        <translation><!-- eSign Revoked - Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eSigned - Add to DMS</masterLabel>
+        <translation><!-- eSigned - Add to DMS --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

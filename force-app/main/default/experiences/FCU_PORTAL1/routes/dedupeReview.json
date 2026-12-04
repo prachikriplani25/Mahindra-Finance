@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "38b00b05-ca2e-4991-b2b2-bd64d9dc41c3",
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "configurationTags" : [ ],
+  "devName" : "Dedupe_review__c",
+  "id" : "1908add2-9cfc-4b60-b1b3-51758c9f8fb8",
+  "label" : "Dedupe_review",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-dedupe-review",
+  "type" : "route",
+  "urlPrefix" : "dedupe-review"
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Retry Integration Setting</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Retry Integration Settings</value>
+    </caseValues>
+    <layouts>
+        <layout>Retry Integration Setting Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

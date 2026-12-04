@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bank_Statement_Mode_of_Verification__c</fullName>
+    <label>Bank Statement Mode of Verification</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Account Aggregator</fullName>
+                <default>false</default>
+                <label>Account Aggregator</label>
+            </value>
+            <value>
+                <fullName>ePDF</fullName>
+                <default>false</default>
+                <label>ePDF</label>
+            </value>
+            <value>
+                <fullName>Upload Image</fullName>
+                <default>false</default>
+                <label>Upload Image</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

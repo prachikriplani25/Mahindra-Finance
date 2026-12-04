@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Opportunity_System_FOS</label>
+    <protected>false</protected>
+    <values>
+        <field>Audit_History_Setting__c</field>
+        <value xsi:type="xsd:string">Opportunity</value>
+    </values>
+    <values>
+        <field>Field_Names__c</field>
+        <value xsi:type="xsd:string">StageName;ABM_Code__c;FCU_Resubmission__c;Is_PostSanction_Resubmitted__c;Is_PreDO_Resubmitted__c;Margin_Amount__c;TA_Dealer__c;Sub_Stage__c;FCU_Required__c;Created;Repayment_Mode__c;FCU_Status__c</value>
+    </values>
+    <values>
+        <field>Modifier_Profile_Developer_Name__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Modifier_SAP_ID__c</field>
+        <value xsi:type="xsd:string">Admin123</value>
+    </values>
+    <values>
+        <field>Owner__c</field>
+        <value xsi:type="xsd:string">FOS</value>
+    </values>
+    <values>
+        <field>Type__c</field>
+        <value xsi:type="xsd:string">System</value>
+    </values>
+</CustomMetadata>

@@ -1,0 +1,297 @@
+<template>
+    <lightning-card>
+    <template if:true={aadharkyc}>
+        <h3 class="slds-section__title">
+            <button type="button" aria-controls={id} class="slds-button slds-section__title-action" data-buttonid={id}
+                    onclick={handleToggle}>
+                <lightning-icon icon-name="utility:chevrondown" alternative-text="Utility image" title="Image" size="x-small"></lightning-icon>
+                <!--<lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                    class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>-->
+                <span class="slds-truncate" title={label}>&nbsp;Aadhar Details</span>
+            </button>
+        </h3>
+        <template if:true={isExpanded}>
+            <div class="slds-grid">
+                <div style="margin-left:2%;width:45%;" class="slds-size_1-of-2">
+                    <ul class="slds-list_vertical slds-has-dividers_bottom-space">
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    Name as per Aadhar
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={aadharData}>
+                                        {aadharData.kyc_data.aadhaar_xml.name}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    Father Name as per Aadhar
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={aadharData}>
+                                        {aadharData.kyc_data.aadhaar_xml.father_name}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    DOB as per Aadhar
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={aadharData}>
+                                        {aadharData.kyc_data.aadhaar_xml.dob}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div style="margin-left:4%;width:48%;" class="slds-col slds-size_1-of-2">
+                    <ul class="slds-list_vertical slds-has-dividers_bottom-space">
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    Gender as per Aadhar
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={aadharData}>
+                                        {aadharData.kyc_data.aadhaar_xml.gender}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-1%;width:28%;" class="slds-size_1-of-2">
+                                    Address as per Aadhar
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={aadharData}>
+                                        {aadharData.kyc_data.aadhaar_xml.combined_address}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </template><br/>
+    </template>
+    <template if:true={ckyc}>
+        <h3 class="slds-section__title">
+            <button type="button" aria-controls={id} class="slds-button slds-section__title-action" data-buttonid={id}
+                    onclick={handleCKYCToggle}>
+                <lightning-icon icon-name="utility:switch" alternative-text="Utility image" title="Image" size="x-small"></lightning-icon>
+                <span class="slds-truncate" title={label}>&nbsp;CKYC Details</span>
+            </button>
+        </h3>
+        <template if:true={isCKYCExpanded}>
+            <div class="slds-grid">
+                <div style="margin-left:2%;width:45%;" class="slds-size_1-of-2">
+                    <ul class="slds-list_vertical slds-has-dividers_bottom-space">
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    Full Name as per CKYC
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={ckycData}>
+                                        {ckycData.kyc_data.ckyc_details.CKYCFullName}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    Father Full Name as per CKYC
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={ckycData}>
+                                        {ckycData.kyc_data.ckyc_details.CKYCFatherFullName}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    DOB as per CKYC
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={ckycData}>
+                                        {ckycData.kyc_data.ckyc_details.CKYCDOB}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    Gender as per CKYC
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={ckycData}>
+                                        {ckycData.kyc_data.ckyc_details.CKYCGender}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    PAN as per CKYC
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={ckycData}>
+                                        {ckycData.kyc_data.ckyc_details.CKYCPAN}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div style="margin-left:4%;width:48%;" class="slds-col slds-size_1-of-2">
+                    <ul class="slds-list_vertical slds-has-dividers_bottom-space">
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-1%;width:28%;" class="slds-size_1-of-2">
+                                    CKYC Verification Date
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={ckycData}>
+                                        {ckycData.kyc_data.ckyc_details.CKYCKYCVerificationDate}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-1%;width:28%;" class="slds-size_1-of-2">
+                                    CKYC Id
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={ckycData}>
+                                        {ckycData.kyc_data.ckyc_details.CKYCId}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-1%;width:28%;" class="slds-size_1-of-2">
+                                    Permanent Address as per CKYC
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={ckycData}>
+                                        {ckycData.kyc_data.ckyc_details.CKYCPerCombinedAddress}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-1%;width:28%;" class="slds-size_1-of-2">
+                                    Address as per CKYC
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={ckycData}>
+                                        {ckycData.kyc_data.ckyc_details.CKYCCorCombinedAddress}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </template>
+    </template>
+    <template if:true={digilockerkyc}>
+        <h3 class="slds-section__title">
+            <button type="button" aria-controls={id} class="slds-button slds-section__title-action" data-buttonid={id}
+                    onclick={handleDigiToggle}>
+                <lightning-icon icon-name="utility:switch" alternative-text="Utility image" title="Image" size="x-small"></lightning-icon>
+                <span class="slds-truncate" title={label}>&nbsp;DigiLocker Details</span>
+            </button>
+        </h3>
+        <template if:true={isDigiExpanded}>
+            <div class="slds-grid">
+                <div style="margin-left:2%;width:45%;" class="slds-size_1-of-2">
+                    <ul class="slds-list_vertical slds-has-dividers_bottom-space">
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    Name as per DigiLocker
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={digilockerData}>
+                                        {digilockerData.kyc_data.digilocker.name}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    Aadhaar No as per DigiLocker
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={digilockerData}>
+                                        {digilockerData.kyc_data.digilocker.aadhar_no}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    DOB as per DigiLocker
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={digilockerData}>
+                                        {digilockerData.kyc_data.digilocker.dob}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div style="margin-left:4%;width:48%;" class="slds-col slds-size_1-of-2">
+                    <ul class="slds-list_vertical slds-has-dividers_bottom-space">
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-2%;float: left;width:28%;" class="slds-size_1-of-2">
+                                    Gender as per DigiLocker
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={digilockerData}>
+                                        {digilockerData.kyc_data.digilocker.gender}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="slds-list__item">
+                            <div class="slds-grid">
+                                <div style="margin-left:-1%;width:28%;" class="slds-size_1-of-2">
+                                    Address as per DigiLocker
+                                </div>
+                                <div style="margin-left:7%;" class="slds-size_1-of-2">
+                                    <template if:true={digilockerData}>
+                                        {digilockerData.kyc_data.digilocker.CKYCPerCombinedAddress}
+                                    </template>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </template>
+    </template>
+</lightning-card>
+</template>

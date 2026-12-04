@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select &apos;Field&apos; if the comparison is between two fields, otherwise select &apos;Value&apos; if the comparisons is between Field and Value --></help>
+    <label><!-- Value/Field --></label>
+    <name>Value_Field__c</name>
+    <picklistValues>
+        <masterLabel>Field</masterLabel>
+        <translation><!-- Field --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Value</masterLabel>
+        <translation><!-- Value --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

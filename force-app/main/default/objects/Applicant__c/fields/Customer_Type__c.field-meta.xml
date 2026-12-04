@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Type__c</fullName>
+    <description>This field is created to capture the Customer Type</description>
+    <label>Customer Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Individual</fullName>
+                <default>false</default>
+                <label>Individual</label>
+            </value>
+            <value>
+                <fullName>Non Individual</fullName>
+                <default>false</default>
+                <label>Non Individual</label>
+            </value>
+            <value>
+                <fullName>FTU</fullName>
+                <default>false</default>
+                <label>FTU</label>
+            </value>
+            <value>
+                <fullName>FTB</fullName>
+                <default>false</default>
+                <label>FTB</label>
+            </value>
+            <value>
+                <fullName>REPEAT</fullName>
+                <default>false</default>
+                <label>REPEAT</label>
+            </value>
+            <value>
+                <fullName>FLEET</fullName>
+                <default>false</default>
+                <label>FLEET</label>
+            </value>
+            <value>
+                <fullName>CAPTIVE</fullName>
+                <default>false</default>
+                <label>CAPTIVE</label>
+            </value>
+            <value>
+                <fullName>CORPORATE</fullName>
+                <default>false</default>
+                <label>CORPORATE</label>
+            </value>
+            <value>
+                <fullName>SRT0</fullName>
+                <default>false</default>
+                <label>SRT 0</label>
+            </value>
+            <value>
+                <fullName>SRT1</fullName>
+                <default>false</default>
+                <label>SRT 1</label>
+            </value>
+            <value>
+                <fullName>RET23</fullName>
+                <default>false</default>
+                <label>Retail 2-3</label>
+            </value>
+            <value>
+                <fullName>RET410</fullName>
+                <default>false</default>
+                <label>Retail 4-10</label>
+            </value>
+            <value>
+                <fullName>STRAT</fullName>
+                <default>false</default>
+                <label>Strategic</label>
+            </value>
+            <value>
+                <fullName>SUSTRAT</fullName>
+                <default>false</default>
+                <label>Super Strategic</label>
+            </value>
+            <value>
+                <fullName>SRTCAP</fullName>
+                <default>false</default>
+                <label>SRT Captive</label>
+            </value>
+            <value>
+                <fullName>RET23CAP</fullName>
+                <default>false</default>
+                <label>Retail 2-3 Captive</label>
+            </value>
+            <value>
+                <fullName>TER410CAP</fullName>
+                <default>false</default>
+                <label>Retail 4-10 Captive</label>
+            </value>
+            <value>
+                <fullName>STRATCAP</fullName>
+                <default>false</default>
+                <label>Strategic Captive</label>
+            </value>
+            <value>
+                <fullName>SUSTRCAP</fullName>
+                <default>false</default>
+                <label>Super Strategic Captive</label>
+            </value>
+            <value>
+                <fullName>FTU|FTB|CAPTIVE</fullName>
+                <default>false</default>
+                <label>FTU/FTB/Captive</label>
+            </value>
+            <value>
+                <fullName>FTU|FTB</fullName>
+                <default>false</default>
+                <label>FTU|FTB</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

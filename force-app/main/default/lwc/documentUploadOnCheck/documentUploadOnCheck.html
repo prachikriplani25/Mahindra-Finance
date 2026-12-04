@@ -1,0 +1,121 @@
+<template>
+    <div class="slds-p-around_small">
+
+        <!-- Display limit exceeded warning message if applicable -->
+        <template if:true={limitExceededMessage}>
+            <div class="slds-notify slds-notify_alert slds-alert_warning slds-m-bottom_small" role="alert">
+                <span class="slds-assistive-text">Warning</span>
+                <h2>
+                    <lightning-icon icon-name="utility:warning" alternative-text="Warning" 
+                                    size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                    {limitExceededMessage}
+                </h2>
+            </div>
+        </template>
+
+        <!-- Display warning message when dealer is already recommended by another user -->
+        <template if:true={dealerAlreadyRecommendedMessage}>
+            <div class="slds-notify slds-notify_alert slds-alert_warning slds-m-bottom_small" role="alert">
+                <span class="slds-assistive-text">Warning</span>
+                <h2>
+                    <lightning-icon icon-name="utility:warning" alternative-text="Warning" 
+                                    size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                    {dealerAlreadyRecommendedMessage}
+                </h2>
+            </div>
+        </template>
+
+        <!-- Display real-time dealer recommendation limit information -->
+        <template if:true={showLimitInfo}>
+            <div class="slds-box slds-theme_shade slds-m-bottom_small">
+                <p class="slds-text-heading_small slds-m-bottom_x-small">
+                    <strong>Dealer Recommendation Limit</strong>
+                </p>
+                <p class="slds-text-body_regular">
+                    {limitDisplayText}
+                </p>
+                <p class="slds-text-body_small slds-text-color_weak slds-m-top_x-small">
+                    Frequency: {dealerLimitInfo.frequency}
+                </p>
+            </div>
+        </template>
+
+        <!-- Display existing uploaded document with preview link -->
+        <template if:true={showExistingDocument}>
+            <div class="slds-m-top_small slds-m-bottom_small slds-box slds-theme_shade">
+                <div class="slds-text-heading_small slds-m-bottom_x-small">
+                    <strong>Existing Uploaded Document</strong>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                    <lightning-icon icon-name="doctype:pdf" 
+                                    size="x-small" 
+                                    alternative-text="Document">
+                    </lightning-icon>
+                    <lightning-button 
+                        label={existingDocumentName}
+                        variant="base"
+                        onclick={handlePreviewExistingDocument}
+                        title="Click to preview document"
+                        class="slds-text-link_reset">
+                    </lightning-button>
+                </div>
+            </div>
+        </template>
+        
+        <!-- Checkbox for Dealer Recommendation (Read-only if already recommended) -->
+         <template if:true={disableDealerRecomendation}>
+
+                         <lightning-input variant="label-inline"
+               value={dealerRecomended}
+               label="Is Dealer Recommended?"
+            readonly ></lightning-input>
+                       
+        </template>
+
+        <!-- Checkbox for Dealer Recommendation (Disabled if limit exceeded) -->
+    <template if:false={disableDealerRecomendation}>
+        <div class="slds-m-top_small slds-m-bottom_small slds-box slds-theme_shade">
+          
+                 <lightning-select variant="label-inline"
+                        value={dealerRecomended}
+                        label="Recommend Dealer"
+                        options={dealerRecommendationOptions}
+                        onchange={handleDealerRecommendationChange} ></lightning-select>
+
+                <!-- File Upload -->
+                <div class="slds-m-top_medium">
+                    <lightning-input type="file"
+                            accept={label.uploadFileFormat}
+                            multiple="false"
+                            variant="label-hidden"
+                            onchange={openfileUpload}
+                            disabled={disableUpload}
+                            label="Upload Dealer Recommendation Letter"
+                    ></lightning-input>
+                    
+                    <!-- Display uploaded file name with remove icon -->
+                    <template if:true={uploadedFileName}>
+                        <div class="slds-m-top_x-small" style="display: inline-flex; align-items: center; gap: 0.5rem;">
+                            <span class="slds-text-body_regular">{uploadedFileName}</span>
+                            <lightning-button-icon
+                                icon-name="utility:close"
+                                alternative-text="Remove file"
+                                title="Remove file"
+                                variant="bare"
+                                onclick={handleRemoveFile}
+                                class="slds-text-color_error"
+                                size="small">
+                            </lightning-button-icon>
+                        </div>
+                    </template>
+                    
+                    <!-- Informational note -->
+                    <div class="slds-text-body_small slds-text-color_weak slds-m-top_small">
+                        <strong>Note:</strong> Uploading a new document will replace the existing document.
+                    </div>
+                </div>
+        </div>
+     </template>
+       
+    </div>
+</template>

@@ -1,0 +1,42 @@
+<!--
+  @description       : 
+  @author            : Adarsh Singh
+  @group             : 
+  @last modified on  : 01-08-2026
+  @last modified by  : Adarsh Singh
+-->
+<template>
+    <div class="container">
+        <lightning-card variant="narrow" icon-name="standard:opportunity">
+            <h1 slot="title">
+                GST Verification Report :
+                <a href={newPageUrl} lwc:if={urlLoaded}>{newPagename}</a>
+            </h1>
+
+            <div class="outerDiv">
+                <lightning-spinner lwc:if={isLoading} alternative-text="Loading GST Verification Report" size="small"></lightning-spinner>
+
+                <div class="erroDiv" lwc:if={hasError}>
+                    Unable to load GST verification report data.
+                </div>
+
+                <template lwc:if={hasApplicantData}>
+                    <template for:each={applicantData} for:item="app">
+                        <c-expandable-section
+                            key={app.Id}
+                            icon="standard:people"
+                            label={app.applicantType}
+
+                        >
+                            <c-gst-verification-applicant-report key={app.Id} app={app} fi={fi}></c-gst-verification-applicant-report>
+                        </c-expandable-section>
+                    </template>
+                </template>
+
+                <div class="erroDiv" lwc:if={showNoData}>
+                    No GST Verification Data Available
+                </div>
+            </div>
+        </lightning-card>
+    </div>
+</template>

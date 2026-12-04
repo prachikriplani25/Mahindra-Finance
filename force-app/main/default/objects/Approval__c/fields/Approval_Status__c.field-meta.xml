@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approval_Status__c</fullName>
+    <description>This field signifies the status of the Approval</description>
+    <label>Approval Status</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Approved</fullName>
+                <default>false</default>
+                <label>Approved</label>
+            </value>
+            <value>
+                <fullName>Send Back</fullName>
+                <default>false</default>
+                <label>Send Back</label>
+            </value>
+            <value>
+                <fullName>Rejected</fullName>
+                <default>false</default>
+                <label>Rejected</label>
+            </value>
+            <value>
+                <fullName>Submitted</fullName>
+                <default>false</default>
+                <label>Submitted</label>
+            </value>
+            <value>
+                <fullName>Refer</fullName>
+                <default>false</default>
+                <label>Refer</label>
+            </value>
+            <value>
+                <fullName>Recalled</fullName>
+                <default>false</default>
+                <label>Recalled</label>
+            </value>
+            <value>
+                <fullName>Approved by L2</fullName>
+                <default>false</default>
+                <label>Approved by L2</label>
+            </value>
+            <value>
+                <fullName>Approved by L3</fullName>
+                <default>false</default>
+                <label>Approved by L3</label>
+            </value>
+            <value>
+                <fullName>Approved by Superior Sales Head</fullName>
+                <default>false</default>
+                <label>Approved by Superior Sales Head</label>
+            </value>
+            <value>
+                <fullName>Approved by Credit L1</fullName>
+                <default>false</default>
+                <label>Approved by Credit L1</label>
+            </value>
+            <value>
+                <fullName>Approved by Superior Credit Head</fullName>
+                <default>false</default>
+                <label>Approved by Superior Credit Head</label>
+            </value>
+            <value>
+                <fullName>Send Back to Credit L1</fullName>
+                <default>false</default>
+                <label>Send Back to Credit L1</label>
+            </value>
+            <value>
+                <fullName>Referred Comments</fullName>
+                <default>false</default>
+                <label>Referred Comments</label>
+            </value>
+            <value>
+                <fullName>Approved by L1</fullName>
+                <default>false</default>
+                <label>Approved by L1</label>
+            </value>
+            <value>
+                <fullName>Skipped</fullName>
+                <default>false</default>
+                <label>Skipped</label>
+            </value>
+            <value>
+                <fullName>Reject Review</fullName>
+                <default>false</default>
+                <label>Reject Review</label>
+            </value>
+            <value>
+                <fullName>System Verification 1 sendback</fullName>
+                <default>false</default>
+                <label>System Verification 1 sendback</label>
+            </value>
+            <value>
+                <fullName>External clarification</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>External clarification</label>
+            </value>
+            <value>
+                <fullName>System validation sendback</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>System validation sendback</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

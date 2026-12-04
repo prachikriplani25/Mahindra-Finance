@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Check_CBIL_Score</name>
+        <label>Check CBIL Score</label>
+        <locationX>665</locationX>
+        <locationY>325</locationY>
+        <defaultConnector>
+            <targetReference>Update_Bureau_Response_CBIL_Not_Present</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>CBIL_Present</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Bureau_Score__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Bureau_Response</targetReference>
+            </connector>
+            <label>CBIL Present</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>bureauResponse</name>
+        <dataType>String</dataType>
+        <expression>TRIM(RIGHT({!$Record.Bureau_Score__c}, 4))</expression>
+    </formulas>
+    <interviewLabel>FCU Bureau Response {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FCU Bureau Response</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Bureau_Response</name>
+        <label>Update Bureau Response</label>
+        <locationX>477</locationX>
+        <locationY>487</locationY>
+        <inputAssignments>
+            <field>Bureau_Score__c</field>
+            <value>
+                <elementReference>bureauResponse</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>FTU__c</field>
+            <value>
+                <stringValue>No</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Total_current_balance__c</field>
+            <value>
+                <numberValue>1.0</numberValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Bureau_Response_CBIL_Not_Present</name>
+        <label>Update Bureau Response</label>
+        <locationX>780</locationX>
+        <locationY>486</locationY>
+        <inputAssignments>
+            <field>FTU__c</field>
+            <value>
+                <stringValue>Yes</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Total_current_balance__c</field>
+            <value>
+                <numberValue>1.0</numberValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>650</locationX>
+        <locationY>48</locationY>
+        <connector>
+            <targetReference>Check_CBIL_Score</targetReference>
+        </connector>
+        <filterFormula>{!$Record.RecordType.DeveloperName} = &apos;FCU_Bureau_Response&apos;</filterFormula>
+        <object>Bureau_Response__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

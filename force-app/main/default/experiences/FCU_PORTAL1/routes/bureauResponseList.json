@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "4c50131c-a1ca-49f2-8a47-2763c1c1f553",
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "configurationTags" : [ ],
+  "devName" : "Bureau_Response_List__c",
+  "id" : "89e2e785-9dcd-4bb4-b9a9-5f7b051f19b0",
+  "label" : "Bureau Response List",
+  "objectApiName" : "Bureau_Response__c",
+  "routeType" : "list-a0E",
+  "type" : "route",
+  "urlPrefix" : "bureau-response"
+}

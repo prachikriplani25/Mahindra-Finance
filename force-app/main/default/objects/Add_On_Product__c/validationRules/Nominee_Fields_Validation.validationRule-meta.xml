@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Nominee_Fields_Validation</fullName>
+    <active>true</active>
+    <description>To validate the required fields of Nominee for Insurance record type</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Add_On_Product_Validation_Rules__c ),
+ RecordType.Name =&apos;Insurance&apos;,
+ ISBLANK(Nominee_Name__c),
+ ISBLANK(TEXT(Relation_with_Applicant__c))
+)</errorConditionFormula>
+    <errorMessage>PR-ERR-01 : Nominee Name and Relation with Applicant are mandatory for Insurance</errorMessage>
+</ValidationRule>

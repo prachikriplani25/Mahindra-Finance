@@ -1,0 +1,11 @@
+/* table, th,td{
+    border: 0.1px solid black;
+} */ 
+th,td {
+    text-align: center;
+  } 
+
+.pointer {    
+    cursor: pointer;
+    color: white;
+}

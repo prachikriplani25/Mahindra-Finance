@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Source --></label>
+    <name>Source__c</name>
+    <picklistValues>
+        <masterLabel>Branch</masterLabel>
+        <translation><!-- Branch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Broker</masterLabel>
+        <translation><!-- Broker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Direct</masterLabel>
+        <translation><!-- Business Direct --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CSC</masterLabel>
+        <translation><!-- CSC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Call Center</masterLabel>
+        <translation><!-- Call Center --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DIRECT MARKETING</masterLabel>
+        <translation><!-- DIRECT MARKETING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dealer</masterLabel>
+        <translation><!-- Dealer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IPPB</masterLabel>
+        <translation><!-- IPPB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MFCWL</masterLabel>
+        <translation><!-- MFCWL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marketing Leads</masterLabel>
+        <translation><!-- Marketing Leads --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Refer2Win</masterLabel>
+        <translation><!-- Refer2Win --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMART BRANCH</masterLabel>
+        <translation><!-- SMART BRANCH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self</masterLabel>
+        <translation><!-- Self --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Fraud Check Threshold --></label>
+    <name>Fraud_Check_Threshold__c</name>
+    <picklistValues>
+        <masterLabel>Above Threshold</masterLabel>
+        <translation><!-- Above Threshold --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Below Threshold</masterLabel>
+        <translation><!-- Below Threshold --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

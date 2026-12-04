@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Plant &amp; Machinery/Equipment Investment --></label>
+    <name>Plant_Machinery_Equipment_Investment__c</name>
+    <picklistValues>
+        <masterLabel>Above RS 50 Cr</masterLabel>
+        <translation><!-- Above RS 50 Cr --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Above Rs 1 Cr up to Rs 10 Cr</masterLabel>
+        <translation><!-- Above Rs 1 Cr up to Rs 10 Cr --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Above Rs 10 Cr up to Rs 50 Cr</masterLabel>
+        <translation><!-- Above Rs 10 Cr up to Rs 50 Cr --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Up to Rs 1 Cr</masterLabel>
+        <translation><!-- Up to Rs 1 Cr --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

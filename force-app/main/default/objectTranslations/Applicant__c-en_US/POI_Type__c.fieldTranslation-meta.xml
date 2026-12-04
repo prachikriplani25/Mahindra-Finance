@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type of Identity Proof --></label>
+    <name>POI_Type__c</name>
+    <picklistValues>
+        <masterLabel>Aadhaar Card</masterLabel>
+        <translation><!-- Aadhaar Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aadhaar Card OneApp</masterLabel>
+        <translation><!-- Aadhaar Card OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Article of Association (AOA)</masterLabel>
+        <translation><!-- Article of Association (AOA) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Company Registration Certificate</masterLabel>
+        <translation><!-- Company Registration Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DL</masterLabel>
+        <translation><!-- DL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Driving Licence</masterLabel>
+        <translation><!-- Driving Licence --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Form 60</masterLabel>
+        <translation><!-- Form 60 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GST Certificate</masterLabel>
+        <translation><!-- GST Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Government Employee ID Card</masterLabel>
+        <translation><!-- Government Employee ID Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HUF(Karta ITR)</masterLabel>
+        <translation><!-- HUF(Karta ITR) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Importer Exporter Code(Proprietorship)</masterLabel>
+        <translation><!-- Importer Exporter Code(Proprietorship) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Memorendum of Association (MOA)</masterLabel>
+        <translation><!-- Memorendum of Association (MOA) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NPR</masterLabel>
+        <translation><!-- NPR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NREGA Card</masterLabel>
+        <translation><!-- NREGA Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NREGA Job Card</masterLabel>
+        <translation><!-- NREGA Job Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PAN</masterLabel>
+        <translation><!-- PAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PAN Card</masterLabel>
+        <translation><!-- PAN Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partnership Deed</masterLabel>
+        <translation><!-- Partnership Deed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passport</masterLabel>
+        <translation><!-- Passport --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Resolution from Board of Directors</masterLabel>
+        <translation><!-- Resolution from Board of Directors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Resolution from Partners (Partnership firm)</masterLabel>
+        <translation><!-- Resolution from Partners (Partnership firm) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shop and Establishment Certificate</masterLabel>
+        <translation><!-- Shop and Establishment Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trade License</masterLabel>
+        <translation><!-- Trade License --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trust Deed</masterLabel>
+        <translation><!-- Trust Deed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trust Registration Certificate</masterLabel>
+        <translation><!-- Trust Registration Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Voter ID Card</masterLabel>
+        <translation><!-- Voter ID Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Voter Id</masterLabel>
+        <translation><!-- Voter Id --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,90 @@
+<template>
+    <div class="dropdown-wrapper" onkeydown={handleKeydown}>
+
+        <!-- Label -->
+        <template if:true={label}>
+            <label class="dropdown-label">{label}</label>
+        </template>
+
+        <!-- Trigger Input -->
+        <div class={triggerClass} onclick={toggleDropdown}>
+            <span class={selectedTextClass}>{displayValue}</span>
+            <span class="dropdown-icons">
+                <template if:true={hasSelection}>
+                    <button
+                        class="clear-btn"
+                        onclick={clearSelection}
+                        title="Clear selection"
+                        aria-label="Clear selection">
+                        &#x2715;
+                    </button>
+                </template>
+                <span class={chevronClass} aria-hidden="true"></span>
+            </span>
+        </div>
+
+        <!-- Dropdown Panel -->
+        <template if:true={isOpen}>
+            <div class="dropdown-panel" role="listbox" aria-label="Options">
+
+                <!-- Search Box -->
+                <div class="search-box">
+                    <span class="search-icon" aria-hidden="true">&#x1F50D;</span>
+                    <input
+                        type="text"
+                        class="search-input"
+                        placeholder={searchPlaceholder}
+                        value={searchTerm}
+                        oninput={handleSearch}
+                        aria-label="Search options"
+                        autocomplete="off"
+                    />
+                    <template if:true={searchTerm}>
+                        <button class="search-clear" onclick={clearSearch} title="Clear search">&#x2715;</button>
+                    </template>
+                </div>
+
+                <!-- Options List -->
+                <ul class="options-list" role="presentation">
+                    <template if:true={hasFilteredOptions}>
+                        <template for:each={filteredOptions} for:item="option" for:index="index">
+                            <li
+                                key={option.key}
+                                class={option.cssClass}
+                                role="option"
+                                data-key={option.key}
+                                data-value={option.value}
+                                data-index={index}
+                                onclick={handleOptionSelect}
+                                onmouseenter={handleOptionHover}
+                                aria-selected={option.isSelected}>
+                                <span class="option-label">{option.value}</span>
+                                <template if:true={option.isSelected}>
+                                    <span class="option-checkmark" aria-hidden="true">&#x2713;</span>
+                                </template>
+                            </li>
+                        </template>
+                    </template>
+
+                    <template if:false={hasFilteredOptions}>
+                        <li class="no-results" role="option" aria-disabled="true">
+                            <span class="no-results-icon">&#x1F4ED;</span>
+                            <span>No results for "<strong>{searchTerm}</strong>"</span>
+                        </li>
+                    </template>
+                </ul>
+
+                <!-- Footer: result count -->
+                <div class="dropdown-footer">
+                    <span>{resultCountLabel}</span>
+                </div>
+            </div>
+        </template>
+
+        <!-- Backdrop to close on outside click -->
+        <template if:true={isOpen}>
+            <div class="backdrop" onclick={closeDropdown}></div>
+        </template>
+
+    </div>
+</template>

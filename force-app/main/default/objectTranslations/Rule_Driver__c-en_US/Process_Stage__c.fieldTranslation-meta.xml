@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Process Stage --></label>
+    <name>Process_Stage__c</name>
+    <picklistValues>
+        <masterLabel>DDE</masterLabel>
+        <translation><!-- DDE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>QDE</masterLabel>
+        <translation><!-- QDE --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

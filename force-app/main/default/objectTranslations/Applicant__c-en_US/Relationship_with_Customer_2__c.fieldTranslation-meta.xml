@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Relationship with Customer 2 --></label>
+    <name>Relationship_with_Customer_2__c</name>
+    <picklistValues>
+        <masterLabel>Brother</masterLabel>
+        <translation><!-- Brother --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Partner</masterLabel>
+        <translation><!-- Business Partner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Daughter</masterLabel>
+        <translation><!-- Daughter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Father</masterLabel>
+        <translation><!-- Father --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Friend</masterLabel>
+        <translation><!-- Friend --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Husband</masterLabel>
+        <translation><!-- Husband --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mother</masterLabel>
+        <translation><!-- Mother --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Office Employees</masterLabel>
+        <translation><!-- Office Employees --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Person</masterLabel>
+        <translation><!-- Other Person --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relatives or Friends</masterLabel>
+        <translation><!-- Relatives or Friends --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self</masterLabel>
+        <translation><!-- Self --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sister</masterLabel>
+        <translation><!-- Sister --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Son</masterLabel>
+        <translation><!-- Son --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wife</masterLabel>
+        <translation><!-- Wife --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

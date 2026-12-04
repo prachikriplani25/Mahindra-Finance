@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Add-On Product</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Add-On Products</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Disbursement Fields --></label>
+        <name>Disbursement_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Disbursement to Body --></label>
+        <name>Disbursement_to_Body</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Fieldset For Mobile --></label>
+        <name>Fieldset_For_Mobile</name>
+    </fieldSets>
+    <layouts>
+        <layout>Add-on Product Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Disbursement Details --></label>
+            <section>Disbursement Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>CPC Add-on Product Layout</layout>
+        <sections>
+            <label><!-- Add-On Product Details --></label>
+            <section>Add-On Product Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Disbursement Details --></label>
+            <section>Disbursement Details</section>
+        </sections>
+        <sections>
+            <label><!-- Nominee Details --></label>
+            <section>Nominee Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Add On Product Layout</layout>
+        <sections>
+            <label><!-- CV Specific Data --></label>
+            <section>CV Specific Data</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Disbursement Details --></label>
+            <section>Disbursement Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Insurance Page Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Nominee Details --></label>
+            <section>Nominee Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- This record type is created for FCU Non-Udaan --></description>
+        <label><!-- FCU OneApp --></label>
+        <name>FCU_OneApp</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This signifies Insurance record type --></description>
+        <label><!-- Insurance --></label>
+        <name>Insurance</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This signifies other record type --></description>
+        <label><!-- Other --></label>
+        <name>Other</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- PR-ERR-4 : These Fields are uneditable Name, Loan Application, Add On Product Type --></errorMessage>
+        <name>Add_On_Product_Uneditable_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: Name, Loan Application, and Add-On Product Type fields are not allowed to be edited. --></errorMessage>
+        <name>FCU_Add_On_Product_Fields_Changes</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- PR-ERR-03 : Pick Family construct can&apos;t be blank for Family Float plan option --></errorMessage>
+        <name>Family_Construct_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- PR-ERR-04 : Loan Asset is mandatory for Add-On Product for Type as &apos;Other&apos; --></errorMessage>
+        <name>Loan_Asset_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- PR-ERR-01 : Nominee Name and Relation with Applicant are mandatory for Insurance --></errorMessage>
+        <name>Nominee_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- PR-ERR-02 : Premium should be greater than 0 --></errorMessage>
+        <name>Premium_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This case has been sent back by RCU, please stop processing of this application --></errorMessage>
+        <name>Prevent_CPC_Activity_on_FCU_SendBack</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- PR-ERR-05 : Send Back and CPC Remarks Fields can only be edited in Post-Sanction Stage --></errorMessage>
+        <name>Restrict_User_to_Edit_PostSanction_field</name>
+    </validationRules>
+</CustomObjectTranslation>

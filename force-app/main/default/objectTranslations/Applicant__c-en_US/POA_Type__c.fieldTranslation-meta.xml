@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type of Address Proof --></label>
+    <name>POA_Type__c</name>
+    <picklistValues>
+        <masterLabel>Aadhaar Card</masterLabel>
+        <translation><!-- Aadhaar Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aadhar Card OneApp</masterLabel>
+        <translation><!-- Aadhar Card OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Article of Association (AOA)</masterLabel>
+        <translation><!-- Article of Association (AOA) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Authorised Letter (Sarpanch/Block)</masterLabel>
+        <translation><!-- Authorised Letter (Sarpanch/Block) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Company Registration Certificate</masterLabel>
+        <translation><!-- Company Registration Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DL</masterLabel>
+        <translation><!-- DL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Driving Licence OneApp</masterLabel>
+        <translation><!-- Driving Licence OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Form 60</masterLabel>
+        <translation><!-- Form 60 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GST Certificate</masterLabel>
+        <translation><!-- GST Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gas Bill</masterLabel>
+        <translation><!-- Gas Bill --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Government Employee ID Card</masterLabel>
+        <translation><!-- Government Employee ID Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HUF(Karta ITR)</masterLabel>
+        <translation><!-- HUF(Karta ITR) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Importer Exporter Code(Proprietorship)</masterLabel>
+        <translation><!-- Importer Exporter Code(Proprietorship) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Letter of Allotment from Corp or Gover Body</masterLabel>
+        <translation><!-- Letter of Allotment from Corp or Gover Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Memorendum of Association (MOA)</masterLabel>
+        <translation><!-- Memorendum of Association (MOA) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NPR</masterLabel>
+        <translation><!-- NPR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NREGA Card</masterLabel>
+        <translation><!-- NREGA Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NREGA Job Card OneApp</masterLabel>
+        <translation><!-- NREGA Job Card OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PAN</masterLabel>
+        <translation><!-- PAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PAN Card</masterLabel>
+        <translation><!-- PAN Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partnership Deed</masterLabel>
+        <translation><!-- Partnership Deed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passport</masterLabel>
+        <translation><!-- Passport --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passport Copy</masterLabel>
+        <translation><!-- Passport Copy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passport Number</masterLabel>
+        <translation><!-- Passport Number --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passport OneApp</masterLabel>
+        <translation><!-- Passport OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Piped Gas Bill</masterLabel>
+        <translation><!-- Piped Gas Bill --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post office Bank statement with customer photo</masterLabel>
+        <translation><!-- Post office Bank statement with customer photo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Postpaid Mobile / Landline Bill</masterLabel>
+        <translation><!-- Postpaid Mobile / Landline Bill --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Property Tax Receipt</masterLabel>
+        <translation><!-- Property Tax Receipt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rent Agreement (Notarised / Registered)</masterLabel>
+        <translation><!-- Rent Agreement (Notarised / Registered) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Residence/Office Electricity Bill</masterLabel>
+        <translation><!-- Residence/Office Electricity Bill --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Resolution from Board of Directors</masterLabel>
+        <translation><!-- Resolution from Board of Directors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Resolution from Partners (Partnership firm)</masterLabel>
+        <translation><!-- Resolution from Partners (Partnership firm) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shop and Establishment Certificate</masterLabel>
+        <translation><!-- Shop and Establishment Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Title Deed / Purchase agreement</masterLabel>
+        <translation><!-- Title Deed / Purchase agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trade License</masterLabel>
+        <translation><!-- Trade License --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trust Deed</masterLabel>
+        <translation><!-- Trust Deed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trust Registration Certificate</masterLabel>
+        <translation><!-- Trust Registration Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Voter ID Card OneApp</masterLabel>
+        <translation><!-- Voter ID Card OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Voter Id</masterLabel>
+        <translation><!-- Voter Id --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Water Bill</masterLabel>
+        <translation><!-- Water Bill --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

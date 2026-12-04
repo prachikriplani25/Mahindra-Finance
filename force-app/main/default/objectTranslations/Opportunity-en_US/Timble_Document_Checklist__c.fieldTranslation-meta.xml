@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Timble Document Checklist --></label>
+    <name>Timble_Document_Checklist__c</name>
+    <relationshipLabel><!-- Loan Applications --></relationshipLabel>
+</CustomFieldTranslation>

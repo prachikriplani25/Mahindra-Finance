@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Agriculture Category --></label>
+    <name>Agriculture_Category__c</name>
+    <picklistValues>
+        <masterLabel>Farmer (Own Land)</masterLabel>
+        <translation><!-- Farmer (Own Land) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oral Lessee</masterLabel>
+        <translation><!-- Oral Lessee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Share Cropper</masterLabel>
+        <translation><!-- Share Cropper --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tenant farmer</masterLabel>
+        <translation><!-- Tenant farmer --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

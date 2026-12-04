@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Pre-DO Validation Send Back --></label>
+    <name>Pre_DO_Validation_Send_Back__c</name>
+    <picklistValues>
+        <masterLabel>App-To-App Asset Dedupe Validation Error</masterLabel>
+        <translation><!-- App-To-App Asset Dedupe Validation Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Applicant record is mandatory for Loan Discovery API</masterLabel>
+        <translation><!-- Applicant record is mandatory for Loan Discovery API --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>At least one identifier (PAN, DL, Passport, Voter ID, Cluster ID) must be provided for Applicant</masterLabel>
+        <translation><!-- At least one identifier (PAN, DL, Passport, Voter ID, Cluster ID) must be provided for Applicant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Closure Value Mismatch</masterLabel>
+        <translation><!-- Closure Value Mismatch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contract Type Mismatch</masterLabel>
+        <translation><!-- Contract Type Mismatch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Custodian Code is missing.</masterLabel>
+        <translation><!-- Custodian Code is missing. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer is not Eligible to proceed ahead with this application.</masterLabel>
+        <translation><!-- Customer is not Eligible to proceed ahead with this application. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO cannot be issued as RCU status is Risk Alert.</masterLabel>
+        <translation><!-- DO cannot be issued as RCU status is Risk Alert. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO cannot be issued. This asset is already financed under live contract.</masterLabel>
+        <translation><!-- DO cannot be issued. This asset is already financed under live contract. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECC API Error</masterLabel>
+        <translation><!-- ECC API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Eligibility API Error</masterLabel>
+        <translation><!-- Eligibility API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Eligibility Validation Failed</masterLabel>
+        <translation><!-- Eligibility Validation Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engine number/Chassis No./Registration No. already exists in live contract.</masterLabel>
+        <translation><!-- Engine number/Chassis No./Registration No. already exists in live contract. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Executive and Parent Contract Branch Mismatch</masterLabel>
+        <translation><!-- Executive and Parent Contract Branch Mismatch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Executive and Parent Contract Vertical Mismatch</masterLabel>
+        <translation><!-- Executive and Parent Contract Vertical Mismatch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>First EMI Invalid Date</masterLabel>
+        <translation><!-- First EMI Invalid Date --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Group Exposure API Error</masterLabel>
+        <translation><!-- Group Exposure API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hold Disbursement Validation Error</masterLabel>
+        <translation><!-- Hold Disbursement Validation Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Installment amount cannot be lesser than Minimum Installment Amount</masterLabel>
+        <translation><!-- Installment amount cannot be lesser than Minimum Installment Amount --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LDD BLOCKED</masterLabel>
+        <translation><!-- LDD BLOCKED --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LDD WARNING</masterLabel>
+        <translation><!-- LDD WARNING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Discovery API Failed</masterLabel>
+        <translation><!-- Loan Discovery API Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mobile Number is mandatory for Loan Discovery API for Applicant</masterLabel>
+        <translation><!-- Mobile Number is mandatory for Loan Discovery API for Applicant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOC API Error</masterLabel>
+        <translation><!-- NOC API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOC already issued for the parent contract.</masterLabel>
+        <translation><!-- NOC already issued for the parent contract. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Net disbursement is lower than 25,000. Please sendback case to get revised inputs.</masterLabel>
+        <translation><!-- Net disbursement is lower than 25,000. Please sendback case to get revised inputs. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No response received from Loan Discovery API</masterLabel>
+        <translation><!-- No response received from Loan Discovery API --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>One or more CIF from the contract falls under &gt;89 days Aging, NPA, or BADDEBT bucket.</masterLabel>
+        <translation><!-- One or more CIF from the contract falls under &gt;89 days Aging, NPA, or BADDEBT bucket. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PCL API Error</masterLabel>
+        <translation><!-- PCL API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Limit API Error</masterLabel>
+        <translation><!-- RC Limit API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Limit Unavailable</masterLabel>
+        <translation><!-- RC Limit Unavailable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Limit Unavailable - Allowed Days limit exceeded</masterLabel>
+        <translation><!-- RC Limit Unavailable - Allowed Days limit exceeded --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Limit Unavailable - Count limit exceeded</masterLabel>
+        <translation><!-- RC Limit Unavailable - Count limit exceeded --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Limit Unavailable - Pending amount limit exceeded</masterLabel>
+        <translation><!-- RC Limit Unavailable - Pending amount limit exceeded --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rate Mismatch</masterLabel>
+        <translation><!-- Rate Mismatch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repayment/Partial Update API Error</masterLabel>
+        <translation><!-- Repayment/Partial Update API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOH Mismatch</masterLabel>
+        <translation><!-- SOH Mismatch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>The date of Sanction date and contract creation date must be within 60 days of each other.</masterLabel>
+        <translation><!-- The date of Sanction date and contract creation date must be within 60 days of each other. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unable to parse Loan Discovery API response</masterLabel>
+        <translation><!-- Unable to parse Loan Discovery API response --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unable to verify asset details at this time. Please retry or contact support.</masterLabel>
+        <translation><!-- Unable to verify asset details at this time. Please retry or contact support. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vertical Mismatch</masterLabel>
+        <translation><!-- Vertical Mismatch --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

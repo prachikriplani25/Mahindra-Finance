@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Rate As Per Viability Parameters(Rs) --></label>
+    <name>Rate_as_per_viability_parameter__c</name>
+</CustomFieldTranslation>

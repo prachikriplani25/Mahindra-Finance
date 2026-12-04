@@ -1,0 +1,341 @@
+<!--
+  @description       : 
+  @author            : Rohit Goel
+  @group             : 
+  @last modified on  : 12-10-2023
+  @last modified by  : Rohit Goel
+-->
+<template>
+    <div class="componentWidth">
+        <template if:false={isLoaded}>
+                <lightning-spinner
+                    alternative-text="Loading..." variant="brand" size="medium">
+                </lightning-spinner>
+        </template>
+        <template if:true={isSaving}>
+            <lightning-spinner alternative-text="Verifying call history..." variant="brand" size="medium">
+            </lightning-spinner>
+        </template>
+        <template if:true={isLoaded}>
+            <template if:true={hideQuestionair}>
+                <lightning-card variant="narrow" icon-name="standard:opportunity">
+                    <h1 slot="title">TVR: <a href={newPageUrl} >{newPagename}</a></h1>
+                    <div class="slds-theme_warning slds-theme_alert-texture">
+                        <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small slds-text-heading_small">{noActivityErrorMsg}</div> 
+                    </div>
+                </lightning-card>
+            </template>
+            <template if:true={branchOpsUserMessageVisible}>
+                <lightning-card variant="narrow" >
+                    <div class="slds-theme_warning slds-theme_alert-texture">
+                        <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small slds-text-heading_small">{branchOpsUserMessage}</div> 
+                    </div>
+                </lightning-card>
+            </template>
+            <template if:false={hideQuestionair}>
+                <lightning-card variant="narrow" icon-name="standard:opportunity">
+                    <h1 slot="title">TVR: <a href={newPageUrl} >{newPagename}</a></h1>
+                    <template if:false = {isReadOnly}>
+                        <div slot="actions">
+                            <template if:true={isTvrUnhold}>
+                                <lightning-button-group>
+                                    <lightning-button label="TVR Complete" onclick={handleTvrSuccess} disabled={isSaving}></lightning-button>
+                                    <lightning-button label="TVR Hold" onclick={handleTvrHold}></lightning-button>
+                                    <lightning-button label="TVR Send Back" onclick={handleTvrSendback}></lightning-button>
+                                    <lightning-button label="Regional TVR" onclick={handleRegionalTvr}></lightning-button>
+                                </lightning-button-group>  
+                            </template>
+                            <template if:false={isTvrUnhold}>
+                                <lightning-button label="TVR Unhold" onclick={handleTvrUnhold}></lightning-button><!-- d-->
+                            </template>
+                        </div>
+                    </template>
+                    <template if:true={isButtonVisible}>
+                        <div class="slds-p-around_medium">
+                            <template if:true={isTvrHoldReason}>
+                                <!-- Modal/Popup Box LWC starts here -->
+                                <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true"
+                                    aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+                                    <div class="slds-modal__container">
+                                        <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                                            <lightning-dual-listbox name="languages" label="Tvr Hold Reason"
+                                                source-label="Available" selected-label="Selected"
+                                                field-level-help="Select TVR Hold Reason" options={tvrHoldReasons}
+                                                onchange={handleTvrReason}></lightning-dual-listbox>
+                                                <div class="slds-form-element__control slds-p-top_medium">
+                                                    <lightning-textarea name="TVRRemarks" label="TVR Hold Remarks"
+                                                        value={tvrHoldRemarks} onchange={handletvrHoldRemarks} lwc:if = {showTvrRemarks} required
+                                                        message-when-value-missing="Please enter the TVR Hold Remarks" class ="tvrRemarksCmp"></lightning-textarea>
+                                                </div>
+                                        </div>
+                                        <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-2">
+                                            <lightning-button label="cancel" title="Non-primary action" onclick={handleCancel}
+                                                if:true={isButtonVisible}
+                                                class="slds-float_right slds-m-right_x-small"></lightning-button>
+                                            <lightning-button label="Submit" title="Non-primary action" onclick={submitTvrHold}
+                                                if:true={isButtonVisible}
+                                                class="slds-float_right slds-m-right_x-small"></lightning-button>
+                                        </div>
+                                    </div>
+                                </section>
+                                <div class="slds-backdrop slds-backdrop_open"></div>
+                            </template>
+
+                            <!-- Regional TVR Modal -->
+                            <template if:true={showRegionalTvrModal}>
+                                <section role="dialog" tabindex="-1" aria-labelledby="regional-tvr-modal-heading" aria-modal="true"
+                                    aria-describedby="regional-tvr-modal-content" class="slds-modal slds-fade-in-open slds-modal_large">
+                                    <div class="slds-modal__container">
+                                        <div class="slds-modal__header">
+                                            <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" 
+                                                    title="Close" onclick={handleRegionalTvrCancel}>
+                                                <lightning-icon icon-name="utility:close" size="small"></lightning-icon>
+                                                <span class="slds-assistive-text">Close</span>
+                                            </button>
+                                            <h2 id="regional-tvr-modal-heading" class="slds-modal__title slds-hyphenate">
+                                                <lightning-icon icon-name="standard:user" size="small" class="slds-m-right_x-small"></lightning-icon>
+                                                Assign Regional TVR
+                                            </h2>
+                                        </div>
+                                        <div class="slds-modal__content slds-p-around_medium" id="regional-tvr-modal-content">
+                                            <template if:true={isLoadingBranchOpsUsers}>
+                                                <div class="slds-align_absolute-center slds-p-around_medium">
+                                                    <lightning-spinner alternative-text="Loading branch operations users..." 
+                                                                     variant="brand" size="medium">
+                                                    </lightning-spinner>
+                                                </div>
+                                            </template>
+                                            
+                                            <template if:false={isLoadingBranchOpsUsers}>
+                                                <div class="slds-grid slds-wrap slds-gutters">
+                                                    <div class="slds-col slds-size_1-of-1">
+                                                        <p class="slds-text-body_regular slds-m-bottom_medium">
+                                                            Select a branch operations user to assign this TVR for regional verification.
+                                                        </p>
+                                                    </div>
+                                                    
+                                                    <!-- TVR Searchable Combobox -->
+                                                    <div class="slds-col slds-size_1-of-1 slds-m-bottom_medium">
+                                                        <c-tvr-searchable-combobox
+                                                            label="Search and Select Branch Operations User"
+                                                            placeholder="Type to search users by name, email, or username..."
+                                                            options={branchOpsUserOptions}
+                                                            value={selectedBranchOpsUserId}
+                                                            loading={isLoadingBranchOpsUsers}
+                                                            field-level-help={searchHelpText}
+                                                            no-results-message="No branch operations users found matching your search"
+                                                            required="true"
+                                                            onselection={handleBranchOpsUserSelection}
+                                                            onsearch={handleBranchOpsSearch}>
+                                                        </c-tvr-searchable-combobox>
+                                                    </div>
+                                                    
+                                                    <!-- Selected User Details -->
+                                                    <template if:true={selectedBranchOpsUser}>
+                                                        <div class="slds-col slds-size_1-of-1">
+                                                            <div class="slds-box slds-theme_shade slds-m-bottom_medium">
+                                                                <h3 class="slds-text-heading_small slds-m-bottom_small">
+                                                                    <lightning-icon icon-name="standard:contact" size="small" class="slds-m-right_x-small"></lightning-icon>
+                                                                    Selected User Details
+                                                                </h3>
+                                                                <div class="slds-grid slds-wrap slds-gutters_small">
+                                                                    <div class="slds-col slds-size_1-of-2">
+                                                                        <p class="slds-text-body_small slds-text-color_weak">Name:</p>
+                                                                        <p class="slds-text-body_regular">{selectedBranchOpsUser.Name}</p>
+                                                                    </div>
+                                                                    <div class="slds-col slds-size_1-of-2">
+                                                                        <p class="slds-text-body_small slds-text-color_weak">Email:</p>
+                                                                        <p class="slds-text-body_regular">{selectedBranchOpsUser.Email}</p>
+                                                                    </div>
+                                                                    <div class="slds-col slds-size_1-of-2">
+                                                                        <p class="slds-text-body_small slds-text-color_weak">Username:</p>
+                                                                        <p class="slds-text-body_regular">{selectedBranchOpsUser.Username}</p>
+                                                                    </div>
+                                                                    <div class="slds-col slds-size_1-of-2">
+                                                                        <p class="slds-text-body_small slds-text-color_weak">Phone:</p>
+                                                                        <p class="slds-text-body_regular">{selectedBranchOpsUser.Phone}</p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </template>
+                                                </div>
+                                            </template>
+                                        </div>
+                                        <div class="slds-modal__footer">
+                                            <lightning-button 
+                                                label="Cancel" 
+                                                onclick={handleRegionalTvrCancel}
+                                                class="slds-m-left_x-small">
+                                            </lightning-button>
+                                            <lightning-button 
+                                                variant="brand" 
+                                                label="Assign TVR" 
+                                                onclick={handleAssignRegionalTvr}
+                                                disabled={isLoadingBranchOpsUsers}
+                                                class="slds-m-left_x-small">
+                                            </lightning-button>
+                                        </div>
+                                    </div>
+                                </section>
+                                <div class="slds-backdrop slds-backdrop_open"></div>
+                            </template>
+                            <template if:true={applicantUpdatedData}>
+                                <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped table1"
+                                    style="border: 1px #bdbdbd solid">
+                                    <thead>
+                                        <tr>
+                                            <th colspan="2">Contact Information</th>
+                                            <th style="width: 18%">
+                                                 <div style="font-weight: 400" class="btn-container">
+                                                        <lightning-button label="Call History" 
+                                                                        variant="neutral"
+                                                                        onclick={handleCallHistory} 
+                                                                        class="slds-float_right slds-m-left_x-small">
+                                                        </lightning-button>
+                                                <template if:false = {isReadOnly}>
+                                                        <lightning-button label="Initiate Call" 
+                                                                        variant="neutral"
+                                                                        onclick={handleInitiateCall} 
+                                                                        class="slds-float_right">
+                                                        </lightning-button>
+                                                </template>
+                                                </div>
+                                                <!-- <template if:true = {isReadOnly}>
+                                                    <div style = "padding-top: 9%;" class="slds-float_right"></div>
+                                                </template> -->
+                                            </th>
+                                        </tr>
+                                    </thead>
+                                    <template iterator:applicant={applicantUpdatedData}>
+                                        <tr key={applicant.key}>
+                                            <td scope="row" style="width: 33%">{applicant.value.Name}</td>
+                                            <td style="width: 10%">{applicant.value.Mobile}</td>
+                                            <td>
+                                                <template if:false = {isReadOnly}>
+                                                    <lightning-input type="checkbox" data-id={applicant.value.Name}
+                                                        onchange={handleCheck}>
+                                                    </lightning-input>
+                                                </template>
+                                                <template if:true = {isReadOnly}>
+                                                    <lightning-input type="checkbox" data-id={applicant.value.Name} disabled>
+                                                    </lightning-input>
+                                                </template>
+                                            </td>
+                                        </tr>
+                                    </template>
+                                </table>
+                                <template if:true={wiredTVRData}>
+                                    <table
+                                        class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped table1"
+                                        style="border: 1px #bdbdbd solid">
+                                        <template for:each={tvrScreenData} for:item="tvr">
+                                            <thead key={tvr.key}>
+                                                <tr>
+                                                    <th colspan="2">{tvr.sectionName}</th>
+                                                    <!-- START >> added by Pragya for section level update of Yes/No and added index in 52-->
+                                                    <th class="verticalTop sectiondropdownWidth">
+                                                        <div style="padding-left: 9%; font-weight: normal">
+                                                            <template if:false = {isReadOnly}>
+                                                                <lightning-combobox name={tvr.sectionName} label={tvr.sectionName}
+                                                                onchange={handleSelectAll} options={options}
+                                                                placeholder="--None--" value={tvr.sectionVerified}
+                                                                variant="label-hidden">
+                                                                </lightning-combobox>
+                                                            </template>
+                                                            <template if:true = {isReadOnly}>
+                                                                <lightning-combobox name={tvr.sectionName} label={tvr.sectionName}
+                                                                onchange={handleSelectAll} options={options}
+                                                                placeholder="--None--" value={tvr.sectionVerified}
+                                                                variant="label-hidden" disabled>
+                                                                </lightning-combobox>
+                                                            </template>
+                                                        </div>
+                                                    </th>
+                                                    <!-- changes by Pragya END-->
+                                                </tr>
+                                            </thead>
+                                            <template for:each={tvr.detailWrapperList} for:item="detail">
+                                                <tr key={detail.key}>
+                                                    <td scope="row" style="width:33%" class="verticalTop">{detail.Label}</td>
+                                                    <td class="verticalTop">
+                                                        <template if:true={detail.Value}>
+                                                            {detail.Value}
+                                                        </template>
+        
+                                                        <template if:true={detail.ihmList}>
+                                                            <table class="innerTable">
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <th class="innerTd">
+                                                                            <b> Name</b>
+                                                                        </th>
+                                                                        <th class="innerTd">
+                                                                            <b> Amount</b>
+                                                                        </th>
+                                                                    </tr>
+                                                                    <template for:each={detail.ihmList} for:item="Ihm">
+                                                                        <tr key={Ihm.key}>
+                                                                            <td class="innerTd">{Ihm.Name}</td>
+                                                                            <td class="innerTd">{Ihm.Amount}</td>
+                                                                        </tr>
+                                                                    </template>
+                                                                </tbody>
+                                                            </table>
+                                                        </template>
+                                                    </td>
+                                                    <!-- added 104 & 105 by Pragya for identifying each row and updating Yes/No -->
+                                                    <td class="verticalTop dropdownWidth">
+                                                        <div>
+                                                            <template lwc:if = {isReadOnly}>
+                                                                <lightning-combobox name={detail.Label}
+                                                                    class={tvr.sectionUniqueName} label={tvr.sectionName}
+                                                                    onchange={handlePicklistChange} options={options}
+                                                                    placeholder="--None--" value={detail.tvrVerified}
+                                                                    variant="label-hidden"
+                                                                    disabled>
+                                                                </lightning-combobox>
+                                                            </template>
+                                                            <template lwc:else>
+                                                                <lightning-combobox name={detail.Label}
+                                                                    class={tvr.sectionUniqueName} label={tvr.sectionName}
+                                                                    onchange={handlePicklistChange} options={options}
+                                                                    placeholder="--None--" value={detail.tvrVerified}
+                                                                    variant="label-hidden">
+                                                                </lightning-combobox>
+                                                            </template>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </template>
+                                        </template>
+                                    </table>
+                                </template>
+                                <div class="slds-form-element commentbox" style="margin-top: 2%">
+                                    <div class="slds-form-element__control">
+                                        <lightning-textarea name="Remarks" label="TVR Remarks"
+                                            value={cpcSendBackRemarks} onchange={handleRemarks} lwc:if = {isReadOnly} disabled></lightning-textarea>
+                                        <lightning-textarea name="Remarks" label="TVR Remarks"
+                                        value={cpcSendBackRemarks} onchange={handleRemarks}  lwc:else></lightning-textarea>
+                                    </div>
+                                </div>
+                            </template>
+                        </div>
+                    </template>
+                    <template if:false = {isReadOnly}>
+                        <div style="text-align: right; margin-right: 2%">
+                            <lightning-button-group>
+                                <lightning-button label="TVR Complete" onclick={handleTvrSuccess} disabled={isSaving}></lightning-button>
+                                <lightning-button label="TVR Hold" onclick={handleTvrHold}></lightning-button>
+                                <lightning-button label="TVR Send Back" onclick={handleTvrSendback}></lightning-button>
+                                <lightning-button label="Regional TVR" onclick={handleRegionalTvr}></lightning-button>
+                            </lightning-button-group>
+                        </div>
+                    </template>
+                </lightning-card>
+            </template>
+        </template>
+        
+
+    </div>
+</template>

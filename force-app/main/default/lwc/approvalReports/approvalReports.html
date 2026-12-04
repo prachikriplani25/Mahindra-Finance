@@ -1,0 +1,37 @@
+<template>
+
+<div class="slds-form-element__control">
+            <div class="buttonDiv">
+               <lightning-button-group>
+                 <lightning-button name={recordId}
+                     data-value={recordId} variant="Neutral" label="CAM Report" title="CAM Report"
+                     onclick={navigateToCAMReport} class="sendBack">
+                  </lightning-button>
+                  
+                   <template lwc:if={isCPVPresent}>
+                     <lightning-button name={recordId}
+                        data-value={recordId} variant="Neutral" label="FI Report" title={applicantFIRemark}
+                        onclick={navigateToFIReport} class="sendBack">
+                     </lightning-button>
+                   </template>
+                  <lightning-button-menu  alternative-text="Bureau Report" label="Bureau Report"  variant = "border-filled" onselect={navigateToBureauReport} class="button_last slds-button slds-button_icon-border-filled " lwc:if={showBureauMenu}>
+                     <template for:each={bureauReportData} for:item="doc">
+                        <lightning-menu-item key={doc.value} label={doc.label} value={doc.value}></lightning-menu-item>
+                     </template>
+                  </lightning-button-menu>
+                  <lightning-button-menu  alternative-text="Bureau Report" label="Bureau Report"  variant = "border-filled" onselect={navigateToBureauReport} class="button_last slds-button slds-button_icon-border-filled " lwc:else disabled></lightning-button-menu>
+                  <template lwc:if={valuationReportIsApplicable}>
+                     <lightning-button data-value={valuationReportId} value={valuationReportId} variant="Neutral" label="Valuation Report" title="Valuation Report"
+                     onclick={navigateToValuationReport} class="sendBack">
+                  </lightning-button>
+                  </template>
+                  <template lwc:if={inspectionReportIsApplicable}>
+                  <lightning-button  name={recordId}
+                     data-value={recordId} variant="Neutral" label="Asset Inspection Report" title="Asset Inspection Report"
+                     onclick={navigateToAssetInspection} class="sendBack">
+                  </lightning-button>
+                  </template>
+               </lightning-button-group>
+           </div>
+         </div>
+</template>

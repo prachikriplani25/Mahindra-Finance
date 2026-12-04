@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Creditor_Turnover_Days__c</fullName>
+    <description>This field is created to capture the data by Underwriter on Ratios screen. Formula : (Sundry Creditors&lt;6months)/Turnover * 365</description>
+    <externalId>false</externalId>
+    <label>Creditor Turnover Days</label>
+    <precision>10</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Payout</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Payouts</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Payout Details --></label>
+        <name>Payout_Details</name>
+    </fieldSets>
+    <layouts>
+        <layout>Payout Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Primary Lead Source Payout --></label>
+            <section>Primary Lead Source Payout</section>
+        </sections>
+        <sections>
+            <label><!-- Salesman Payout --></label>
+            <section>Salesman Payout</section>
+        </sections>
+        <sections>
+            <label><!-- Secondary Lead Source Payout --></label>
+            <section>Secondary Lead Source Payout</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <startsWith>Vowel</startsWith>
+</CustomObjectTranslation>

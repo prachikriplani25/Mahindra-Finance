@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- RCU Sampled Status --></label>
+    <name>FCU_Sampled_Status__c</name>
+    <picklistValues>
+        <masterLabel>Failed</masterLabel>
+        <translation><!-- Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Negative</masterLabel>
+        <translation><!-- Negative --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Positive</masterLabel>
+        <translation><!-- Positive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Refer to Credit</masterLabel>
+        <translation><!-- Refer to Credit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk Alert</masterLabel>
+        <translation><!-- Risk Alert --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

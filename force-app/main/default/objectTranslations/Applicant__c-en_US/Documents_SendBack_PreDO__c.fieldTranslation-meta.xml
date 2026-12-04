@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Documents Send Back --></label>
+    <name>Documents_SendBack_PreDO__c</name>
+    <picklistValues>
+        <masterLabel>DOGH</masterLabel>
+        <translation><!-- DOGH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAS Form</masterLabel>
+        <translation><!-- MAS Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MLS Form</masterLabel>
+        <translation><!-- MLS Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

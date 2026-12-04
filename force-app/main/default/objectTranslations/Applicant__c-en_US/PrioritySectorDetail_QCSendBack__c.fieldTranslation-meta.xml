@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Priority Sector Detail QC Send Back --></label>
+    <name>PrioritySectorDetail_QCSendBack__c</name>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agriculture Category</masterLabel>
+        <translation><!-- Agriculture Category --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Allied Activity Details</masterLabel>
+        <translation><!-- Allied Activity Details --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Landholding</masterLabel>
+        <translation><!-- Landholding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSL Category</masterLabel>
+        <translation><!-- PSL Category --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plant &amp; Machinery/Equipment Investment</masterLabel>
+        <translation><!-- Plant &amp; Machinery/Equipment Investment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Purpose of Loan</masterLabel>
+        <translation><!-- Purpose of Loan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Turnover</masterLabel>
+        <translation><!-- Turnover --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UDYAM Registration Number</masterLabel>
+        <translation><!-- UDYAM Registration Number --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

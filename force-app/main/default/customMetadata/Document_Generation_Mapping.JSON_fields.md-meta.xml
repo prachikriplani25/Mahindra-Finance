@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>JSON fields</label>
+    <protected>false</protected>
+    <values>
+        <field>json_fields__c</field>
+        <value xsi:type="xsd:string">List_of_Applicants__c,EMI_Schedule__c,List_of_all_Properties_Assets__c,Sanction_Condition__c</value>
+    </values>
+</CustomMetadata>

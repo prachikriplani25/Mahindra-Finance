@@ -1,0 +1,15 @@
+.slds-box{
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+}
+.column1{
+    width: 48%;
+}
+.column2{
+    width: 48%;
+    padding-left:20px;
+}

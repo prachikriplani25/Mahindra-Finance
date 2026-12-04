@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Integration Checklist</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Integration Checklists</value>
+    </caseValues>
+    <layouts>
+        <layout>Integration Checklist Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Related To --></label>
+            <section>Related To</section>
+        </sections>
+        <sections>
+            <label><!-- Request / Response --></label>
+            <section>Request / Response</section>
+        </sections>
+        <sections>
+            <label><!-- eSign Identifiers --></label>
+            <section>eSign Identifiers</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

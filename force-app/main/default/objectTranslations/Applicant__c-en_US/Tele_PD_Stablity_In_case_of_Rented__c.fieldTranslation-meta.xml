@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Stablity (In case of Rented) --></label>
+    <name>Tele_PD_Stablity_In_case_of_Rented__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tenure_Field_Validation</fullName>
+    <active>false</active>
+    <description>Tenure ( in months) should be between 1 to 84</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Approval_Validation_Rules__c),
+OR(
+Approved_Tenure__c &lt; 1,
+Approved_Tenure__c &gt; 84,
+
+Offered_Tenure__c &lt; 1,
+Offered_Tenure__c &gt; 84,
+
+Requested_Tenure__c &lt; 1,
+Requested_Tenure__c &gt; 84
+)
+)</errorConditionFormula>
+    <errorMessage>APPR-ERR-01 :Tenure ( in months) should be between 1 to 84</errorMessage>
+</ValidationRule>

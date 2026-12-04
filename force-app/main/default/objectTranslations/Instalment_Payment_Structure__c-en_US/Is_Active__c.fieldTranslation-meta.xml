@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Field to mark the installment payment structure records as inactive when the structure is edited and synched from FOS --></help>
+    <label><!-- Is Active --></label>
+    <name>Is_Active__c</name>
+</CustomFieldTranslation>

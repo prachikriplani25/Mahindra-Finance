@@ -1,0 +1,127 @@
+/* ── Card title with Application ID link ────────────────────────────────── */
+.card-title-row {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--lwc-colorTextDefault, #181818);
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.15rem;
+}
+
+.title-sep {
+    color: var(--lwc-colorTextLabel, #706e6b);
+    font-weight: 400;
+}
+
+/* Minimum height so the modal does not collapse when loading or empty */
+:host {
+    display: block;
+    min-height: 420px;
+}
+
+.tabs-wrapper {
+    display: block;
+    margin-top: 0.75rem;
+}
+
+/* Inner doc-type tabset spacing */
+.doc-tabs-wrapper {
+    display: block;
+    margin-top: 0.5rem;
+}
+
+/* Content area inside each inner tab */
+.doc-tab-body {
+    padding-top: 0.5rem;
+}
+
+/* ── Comparison table ───────────────────────────────────────────────────── */
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8125rem;
+}
+
+/* Column widths */
+.tbl-col-field {
+    width: 220px;
+    min-width: 180px;
+    background: var(--lwc-colorBackground);
+}
+
+.tbl-col-latest {
+    min-width: 180px;
+    background: var(--lwc-colorBackground);
+}
+
+.tbl-col-prev {
+    min-width: 180px;
+    background: var(--lwc-colorBackground);
+}
+
+/* Header row */
+.comparison-table thead tr {
+    background: var(--lwc-colorBackground);
+}
+
+.tbl-hdr-field {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--lwc-colorTextLabel);
+}
+
+.tbl-hdr-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--lwc-colorTextDefault);
+}
+
+/* Latest column header — brand accent */
+.tbl-col-latest .tbl-hdr-label {
+    color: var(--lwc-colorBrand);
+}
+
+.tbl-hdr-date {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--lwc-colorTextLabel);
+    font-weight: 400;
+    margin-top: 0.1rem;
+}
+
+/* Body cells */
+.tbl-cell-label {
+    font-weight: 600;
+    color: var(--lwc-colorTextLabel);
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.tbl-cell-value {
+    color: var(--lwc-colorTextDefault);
+    font-size: 0.8rem;
+}
+
+/* Latest value column — slight left border accent */
+.tbl-cell-latest {
+    border-left: 3px solid var(--lwc-colorBrand) !important;
+    font-weight: 500;
+}
+
+/* No-data warning box */
+.no-data-box {
+    display: flex;
+    align-items: center;
+    padding: 0.625rem 0.75rem;
+    background: #fff8e6;
+    border: 1px solid #f4bc25;
+    border-radius: 0.25rem;
+    color: #706027;
+    font-size: 0.8125rem;
+    margin: 0.25rem 0;
+}

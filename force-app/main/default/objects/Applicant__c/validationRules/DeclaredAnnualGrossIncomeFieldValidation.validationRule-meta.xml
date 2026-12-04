@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DeclaredAnnualGrossIncomeFieldValidation</fullName>
+    <active>false</active>
+    <description>To validate the Declared Annual Gross Income Field</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+Declared_Annual_Gross_Income__c &lt;= 0
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-02 : Declared Annual Gross Income should be greater than 0</errorMessage>
+</ValidationRule>

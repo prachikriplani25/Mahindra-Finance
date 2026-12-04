@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PD_Mitigant_Document_Type__c</fullName>
+    <description>This field is created as a part of MT-144.</description>
+    <label>PD Mitigant Document Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Land Document Proof &gt; 3 Acres</fullName>
+                <default>false</default>
+                <label>Land Document Proof &gt; 3 Acres</label>
+            </value>
+            <value>
+                <fullName>Land Document Proof &gt; 1 Acres</fullName>
+                <default>false</default>
+                <label>Land Document Proof &gt; 1 Acres</label>
+            </value>
+            <value>
+                <fullName>GST Certificate</fullName>
+                <default>false</default>
+                <label>GST Certificate</label>
+            </value>
+            <value>
+                <fullName>Udyam Certificate</fullName>
+                <default>false</default>
+                <label>Udyam Certificate</label>
+            </value>
+            <value>
+                <fullName>Work Contract</fullName>
+                <default>false</default>
+                <label>Work Contract</label>
+            </value>
+            <value>
+                <fullName>Gumasta License/Trade License</fullName>
+                <default>false</default>
+                <label>Gumasta License/Trade License</label>
+            </value>
+            <value>
+                <fullName>Gumasta Licence/Trade Licence</fullName>
+                <default>false</default>
+                <label>Gumasta Licence/Trade Licence</label>
+            </value>
+            <value>
+                <fullName>Rent Agreement</fullName>
+                <default>false</default>
+                <label>Rent Agreement</label>
+            </value>
+            <value>
+                <fullName>ITR</fullName>
+                <default>false</default>
+                <label>ITR</label>
+            </value>
+            <value>
+                <fullName>Photographic evidence of establishment</fullName>
+                <default>false</default>
+                <label>Photographic evidence of establishment</label>
+            </value>
+            <value>
+                <fullName>Salary Slip</fullName>
+                <default>false</default>
+                <label>Salary Slip</label>
+            </value>
+            <value>
+                <fullName>Bank Statement</fullName>
+                <default>false</default>
+                <label>Bank Statement</label>
+            </value>
+            <value>
+                <fullName>Employer Letter</fullName>
+                <default>false</default>
+                <label>Employer Letter</label>
+            </value>
+            <value>
+                <fullName>RC of Tractor</fullName>
+                <default>false</default>
+                <label>RC of Tractor</label>
+            </value>
+            <value>
+                <fullName>RC of Four Wheeler</fullName>
+                <default>false</default>
+                <label>RC of Four Wheeler</label>
+            </value>
+            <value>
+                <fullName>RC of Harvester</fullName>
+                <default>false</default>
+                <label>RC of Harvester</label>
+            </value>
+            <value>
+                <fullName>Implement Invoice &gt; 1,00,000</fullName>
+                <default>false</default>
+                <label>Implement Invoice &gt; 1,00,000</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

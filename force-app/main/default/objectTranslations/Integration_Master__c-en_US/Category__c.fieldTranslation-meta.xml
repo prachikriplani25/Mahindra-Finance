@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Category --></label>
+    <name>Category__c</name>
+    <picklistValues>
+        <masterLabel>Account Mandate Registration</masterLabel>
+        <translation><!-- Account Mandate Registration --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Authentication</masterLabel>
+        <translation><!-- Asset Authentication --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Verification</masterLabel>
+        <translation><!-- Asset Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bureau</masterLabel>
+        <translation><!-- Bureau --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Digilocker</masterLabel>
+        <translation><!-- Digilocker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Digital Essentials</masterLabel>
+        <translation><!-- Digital Essentials --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Email Verification</masterLabel>
+        <translation><!-- Email Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employment Authentication</masterLabel>
+        <translation><!-- Employment Authentication --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fraud Check</masterLabel>
+        <translation><!-- Fraud Check --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ID Verification</masterLabel>
+        <translation><!-- ID Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Verification</masterLabel>
+        <translation><!-- Income Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KYC Businesses</masterLabel>
+        <translation><!-- KYC Businesses --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KYC Retail</masterLabel>
+        <translation><!-- KYC Retail --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OCR</masterLabel>
+        <translation><!-- OCR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Utility Bills</masterLabel>
+        <translation><!-- Utility Bills --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

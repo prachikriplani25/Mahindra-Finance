@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- RCU referred by --></label>
+    <name>RCU_referred_by__c</name>
+    <picklistValues>
+        <masterLabel>Refer Action by CPC</masterLabel>
+        <translation><!-- Refer Action by CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Refer Action by UW</masterLabel>
+        <translation><!-- Refer Action by UW --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

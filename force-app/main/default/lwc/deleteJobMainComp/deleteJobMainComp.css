@@ -1,0 +1,15 @@
+table{
+    border-collapse: collapse;
+  }
+  th,table,tr{
+    border: 1px solid #ddd;
+  }
+  td, th {
+
+    white-space: wrap;
+    text-align: left;
+    padding: 5px;
+  }
+  td.hover{
+    background-color:#dad8d6;
+  }

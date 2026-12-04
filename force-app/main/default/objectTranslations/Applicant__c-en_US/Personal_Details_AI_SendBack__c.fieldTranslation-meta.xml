@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Personal &amp; Contact Details AI Send Back --></label>
+    <name>Personal_Details_AI_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>Age</masterLabel>
+        <translation><!-- Age --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Date of Birth</masterLabel>
+        <translation><!-- Date of Birth --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Date of Incorporation</masterLabel>
+        <translation><!-- Date of Incorporation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Entity Name</masterLabel>
+        <translation><!-- Entity Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Father&apos;s Name</masterLabel>
+        <translation><!-- Father&apos;s Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>First Name</masterLabel>
+        <translation><!-- First Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gender</masterLabel>
+        <translation><!-- Gender --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Last Name</masterLabel>
+        <translation><!-- Last Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Middle Name</masterLabel>
+        <translation><!-- Middle Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nationality</masterLabel>
+        <translation><!-- Nationality --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Politically Exposed Person</masterLabel>
+        <translation><!-- Politically Exposed Person --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spouse&apos;s Name</masterLabel>
+        <translation><!-- Spouse&apos;s Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Title/Salutation</masterLabel>
+        <translation><!-- Title/Salutation --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

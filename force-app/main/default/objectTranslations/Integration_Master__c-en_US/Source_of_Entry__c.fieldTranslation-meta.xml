@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Source of Entry --></label>
+    <name>Source_of_Entry__c</name>
+    <picklistValues>
+        <masterLabel>Applicant</masterLabel>
+        <translation><!-- Applicant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Beneficiary Bank Details</masterLabel>
+        <translation><!-- Beneficiary Bank Details --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lead</masterLabel>
+        <translation><!-- Lead --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan</masterLabel>
+        <translation><!-- Loan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Asset</masterLabel>
+        <translation><!-- Loan Asset --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mandate</masterLabel>
+        <translation><!-- Mandate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Verification</masterLabel>
+        <translation><!-- Verification --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

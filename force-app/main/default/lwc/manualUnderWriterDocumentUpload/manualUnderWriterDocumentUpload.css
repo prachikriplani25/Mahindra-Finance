@@ -1,0 +1,12 @@
+.table-container {
+    min-height: 200px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.sticky-header {
+    position: sticky;
+    top: 0;
+    background: #f3f3f3;
+    z-index: 1;
+}

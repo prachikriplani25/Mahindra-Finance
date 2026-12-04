@@ -1,0 +1,104 @@
+.bodyClass{
+    margin-left: 17px;
+}
+
+
+.headercls1{
+    text-align: center;
+    margin-left: 40px;
+    width: 80%;
+}
+
+.buttoncls{
+    margin-bottom: 10px!important;
+    height: 72px!important;
+
+}
+.returnToL0Queue{
+    margin-top: 11px;
+}
+.dwnloadbutton{
+       
+    display:flex;
+    margin-top: 0.5rem;
+    justify-content: center;
+}
+
+.submitclass1{
+    font-size: 12px;
+    margin-top: 8px;
+    color: gray;
+}
+.viewAll{
+    margin-left: 230px;
+}
+.wrapped-header-datatable .slds-table .slds-th__action .slds-truncate{
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: unset;
+    white-space: pre-line;
+    /* word-wrap: break-word; */
+}
+
+.wrapped-header-datatable .slds-table .slds-th__action {
+    height: 5rem;
+}
+
+.wrapped-header-datatable .slds-table .slds-line-height_reset{
+    height: 3rem;
+}
+.slds-button_icon-bare{
+    display: none;
+}
+
+.THIS .slds-truncate {
+    text-overflow: inherit;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word; 
+}
+.button_last {
+    padding-inline: 6px ;
+    width: auto;
+}
+.apptable{
+    width:95%;
+}
+.red-text {
+    color: red;
+}
+.black-text {
+    color: black;
+}
+.buttonDiv{
+    display:flex;
+    justify-content:center;
+    margin-bottom:0.5rem;
+}
+.totalRowStyle{
+    background-color: #e6e6e6;
+    font-weight: bold;
+    line-height: 1.5rem;
+}
+
+.spinner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.7); /* Semi-transparent background */
+    z-index: 10; /* Ensures it's above component content */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: all; /* Prevents interaction with underlying content */
+}
+.sendback-message {
+    /* Your styles here */
+    color: red;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 50px;
+    font-size: 1.2rem;
+}

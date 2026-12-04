@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan__c</fullName>
+    <description>This signifies the associated Loan Application</description>
+    <label>Loan</label>
+    <referenceTo>Opportunity</referenceTo>
+    <relationshipLabel>BRE Outputs</relationshipLabel>
+    <relationshipName>BRE_Outputs</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

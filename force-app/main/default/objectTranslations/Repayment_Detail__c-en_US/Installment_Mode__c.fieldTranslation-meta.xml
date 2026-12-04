@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Installment Mode --></label>
+    <name>Installment_Mode__c</name>
+    <picklistValues>
+        <masterLabel>ACH</masterLabel>
+        <translation><!-- ACH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advance</masterLabel>
+        <translation><!-- Advance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Arrear</masterLabel>
+        <translation><!-- Arrear --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct</masterLabel>
+        <translation><!-- Direct --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Debit</masterLabel>
+        <translation><!-- Direct Debit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECS</masterLabel>
+        <translation><!-- ECS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Field Cash Collection</masterLabel>
+        <translation><!-- Field Cash Collection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Dated Cheques</masterLabel>
+        <translation><!-- Post Dated Cheques --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

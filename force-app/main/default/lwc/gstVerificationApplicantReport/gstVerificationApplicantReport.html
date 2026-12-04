@@ -1,0 +1,166 @@
+<!--
+  @description       : GST Verification Applicant Report - for use within gstVerificationReport
+  @author            : 
+  @group             : 
+  @last modified on  : 01-08-2026
+  @last modified by  : Adarsh Singh
+-->
+<template>
+        <lightning-record-view-form
+                record-id={recordId}
+                object-api-name="Applicant__c">
+            <div class="table-row slds-p-bottom_small slds-p-top_small">
+                <span class="table-label">GSTIN</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Number__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+
+            <div class="table-row slds-p-bottom_small">
+                <span class="table-label">Status</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Status__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+
+            <div class="table-row slds-p-bottom_small">
+                <span class="table-label">Legal Name</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Legal_Name__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+
+            <div class="table-row slds-p-bottom_small">
+                <span class="table-label">Trade Name</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Trade_Name__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+
+            <div class="table-row slds-p-bottom_small">
+                <span class="table-label">Constitution of Business</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Constitution_of_Business__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+        </lightning-record-view-form>
+
+        <div class="table-row slds-p-bottom_small">
+            <span class="table-label">Address of Principle Place of Business</span>
+            <span class="table-value">{formattedprincipalPOB}</span>
+        </div>
+
+        <lightning-record-view-form
+                record-id={recordId}
+                object-api-name="Applicant__c">
+           
+            <div class="table-row slds-p-bottom_small">
+                <span class="table-label">Nature of Principal Business</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Nature_of_principal_Business__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+
+            <div class="table-row slds-p-bottom_small">
+                <span class="table-label">Verification Status</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Verification_Status__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+
+            <div class="table-row slds-p-bottom_small">
+                <span class="table-label">Nature of Additional Place of Business</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Nature_of_addl_place_of_Business__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+
+            <div class="table-row slds-p-bottom_small">
+                <span class="table-label">Date of Cancellation</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Date_of_Cancellation__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+
+            <div class="table-row slds-p-bottom_small">
+                <span class="table-label">Effective Date of Registration</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Effective_Date_Of_Registration__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+
+            <div class="table-row slds-p-bottom_small">
+                <span class="table-label">Last Updated Date</span>
+                <lightning-output-field class="table-value"
+                    field-name='GSTIN_Last_updated_date__c'
+                    variant="label-hidden">
+                </lightning-output-field>
+            </div>
+            
+        </lightning-record-view-form>
+        
+
+        <div class="table-row slds-p-bottom_small">
+            <span class="table-label">Additional Place Of Business</span>
+            <span class="table-value">{formattedAddlAddress}</span>
+        </div>
+
+        <div class="table-row">
+            <span class="table-label">Filling Details</span>
+            <span class="table-value">
+                <Table class="slds-table_bordered slds-table_fixed-layout">
+                    <thead>
+                        <tr class="slds-line-height_reset">
+                            <th scope="col">
+                                <div class="slds-truncate" title="Return Type">Return Type</div>
+                            </th>
+                            <th scope="col">
+                                <div class="slds-truncate" title="Tax Period">Tax Period</div>
+                            </th>
+                            <th scope="col">
+                                <div class="slds-truncate" title="Status">Status</div>
+                            </th>
+                            <th scope="col">
+                                <div class="slds-truncate" title="FY">FY</div>
+                            </th>
+                            <th scope="col">
+                                <div class="slds-truncate" title="Date of Filing">Date of Filing</div>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <template for:each={filingDetails} for:item="gstr">
+                            <tr key={gstr.Id}>
+                                <td>
+                                    <div class="slds-cell-wrap">{gstr.Type}</div>
+                                </td>
+                                <td>
+                                    <div class="slds-cell-wrap">{gstr.Tax_Period}</div>
+                                </td>
+                                <td>
+                                    <div class="slds-cell-wrap">{gstr.Status}</div>
+                                </td>
+                                <td>
+                                    <div class="slds-cell-wrap">{gstr.FY}</div>
+                                </td>
+                                <td>
+                                    <div class="slds-cell-wrap">{gstr.Date_of_Filing}</div>
+                                </td>
+                            </tr>
+                            
+                        </template>
+                    </tbody>
+                </Table>
+            </span>
+        </div>
+</template>

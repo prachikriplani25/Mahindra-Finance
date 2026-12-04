@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Income Proof Availability --></label>
+    <name>Income_Proof_Availability__c</name>
+    <picklistValues>
+        <masterLabel>Income proof available</masterLabel>
+        <translation><!-- Income proof available --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income proof not available</masterLabel>
+        <translation><!-- Income proof not available --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

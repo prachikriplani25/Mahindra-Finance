@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <isExposed>true</isExposed>
+    <targets>
+        <target>lightning__RecordPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__RecordPage">
+            <property
+              name="json"
+              label="JSON Value"
+              type="string"
+              description="Enter the JSON for all audit objects"
+              required="true"
+            />
+            <property
+              name="recordPerPage"
+              label="Record Per Page"
+              type="string"
+              description="Enter the number of records you want to view per page"
+            />
+            <property
+              name="showDateTime"
+              label="Show DateTime?"
+              type="Boolean"
+              default="false"
+              description="Mark the checkbox as true if you want to show date time rather than date"
+            />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>DeleteTAT</label>
+    <protected>false</protected>
+    <values>
+        <field>Active__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>BatchSize__c</field>
+        <value xsi:type="xsd:double">200.0</value>
+    </values>
+    <values>
+        <field>BypassTrigger__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Criteria__c</field>
+        <value xsi:type="xsd:string">select id from Loan_TAT__c</value>
+    </values>
+    <values>
+        <field>EmptyRecycleBin__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Object__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Query__c</field>
+        <value xsi:type="xsd:string">select id from Loan_TAT__c</value>
+    </values>
+    <values>
+        <field>SequenceNumber__c</field>
+        <value xsi:type="xsd:double">17.0</value>
+    </values>
+    <values>
+        <field>SubmittedById__c</field>
+        <value xsi:type="xsd:string">00572000006XhAnAAK</value>
+    </values>
+    <values>
+        <field>SubmittedBy__c</field>
+        <value xsi:type="xsd:string">Kavithan Sundaramoorthy</value>
+    </values>
+    <values>
+        <field>Type__c</field>
+        <value xsi:type="xsd:string">Delete</value>
+    </values>
+</CustomMetadata>

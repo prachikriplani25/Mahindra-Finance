@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Enter value in this value for NPA/suit-filed/Loss/Sub-standard etc --></help>
+    <label><!-- Tagging of NPA/suit-filed/Loss etc --></label>
+    <name>Tagging_of_NPA__c</name>
+</CustomFieldTranslation>

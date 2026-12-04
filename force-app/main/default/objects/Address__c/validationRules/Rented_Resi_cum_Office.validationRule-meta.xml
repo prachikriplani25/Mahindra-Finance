@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rented_Resi_cum_Office</fullName>
+    <active>false</active>
+    <description>Rented Resi cum Office on Address is Applicable only if Customer Segment = &apos;Self Employed - Professional&apos; | &apos;Self Employed - Business&apos;</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Address_Validation_Rules__c),
+Rented_Resi_cum_Office__c = true,
+NOT(ISPICKVAL( Applicant__r.Customer_Segment__c,&apos;SelfEmployedProfessional&apos;)),
+NOT(ISPICKVAL( Applicant__r.Customer_Segment__c,&apos;SelfEmployedBusiness&apos;))
+)</errorConditionFormula>
+    <errorMessage>ADD-ERR-02 : Rented Resi cum Office  is applicable only if Customer Segment = &apos;Self Employed - Professional&apos; | &apos;Self Employed - Business&apos;</errorMessage>
+</ValidationRule>

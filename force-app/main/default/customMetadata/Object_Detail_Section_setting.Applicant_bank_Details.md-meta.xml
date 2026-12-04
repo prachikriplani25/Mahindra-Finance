@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Applicant bank Details</label>
+    <protected>false</protected>
+    <values>
+        <field>Child_Object_Api_Name__c</field>
+        <value xsi:type="xsd:string">Banking_Detail__c</value>
+    </values>
+    <values>
+        <field>Child_Record_Filter_Condition__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Child_Relationship_Name_of_Object__c</field>
+        <value xsi:type="xsd:string">Banking_Details__r</value>
+    </values>
+    <values>
+        <field>Display_field__c</field>
+        <value xsi:type="xsd:string">Bank_Name__c</value>
+    </values>
+    <values>
+        <field>Editable_Stage__c</field>
+        <value xsi:type="xsd:string">Post Sanction</value>
+    </values>
+    <values>
+        <field>Field_Set_Name_2__c</field>
+        <value xsi:type="xsd:string">Banking_details_sendback_Fields</value>
+    </values>
+    <values>
+        <field>Index__c</field>
+        <value xsi:type="xsd:double">20.0</value>
+    </values>
+    <values>
+        <field>Is_Editable_Section_1__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Is_Editable_Section_2__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>No_Record_types__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Parent_Object_Api_Name__c</field>
+        <value xsi:type="xsd:string">Applicant__c</value>
+    </values>
+    <values>
+        <field>Section_Label_2__c</field>
+        <value xsi:type="xsd:string">Send Back Section</value>
+    </values>
+    <values>
+        <field>Section_Label__c</field>
+        <value xsi:type="xsd:string">Banking Details</value>
+    </values>
+    <values>
+        <field>Stage_Field_Name__c</field>
+        <value xsi:type="xsd:string">Applicant__r.Loan__r.StageName = &apos;Post Sanction&apos;</value>
+    </values>
+    <values>
+        <field>Tab_Name__c</field>
+        <value xsi:type="xsd:string">ApplicantBankDetails</value>
+    </values>
+</CustomMetadata>

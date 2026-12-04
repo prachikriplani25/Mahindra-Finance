@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Applicants" icon-name="standard:account">
+        <lightning-datatable
+            key-field="Id"
+            data={applicants}
+            columns={columns}
+            draft-values={draftValues}
+            onsave={handleSave}
+            hide-checkbox-column="true"
+            editable="true">
+        </lightning-datatable>
+    </lightning-card>
+</template>

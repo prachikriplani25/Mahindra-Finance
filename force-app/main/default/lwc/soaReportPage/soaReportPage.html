@@ -1,0 +1,66 @@
+<template >
+        <div class="" data-id="main1">
+            <lightning-card>
+                <template if:true={showSpinner}>
+                    <div class="spinner-overlay">
+                       <lightning-spinner variant="brand" alternative-text="Loading"></lightning-spinner>
+                    </div>
+                 </template>
+        <template if:true={application}>    
+            <h1 class="Heading1">Loan Application : <span class="Names">{application.applicationName}</span> </h1>
+            <h1 class="Heading1">Applicant Name : <span class="Names">{application.applicantName}</span></h1>
+        </template>
+            <div class="slds-scrollable_x">
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                    <thead>
+                        <tr class="slds-line-height_reset">
+                            <template if:true={showCifColumn}>
+                            <th scope="col">
+                                <div class="slds-truncate" title="CIF Number">
+                                    CIF Number
+                                </div>
+                            </th>
+                            </template>
+                            <th scope="col">
+                                <div class="slds-truncate " title="ID">Contract Number</div>
+                            </th>
+                            <th scope="col">
+                                <div class="slds-truncate " title="Name">Actions</div>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <template for:each={contractList} for:item="row">
+                            <tr key={row.id} class="slds-hint-parent">
+                                <template if:true={showCifColumn}>
+                                <td>
+                                    <div class="slds-truncate" title={row.CIF_NO}>
+                                        {row.CIF_NO}
+                                    </div>
+                                </td>
+                                </template>
+                                <td>
+                                    <div class="slds-truncate " title={row.id}>{row.HPA_NO}</div>
+                                </td>
+                                <td>
+                                    <div class="">
+                                        <!--<template if:true={row.showGenerate}>
+                                            <button class="slds-button slds-button_brand" data-id={row.HPA_NO}  data-name="Generate" onclick={handleRowAction}>
+                                                Generate
+                                            </button>
+                                        </template>-->
+                                        <template if:true={row.showView}>
+                                            <button class="slds-button slds-button_brand " data-id={row.HPA_NO} data-name="View" onclick={handleRowAction} >
+                                                View
+                                            </button>
+                                        </template>
+                                    </div>
+                                </td>
+                            </tr>
+                        </template>
+                    </tbody>
+                </table>
+            </div>   
+        </lightning-card>
+        </div>    
+</template>

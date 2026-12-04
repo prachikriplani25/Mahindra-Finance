@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Add_On_Product_Uneditable_Fields</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Add_On_Product_Validation_Rules__c),
+OR(
+AND( ISCHANGED( Add_On_Product_Type__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( Loan__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( Name ) == TRUE, ISNEW() == FALSE)
+)
+)</errorConditionFormula>
+    <errorMessage>PR-ERR-4 : These Fields are uneditable Name, Loan Application, Add On Product Type</errorMessage>
+</ValidationRule>

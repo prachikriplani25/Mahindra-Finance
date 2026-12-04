@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Personal Discussion Send Back --></label>
+    <name>Personal_Discussion_Send_Back__c</name>
+    <picklistValues>
+        <masterLabel>Date  of PD Submission</masterLabel>
+        <translation><!-- Date  of PD Submission --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Number of Earning Family Members</masterLabel>
+        <translation><!-- Number of Earning Family Members --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Number of family Members</masterLabel>
+        <translation><!-- Number of family Members --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PD Done by Name</masterLabel>
+        <translation><!-- PD Done by Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PD Outcome</masterLabel>
+        <translation><!-- PD Outcome --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reason for PD outcome</masterLabel>
+        <translation><!-- Reason for PD outcome --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

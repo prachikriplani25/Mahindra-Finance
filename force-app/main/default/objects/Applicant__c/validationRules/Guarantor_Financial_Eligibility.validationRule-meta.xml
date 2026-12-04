@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Guarantor_Financial_Eligibility</fullName>
+    <active>true</active>
+    <description>To be considered for financial eligibility should not be YES for Guarantor</description>
+    <errorConditionFormula>AND( 
+NOT(
+$Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+OR(
+AND(
+Consider_for_Financial_Eligibility__c = true,
+ISPICKVAL(Applicant_Type__c,&apos;Guarantor&apos;)
+),
+AND(
+Consider_for_Financial_Eligibility__c = true,
+ISPICKVAL(Applicant_Type__c,&apos;Reference&apos;)
+)
+)
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-22 : Considered for financial eligibility should not be Yes for Guarantor or Reference and should  be Yes for an Applicant</errorMessage>
+</ValidationRule>

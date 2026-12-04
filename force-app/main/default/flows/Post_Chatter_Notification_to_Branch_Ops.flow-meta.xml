@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Chatter_Post_for_Send_back</name>
+        <label>Chatter Post for Send back</label>
+        <locationX>314</locationX>
+        <locationY>350</locationY>
+        <actionName>chatterPost</actionName>
+        <actionType>chatterPost</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>text</name>
+            <value>
+                <elementReference>ChatterMessageForSentbackStatus</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>subjectNameOrId</name>
+            <value>
+                <elementReference>SPDCEntryMaker</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>chatterPost</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <actionCalls>
+        <name>Chatter_Post_for_Successful_completion</name>
+        <label>Chatter Post for Successful completion</label>
+        <locationX>50</locationX>
+        <locationY>350</locationY>
+        <actionName>chatterPost</actionName>
+        <actionType>chatterPost</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>text</name>
+            <value>
+                <elementReference>ChatterMessageForCompletedStatus</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>subjectNameOrId</name>
+            <value>
+                <elementReference>SPDCEntryMaker</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>chatterPost</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>58.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Check_for_Case_Status</name>
+        <label>Check for Case Status</label>
+        <locationX>314</locationX>
+        <locationY>242</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Completed_Case</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>CaseNewRecord.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Completed</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>CaseNewRecord.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>SPDC Checker Activity</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Chatter_Post_for_Successful_completion</targetReference>
+            </connector>
+            <label>Completed Case</label>
+        </rules>
+        <rules>
+            <name>Sent_Back_Case</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>CaseNewRecord.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Sent Back</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>CaseNewRecord.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>SPDC Checker Activity</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Chatter_Post_for_Send_back</targetReference>
+            </connector>
+            <label>Sent Back Case</label>
+        </rules>
+    </decisions>
+    <description>This flow is used to Post a Chatter notification when ever case status changed to completed and Sent Back for SPDC Checker activity CaseType</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>loanRecordLink</name>
+        <dataType>String</dataType>
+        <expression>LEFT({!$Api.Enterprise_Server_URL_580},FIND(&quot;/services&quot;, {!$Api.Enterprise_Server_URL_580})) +{!CaseNewRecord.Loan_Application__c}</expression>
+    </formulas>
+    <interviewLabel>Chatter Notification to Branch Ops {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Post Chatter Notification to Branch Ops</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>GetLoanApplicationForSPDCUser</name>
+        <label>GetLoanApplicationForSPDCUser</label>
+        <locationX>314</locationX>
+        <locationY>134</locationY>
+        <assignNullValuesIfNoRecordsFound>true</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_for_Case_Status</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Loan__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>CaseNewRecord.Loan_Application__r.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Document_Name__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Security Post Dated Cheque</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Related_Document_Checklist__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <object>Document_Checklist__c</object>
+        <outputAssignments>
+            <assignToReference>SPDCEntryChecker</assignToReference>
+            <field>SPDC_Entry_Checker__c</field>
+        </outputAssignments>
+        <outputAssignments>
+            <assignToReference>SPDCEntryMaker</assignToReference>
+            <field>SPDC_Entry_Maker__c</field>
+        </outputAssignments>
+    </recordLookups>
+    <start>
+        <locationX>188</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>GetLoanApplicationForSPDCUser</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>ChatterMessageForCompletedStatus</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>@[{!SPDCEntryMaker}] {!$Label.SPDC_Branch_Ops_Successful_completion_at_CPC_Checker}
+Link to Loan Application : {!loanRecordLink}</text>
+    </textTemplates>
+    <textTemplates>
+        <name>ChatterMessageForSentbackStatus</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>@[{!SPDCEntryMaker}] {!$Label.SPDC_Branch_Ops_Send_back_from_CPC_Checker}
+Link to Loan Application : {!loanRecordLink}</text>
+    </textTemplates>
+    <variables>
+        <name>CaseNewRecord</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Case</objectType>
+    </variables>
+    <variables>
+        <name>SPDCEntryChecker</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+    <variables>
+        <name>SPDCEntryMaker</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+</Flow>

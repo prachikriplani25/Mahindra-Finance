@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Purpose_of_Loan__c</fullName>
+    <description>This field signifies the purpose of loan</description>
+    <label>Purpose of Loan</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>PSL_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agri Allied Activities</fullName>
+                <default>false</default>
+                <label>Agri Allied Activities</label>
+            </value>
+            <value>
+                <fullName>Agriculture Activities</fullName>
+                <default>false</default>
+                <label>Agriculture Activities</label>
+            </value>
+            <value>
+                <fullName>Agri Transportation</fullName>
+                <default>false</default>
+                <label>Agri Transportation</label>
+            </value>
+            <value>
+                <fullName>PL to distress person to repay debt to non-institutional lender</fullName>
+                <default>false</default>
+                <label>PL to distress person to repay debt to non-institutional lender</label>
+            </value>
+            <value>
+                <fullName>PL to Farmer to repay Distress loan</fullName>
+                <default>false</default>
+                <label>PL to Farmer to repay Distress loan</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Agriculture - With Land Holding</controllingFieldValue>
+            <controllingFieldValue>Agriculture - With No Land Holding</controllingFieldValue>
+            <valueName>Agri Allied Activities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Agriculture - With Land Holding</controllingFieldValue>
+            <valueName>Agriculture Activities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Agriculture - With Land Holding</controllingFieldValue>
+            <controllingFieldValue>Agriculture - With No Land Holding</controllingFieldValue>
+            <valueName>Agri Transportation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Agriculture - With Land Holding</controllingFieldValue>
+            <valueName>PL to Farmer to repay Distress loan</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Loan for Distress person up to Rs 1 lac</controllingFieldValue>
+            <valueName>PL to distress person to repay debt to non-institutional lender</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

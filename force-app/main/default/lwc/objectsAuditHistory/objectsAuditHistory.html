@@ -1,0 +1,64 @@
+<!--
+  @description       : This component is for showing audit history on the record page.
+  @author            : Rohit Goel
+  @group             : 
+  @last modified on  : 25-09-2023
+  @last modified by  : Rohit Goel
+-->
+
+<template>
+    <lightning-card>
+        <div if:true={spinnerFlag} class="slds-theme_default" style="position:relative;">
+            <lightning-spinner 
+            alternative-text="Loading" 
+            size="xx-medium"
+            variant="base"
+            ></lightning-spinner>
+        </div>
+        <!-- Success Block if data is returned from Apex, we have not added no data block as there will be no scenario when we dont receive any data. -->
+        <div if:true = {successBlock} class="slds-m-around_small">
+            <div>
+                <lightning-card>
+                    <div if:true={_newPage} slot="title">
+                        Audit History:  <a href={_newPageParams.url} > {_newPageParams.objectName}</a>
+                    </div>
+                    <div style="padding: 10px 5px; width: 30%;">
+                        <lightning-combobox
+                            name="filter"
+                            label="Filter"
+                            value={filterValue}
+                            placeholder="Select Filter"
+                            options={filterOptions}
+                            onchange={handleFilterChange} >
+                        </lightning-combobox>
+                    </div>
+                    <div>
+                        <lightning-datatable
+                        key-field="id"
+                        columns={columns}
+                        show-row-number-column
+                        data={recordsToDisplay}
+                        hide-checkbox-column
+                        default-sort-direction={defaultSortDirection}
+                        sorted-direction={sortDirection}
+                        sorted-by={sortedBy}
+                        onsort={onHandleSort}>
+                        >
+                    </lightning-datatable>
+                    </div>
+                    <div if:false ={_newPage}  slot="footer" class="slds-card__footer">
+                        <a onclick={handleNavigation}> View All </a>
+                    </div>
+                </lightning-card>
+            </div>
+        </div>
+        <!-- Pagination Component-->
+        <div if:true = {showChildComponent} slot="footer" class="slds-var-m-vertical_medium">
+            <c-pagination-component record-per-page={recordPerPage} records={tableData}  onpagination={paginationHandler}></c-pagination-component>
+        </div>
+        <!-- Error block in case any error is thrown from Apex-->
+        <div if:true={errorBlock}>
+            <c-error-panel-component message={constantMessage} errors={error}></c-error-panel-component>
+        </div>
+    </lightning-card>
+</template>

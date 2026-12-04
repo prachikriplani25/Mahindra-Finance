@@ -1,0 +1,5 @@
+<messaging:emailTemplate subject="Application No.{!relatedTo.Name} has been assigned for Approval" recipientType="User" relatedToType="Opportunity">
+<messaging:htmlEmailBody >
+        <c:LoanApplicationApproval opportunityId="{!relatedTo.Id}" opportunityName="{!relatedTo.Name}" />
+    </messaging:htmlEmailBody>
+</messaging:emailTemplate>

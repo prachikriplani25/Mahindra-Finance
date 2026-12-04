@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field signifies how many zero should be appended to actual number --></help>
+    <label><!-- Number of Zero Padding --></label>
+    <name>Number_of_Zero_Padding__c</name>
+</CustomFieldTranslation>

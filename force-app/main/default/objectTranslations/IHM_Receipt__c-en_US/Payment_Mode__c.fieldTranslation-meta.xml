@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Payment Mode --></label>
+    <name>Payment_Mode__c</name>
+    <picklistValues>
+        <masterLabel>CASH</masterLabel>
+        <translation><!-- CASH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CHEQUE</masterLabel>
+        <translation><!-- CHEQUE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DEMAND_DRAFT</masterLabel>
+        <translation><!-- DEMAND_DRAFT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DRAFT</masterLabel>
+        <translation><!-- DRAFT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ELECTRONIC_FUND_TRANSFER</masterLabel>
+        <translation><!-- ELECTRONIC_FUND_TRANSFER --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

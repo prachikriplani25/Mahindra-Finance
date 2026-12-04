@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Borrower/Co-Borrower Residence Stability --></label>
+    <name>Borrower_Co_Borrower_Residence_Stability__c</name>
+    <picklistValues>
+        <masterLabel>2 Year</masterLabel>
+        <translation><!-- 2 Year --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

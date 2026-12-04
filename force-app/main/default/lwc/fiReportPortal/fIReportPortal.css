@@ -1,0 +1,58 @@
+.outerDiv{
+  margin:10px;
+}
+.container{
+  width: 70%;
+  margin: auto;
+}
+
+.innerTable{
+  margin:2%;
+  border-spacing: 0px 4px;
+}
+.innerDiv{
+  Font-weight:Bold; 
+  color:#0b0a0aa2; 
+  margin:1%;
+}
+.erroDiv{
+  Font-weight:Bold; 
+  color:#0b0a0aa2; 
+  margin:5%;
+  font-size:15px;
+}
+table {
+  border-collapse: collapse;
+  text-align: center;
+  width:90%;
+}
+
+table td {
+  
+  width: 27px;
+  height: 30px;
+  padding-left: 2%;
+  padding-top: 2%;
+  padding-Bottom: 2%;
+}
+
+table td:first-of-type{
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+table td:last-of-type{
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+.tdleft{
+  font-weight:bold;
+}
+tr{
+  margin:2%;
+  border: 1px  #ECECEC solid;
+}
+.lastDiv{
+  display: block;
+}

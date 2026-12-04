@@ -1,0 +1,38 @@
+{
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "38b00b05-ca2e-4991-b2b2-bd64d9dc41c3",
+  "label" : "Dedupe_review",
+  "regions" : [ {
+    "id" : "38c23bb3-7443-44a3-bde0-764531617b2f",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "ccef778a-b48b-4ae8-a727-a1fbb9a3d96e",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "d43d8d26-734e-4355-a923-8afed52ad2b0",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Dedupe_review"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "ee03f132-0994-40cf-b5a9-cb130511261c",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d19b4918-d16c-4792-a563-1648fa8ab6bd",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-dedupe-review"
+}

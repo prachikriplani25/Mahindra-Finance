@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unique_Key__c</fullName>
+    <description>This field used in backend to filter the records</description>
+    <externalId>false</externalId>
+    <formula>IF(ISBlank( Dealer__c ), (Branch__r.Name +&apos;-&apos;+TEXT(Activity_Type__c)+&apos;-&apos;+ TEXT(Sector__c)+if(ISBLANK(TEXT(Segment__c)),&apos;&apos;,(&apos;-&apos;+ TEXT(Segment__c)))),  Dealer__r.Dealer_Code__c )</formula>
+    <label>Unique Key</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

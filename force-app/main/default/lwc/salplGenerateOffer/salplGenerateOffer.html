@@ -1,0 +1,13 @@
+<template>
+    <template lwc:if={showStatus}>
+        <section class="slds-p-horizontal_medium slds-m-top_small slds-p-bottom_medium"
+            aria-label={labels.title}>
+            <template lwc:if={progress}>
+                <p role="status" aria-live="polite">{progress}</p>
+            </template>
+            <template lwc:if={message}>
+                <div class="slds-text-color_error slds-m-top_small" role="alert">{message}</div>
+            </template>
+        </section>
+    </template>
+</template>

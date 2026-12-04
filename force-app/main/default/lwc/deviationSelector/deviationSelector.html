@@ -1,0 +1,144 @@
+<template>
+    <!-- SHADOW-DOM SAFE: custom HTML wrappers so CSS has full control in Salesforce LWC.
+         All functional bindings, event handlers, and lightning-datatable are untouched. -->
+
+    <!-- ── Error State ── -->
+    <template if:true={hasError}>
+        <div class="mds-card">
+            <div class="error-banner">
+                <lightning-icon icon-name="utility:error" variant="error" size="small"></lightning-icon>
+                <span class="error-text">{errorMessage}</span>
+            </div>
+        </div>
+    </template>
+
+    <!-- ── Main Content ── -->
+    <template if:false={hasError}>
+        <div class="mds-card">
+
+            <!-- Search Bar -->
+            <div class="mds-search-section">
+                <div class="mds-search-wrap">
+                    <svg class="mds-search-icon" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2.5"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"/>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                    <input
+                        class="mds-search-input"
+                        type="search"
+                        placeholder="Search by code or name..."
+                        value={searchTerm}
+                        onchange={handleSearch} />
+                    <label class="mds-search-label">Search Deviations</label>
+                </div>
+            </div>
+
+            <!-- Data Table -->
+            <div class="mds-table-section">
+                <div class="mds-table-wrap">
+                    <lightning-datatable
+                        key-field="id"
+                        data={filteredDeviations}
+                        columns={columns}
+                        selected-rows={selectedRowIds}
+                        onrowselection={handleRowSelection}
+                        onrowaction={handleRowAction}
+                        hide-checkbox-column={isLoading}
+                        suppress-bottom-bar="true"
+                        is-loading={isLoading}
+                        max-row-selection="5">
+                    </lightning-datatable>
+                </div>
+            </div>
+
+            <!-- Footer Actions -->
+            <div class="mds-footer">
+                <div class="mds-footer__meta">
+                    <span class="mds-badge">{selectedCount}</span>
+                    <!-- selectionSummary shows a breakdown when add+remove are mixed -->
+                    <span class="mds-footer__selected-label">{selectionSummary}</span>
+                    <span class="mds-footer__dot"></span>
+                    <span class="mds-footer__total">{totalCount} total</span>
+                </div>
+                <div class="mds-footer__actions">
+
+                    <!-- Single action button — handles add, remove, or both
+                         depending on what the user has selected. Label and colour
+                         adapt automatically via actionButtonLabel / actionButtonClass. -->
+                    <template if:true={showActionButton}>
+                        <button
+                            class={actionButtonClass}
+                            disabled={isActionDisabled}
+                            onclick={handleApplyChanges}>
+                            {actionButtonLabel}
+                        </button>
+                    </template>
+
+                </div>
+            </div>
+
+        </div>
+    </template>
+
+    <!-- ── Remarks Edit Modal ── -->
+    <!-- Opens when user clicks "Edit Remarks" row action.
+         Already-added deviations: saves directly to Apex on confirm.
+         New deviations: stores in draftValues, submitted with the Add action. -->
+    <template if:true={showRemarksModal}>
+        <div class="mds-modal-backdrop" onclick={handleModalCancel}></div>
+        <div class="mds-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+
+            <!-- Modal Header -->
+            <div class="mds-modal__header">
+                <lightning-icon
+                    icon-name="utility:edit"
+                    size="small"
+                    class="mds-modal__header-icon">
+                </lightning-icon>
+                <h2 id="modal-title" class="mds-modal__title">{modalTitle}</h2>
+                <button class="mds-modal__close" onclick={handleModalCancel} title="Cancel">
+                    <lightning-icon icon-name="utility:close" size="x-small"></lightning-icon>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="mds-modal__body">
+                <!-- lightning-textarea correctly binds value={modalRemark} reactively.
+                     Native <textarea value={}> does NOT update displayed text in LWC — known platform limitation. -->
+                <lightning-textarea
+                    label="Remarks"
+                    value={modalRemark}
+                    max-length="1000"
+                    placeholder="Enter remarks here..."
+                    field-level-help="Maximum 1000 characters"
+                    onchange={handleModalRemarkChange}
+                    class="mds-lightning-textarea">
+                </lightning-textarea>
+                <!-- Character counter — turns red when fewer than 100 chars remain -->
+                <div class={modalCharCountClass}>
+                    {modalCharCount} / 1000
+                    <template if:true={modalCharRemaining}>
+                        <span class="mds-char-count__remaining">&nbsp;({modalCharRemaining} remaining)</span>
+                    </template>
+                </div>
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="mds-modal__footer">
+                <button class="mds-btn mds-btn--neutral" onclick={handleModalCancel}>
+                    Cancel
+                </button>
+                <button
+                    class="mds-btn mds-btn--brand"
+                    disabled={isLoading}
+                    onclick={handleModalSave}>
+                    <template if:true={modalIsAlreadyAdded}>Save Remarks</template>
+                    <template if:false={modalIsAlreadyAdded}>Apply Remarks</template>
+                </button>
+            </div>
+
+        </div>
+    </template>
+</template>

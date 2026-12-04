@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Name_Match_Below_80__c</fullName>
+    <description>PL-2111: True when any received PAN, KYC or Banking consent name match score is below 80%. eSign is excluded for now. Blank scores are ignored; zero is a received score. Percent fields are evaluated as fractions in formulas, so 0.8 represents 80%.</description>
+    <formula>OR(
+    AND(NOT(ISBLANK(PAN_Name_Match_Percentage__c)), PAN_Name_Match_Percentage__c &lt; 0.8),
+    AND(NOT(ISBLANK(KYC_Name_Match_Percentage__c)), KYC_Name_Match_Percentage__c &lt; 0.8),
+    AND(NOT(ISBLANK(Banking_Name_Match_Percentage__c)), Banking_Name_Match_Percentage__c &lt; 0.8)
+)</formula>
+    <label>Name Match Below 80%</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

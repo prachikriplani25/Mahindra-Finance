@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Vertical --></label>
+    <name>Vertical__c</name>
+    <picklistValues>
+        <masterLabel>Automotive</masterLabel>
+        <translation><!-- Automotive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BAU</masterLabel>
+        <translation><!-- BAU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BCV</masterLabel>
+        <translation><!-- BCV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BDM</masterLabel>
+        <translation><!-- BDM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BFE</masterLabel>
+        <translation><!-- BFE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BLM</masterLabel>
+        <translation><!-- BLM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BPL</masterLabel>
+        <translation><!-- BPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BRE</masterLabel>
+        <translation><!-- BRE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BSO</masterLabel>
+        <translation><!-- BSO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAR LOANS</masterLabel>
+        <translation><!-- CAR LOANS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CV</masterLabel>
+        <translation><!-- CV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Marketing</masterLabel>
+        <translation><!-- Direct Marketing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FES</masterLabel>
+        <translation><!-- FES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Personal Loan</masterLabel>
+        <translation><!-- Personal Loan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pre-Owned Car Loans</masterLabel>
+        <translation><!-- Pre-Owned Car Loans --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOT</masterLabel>
+        <translation><!-- SOT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOT LOANS</masterLabel>
+        <translation><!-- SOT LOANS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Two Wheeler</masterLabel>
+        <translation><!-- Two Wheeler --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Offered_Charges__c</fullName>
+    <description>Created as part of UDBTEY-6153 story.
+This field is used to capture the Total Offered Charges (Processing + Documentation + Service) for Sales Approval Process. This value will provide by FOS</description>
+    <externalId>false</externalId>
+    <label>Total Offered Charges</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

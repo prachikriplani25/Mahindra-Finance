@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Stability Proof --></label>
+    <name>Stability_Proof__c</name>
+    <picklistValues>
+        <masterLabel>Agri land ownership proof</masterLabel>
+        <translation><!-- Agri land ownership proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Allied Agri supporting document</masterLabel>
+        <translation><!-- Allied Agri supporting document --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Appraisal Letter</masterLabel>
+        <translation><!-- Appraisal Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Establishment Proof</masterLabel>
+        <translation><!-- Business Establishment Proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Certificate of Incorporation (for Companies)</masterLabel>
+        <translation><!-- Certificate of Incorporation (for Companies) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commercial driving license</masterLabel>
+        <translation><!-- Commercial driving license --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Experience Certificate</masterLabel>
+        <translation><!-- Experience Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Factory Licence</masterLabel>
+        <translation><!-- Factory Licence --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Financial Statement</masterLabel>
+        <translation><!-- Financial Statement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Form 16</masterLabel>
+        <translation><!-- Form 16 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GST Certificate</masterLabel>
+        <translation><!-- GST Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ITRs</masterLabel>
+        <translation><!-- ITRs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Joining Letter</masterLabel>
+        <translation><!-- Joining Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Letter from Employer</masterLabel>
+        <translation><!-- Letter from Employer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Letter of Intent Logistics &amp; Supply Chain</masterLabel>
+        <translation><!-- Letter of Intent Logistics &amp; Supply Chain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>None</masterLabel>
+        <translation><!-- None --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Offer Letter</masterLabel>
+        <translation><!-- Offer Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ownership or Lease Agreement</masterLabel>
+        <translation><!-- Ownership or Lease Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PAN for partnership firms &amp; Companies</masterLabel>
+        <translation><!-- PAN for partnership firms &amp; Companies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partnership Deed</masterLabel>
+        <translation><!-- Partnership Deed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partnership Deed (for Partnership Firms)</masterLabel>
+        <translation><!-- Partnership Deed (for Partnership Firms) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registration Certificate</masterLabel>
+        <translation><!-- Registration Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary Certificate</masterLabel>
+        <translation><!-- Salary Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary Slip</masterLabel>
+        <translation><!-- Salary Slip --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary Slip with Date of Joining</masterLabel>
+        <translation><!-- Salary Slip with Date of Joining --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shop Licence Act</masterLabel>
+        <translation><!-- Shop Licence Act --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shop and Establishment Act Certificate</masterLabel>
+        <translation><!-- Shop and Establishment Act Certificate --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

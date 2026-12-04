@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Turnover --></label>
+    <name>Turnover__c</name>
+    <picklistValues>
+        <masterLabel>Above Rs 250 Cr</masterLabel>
+        <translation><!-- Above Rs 250 Cr --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not More than Rs 250 Cr</masterLabel>
+        <translation><!-- Not More than Rs 250 Cr --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not More than Rs 50 Cr</masterLabel>
+        <translation><!-- Not More than Rs 50 Cr --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not more than Rs 5 Cr</masterLabel>
+        <translation><!-- Not more than Rs 5 Cr --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

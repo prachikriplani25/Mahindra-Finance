@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>APIGee_Dev_AuthProvider</label>
+    <protected>false</protected>
+    <values>
+        <field>Access_Token_URL__c</field>
+        <value xsi:type="xsd:string">https://api-dev.mmfsl.com/oauth/cc/v1/token</value>
+    </values>
+    <values>
+        <field>Auth_Provider_Name__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Callback_URL__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Client_Id__c</field>
+        <value xsi:type="xsd:string">Sfku3EexKOqGZcRPYoTYhThyAGsxXGIh7bGp0DalinHWShgl</value>
+    </values>
+    <values>
+        <field>Client_Secret__c</field>
+        <value xsi:type="xsd:string">A3q5GyzyiRpnzKceJUf6NXJbw5kLnnu87G00dvUWvJ2znJvyzIU5ISM12gyX07NC</value>
+    </values>
+    <values>
+        <field>Scope__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Use_JSON_Encoding__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+</CustomMetadata>

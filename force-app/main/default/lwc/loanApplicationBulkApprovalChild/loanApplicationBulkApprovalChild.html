@@ -1,0 +1,127 @@
+<template>
+    <!-- No apex call now; spinner not needed, but keep hasDetails/approvalId driven UI -->
+    <!-- Approval Details Section -->
+    <template if:true={hasDetails}>
+        <section class="slds-card slds-m-bottom_medium">
+            <div class="slds-card__header slds-grid">
+                <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                    
+                    <div class="slds-media__body">
+                        <h2 class="slds-card__header-title">
+                        </h2>
+                    </div>
+                </header>
+            </div>
+            <div class="slds-card__body slds-card__body_inner">
+                <div class="slds-table_edit_container slds-is-relative">
+                    <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                        <thead>
+                            <tr class="slds-line-height_reset">
+                                <th scope="col"><div class="slds-truncate" title="Vehicle Model">Vehicle Model</div></th>
+                                <th scope="col"><div class="slds-truncate" title="LTV">LTV</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Tenure (Months)">Tenure (Months)</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Offer Rate/Customer AIR/Bank Rate">Offer Rate/Customer AIR/Bank Rate</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Processing Charges Offered/Actual">Processing Charges Offered/Actual</div></th>
+                                <th scope="col"><div class="slds-truncate" title="MAS/MLS (Add-on Present)">MAS/MLS (Add-on Present)</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Applicant/Co-applicant CIBIL">Applicant/Co-applicant CIBIL</div></th>
+                                <th scope="col"><div class="slds-truncate" title="M1 Customer">M1 Customer</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Last Approver Comment">BRE Trigger</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Last Approver Comment">Repayment Mode</div></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="slds-hint-parent">
+                                <td data-label="Vehicle Model">
+                                    <div class="slds-truncate" title={appDetails.vehicleModel}>
+                                        <lightning-formatted-text value={appDetails.vehicleModel}></lightning-formatted-text>
+                                    </div>
+                                </td>
+                                <td data-label="LTV">
+                                    <div class="slds-truncate">
+                                        <lightning-formatted-number value={appDetails.ltv}></lightning-formatted-number>
+                                    </div>
+                                </td>
+                                <td data-label="Tenure (Months)">
+                                    <div class="slds-truncate">
+                                        <lightning-formatted-number value={appDetails.tenure}></lightning-formatted-number>
+                                    </div>
+                                </td>
+                                <td data-label="Offer Rate/Customer AIR/Bank Rate">
+                                    <div class="slds-truncate">
+                                        <lightning-formatted-number value={appDetails.offerRate}></lightning-formatted-number>/<lightning-formatted-number value={appDetails.customerRateAIR}></lightning-formatted-number>/<lightning-formatted-number value={appDetails.bankRate}></lightning-formatted-number>
+                                    </div>
+                                </td>
+                                <td data-label="Processing Charges Offered/Actual">
+                                    <div class="slds-truncate">
+                                        <lightning-formatted-number value={appDetails.processingChargesOffered}></lightning-formatted-number>/<lightning-formatted-number value={appDetails.processingChargesActual}></lightning-formatted-number>
+                                    </div>
+                                </td>
+                                <td data-label="MAS/MLS (Add-on Present)">
+                                    <div class="slds-truncate">
+                                        <lightning-formatted-text value={appDetails.mas}></lightning-formatted-text>/<lightning-formatted-text value={appDetails.mls}></lightning-formatted-text>
+                                    </div>
+                                </td>
+                                <td data-label="Applicant/Co-applicant CIBIL">
+                                    <div class="slds-truncate">
+                                        <lightning-formatted-text value={appDetails.applicantCibil}></lightning-formatted-text>/<lightning-formatted-text value={appDetails.coApplicantCibil}></lightning-formatted-text>
+                                    </div>
+                                </td>
+                                <td data-label="M1 Customer">
+                                    <div class="slds-truncate">
+                                        <lightning-formatted-text value={appDetails.m1Customer}></lightning-formatted-text>
+                                    </div>
+                                </td>
+                                <td data-label="BRE Trigger">
+                                    <div class="slds-truncate" title={appDetails.breTrigger}>
+                                        <lightning-formatted-text value={appDetails.breTrigger}></lightning-formatted-text>
+                                    </div>
+                                </td>
+                                <td data-label="Repayment Mode">
+                                    <div class="slds-truncate" title={appDetails.repaymentMode}>
+                                        <lightning-formatted-text value={appDetails.repaymentMode}></lightning-formatted-text>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- Error placeholder retained for template compatibility (no apex call now) -->
+    <template if:true={error}>
+        <div class="slds-m-around_small slds-text-color_error">
+            {error}
+        </div>
+    </template>
+
+    <template if:true={approvalId}>
+        <!-- Deviation Details Section -->
+        <section class="slds-card slds-m-bottom_medium">
+            <div class="slds-card__header slds-grid">
+                <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                    <div class="slds-media__body">
+                        <h2 class="slds-card__header-title">
+                            <span>Deviation Details</span>
+                        </h2>
+                    </div>
+                </header>
+            </div>
+            <div class="slds-card__body slds-card__body_inner">
+                <c-related-data-table-view sobject-api-name="Deviations_Conditions__c" 
+                                        record-id={approvalId}
+                                        field-set-name="Bulk_Approval_Fields"
+                                        related-field-api-name="Approval__c"
+                                        filter-conditions = {appDetails.deviationFilter}>
+                </c-related-data-table-view>
+            </div>
+        </section>
+    </template>
+
+    <template if:false={approvalId}>
+        <div class="slds-m-around_small slds-text-color_error">
+            Approval Id is not available. Please ensure approval details are generated for this application.
+        </div>
+    </template>
+</template>

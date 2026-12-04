@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="PDF Reports attached to this Loan Application" icon-name="doctype:pdf">
+        <template if:true={isLoading}>
+            <lightning-spinner alternative-text="Loading PDFs..." size="small"></lightning-spinner>
+        </template>
+        <template if:true={pdfFiles.length}>
+            <lightning-datatable 
+                hide-checkbox-column="true"
+                key-field="id" 
+                data={pdfFiles} 
+                columns={columns}>
+            </lightning-datatable>
+        </template>
+        <template if:false={pdfFiles.length}>
+            <p class="slds-p-around_medium">No Reports found.</p>
+        </template>
+    </lightning-card>
+</template>

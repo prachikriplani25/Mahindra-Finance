@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Crop Category --></label>
+    <name>Crop_Category__c</name>
+    <picklistValues>
+        <masterLabel>Annual Crops</masterLabel>
+        <translation><!-- Annual Crops --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash Crop</masterLabel>
+        <translation><!-- Cash Crop --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food Crop</masterLabel>
+        <translation><!-- Food Crop --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Horticulture</masterLabel>
+        <translation><!-- Horticulture --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Horticulture Crop</masterLabel>
+        <translation><!-- Horticulture Crop --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oil Seeds</masterLabel>
+        <translation><!-- Oil Seeds --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plantation Crop</masterLabel>
+        <translation><!-- Plantation Crop --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Time_Spent_In_Mins_BH__c</fullName>
+    <description>Total time spent mins considering business hours.</description>
+    <label>Total Time Spent In Mins BH</label>
+    <summarizedField>Loan_Approval_Comments__c.Total_Time_Spent_In_Mins_BH__c</summarizedField>
+    <summaryForeignKey>Loan_Approval_Comments__c.Approval__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

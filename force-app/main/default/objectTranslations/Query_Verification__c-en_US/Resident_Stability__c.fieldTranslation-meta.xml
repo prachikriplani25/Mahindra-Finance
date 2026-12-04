@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Resident Stability --></label>
+    <name>Resident_Stability__c</name>
+    <picklistValues>
+        <masterLabel>1-2 years</masterLabel>
+        <translation><!-- 1-2 years --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>&lt;1 years</masterLabel>
+        <translation><!-- &lt;1 years --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>&gt;2 years</masterLabel>
+        <translation><!-- &gt;2 years --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No</masterLabel>
+        <translation><!-- No --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Yes</masterLabel>
+        <translation><!-- Yes --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

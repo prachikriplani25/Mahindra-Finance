@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salary_6th_month__c</fullName>
+    <description>This field is to populate Salary 6th month as part of PL-4 Story</description>
+    <inlineHelpText>Enter the salary amount for the 6th month</inlineHelpText>
+    <label>Salary 6th month</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

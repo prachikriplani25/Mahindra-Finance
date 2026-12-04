@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Cash Flow Details AI Send Back --></label>
+    <name>Cash_Flow_Details_AI_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>Additional</masterLabel>
+        <translation><!-- Additional --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advance EMI</masterLabel>
+        <translation><!-- Advance EMI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash Flow Collectible</masterLabel>
+        <translation><!-- Cash Flow Collectible --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Documentation Charges</masterLabel>
+        <translation><!-- Documentation Charges --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAS Premium</masterLabel>
+        <translation><!-- MAS Premium --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MLS Premium</masterLabel>
+        <translation><!-- MLS Premium --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Motor Vehicle Insurance</masterLabel>
+        <translation><!-- Motor Vehicle Insurance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Processing Charges</masterLabel>
+        <translation><!-- Processing Charges --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Deposit Charges</masterLabel>
+        <translation><!-- RC Deposit Charges --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stamp Duty Fee</masterLabel>
+        <translation><!-- Stamp Duty Fee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Total Cash Flow</masterLabel>
+        <translation><!-- Total Cash Flow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Total IHM</masterLabel>
+        <translation><!-- Total IHM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Valuation Charges</masterLabel>
+        <translation><!-- Valuation Charges --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

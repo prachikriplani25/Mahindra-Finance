@@ -1,0 +1,10 @@
+<template > 
+    <div class="slds-grid slds-gutters">
+        <div  class="slds-col slds-size_1-of-3"><p class="slds-truncate"  title={label}>{label}</p></div>
+        <div  class="slds-col slds-size_2-of-3 slds-p-left_x-small">
+            <lightning-record-view-form object-api-name={sObjectName} record-id={recordId}>
+                <lightning-output-field  field-name={fieldName} variant = "label-hidden"> </lightning-output-field>
+            </lightning-record-view-form>
+        </div>
+    </div>
+</template>

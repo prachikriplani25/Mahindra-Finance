@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Name of the bank - used for CORE integrations --></help>
+    <label><!-- Bank Name --></label>
+    <name>Bank_Name__c</name>
+    <picklistValues>
+        <masterLabel>A U Housing Finance Limited</masterLabel>
+        <translation><!-- A U Housing Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ALLAHABAD BANK</masterLabel>
+        <translation><!-- ALLAHABAD BANK --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AXIS BANK LTD</masterLabel>
+        <translation><!-- AXIS BANK LTD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AXIS Bank</masterLabel>
+        <translation><!-- AXIS Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aadhar Housing Finance Private Limited</masterLabel>
+        <translation><!-- Aadhar Housing Finance Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aditya Birla Housing Finance Limited</masterLabel>
+        <translation><!-- Aditya Birla Housing Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Akme Star Housing Finance Limited</masterLabel>
+        <translation><!-- Akme Star Housing Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aptus Value Housing Finance India Limited</masterLabel>
+        <translation><!-- Aptus Value Housing Finance India Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aspire Home Finance Corporation Limited</masterLabel>
+        <translation><!-- Aspire Home Finance Corporation Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BANK OF MAHARASHTRA</masterLabel>
+        <translation><!-- BANK OF MAHARASHTRA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank of India</masterLabel>
+        <translation><!-- Bank of India --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CITI Bank</masterLabel>
+        <translation><!-- CITI Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Can Fin Homes Limited</masterLabel>
+        <translation><!-- Can Fin Homes Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Capital First Home Finance Private Limited</masterLabel>
+        <translation><!-- Capital First Home Finance Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cent Bank Home Finance Limited</masterLabel>
+        <translation><!-- Cent Bank Home Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DHFL Vysya Housing Finance Ltd.</masterLabel>
+        <translation><!-- DHFL Vysya Housing Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DMI Housing Finance Private Limited</masterLabel>
+        <translation><!-- DMI Housing Finance Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dewan Housing Finance Corporation Ltd.</masterLabel>
+        <translation><!-- Dewan Housing Finance Corporation Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Edelweiss Housing Finance Limited</masterLabel>
+        <translation><!-- Edelweiss Housing Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Equitas Housing Finance Private Limited</masterLabel>
+        <translation><!-- Equitas Housing Finance Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FEDERAL Bank</masterLabel>
+        <translation><!-- FEDERAL Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GIC Housing Finance Ltd.</masterLabel>
+        <translation><!-- GIC Housing Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRUH Finance Ltd.</masterLabel>
+        <translation><!-- GRUH Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HBN Housing Finance Ltd</masterLabel>
+        <translation><!-- HBN Housing Finance Ltd --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HDFC Bank</masterLabel>
+        <translation><!-- HDFC Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HSBC Bank</masterLabel>
+        <translation><!-- HSBC Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Habitat Micro Build India Housing Finance Company Private Limited</masterLabel>
+        <translation><!-- Habitat Micro Build India Housing Finance Company Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Home First Finance Company India Private Limited</masterLabel>
+        <translation><!-- Home First Finance Company India Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Housing Development Finance Corporation Ltd.</masterLabel>
+        <translation><!-- Housing Development Finance Corporation Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Housing and Urban Development Corporation Ltd.</masterLabel>
+        <translation><!-- Housing and Urban Development Corporation Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ICICI Bank</masterLabel>
+        <translation><!-- ICICI Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ICICI Home Finance Company Ltd.</masterLabel>
+        <translation><!-- ICICI Home Finance Company Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IDBI Bank</masterLabel>
+        <translation><!-- IDBI Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INDIAN BANK</masterLabel>
+        <translation><!-- INDIAN BANK --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INDUSIND Bank</masterLabel>
+        <translation><!-- INDUSIND Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ind Bank Housing Ltd</masterLabel>
+        <translation><!-- Ind Bank Housing Ltd --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>India Home Loans Limited</masterLabel>
+        <translation><!-- India Home Loans Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>India Infoline Housing Finance Limited (IIHFL)</masterLabel>
+        <translation><!-- India Infoline Housing Finance Limited (IIHFL) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>India Shelter Finance Corporation Limited</masterLabel>
+        <translation><!-- India Shelter Finance Corporation Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Indiabulls Housing Finance Limited</masterLabel>
+        <translation><!-- Indiabulls Housing Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KARNATAKA Bank</masterLabel>
+        <translation><!-- KARNATAKA Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kerala Housing Finance Ltd.</masterLabel>
+        <translation><!-- Kerala Housing Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>L&amp;T Housing Finance Limited</masterLabel>
+        <translation><!-- L&amp;T Housing Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LIC Housing Finance Ltd.</masterLabel>
+        <translation><!-- LIC Housing Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAS Rural Housing and Mortgage Finance Ltd.</masterLabel>
+        <translation><!-- MAS Rural Housing and Mortgage Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Magma Housing Finance</masterLabel>
+        <translation><!-- Magma Housing Finance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mahindra Rural Housing Finance Ltd</masterLabel>
+        <translation><!-- Mahindra Rural Housing Finance Ltd --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mamta Housing Finance Company Private Limited</masterLabel>
+        <translation><!-- Mamta Housing Finance Company Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manappuram Home Finance P Ltd</masterLabel>
+        <translation><!-- Manappuram Home Finance P Ltd --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manipal Housing Finance Syndicate Ltd.</masterLabel>
+        <translation><!-- Manipal Housing Finance Syndicate Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mentor India Limited</masterLabel>
+        <translation><!-- Mentor India Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Micro Housing Finance Corporation Ltd. (MHFCL)</masterLabel>
+        <translation><!-- Micro Housing Finance Corporation Ltd. (MHFCL) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Muthoot Homefin (India) Limited</masterLabel>
+        <translation><!-- Muthoot Homefin (India) Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Muthoot Housing Finance Company Limited</masterLabel>
+        <translation><!-- Muthoot Housing Finance Company Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>National Trust Housing Finance Ltd.</masterLabel>
+        <translation><!-- National Trust Housing Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Habitat Housing Finance and Development Ltd.</masterLabel>
+        <translation><!-- New Habitat Housing Finance and Development Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North East Region Housing Finance Company Ltd.</masterLabel>
+        <translation><!-- North East Region Housing Finance Company Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oneapp Default Bank</masterLabel>
+        <translation><!-- Oneapp Default Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Orange City Housing Finance Limited</masterLabel>
+        <translation><!-- Orange City Housing Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PNB Housing Finance Ltd.</masterLabel>
+        <translation><!-- PNB Housing Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PUNJAB NATIONAL BANK</masterLabel>
+        <translation><!-- PUNJAB NATIONAL BANK --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Panthoibi Housing Finance Company Limited</masterLabel>
+        <translation><!-- Panthoibi Housing Finance Company Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RAAS Housing Finance (India) Private Limited</masterLabel>
+        <translation><!-- RAAS Housing Finance (India) Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>REPCO Home Finance Ltd.</masterLabel>
+        <translation><!-- REPCO Home Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reliance Home Finance Limited</masterLabel>
+        <translation><!-- Reliance Home Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Religare Housing Development Finance Corporation Limited</masterLabel>
+        <translation><!-- Religare Housing Development Finance Corporation Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SCB Bank</masterLabel>
+        <translation><!-- SCB Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SEWA Grih Rin Limited</masterLabel>
+        <translation><!-- SEWA Grih Rin Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SRG Housing Finance Ltd.</masterLabel>
+        <translation><!-- SRG Housing Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STANDARD CHARTERED BANK</masterLabel>
+        <translation><!-- STANDARD CHARTERED BANK --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STATE BANK OF INDIA</masterLabel>
+        <translation><!-- STATE BANK OF INDIA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Saral Home Finance Limited</masterLabel>
+        <translation><!-- Saral Home Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shriram Housing Finance Limited</masterLabel>
+        <translation><!-- Shriram Housing Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shubham Housing Development Finance Company Private Limited</masterLabel>
+        <translation><!-- Shubham Housing Development Finance Company Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sundaram BNP Paribas Home Finance Ltd.</masterLabel>
+        <translation><!-- Sundaram BNP Paribas Home Finance Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swagat Housing Finance Company Ltd.</masterLabel>
+        <translation><!-- Swagat Housing Finance Company Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swarna Pragati Housing Micro Finance Private Limited</masterLabel>
+        <translation><!-- Swarna Pragati Housing Micro Finance Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tata Capital Housing Finance Limited(TCHFL)</masterLabel>
+        <translation><!-- Tata Capital Housing Finance Limited(TCHFL) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>USB Housing Finance Corporation Limited</masterLabel>
+        <translation><!-- USB Housing Finance Corporation Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VIVA Home Finance Limited</masterLabel>
+        <translation><!-- VIVA Home Finance Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vastu Housing Finance Corporation Ltd.</masterLabel>
+        <translation><!-- Vastu Housing Finance Corporation Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>YES Bank</masterLabel>
+        <translation><!-- YES Bank --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

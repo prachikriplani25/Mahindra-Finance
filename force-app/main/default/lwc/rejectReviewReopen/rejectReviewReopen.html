@@ -1,0 +1,28 @@
+<template>
+    <lightning-quick-action-panel header="Reject Review Reopen">
+        <div class="slds-p-around_medium">
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+            </template>
+            
+            <template if:false={isLoading}>
+                <div class="slds-m-bottom_medium">
+                    <p>Select a reason to reopen this opportunity.</p>
+                </div>
+                <lightning-combobox
+                    name="reason"
+                    label="Reopen Reason"
+                    value={selectedReason}
+                    placeholder="Select Reason"
+                    options={reasonOptions}
+                    onchange={handleReasonChange}
+                    required>
+                </lightning-combobox>
+            </template>
+        </div>
+        <div slot="footer">
+            <lightning-button variant="neutral" label="Cancel" onclick={handleCancel}></lightning-button>
+            <lightning-button variant="brand" label="Reopen" onclick={handleReopen} class="slds-m-left_x-small" disabled={isButtonDisabled}></lightning-button>
+        </div>
+    </lightning-quick-action-panel>
+</template>

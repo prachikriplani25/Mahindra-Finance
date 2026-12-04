@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Add-On Product Details QC Send Back --></label>
+    <name>AddOn_Product_Details_QC_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>Add On Asset Cost</masterLabel>
+        <translation><!-- Add On Asset Cost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Add on Funding Amount</masterLabel>
+        <translation><!-- Add on Funding Amount --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

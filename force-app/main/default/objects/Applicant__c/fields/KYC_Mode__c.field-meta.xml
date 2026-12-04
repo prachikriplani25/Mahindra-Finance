@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>KYC_Mode__c</fullName>
+    <description>This field is created as part of UDBTEY-12335. This field will catch mode of KYC for an Applicant.</description>
+    <label>KYC Mode</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>DigiLocker</fullName>
+                <default>false</default>
+                <label>DigiLocker</label>
+            </value>
+            <value>
+                <fullName>CKYC</fullName>
+                <default>false</default>
+                <label>CKYC</label>
+            </value>
+            <value>
+                <fullName>Manual</fullName>
+                <default>false</default>
+                <label>Manual</label>
+            </value>
+            <value>
+                <fullName>Aadhaar</fullName>
+                <default>false</default>
+                <label>Aadhaar</label>
+            </value>
+            <value>
+                <fullName>faceAuth</fullName>
+                <default>false</default>
+                <label>Face Auth</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

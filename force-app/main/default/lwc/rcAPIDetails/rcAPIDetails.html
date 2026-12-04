@@ -1,0 +1,27 @@
+<template>
+    <div style="width:500px;"></div>
+    <lightning-record-view-form
+    object-api-name={objectApiName}
+    record-id={loanAssetRecordId}>
+    
+    <div class="slds-grid ">
+        <div class="slds-col">
+            <lightning-output-field style="float:left;" field-name={agingDays}></lightning-output-field>
+            <lightning-output-field style="float:left;" field-name={dealerCode}></lightning-output-field> 
+            <lightning-output-field style="float:left;" field-name={dealerEndDate}></lightning-output-field>
+            <lightning-output-field style="float:left;" field-name={rcCount}></lightning-output-field>
+            <lightning-output-field style="float:left;" field-name={noOfBusinessDone}></lightning-output-field>
+        </div>
+        <div class="slds-col">
+            <lightning-output-field style="float:left;" field-name={rcMaxDays}></lightning-output-field>
+            <lightning-output-field style="float:left;" field-name={rcPending}></lightning-output-field>
+            <lightning-output-field style="float:left;" field-name={rcUpdated}></lightning-output-field>
+            <lightning-output-field style="float:left;" field-name={totalRCAmount}></lightning-output-field>
+            <lightning-output-field style="float:left;" field-name={rcPendingAmount}></lightning-output-field>  
+        </div>
+    </div>
+
+
+
+    </lightning-record-view-form>
+</template>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Opportunity_System_SF</label>
+    <protected>false</protected>
+    <values>
+        <field>Audit_History_Setting__c</field>
+        <value xsi:type="xsd:string">Opportunity</value>
+    </values>
+    <values>
+        <field>Field_Names__c</field>
+        <value xsi:type="xsd:string">CPC_Dedupe_Tasks_Status__c;CPC_Disbursement_Task_Status__c;CPC_Post_Sanction_Task_Status__c;CPC_Pre_DO_Verification_Task_Status__c;CPC_TVR_Task_Status__c;Credit_Approver__c;FCU_Manager__c;FCU_Sampled_Status_Captured_On__c;FCU_TAT_for_sampler__c;FCU_Vendor__c;FUC_TAT_for_Vendor__c;LMS_Integration_Status__c;Approved_Date_Time__c;FCU_Application_Sent_to_Webslate__c;FCU_TAT_for_Approver__c;FCU_Resubmission_Date_Time__c;FCU_Vendor_TAT__c;FCU_Approver__c;QC_Status__c;QC_Required__c;FCU_Negative_Pincode__c;locked;unlocked;FCU_TAT_for_sampler__c;Margin_Collectible__c;Is_PostSanction_Resubmitted__c</value>
+    </values>
+    <values>
+        <field>Modifier_Profile_Developer_Name__c</field>
+        <value xsi:type="xsd:string">System Administrator;CPC User;Credit Underwriter;Underwriter;Salesforce API Only System Integrations;Sales</value>
+    </values>
+    <values>
+        <field>Modifier_SAP_ID__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Owner__c</field>
+        <value xsi:type="xsd:string">SF</value>
+    </values>
+    <values>
+        <field>Type__c</field>
+        <value xsi:type="xsd:string">System</value>
+    </values>
+</CustomMetadata>

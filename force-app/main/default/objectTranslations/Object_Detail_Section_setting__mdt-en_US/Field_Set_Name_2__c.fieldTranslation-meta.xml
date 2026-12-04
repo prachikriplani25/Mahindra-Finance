@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This holds the value of 2nd field set --></help>
+    <label><!-- Field Set Name 2 --></label>
+    <name>Field_Set_Name_2__c</name>
+</CustomFieldTranslation>

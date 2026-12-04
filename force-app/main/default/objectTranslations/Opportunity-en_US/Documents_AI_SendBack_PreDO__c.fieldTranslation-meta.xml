@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Documents AI Send Back (Pre-DO) --></label>
+    <name>Documents_AI_SendBack_PreDO__c</name>
+    <picklistValues>
+        <masterLabel>ACH form</masterLabel>
+        <translation><!-- ACH form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Application Form</masterLabel>
+        <translation><!-- Application Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Docket</masterLabel>
+        <translation><!-- Docket --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Agreement</masterLabel>
+        <translation><!-- Loan Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MMR</masterLabel>
+        <translation><!-- MMR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Physical ACH Mandate</masterLabel>
+        <translation><!-- Physical ACH Mandate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Dated Cheque</masterLabel>
+        <translation><!-- Post Dated Cheque --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RTO Kit</masterLabel>
+        <translation><!-- RTO Kit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanction Letter</masterLabel>
+        <translation><!-- Sanction Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Security Post Dated Cheque</masterLabel>
+        <translation><!-- Security Post Dated Cheque --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Signature Verification proof</masterLabel>
+        <translation><!-- Signature Verification proof --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

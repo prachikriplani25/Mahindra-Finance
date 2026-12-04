@@ -1,0 +1,34 @@
+<template>
+    <lightning-modal-header label="RC Send Back"></lightning-modal-header>
+    <lightning-modal-body>
+        <div class="slds-p-bottom_large slds-p-left_large" ><br/>
+            <lightning-record-edit-form record-id={recordId} object-api-name="Opportunity"
+                onsuccess={handleSuccess} onsubmit ={handleSubmit}>
+                <lightning-messages></lightning-messages>
+                <div class="slds-grid">
+                    <div class="slds-col slds-size_1-of-1">
+                        <lightning-input-field field-name="Pre_DO_Validation_Send_Back__c" required> </lightning-input-field>
+                        <lightning-input-field field-name="Pre_DO_Validation_Remarks__c" required> </lightning-input-field><br/>
+                        <div class="slds-cell-wrap" align="left">
+                            <div class="slds-form-element slds-form-element_horizontal"><lightning-input type="file" data-id={index}
+                            accept=".pdf, .jpeg, .png, .jpg"
+                            multiple="false" 
+                                label="Supporting Document Upload"
+                            onchange={openfileUpload}></lightning-input>
+                        </div>
+                        <div style="margin-left:350px;">
+                            {filename}
+                        </div>
+                    </div>
+
+                    </div>
+                </div><br/>
+                <div align="center">
+                    <lightning-button class="slds-m-top_small" variant="brand" type="submit" label={label.LWC_Submit}>
+                    </lightning-button>
+                    <lightning-button variant="brand-outline" label={label.LWC_Close_Button} onclick={closeQuickAction} class="slds-m-left_x-small"></lightning-button><br/>
+                </div>
+            </lightning-record-edit-form>
+        </div>
+    </lightning-modal-body>
+</template>

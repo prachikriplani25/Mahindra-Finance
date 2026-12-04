@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Action On App --></label>
+    <name>Action_On_App__c</name>
+    <picklistValues>
+        <masterLabel>API Response</masterLabel>
+        <translation><!-- API Response --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>System Generated</masterLabel>
+        <translation><!-- System Generated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Upload</masterLabel>
+        <translation><!-- Upload --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

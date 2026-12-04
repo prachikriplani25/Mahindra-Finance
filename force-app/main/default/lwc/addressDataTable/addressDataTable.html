@@ -1,0 +1,21 @@
+<template>
+    <template if:true={isError}>
+        <div class="slds-theme_shade slds-theme_alert-texture">
+            <div class="slds-text-heading_large slds-text-align_center slds-text-color_error">Something went wrong. Please refresh the browser.</div> 
+            <div class="slds-align_absolute-center">Error Description: {error}</div> 
+        </div>
+    </template>
+    <template if:false={isError}>
+        <template if:false={isEmpty}>
+                <!--LIGHTNING DATATABLE-->
+                <div>
+                    <lightning-datatable data={addressList} columns={columns} key-field="Id" hide-checkbox-column="true"> </lightning-datatable>
+                </div>
+        </template>
+        <template if:true={isEmpty}>
+            <div class="slds-theme_shade slds-theme_alert-texture">
+                <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small">No data to display !</div> 
+            </div>
+        </template> 
+    </template>
+</template>

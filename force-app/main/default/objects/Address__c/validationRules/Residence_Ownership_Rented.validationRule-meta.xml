@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Residence_Ownership_Rented</fullName>
+    <active>true</active>
+    <description>If Residence Ownership = Rented on the Address record then either Years or Months in Current Address must be provided and neither value can be negative.</description>
+    <errorConditionFormula>AND(
+    NOT($Setup.Bypass_Validation_Rules__c.Address_Validation_Rules__c),
+    ISPICKVAL(Ownership__c, &apos;Rented&apos;),
+    OR(ISPICKVAL(Address_Type__c, &apos;Current&apos;), ISPICKVAL(Address_Type__c, &apos;Permanent&apos;)),
+    OR(
+        AND(
+            ISBLANK(No_of_Years_in_Current_Address__c),
+            ISBLANK(No_of_Months_in_Current_Address__c)
+        ),
+        No_of_Years_in_Current_Address__c &lt; 0,
+        No_of_Months_in_Current_Address__c &lt; 0
+    )
+)</errorConditionFormula>
+    <errorMessage>ADD-ERR-01 :If Residence Ownership = Rented on the Address record, then at least one of the following fields is mandatory: No. of Years in Current Address or No. of Months in Current Address.</errorMessage>
+</ValidationRule>

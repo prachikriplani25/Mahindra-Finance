@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Approval Status --></label>
+    <name>Credit_Approval_Status__c</name>
+    <picklistValues>
+        <masterLabel>Approved</masterLabel>
+        <translation><!-- Approved --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Approved by Credit L1</masterLabel>
+        <translation><!-- Approved by Credit L1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Approved by L1</masterLabel>
+        <translation><!-- Approved by L1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Approved by L2</masterLabel>
+        <translation><!-- Approved by L2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Approved by L3</masterLabel>
+        <translation><!-- Approved by L3 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Approved by Superior Credit Head</masterLabel>
+        <translation><!-- Approved by Superior Credit Head --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Approved by Superior Sales Head</masterLabel>
+        <translation><!-- Approved by Superior Sales Head --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Assigned</masterLabel>
+        <translation><!-- Assigned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In Progress</masterLabel>
+        <translation><!-- In Progress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pending</masterLabel>
+        <translation><!-- Pending --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recalled</masterLabel>
+        <translation><!-- Recalled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Refer</masterLabel>
+        <translation><!-- Refer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Referred Comments</masterLabel>
+        <translation><!-- Referred Comments --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rejected</masterLabel>
+        <translation><!-- Rejected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Send Back</masterLabel>
+        <translation><!-- Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Send Back to Credit L1</masterLabel>
+        <translation><!-- Send Back to Credit L1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>System Verification 1 sendback</masterLabel>
+        <translation><!-- System Verification 1 sendback --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

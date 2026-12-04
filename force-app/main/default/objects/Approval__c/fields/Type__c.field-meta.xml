@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type__c</fullName>
+    <description>This signifies the type of approval</description>
+    <label>Approval Type</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sanction</fullName>
+                <default>false</default>
+                <label>Sanction</label>
+            </value>
+            <value>
+                <fullName>Disbursement</fullName>
+                <default>false</default>
+                <label>Disbursement</label>
+            </value>
+            <value>
+                <fullName>Pre-DO Approval</fullName>
+                <default>false</default>
+                <label>Pre-DO Approval</label>
+            </value>
+            <value>
+                <fullName>FCU</fullName>
+                <default>false</default>
+                <label>RCU</label>
+            </value>
+            <value>
+                <fullName>Deferral</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Deferral</label>
+            </value>
+            <value>
+                <fullName>Deviations &amp; Conditions</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Deviations &amp; Conditions</label>
+            </value>
+            <value>
+                <fullName>External Fraud Check</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>External Fraud Check</label>
+            </value>
+            <value>
+                <fullName>Non-PSL</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Non-PSL</label>
+            </value>
+            <value>
+                <fullName>OneApp Underwriting</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>OneApp Underwriting</label>
+            </value>
+            <value>
+                <fullName>Posidex</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Posidex</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

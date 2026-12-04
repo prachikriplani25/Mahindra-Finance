@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Delegate Approval</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Delegate Approvals</value>
+    </caseValues>
+    <layouts>
+        <layout>Delegate Approval Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- AE-ERR-01 : From Date Time Cannot be less than current time --></errorMessage>
+        <name>From_Date_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- To User cannot be same as From User. Please select different user. --></errorMessage>
+        <name>No_Self_Delegation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- You cannot create the delegate approval for other users. --></errorMessage>
+        <name>Self_Delegate_Appproval_Check</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- To Date Time cannot be less than From Date Time --></errorMessage>
+        <name>To_Date_Validation</name>
+    </validationRules>
+</CustomObjectTranslation>

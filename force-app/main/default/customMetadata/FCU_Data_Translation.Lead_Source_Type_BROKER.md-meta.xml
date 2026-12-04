@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Lead Source Type</label>
+    <protected>false</protected>
+    <values>
+        <field>Conversion_Logic_Applied_For__c</field>
+        <value xsi:type="xsd:string">Picklist Value Change</value>
+    </values>
+    <values>
+        <field>Data_Type__c</field>
+        <value xsi:type="xsd:string">Picklist</value>
+    </values>
+    <values>
+        <field>Field_API_Name__c</field>
+        <value xsi:type="xsd:string">Lead_Source_Type__c</value>
+    </values>
+    <values>
+        <field>Integration_Value__c</field>
+        <value xsi:type="xsd:string">BROKER</value>
+    </values>
+    <values>
+        <field>Object_API_Name__c</field>
+        <value xsi:type="xsd:string">Opportunity</value>
+    </values>
+    <values>
+        <field>Picklist_API_Name__c</field>
+        <value xsi:type="xsd:string">78</value>
+    </values>
+    <values>
+        <field>Picklist_Label__c</field>
+        <value xsi:type="xsd:string">BROKER</value>
+    </values>
+    <values>
+        <field>Record_Type_Developer_Name__c</field>
+        <value xsi:type="xsd:string">OneApp</value>
+    </values>
+    <values>
+        <field>Source_System__c</field>
+        <value xsi:type="xsd:string">OneApp</value>
+    </values>
+</CustomMetadata>

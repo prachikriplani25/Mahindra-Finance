@@ -1,0 +1,11 @@
+{
+  "cmsSettings" : { },
+  "currentThemeId" : "40de1815-657c-4bc7-bcb3-0038ef929022",
+  "headMarkup" : null,
+  "id" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "isLockerServiceEnabled" : true,
+  "isRelaxedCSPLevel" : false,
+  "label" : "main",
+  "templateName" : "CPT Community Template",
+  "type" : "appPage"
+}

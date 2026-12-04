@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Lead Sub-Source --></label>
+    <name>Lead_Sub_Source__c</name>
+    <picklistValues>
+        <masterLabel>Parivartan</masterLabel>
+        <translation><!-- Parivartan --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

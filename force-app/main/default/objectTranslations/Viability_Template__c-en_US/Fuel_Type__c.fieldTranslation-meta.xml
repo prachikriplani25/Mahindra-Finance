@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Fuel Type --></label>
+    <name>Fuel_Type__c</name>
+    <picklistValues>
+        <masterLabel>CNG</masterLabel>
+        <translation><!-- CNG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Diesel</masterLabel>
+        <translation><!-- Diesel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EV</masterLabel>
+        <translation><!-- EV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Petrol</masterLabel>
+        <translation><!-- Petrol --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

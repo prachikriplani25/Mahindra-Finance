@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>DO Direct Marketing Source Type Codes</label>
+    <protected>false</protected>
+    <values>
+        <field>Description__c</field>
+        <value xsi:type="xsd:string">This value will be used in DO Generation to compare the Opportunity Lead Source Type to identify whether its a Direct Marketing. Provide values in comma separated</value>
+    </values>
+    <values>
+        <field>Document_Template_Type__c</field>
+        <value xsi:type="xsd:string">DO Generation</value>
+    </values>
+    <values>
+        <field>Name__c</field>
+        <value xsi:type="xsd:string">direct_marketing</value>
+    </values>
+    <values>
+        <field>Value_Long__c</field>
+        <value xsi:type="xsd:string">74,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,103,104,105,106,107,107,108,108,109,110,111,112,113,115</value>
+    </values>
+    <values>
+        <field>Value__c</field>
+        <value xsi:nil="true"/>
+    </values>
+</CustomMetadata>

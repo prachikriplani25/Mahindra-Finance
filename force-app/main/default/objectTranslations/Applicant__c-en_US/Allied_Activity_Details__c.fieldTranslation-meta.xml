@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Allied Activity Details --></label>
+    <name>Allied_Activity_Details__c</name>
+    <picklistValues>
+        <masterLabel>Animal Husbandry</masterLabel>
+        <translation><!-- Animal Husbandry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bee Keeping</masterLabel>
+        <translation><!-- Bee Keeping --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dairy</masterLabel>
+        <translation><!-- Dairy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fishery</masterLabel>
+        <translation><!-- Fishery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poultry</masterLabel>
+        <translation><!-- Poultry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sericulture</masterLabel>
+        <translation><!-- Sericulture --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

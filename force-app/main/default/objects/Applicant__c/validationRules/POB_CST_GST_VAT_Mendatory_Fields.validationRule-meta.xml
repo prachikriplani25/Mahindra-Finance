@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>POB_CST_GST_VAT_Mendatory_Fields</fullName>
+    <active>false</active>
+    <description>To validate proof of business fields.</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+ISPICKVAL( Constitution__c ,&apos;Sole Proprietor&apos;),
+OR(
+ISPICKVAL(Proof_Of_Business_1__c,&apos;CST/VAT/GST Certificate&apos;),
+ISPICKVAL(Proof_Of_Business_2__c,&apos;CST/VAT/GST Certificate&apos;)
+),
+OR(
+ISBLANK(TEXT( CST_VAT_GST_Certificate__c )),
+ISBLANK(GSTIN_Number__c)
+) 
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-32 : GSTIN Number and   CST/VAT/GST Certificate is mandatory if  CST/VAT/GST Certificate is selected in any proof of business.</errorMessage>
+</ValidationRule>

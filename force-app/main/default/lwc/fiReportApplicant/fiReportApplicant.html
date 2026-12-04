@@ -1,0 +1,519 @@
+<template>
+    <div style="margin:10px; Background-color:#D6F0FF; padding:1%;">
+            <h1 style="font-weight:bold; font-size:14px;">Field Investigated Address</h1>
+            {fi.addressWrapper.addressLine1},{fi.addressWrapper.addressLine2},{fi.addressWrapper.addressLine3}
+            <br/>
+            {fi.addressWrapper.city},{fi.addressWrapper.state} - {fi.addressWrapper.pincode}
+        </div> 
+        <table class="innerTable">
+            <tr>
+                <td class="tdleft">
+                    Geocodes
+                </td>
+                <td>
+                    {fi.geocodes}
+                </td>
+            </tr>
+            <tr >
+                <td class="tdleft">
+                    BE Geocodes 
+                </td>
+                <td>
+                    {fi.beGeocodes}
+                </td>
+            </tr>
+            <tr>
+                <td class="tdleft">
+                    Distance From Actual Location (In km)
+                </td>
+                <td>
+                    {fi.distanceFromLocation}
+                </td>
+            </tr>
+            <tr>
+                <td class="tdleft">
+                    	FI Done by Name
+                </td>
+                <td>
+                    {fi.FIDonebyName}
+                </td>
+            </tr>
+            <tr>
+                <td class="tdleft">
+                    FI Submission Date   
+                </td>
+                <td>
+                    <lightning-formatted-date-time value={fi.submissionDate} year="numeric" month="numeric" day="numeric" hour="2-digit" minute="2-digit" hour12="true"></lightning-formatted-date-time>
+                    
+                </td>
+            </tr>
+        </table>
+    <div>
+        <c-expandable-section  label="Applicant Details">
+        <table class="innerTable">
+            <tr class="nbackground">
+                <td class="tdleft">
+                    Entity Type
+                </td>
+                <td>
+                    {fi.entityName}
+                </td>
+            </tr>
+            <tr if:true={app.isEntityIndividual}> 
+                <td class="tdleft">
+                    Name    
+                </td>
+                <td>
+                    {fi.applicantName}
+                </td>
+            </tr>
+             <tr if:false ={app.isEntityIndividual}> 
+                <td class="tdleft">
+                    Entity Name    
+                </td>
+                <td>
+                    {app.entityName}
+                </td>
+            </tr>
+            <tr if:true ={app.isEntityIndividual}>
+                <td class="tdleft">
+                    Mobile Number    
+                </td>
+                <td>
+                    {fi.mobileNumber}
+                </td>
+            </tr>
+            <tr if:false ={app.isEntityIndividual}>
+                <td class="tdleft">
+                  Registered Mobile Number    
+                </td>
+                <td>
+                    {fi.mobileNumber}
+                </td>
+            </tr>
+            <template for:each={app.addressWrapperList} for:item="add">
+                <tr key={add.id}>
+                    <td class="tdleft">
+                        {add.residenceType} Address
+                    </td>
+                    <td>
+                        {add.addressLine1},{add.addressLine2},{add.addressLine3}
+                        <br/>
+                        {add.city},{add.state} - {add.pincode}
+                    </td>
+                </tr>
+            </template>
+        </table>
+        </c-expandable-section>
+        <c-expandable-section  label="Reference Check">
+            <div class = "innerTable">
+            <template for:each={fi.referenceWrapperList} for:item="ref" for:index="index">  
+                <table key={ref.id}>
+                    <tr  style="background:none;">
+                        <td class="tdleft" colspan="2" style="text-align: center;">
+                            {ref.referenceLabel}
+                        </td>
+                    </tr>                                      
+                    <tr>
+                        <td class="tdleft">
+                        Reference Name
+                        </td>
+                        <td>
+                            {ref.referenceName}
+                        </td>
+                    </tr>
+                    <tr >
+                        <td class="tdleft">
+                            Reference Mobile Number    
+                        </td>
+                        <td>
+                            {ref.referenceMobileNumber}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="tdleft">
+                            Relationship With Customer    
+                        </td>
+                        <td>
+                            {ref.relationship}
+                        </td>
+                    </tr>
+                </table>
+            </template>
+            </div>
+        </c-expandable-section>
+        <c-expandable-section label={registationDetailLabel}>
+            <table class="innerTable">
+                <tr>
+                    <td class="tdleft" >
+                        <template if:true= {app.isEntityIndividual}>
+                        Residence Ownership
+                        </template>
+                        <template if:false={app.isEntityIndividual}>
+                            Ownership
+                        </template>
+                    </td>
+                    <td>
+                        {fi.addressWrapper.residenceOwnership}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft">
+                        <template if:true= {app.isEntityIndividual}>
+                        Residence Type 
+                        </template>
+                        <template if:false= {app.isEntityIndividual}>
+                        Ownership Type
+                        </template>   
+                    </td>
+                    <td>
+                        {fi.addressWrapper.residenceType}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft">
+                        <template if:true= {app.isEntityIndividual}>
+                        Resident Stability (in Years)
+                        </template>
+                        <template if:false= {app.isEntityIndividual}>
+                        Ownership Stability
+                        </template>
+                    </td>
+                    <td>
+                        {fi.addressWrapper.residenceStability}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft">
+                        <template if:true= {app.isEntityIndividual}>
+                        Residence Proof
+                        </template>
+                        <template if:false= {app.isEntityIndividual}>
+                        Ownership Proof
+                        </template>
+                    </td>
+                    <td>
+                        {app.addressProofType}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft">
+                        Pincode    
+                    </td>
+                    <td>
+                        {fi.addressWrapper.pincode}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft">
+                        City/Village/Location    
+                    </td>
+                    <td>
+                        {fi.addressWrapper.city}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft"> 
+                        Taluk    
+                    </td>
+                    <td>
+                        {fi.addressWrapper.taluk}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft">
+                    District   
+                    </td>
+                    <td>
+                        {fi.addressWrapper.district}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft">
+                        State    
+                    </td>
+                    <td>
+                        {fi.addressWrapper.state}
+                    </td>
+                </tr>
+            </table>
+        </c-expandable-section>
+        <c-expandable-section label="Documents">
+            <table class="innerTable" lwc:if ={fi.documentList}>
+                <template for:each={fi.documentList} for:item="doc" >
+                <tr key={doc.Id}>
+                    <td class="tdleft">
+                        {doc.Document_Name__c}
+                    </td>
+                    <td>
+                        <a href="#" onclick={handleViewFile} data-id={doc.Id}>View File</a>
+                    </td>
+                </tr>
+            </template>
+            </table>
+        </c-expandable-section>
+        <c-expandable-section label="Deviation">
+            <table class="innerTable">
+                <tr>
+                    <th class="tdleft">
+                        Description
+                    </th>
+                    <th class="tdleft">
+                        Approving Authority Level
+                    </th>
+                    <th class="tdleft">
+                        Remarks
+                    </th>
+                </tr>
+                <template for:each={fi.deviationList} for:item="deviation">
+                <tr key={deviation.Id}>
+                    <td >
+                        {deviation.Description__c}
+                    </td>
+                    <td >
+                        {deviation.Approving_Authority_Level__c}
+                    </td>
+                    <td>
+                        {deviation.BE_Remarks__c}
+                    </td>
+                </tr>
+            </template>
+            </table>
+        </c-expandable-section>
+        <c-expandable-section  label="Agency Captured details">
+            <table class="innerTable">
+
+                <tr>
+                    <td class="tdleft">
+                        Is borrower residing in this given address
+                    </td>
+                    <td>
+                        {fi.borrowerResidingAtAddress}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Residence stability Years
+                    </td>
+                    <td>
+                        {fi.residenceStabilityYears}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Residence stability Months
+                    </td>
+                    <td>
+                        {fi.residenceStabilityMonths}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Is residence set up present
+                    </td>
+                    <td>
+                        {fi.isResidenceSetupPresent}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Have you seen any Family members
+                    </td>
+                    <td>
+                        {fi.familyMembersSeen}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Third party reference Taken
+                    </td>
+                    <td>
+                        {fi.thirdPartyReferenceTaken}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Name - Third party reference
+                    </td>
+                    <td>
+                        {fi.thirdPartyReferenceName}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Remarks - Third party reference
+                    </td>
+                    <td>
+                        {fi.thirdPartyReferenceRemarks}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Is the given address PA of Borrower
+                    </td>
+                    <td>
+                        {fi.isGivenAddressPA}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Who is owner of the PA
+                    </td>
+                    <td>
+                        {fi.paOwner}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Who is residing in PA Now
+                    </td>
+                    <td>
+                        {fi.paCurrentResident}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Name of the Employer/ Business establishment
+                    </td>
+                    <td>
+                        {fi.employerOrBusinessName}
+                    </td>
+                </tr>
+<!--
+                <tr>
+                    <td class="tdleft">
+                        Is borrower Employed/ does Business in this given address
+                    </td>
+                    <td>
+                       
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Nature of Business
+                    </td>
+                    <td>
+
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Business stability
+                    </td>
+                    <td>
+                      
+                    </td>
+                </tr>
+-->
+                <tr>
+                    <td class="tdleft">
+                        Is Business set up present
+                    </td>
+                    <td>
+                        {fi.isBizSetupPresent}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Have you seen any people working
+                    </td>
+                    <td>
+                        {fi.peopleWorkingSeen}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Any stock seen
+                    </td>
+                    <td>
+                        {fi.stockSeen}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Is name board of Business / Employment present
+                    </td>
+                    <td>
+                        {fi.nameBoardPresent}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Any office set up also seen
+                    </td>
+                    <td>
+                        {fi.officeSetupAlsoSeen}
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="tdleft">
+                        Nature of Business of employment
+                    </td>
+                    <td>
+                        {fi.natureOfBizEmployment}
+                    </td>
+                </tr>
+            </table>
+        </c-expandable-section>
+
+        <c-expandable-section  label="CPV/FI Outcome">
+            <table class="innerTable">
+                <tr>
+                    <td class="tdleft">
+                        CPV/FI Outcome
+                    </td>
+                    <td>
+                        {fi.fiOutcome}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft">
+                        CPV/FI Remarks
+                    </td>
+                    <td>
+                        {fi.fiRemarks}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft">
+                        Name of the person met
+                        <br/>
+                        during FI    
+                    </td>
+                    <td>
+                        {fi.nameofPersonMetDuringFI}
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tdleft">
+                        Relationship of person met
+                        <br/>
+                        during verification   
+                    </td>
+                    <td>
+                        {fi.relationOfPersonMetDuringFI}
+                    </td>
+                </tr>                
+            </table>
+        </c-expandable-section>
+    </div>
+    <div class="mainTabContent"></div>
+</template>

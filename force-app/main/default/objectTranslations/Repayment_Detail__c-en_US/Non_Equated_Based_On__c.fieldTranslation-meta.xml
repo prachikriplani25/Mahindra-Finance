@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Non- Equated Based On --></label>
+    <name>Non_Equated_Based_On__c</name>
+    <picklistValues>
+        <masterLabel>Instalment Amount Based</masterLabel>
+        <translation><!-- Instalment Amount Based --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Instalment Percentage Based</masterLabel>
+        <translation><!-- Instalment Percentage Based --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Principal Percentage Based</masterLabel>
+        <translation><!-- Principal Percentage Based --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step Up Percentage Based</masterLabel>
+        <translation><!-- Step Up Percentage Based --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

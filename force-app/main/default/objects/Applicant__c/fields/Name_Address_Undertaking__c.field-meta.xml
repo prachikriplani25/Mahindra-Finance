@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Name_Address_Undertaking__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is created to store whether name and address undertaking is required. This field is used for Individual and Sole Prop</description>
+    <label>Name &amp; Address Undertaking</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

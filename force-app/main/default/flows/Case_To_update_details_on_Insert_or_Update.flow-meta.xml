@@ -1,0 +1,747 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_AI_Queue</name>
+        <label>Assign AI Queue</label>
+        <locationX>50</locationX>
+        <locationY>1859</locationY>
+        <assignmentItems>
+            <assignToReference>CaseOwner</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Fetch_CPC_AI_Queue.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_Same_Case_Assignment_Logic_Switch</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_CPC_Queue</name>
+        <label>Assign CPC Queue</label>
+        <locationX>578</locationX>
+        <locationY>1859</locationY>
+        <assignmentItems>
+            <assignToReference>CaseOwner</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Fetch_CPC_Executive_Queue.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_Same_Case_Assignment_Logic_Switch</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_InProgress_Time</name>
+        <label>Assign InProgress Time</label>
+        <locationX>446</locationX>
+        <locationY>695</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.In_Progress_Date__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_Is_New_Record</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>Assign Predo AI Queue</description>
+        <name>Assign_Predo_AI_Queue</name>
+        <label>Assign Predo AI Queue</label>
+        <locationX>314</locationX>
+        <locationY>1859</locationY>
+        <assignmentItems>
+            <assignToReference>CaseOwner</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Fetch_PreDo_CPC_AI_Queue.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_Same_Case_Assignment_Logic_Switch</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Update_Case_Status_Assigned</name>
+        <label>Update Case Status Assigned</label>
+        <locationX>446</locationX>
+        <locationY>395</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Status</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Assigned</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_Status</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_Case_Owner_Change_and_Status</name>
+        <label>Check Case Owner Change and Status</label>
+        <locationX>578</locationX>
+        <locationY>287</locationY>
+        <defaultConnector>
+            <targetReference>Check_Status</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Owner_Changed_and_Status_In_Queue</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.OwnerId</leftValueReference>
+                <operator>IsChanged</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In Queue</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.OwnerId</leftValueReference>
+                <operator>StartsWith</operator>
+                <rightValue>
+                    <stringValue>005</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>isNewRecord</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Case_Status_Assigned</targetReference>
+            </connector>
+            <label>Owner Changed and Status In Queue</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Is_New_Record</name>
+        <label>Check CPC Module and New Record</label>
+        <locationX>578</locationX>
+        <locationY>887</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Check_CPC_Module_and_New_Record</name>
+            <conditionLogic>1 AND (4 OR (2 AND 3))</conditionLogic>
+            <conditions>
+                <leftValueReference>isNewRecord</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>CPC_Activity</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>isCPCModule</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>QC_Activity</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_AI_Enabled_For_Post_Sanction</targetReference>
+            </connector>
+            <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+            <label>Check CPC Module and New Record</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Status</name>
+        <label>Check Status</label>
+        <locationX>578</locationX>
+        <locationY>587</locationY>
+        <defaultConnector>
+            <targetReference>Check_Is_New_Record</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Status_is_InProgress</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In Progress</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record__Prior.Status</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>In Progress</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_InProgress_Time</targetReference>
+            </connector>
+            <label>Status is InProgress</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_the_Case_Record_Type</name>
+        <label>Check the Case Record Type</label>
+        <locationX>314</locationX>
+        <locationY>1643</locationY>
+        <defaultConnector>
+            <targetReference>Fetch_CPC_Executive_Queue</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Not a CPC Case</defaultConnectorLabel>
+        <rules>
+            <name>If_CPC_or_Dedupe_Case</name>
+            <conditionLogic>1 AND 4 AND 5 AND (2 OR 3)</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>CPC_Activity</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Post Sanction Verification</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Dedupe</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_AI_Enabled_BREs_Metadata.Value__c</leftValueReference>
+                <operator>Contains</operator>
+                <rightValue>
+                    <elementReference>$Record.Loan_Application__r.BRE_Trigger__c</elementReference>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_AI_Enabled_Verticals_Metadata.Value__c</leftValueReference>
+                <operator>Contains</operator>
+                <rightValue>
+                    <elementReference>$Record.Loan_Application__r.Sector__c</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Fetch_CPC_AI_Queue</targetReference>
+            </connector>
+            <label>If CPC or Dedupe Case</label>
+        </rules>
+        <rules>
+            <name>if_Pre_do_Cases</name>
+            <conditionLogic>1 AND 5 AND 6 AND (2 OR 3 OR 4)</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>CPC_Activity</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Pre-DO Verification</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>TVR</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Disbursement</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_Predo_AI_Enabled_BREs_Metadata.Value__c</leftValueReference>
+                <operator>Contains</operator>
+                <rightValue>
+                    <elementReference>$Record.Loan_Application__r.BRE_Trigger__c</elementReference>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_Predo_AI_Enabled_Verticals_Metadata.Value__c</leftValueReference>
+                <operator>Contains</operator>
+                <rightValue>
+                    <elementReference>$Record.Loan_Application__r.Sector__c</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Fetch_PreDo_CPC_AI_Queue</targetReference>
+            </connector>
+            <label>if Pre-do Cases</label>
+        </rules>
+    </decisions>
+    <description>This flow is to update case details on Insert or Update</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>isCPCModule</name>
+        <dataType>Boolean</dataType>
+        <expression>CONTAINS({!$Label.CPC_Module_Type},TEXT({!$Record.Type}))</expression>
+    </formulas>
+    <formulas>
+        <name>isNewRecord</name>
+        <dataType>Boolean</dataType>
+        <expression>ISNEW()</expression>
+    </formulas>
+    <formulas>
+        <name>runAssignmentRule</name>
+        <dataType>Boolean</dataType>
+        <expression>AND(
+            NOT(
+                OR(
+                    AND(
+                        {!$Record.Loan_Application__r.RecordType.DeveloperName} = &apos;Personal_Loan&apos;,
+                        OR(
+                            AND(
+                                TEXT({!$Record.Loan_Application__r.StageName}) = &apos;Post Sanction&apos;,
+                                TEXT({!$Record.Loan_Application__r.Post_Sanction_CPC_Verification_Required__c}) = &apos;No&apos;,
+                                TEXT({!$Record.Type}) = &apos;Post Sanction Verification&apos;
+                            ),
+                            AND(
+                                TEXT({!$Record.Loan_Application__r.StageName}) = &apos;Pre-DO&apos;,
+                                TEXT({!$Record.Loan_Application__r.Pre_DO_CPC_Verification_Required__c}) = &apos;No&apos;,
+                                OR(
+                                    TEXT({!$Record.Type}) = &apos;Pre-DO Verification&apos;,
+                                    TEXT({!$Record.Type}) = &apos;Disbursement&apos;
+                                )
+                            )
+                        )
+                    ),
+                    AND(
+                        {!$Record.Loan_Application__r.RecordType.DeveloperName} = &apos;Vehicle_Loan&apos;,
+                        OR(
+                            TEXT({!$Record.Loan_Application__r.StageName}) =&apos;Pre-DO&apos;,
+                            TEXT({!$Record.Loan_Application__r.StageName}) = &apos;Post Sanction&apos;
+                        ),
+                        TEXT({!$Record.Loan_Application__r.Contract_Type__c}) = &apos;Internal_BT_Refinance&apos;,
+                        OR(
+                            TEXT({!$Record.Loan_Application__r.WL_Product_Type__c}) = &apos;PAIBT&apos;,
+                            TEXT({!$Record.Loan_Application__r.WL_Product_Type__c}) = &apos;PAIBTWA&apos;
+                        ),
+                        OR(
+                            TEXT({!$Record.Type}) = &apos;Pre-DO Verification&apos;,
+                            TEXT({!$Record.Type}) = &apos;Disbursement&apos;
+                        )
+                    )
+                )
+            ),
+            OR(
+                LOWER({!Get_Same_Case_Assignment_Logic_Switch.Value__c}) = &apos;false&apos;,
+                AND(
+                    LOWER({!Get_Same_Case_Assignment_Logic_Switch.Value__c}) = &apos;true&apos;,
+                    CONTAINS(
+                        {!$Label.CPC_Assignment_Rule_Module},
+                        TEXT({!$Record.Type})
+                    )
+                ),
+                {!runAssignmentRuleForResubmissionCase},
+                AND(
+                    {!$Record.Loan_Application__r.RecordType.DeveloperName} = &apos;Personal_Loan&apos;,
+                    TEXT({!$Record.Loan_Application__r.Post_Sanction_CPC_Verification_Required__c}) = &apos;No&apos;,
+                    TEXT({!$Record.Loan_Application__r.StageName}) = &apos;Post Sanction&apos;,
+                    TEXT({!$Record.Type}) = &apos;Dedupe&apos;
+                ),
+                AND(
+                    {!$Record.Loan_Application__r.RecordType.DeveloperName} = &apos;Personal_Loan&apos;,
+                    TEXT({!$Record.Loan_Application__r.Pre_DO_CPC_Verification_Required__c}) = &apos;No&apos;,
+                    TEXT({!$Record.Loan_Application__r.StageName}) = &apos;Pre-DO&apos;,
+                    TEXT({!$Record.Type}) = &apos;Dedupe&apos;
+                )
+            )
+        )</expression>
+    </formulas>
+    <formulas>
+        <name>runAssignmentRuleForResubmissionCase</name>
+        <dataType>Boolean</dataType>
+        <expression>AND(
+OR(
+AND(
+TEXT({!$Record.Loan_Application__r.StageName}) = &apos;Post Sanction&apos;,
+{!$Record.Loan_Application__r.Is_PostSanction_Resubmitted__c} = true,
+TEXT({!$Record.Type}) = &apos;Dedupe&apos;,
+TEXT({!$Record.Loan_Application__r.CPC_Post_Sanction_Task_Status__c}) = &apos;Completed&apos;
+),
+AND(
+TEXT({!$Record.Loan_Application__r.StageName}) = &apos;Pre-DO&apos;,
+{!$Record.Loan_Application__r.Is_PreDO_Resubmitted__c} = true,
+OR(TEXT({!$Record.Type}) = &apos;TVR&apos;,TEXT({!$Record.Type}) = &apos;Disbursement&apos;),
+TEXT({!$Record.Loan_Application__r.CPC_Pre_DO_Verification_Task_Status__c}) = &apos;Completed&apos;
+)
+),
+NOT(
+AND(
+{!$Record.Loan_Application__r.RecordType.DeveloperName} = &apos;Personal_Loan&apos;,
+OR(
+AND(
+TEXT({!$Record.Loan_Application__r.StageName}) = &apos;Post Sanction&apos;,
+{!$Record.Loan_Application__r.Is_PostSanction_Resubmitted__c} = true,
+TEXT({!$Record.Loan_Application__r.Post_Sanction_CPC_Verification_Required__c}) = &apos;No&apos;,
+TEXT({!$Record.Type}) = &apos;Post Sanction Verification&apos;
+),
+AND(
+TEXT({!$Record.Loan_Application__r.StageName}) = &apos;Pre-DO&apos;,
+{!$Record.Loan_Application__r.Is_PreDO_Resubmitted__c} = true,
+TEXT({!$Record.Loan_Application__r.Pre_DO_CPC_Verification_Required__c}) = &apos;No&apos;,
+OR(
+TEXT({!$Record.Type}) = &apos;Pre-DO Verification&apos;,
+TEXT({!$Record.Type}) = &apos;Disbursement&apos;
+)
+)
+)
+)
+)
+)</expression>
+    </formulas>
+    <interviewLabel>Case : To update details on Insert or Update {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Case : To update details on Insert or Update</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <description>Fetching CPC AI Queue</description>
+        <name>Fetch_CPC_AI_Queue</name>
+        <label>Fetch CPC AI Queue</label>
+        <locationX>50</locationX>
+        <locationY>1751</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Assign_AI_Queue</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Type</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Queue</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>CPC_AI_Queue</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Group</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>Fetching CPC Executive Queue</description>
+        <name>Fetch_CPC_Executive_Queue</name>
+        <label>Fetch CPC Executive Queue</label>
+        <locationX>578</locationX>
+        <locationY>1751</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Assign_CPC_Queue</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Type</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Queue</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>CPC_Executives</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Group</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>Fetching Predo CPC AI Queue</description>
+        <name>Fetch_PreDo_CPC_AI_Queue</name>
+        <label>Fetch PreDo CPC AI Queue</label>
+        <locationX>314</locationX>
+        <locationY>1751</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Assign_Predo_AI_Queue</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Type</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Queue</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>CPC_AI_Queue</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Group</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_AI_Enabled_BREs_Metadata</name>
+        <label>Get AI Enabled BREs Metadata</label>
+        <locationX>314</locationX>
+        <locationY>1427</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Predo_AI_Enabled_BREs_Metadata</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>QualifiedApiName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>AI_Enabled_BREs</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>App_Constants__mdt</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>AI_Enabled_for_CPC_Cases Metadata to check CPC AI for post santion</description>
+        <name>Get_AI_Enabled_For_Post_Sanction</name>
+        <label>Get AI Enabled For Post Sanction</label>
+        <locationX>314</locationX>
+        <locationY>995</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_AI_Enabled_For_Predo</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>QualifiedApiName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>AI_Enabled_for_CPC_Cases</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>App_Constants__mdt</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>AI_Enabled_for_Predo_CPC_Cases Metadata for pre-do AI</description>
+        <name>Get_AI_Enabled_For_Predo</name>
+        <label>Get AI Enabled For Predo</label>
+        <locationX>314</locationX>
+        <locationY>1103</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_AI_Enabled_Verticals_Metadata</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>QualifiedApiName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>AI_Enabled_for_Predo_CPC_Cases</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>App_Constants__mdt</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_AI_Enabled_Verticals_Metadata</name>
+        <label>Get AI Enabled Verticals Metadata</label>
+        <locationX>314</locationX>
+        <locationY>1211</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Predo_AI_Enabled_Verticals_Metadata</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>QualifiedApiName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>AI_Enabled_Verticals</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>App_Constants__mdt</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>AI_PreDo_Enabled_BREs for predo</description>
+        <name>Get_Predo_AI_Enabled_BREs_Metadata</name>
+        <label>Get Predo AI Enabled BREs Metadata</label>
+        <locationX>314</locationX>
+        <locationY>1535</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_the_Case_Record_Type</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>QualifiedApiName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>AI_PreDo_Enabled_BREs</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>App_Constants__mdt</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>AI_PreDo_Enabled_Verticals for predo</description>
+        <name>Get_Predo_AI_Enabled_Verticals_Metadata</name>
+        <label>Get Predo AI Enabled Verticals Metadata</label>
+        <locationX>314</locationX>
+        <locationY>1319</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_AI_Enabled_BREs_Metadata</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>QualifiedApiName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>AI_PreDo_Enabled_Verticals</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>App_Constants__mdt</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Same_Case_Assignment_Logic_Switch</name>
+        <label>Get Same Case Assignment Logic Switch</label>
+        <locationX>314</locationX>
+        <locationY>2051</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Update_Case_Details</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>CPC_Execute_Similar_Case_Assignment</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>App_Constants__mdt</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Case_Details</name>
+        <label>Update Case Details</label>
+        <locationX>314</locationX>
+        <locationY>2159</locationY>
+        <inputAssignments>
+            <field>BRE_Trigger__c</field>
+            <value>
+                <elementReference>$Record.Loan_Application__r.BRE_Trigger__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Loan_Application_Stage__c</field>
+            <value>
+                <elementReference>$Record.Loan_Application__r.StageName</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>CaseOwner</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Run_Assignment_Logic__c</field>
+            <value>
+                <elementReference>runAssignmentRule</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Sector__c</field>
+            <value>
+                <elementReference>$Record.Loan_Application__r.Sector__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>452</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Case_Owner_Change_and_Status</targetReference>
+        </connector>
+        <object>Case</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+    <triggerOrder>1</triggerOrder>
+    <variables>
+        <name>CaseOwner</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

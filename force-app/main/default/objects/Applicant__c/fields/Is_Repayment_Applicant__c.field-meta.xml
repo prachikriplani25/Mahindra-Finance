@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Repayment_Applicant__c</fullName>
+    <formula>IF( (ISBLANK(Loan__r.Repayment_Account_From__c) &amp;&amp;   ISPICKVAL(Applicant_Type__c, &apos;Applicant&apos;)) || (Loan__r.Repayment_Account_From__c  = Id), true, false)</formula>
+    <label>Is Repayment Applicant?</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

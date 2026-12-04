@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stability_Proof__c</fullName>
+    <description>This field is created as part of MT-1813. This field is enabled only for applicants having displayed and mandatory if Customer segment is Salaried and Self Employed Business / Professional.</description>
+    <label>Stability Proof</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Salary Slip</fullName>
+                <default>false</default>
+                <label>Salary Slip</label>
+            </value>
+            <value>
+                <fullName>Salary Certificate</fullName>
+                <default>false</default>
+                <label>Salary Certificate</label>
+            </value>
+            <value>
+                <fullName>Partnership Deed</fullName>
+                <default>false</default>
+                <label>Partnership Deed</label>
+            </value>
+            <value>
+                <fullName>Shop Licence Act</fullName>
+                <default>false</default>
+                <label>Shop Licence Act</label>
+            </value>
+            <value>
+                <fullName>Salary Slip with Date of Joining</fullName>
+                <default>false</default>
+                <label>Salary Slip with Date of Joining</label>
+            </value>
+            <value>
+                <fullName>Form 16</fullName>
+                <default>false</default>
+                <label>Form 16</label>
+            </value>
+            <value>
+                <fullName>Experience Certificate</fullName>
+                <default>false</default>
+                <label>Experience Certificate</label>
+            </value>
+            <value>
+                <fullName>Letter from Employer</fullName>
+                <default>false</default>
+                <label>Letter from Employer</label>
+            </value>
+            <value>
+                <fullName>Joining Letter</fullName>
+                <default>false</default>
+                <label>Joining Letter</label>
+            </value>
+            <value>
+                <fullName>Offer Letter</fullName>
+                <default>false</default>
+                <label>Offer Letter</label>
+            </value>
+            <value>
+                <fullName>Appraisal Letter</fullName>
+                <default>false</default>
+                <label>Appraisal Letter</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>Shop and Establishment Act Certificate</fullName>
+                <default>false</default>
+                <label>Shop and Establishment Act Certificate</label>
+            </value>
+            <value>
+                <fullName>GST Certificate</fullName>
+                <default>false</default>
+                <label>GST Certificate</label>
+            </value>
+            <value>
+                <fullName>Certificate of Incorporation (for Companies)</fullName>
+                <default>false</default>
+                <label>Certificate of Incorporation (for Companies)</label>
+            </value>
+            <value>
+                <fullName>Partnership Deed (for Partnership Firms)</fullName>
+                <default>false</default>
+                <label>Partnership Deed (for Partnership Firms)</label>
+            </value>
+            <value>
+                <fullName>Registration Certificate</fullName>
+                <default>false</default>
+                <label>Registration Certificate</label>
+            </value>
+            <value>
+                <fullName>PAN for partnership firms &amp; Companies</fullName>
+                <default>false</default>
+                <label>PAN for partnership firms &amp; Companies</label>
+            </value>
+            <value>
+                <fullName>ITRs</fullName>
+                <default>false</default>
+                <label>ITRs</label>
+            </value>
+            <value>
+                <fullName>Commercial driving license</fullName>
+                <default>false</default>
+                <label>Commercial driving license</label>
+            </value>
+            <value>
+                <fullName>Business Establishment Proof</fullName>
+                <default>false</default>
+                <label>Business Establishment Proof</label>
+            </value>
+            <value>
+                <fullName>Factory Licence</fullName>
+                <default>false</default>
+                <label>Factory Licence</label>
+            </value>
+            <value>
+                <fullName>Financial Statement</fullName>
+                <default>false</default>
+                <label>Financial Statement</label>
+            </value>
+            <value>
+                <fullName>Ownership or Lease Agreement</fullName>
+                <default>false</default>
+                <label>Ownership or Lease Agreement</label>
+            </value>
+            <value>
+                <fullName>Letter of Intent Logistics &amp; Supply Chain</fullName>
+                <default>false</default>
+                <label>Letter of Intent Logistics &amp; Supply Chain</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Agri land ownership proof</fullName>
+                <default>false</default>
+                <label>Agri land ownership proof</label>
+            </value>
+            <value>
+                <fullName>Allied Agri supporting document</fullName>
+                <default>false</default>
+                <label>Allied Agri supporting document</label>
+            </value>
+            <value>
+                <fullName>Shop License Act</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Shop License Act</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Vertical --></label>
+    <name>Vertical__c</name>
+    <picklistValues>
+        <masterLabel>BAU</masterLabel>
+        <translation><!-- BAU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BCV</masterLabel>
+        <translation><!-- BCV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BFE</masterLabel>
+        <translation><!-- BFE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BLM</masterLabel>
+        <translation><!-- BLM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BPL</masterLabel>
+        <translation><!-- BPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BRE</masterLabel>
+        <translation><!-- BRE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BSO</masterLabel>
+        <translation><!-- BSO --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

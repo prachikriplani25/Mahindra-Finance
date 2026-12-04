@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Product Type --></label>
+    <name>PL_Product_Type__c</name>
+    <picklistValues>
+        <masterLabel>EPL</masterLabel>
+        <translation><!-- EPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PQXPL</masterLabel>
+        <translation><!-- PQXPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SAL PL</masterLabel>
+        <translation><!-- SAL PL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SALPL Web</masterLabel>
+        <translation><!-- SALPL Web --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SUVIDHA_PQ</masterLabel>
+        <translation><!-- SUVIDHA_PQ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>XPL</masterLabel>
+        <translation><!-- XPL --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

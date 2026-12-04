@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Policy Expiring Renewal Option --></label>
+    <name>Policy_Expiring_Renewal_Option__c</name>
+    <picklistValues>
+        <masterLabel>Proceed with MIBL Insurance</masterLabel>
+        <translation><!-- Proceed with MIBL Insurance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Renewed Insured Policy</masterLabel>
+        <translation><!-- Renewed Insured Policy --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

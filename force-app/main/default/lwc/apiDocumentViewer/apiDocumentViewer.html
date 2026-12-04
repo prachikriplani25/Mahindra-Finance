@@ -1,0 +1,112 @@
+<template>
+    <lightning-card icon-name="utility:document">
+    <h2 slot="title" class="card-title-row">
+        {computedCardTitle}
+        <template if:true={applicationLabel}>
+            <span class="title-sep"> — </span><a href={recordPageUrl}>{applicationLabel}</a>
+        </template>
+    </h2>
+
+    <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+
+        <!-- Loading spinner -->
+        <template if:true={isLoading}>
+            <div class="slds-align_absolute-center slds-p-around_medium">
+                <lightning-spinner alternative-text="Loading responses" size="small"></lightning-spinner>
+            </div>
+        </template>
+
+        <!-- Error banner -->
+        <template if:true={hasError}>
+            <div class="slds-notify slds-notify_alert slds-alert_error slds-m-bottom_small" role="alert">
+                <span class="slds-assistive-text">error</span>
+                <lightning-icon icon-name="utility:error" alternative-text="Error" size="small" class="slds-m-right_x-small"></lightning-icon>
+                {errorMessage}
+            </div>
+        </template>
+
+        <!-- Missing configuration -->
+        <template if:true={isMissingConfig}>
+            <div class="slds-p-around_medium slds-text-color_weak slds-text-align_center">
+                <lightning-icon icon-name="utility:info" size="small" class="slds-m-right_x-small"></lightning-icon>
+                Record Id is required to load verification details.
+            </div>
+        </template>
+
+        <!-- No data state -->
+        <template if:true={hasNoApplicants}>
+            <div class="slds-p-around_medium slds-text-color_weak slds-text-align_center">
+                No applicant details found for this record.
+            </div>
+        </template>
+
+        <!-- ── Applicant tabs ─────────────────────────────────────────────── -->
+        <template if:true={hasApplicants}>
+            <lightning-tabset variant="scoped" active-tab-value={activeTab} class="tabs-wrapper">
+                <template for:each={applicantTabs} for:item="tab">
+                    <lightning-tab key={tab.key} label={tab.tabLabel} value={tab.key}>
+
+                        <!-- ── Document-type inner tabs ──────────────────── -->
+                        <lightning-tabset variant="default" class="doc-tabs-wrapper">
+                            <template for:each={tab.docTypes} for:item="doc">
+                                <lightning-tab key={doc.key} label={doc.tabLabel} value={doc.key}>
+                                    <div class="doc-tab-body">
+
+                                        <!-- Comparison table -->
+                                        <template if:true={doc.hasTableData}>
+                                            <div class="slds-scrollable_x">
+                                                <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered comparison-table">
+                                                    <thead>
+                                                        <tr class="slds-line-height_reset">
+                                                            <template for:each={doc.tableHeaders} for:item="hdr">
+                                                                <th key={hdr.key} scope="col" class={hdr.colClass}>
+                                                                    <template if:true={hdr.isFieldCol}>
+                                                                        <span class="tbl-hdr-field">Field</span>
+                                                                    </template>
+                                                                    <template if:false={hdr.isFieldCol}>
+                                                                        <span class="tbl-hdr-label">{hdr.label}</span>
+                                                                        <span class="tbl-hdr-date">{hdr.subLabel}</span>
+                                                                    </template>
+                                                                </th>
+                                                            </template>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <template for:each={doc.tableRows} for:item="row">
+                                                            <tr key={row.key}>
+                                                                <td class="tbl-cell-label">
+                                                                    <span>{row.label}</span>
+                                                                </td>
+                                                                <template for:each={row.valueCells} for:item="cell">
+                                                                    <td key={cell.key} class={cell.cellClass}>
+                                                                        <span>{cell.value}</span>
+                                                                    </td>
+                                                                </template>
+                                                            </tr>
+                                                        </template>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </template>
+
+                                        <!-- No data for this doc type -->
+                                        <template if:true={doc.hasNoData}>
+                                            <div class="no-data-box">
+                                                <lightning-icon icon-name="utility:warning" size="x-small" variant="warning" class="slds-m-right_x-small"></lightning-icon>
+                                                No {doc.type} records found for this applicant.
+                                            </div>
+                                        </template>
+
+                                    </div>
+                                </lightning-tab>
+                            </template>
+                        </lightning-tabset>
+
+                    </lightning-tab>
+                </template>
+            </lightning-tabset>
+        </template>
+
+    </div>
+</lightning-card>
+</template>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_CPC_Activity_on_FCU_SendBack</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT( $Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c 
+),
+    ISPICKVAL(Loan__r.StageName, &apos;Post Sanction&apos;),
+    ISPICKVAL(Loan__r.FCU_Status__c, &apos;FCU Send Back&apos;),
+    ISPICKVAL(Loan__r.Sub_Stage__c, &apos;CPC Verification&apos;),
+    OR(
+        $Profile.Name = &apos;CPC User&apos;,
+        $Profile.Name = &apos;Quality Control User&apos;
+    ),
+    OR(
+        ISCHANGED(Basic_Customer_Profile_CPCRemarks__c),
+        ISCHANGED(Basic_Customer_Profile_QCRemarks__c),
+        ISCHANGED(Documents_CPCRemarks__c),
+        ISCHANGED(Documents_QCRemarks__c),
+        ISCHANGED(KYC_Details_CPCRemarks__c),
+        ISCHANGED(KYC_Details_QCRemarks__c),
+        ISCHANGED(Personal_Details_CPCRemarks__c),
+        ISCHANGED(Personal_Details_QCRemarks__c),
+        ISCHANGED(PrioritySector_Landing_Detail_CPCRemarks__c),
+        ISCHANGED(PrioritySector_Landing_Detail_QCRemarks__c),
+        ISCHANGED(Address_Details_CPCRemarks__c),
+        ISCHANGED(Address_Details_QCRemarks__c),
+        ISCHANGED(Basic_Customer_Profile_SendBack__c),
+        ISCHANGED(Basic_Customer_Profile_QC_SendBack__c),
+        ISCHANGED(Documents_SendBack__c),
+        ISCHANGED(Documents_QC_SendBack__c),
+        ISCHANGED(KYC_Details_SendBack__c),
+        ISCHANGED(KYC_Details_QC_SendBack__c),
+        ISCHANGED(Personal_Details_SendBack__c),
+        ISCHANGED(Personal_Details_QC_SendBack__c),
+        ISCHANGED(Priority_Sector_Lending_Details_SendBack__c),
+        ISCHANGED(PrioritySectorDetail_QCSendBack__c),
+        ISCHANGED(Address_Details_SendBack__c),
+        ISCHANGED(Address_Details_QC_SendBack__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>This case has been sent back by RCU, please stop processing of this application</errorMessage>
+</ValidationRule>

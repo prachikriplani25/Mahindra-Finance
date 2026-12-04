@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field indicates the subsidy scheme name. --></help>
+    <label><!-- Subsidy Scheme Name --></label>
+    <name>Subsidy_Scheme_Name__c</name>
+</CustomFieldTranslation>

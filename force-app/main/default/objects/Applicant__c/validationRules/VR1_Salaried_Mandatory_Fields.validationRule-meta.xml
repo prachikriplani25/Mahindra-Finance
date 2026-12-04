@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR1_Salaried_Mandatory_Fields</fullName>
+    <active>false</active>
+    <description>This validation rule is created as part of LMS Implementation. We are making  Industry  mandatory in case applicant is salaried</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+RecordType.Name !=&apos;Reference&apos;,
+TEXT(Customer_Segment__c) = &apos;Salaried&apos;,
+ISBLANK(TEXT(Industry__c))
+
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-25 : Industry is mandatory in case Applicant is salaried</errorMessage>
+</ValidationRule>

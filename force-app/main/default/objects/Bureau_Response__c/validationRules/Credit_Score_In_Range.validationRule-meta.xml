@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Credit_Score_In_Range</fullName>
+    <active>false</active>
+    <description>This validation is created on Credit Score field to make sure it falls in range of &gt; 500 and &lt;900</description>
+    <errorConditionFormula>(Credit_Score__c &lt; 500 ||  Credit_Score__c &gt; 900) &amp;&amp; 
+NOT( $Setup.Bypass_Validation_Rules__c.Bureau_Validation_Rules__c)</errorConditionFormula>
+    <errorMessage>BR-ERR-16 : Credit Score provided is not valid value. Please enter value in range of &gt; 500 and &lt;900</errorMessage>
+</ValidationRule>

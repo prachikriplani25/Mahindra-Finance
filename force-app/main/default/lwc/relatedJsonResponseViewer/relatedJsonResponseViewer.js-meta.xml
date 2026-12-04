@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Related JSON Response Viewer</masterLabel>
+    <description>Displays API response verification records for an Applicant. Reads Loan Application and Applicant Id automatically. Configure Setting Name, Response Count, and Display Mode in App Builder.</description>
+    <targets>
+        <target>lightning__RecordPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__RecordPage">
+            <property name="cardTitle"
+                      type="String"
+                      label="Card Title (optional)"
+                      description="Override the card heading. Defaults to the file name derived from Setting Name." />
+            <property name="settingName"
+                      type="String"
+                      label="Setting Name"
+                      description="Dynamic_JSON_Display_Field__mdt Config_Name__c value (e.g. AML, KYC_Verification). Also determines which file to load." />
+            <property name="responseCount"
+                      type="String"
+                      label="Response Count"
+                      datasource="1,2,3,4,5"
+                      default="2"
+                      description="Maximum number of response versions to display." />
+            <property name="mode"
+                      type="String"
+                      label="Display Mode"
+                      datasource="card,table"
+                      default="card"
+                      description="card = side-by-side cards per version; table = comparison table across versions." />
+            <property name="displayColumns"
+                      type="String"
+                      label="Display Columns (card mode)"
+                      datasource="1,2"
+                      default="1"
+                      description="Number of label/value columns inside each version card (card mode only)." />
+            <property name="showEmptyValues"
+                      type="Boolean"
+                      label="Show Empty Values"
+                      default="false"
+                      description="When enabled, fields with null or empty values are also shown." />
+            <supportedFormFactors>
+                <supportedFormFactor type="Large"/>
+                <supportedFormFactor type="Small"/>
+            </supportedFormFactors>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

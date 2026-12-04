@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Documents AI Send Back --></label>
+    <name>Documents_AI_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>Bureau Report</masterLabel>
+        <translation><!-- Bureau Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Invoice</masterLabel>
+        <translation><!-- Invoice --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MMR</masterLabel>
+        <translation><!-- MMR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Motor Insurance</masterLabel>
+        <translation><!-- Motor Insurance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OHP</masterLabel>
+        <translation><!-- OHP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Dated Cheque</masterLabel>
+        <translation><!-- Post Dated Cheque --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Proforma Invoice</masterLabel>
+        <translation><!-- Proforma Invoice --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Copy</masterLabel>
+        <translation><!-- RC Copy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Security Post Dated Cheque</masterLabel>
+        <translation><!-- Security Post Dated Cheque --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Udyam Registration certificate</masterLabel>
+        <translation><!-- Udyam Registration certificate --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

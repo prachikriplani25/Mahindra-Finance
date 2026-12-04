@@ -1,0 +1,9 @@
+<messaging:emailTemplate subject="TVR Case Assignment - {!relatedTo.Application_Id__c}" recipientType="User" relatedToType="Opportunity">
+<messaging:plainTextEmailBody >
+Dear {!recipient.Name},
+
+Application {!relatedTo.Application_Id__c} has been assigned to you for TVR. Please log into Salesforce to view the application details.
+
+This is a system generated email. Please do not respond to this mail.
+</messaging:plainTextEmailBody>
+</messaging:emailTemplate>

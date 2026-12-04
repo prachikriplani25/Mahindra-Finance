@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Address Type --></label>
+    <name>Address_Type__c</name>
+    <picklistValues>
+        <masterLabel>Communication Address</masterLabel>
+        <translation><!-- Communication Address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Current</masterLabel>
+        <translation><!-- Current --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KYC Address</masterLabel>
+        <translation><!-- KYC Address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Office Address</masterLabel>
+        <translation><!-- Office Address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Address</masterLabel>
+        <translation><!-- Other Address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Permanent</masterLabel>
+        <translation><!-- Permanent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Permanent Address</masterLabel>
+        <translation><!-- Permanent Address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Principal Place of Business</masterLabel>
+        <translation><!-- Principal Place of Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registered Office Address</masterLabel>
+        <translation><!-- Registered Office Address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Work</masterLabel>
+        <translation><!-- Work --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

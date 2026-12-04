@@ -1,0 +1,66 @@
+<!--
+  @description       : 
+  @author            : Mukund Mundada
+  @group             : 
+  @last modified on  : 24-10-2025
+  @last modified by  : Mukund Mundada
+-->
+<template>
+    <div class="container">
+        <lightning-card variant="narrow" icon-name="standard:opportunity">
+            <div slot="actions">
+                <lightning-button-group>
+                    <lightning-button label="View Report" onclick={downloadReport} variant="brand"></lightning-button>
+                    </lightning-button-group>
+            </div>
+            <h1 slot="title">Internal Exposure Display : 
+                <template if:true={urlLoaded}>
+                    <a href={newPageUrl}>{newPageName}</a>
+                </template>
+            </h1>
+
+            <div class="outerDiv" if:false={siteURL}>
+                <template if:true={applicantData}>
+                    <template for:each={applicantData} for:item="app">
+                        <c-expandable-section key={app.applicantType} icon="standard:people" label={app.applicantType}
+                            if:true={app.dedupeContractDetails}>
+                            <template if:true={app.dedupeContractDetails}>
+                                <template if:true={app.showGuarantorMetrics}>
+                                    <div class="metrics-panel slds-m-around_small">
+                                        <div class="metrics-grid">
+                                            <div class="metric-card">
+                                                <div class="metric-label">Total Number of Contracts</div>
+                                                <div class="metric-value">{app.totalNumberOfContracts}</div>
+                                            </div>
+                                            <div class="metric-card metric-card_delinquency">
+                                                <div class="metric-label">Delinquency</div>
+                                                <div class="metric-value">{app.delinquencyCount}</div>
+                                            </div>
+                                            <div class="metric-card metric-card_non-delinquency">
+                                                <div class="metric-label">Non Delinquency</div>
+                                                <div class="metric-value">{app.nonDelinquencyCount}</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </template>
+                                <lightning-datatable
+                                    key-field="Id"
+                                    data={app.dedupeContractDetails}
+                                    columns={columns}
+                                    hide-checkbox-column
+                                    class="slds-m-around_small"
+                                >
+                                </lightning-datatable>
+                            </template>
+                        </c-expandable-section>
+                    </template>
+                </template>
+                <template if:false={applicantData}>
+                    <div class="erroDiv">
+                        No Internal Exposure Details Available
+                    </div>
+                </template>
+            </div>
+        </lightning-card>
+    </div>
+</template>

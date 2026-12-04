@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Issuing Authority --></label>
+    <name>Issuing_Authority__c</name>
+    <picklistValues>
+        <masterLabel>Election Commission of  India</masterLabel>
+        <translation><!-- Election Commission of  India --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Government of India</masterLabel>
+        <translation><!-- Government of India --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ministry of Home Affairs</masterLabel>
+        <translation><!-- Ministry of Home Affairs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RTO</masterLabel>
+        <translation><!-- RTO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UIDAI</masterLabel>
+        <translation><!-- UIDAI --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

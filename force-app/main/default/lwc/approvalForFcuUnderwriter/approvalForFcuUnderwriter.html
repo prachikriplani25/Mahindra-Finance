@@ -1,0 +1,248 @@
+<template>
+    <lightning-card>
+        <template if:true={showSpinner}>
+            <div class="slds-is-relative">
+               <lightning-spinner variant="brand" alternative-text="Loading"></lightning-spinner>
+            </div>
+         </template>
+        <template if:true={blnCurrentUserIsApprover}>
+            <br>
+            <a key={ApprovalRecord.recIdForObject} name={ApprovalRecord.recIdForObject} data-id={ApprovalRecord.recIdForObject}
+                 data-value={ApprovalRecord.recIdForObject}>{ApprovalRecord.strNameForObject}</a>
+            <div>
+                <p>{ApprovalRecord.strObjectName} - Assigned to
+                {ApprovalRecord.strApproverName} - Submitted Time {ApprovalRecord.strApprovalDate} </p>
+             </div>
+             <br>
+            <template if:false={showComment}>
+                <template if:false={showRefralComment}>
+                    <template if:true={showButtons}>
+                <lightning-button-group  class="slds-align_absolute-center">
+                    <template lwc:if={blnShowApproveBtn}>
+                    <lightning-button   
+                        variant="Neutral" 
+                        name={ApprovalRecord.recIdForObject} 
+                        data-id={ApprovalRecord.recIdForObject}
+                        label={label.APPROVE_BUTTON} 
+                        title={label.APPROVE_BUTTON}
+                        onclick={handleApprove}>
+                    </lightning-button>
+                  </template>
+                    <template lwc:if={blnShowRejectBtn}>
+                    <lightning-button   
+                        variant="Neutral"
+                        name={ApprovalRecord.recIdForObject} 
+                        data-id={ApprovalRecord.recIdForObject}
+                        label={label.REJECT_BUTTON} 
+                        title={label.REJECT_BUTTON} 
+                        onclick={handleReject}>
+                    </lightning-button>
+                  </template>
+                    <template lwc:if={blnShowReferBtn}>
+                    <lightning-button   
+                        variant="Neutral"
+                        name={ApprovalRecord.recIdForObject} 
+                        data-id={ApprovalRecord.recIdForObject}
+                        label={label.REFER_BUTTON} 
+                        title={label.REFER_BUTTON} 
+                        onclick={handleRefer}>
+                    </lightning-button>
+                  </template>
+                    <template lwc:if={blnShowSendBackBtn}>
+                    <lightning-button   
+                        variant="Neutral" 
+                        name={ApprovalRecord.recIdForObject} 
+                        data-id={ApprovalRecord.recIdForObject}
+                        label={label.SENDBACK_BUTTON} 
+                        title={label.SENDBACK_BUTTON} 
+                        onclick={handleSendBack}>
+                    </lightning-button>
+                  </template>
+                  <template if:true={blnShowFCUSendBackBtn}>
+                     <lightning-button key={ApprovalRecord.recIdForObject}
+                        name={ApprovalRecord.recIdForObject} data-value={ApprovalRecord.recIdForObject}
+                        variant="Neutral" label="FCU Send Back"
+                        title="FCUSendBack" onclick={handelRecall}>
+                     </lightning-button>
+                     <template if:true= {showFlow}>
+                     <section role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="modal-heading-01" class="slds-modal slds-fade-in-open">
+                        <div class="slds-modal__container">
+                           <button class="slds-button slds-button_icon slds-modal__close" onclick={handleModalCLose}>
+                              <lightning-icon icon-name="utility:close" alternative-text="Close" title="Close" variant ="bare" size="x-small"></lightning-icon>
+                              <span class="slds-assistive-text">Cancel and close</span>
+                            </button>
+                        <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                           <lightning-flow if:true={showFlow} flow-api-name={flowApiName}
+                           flow-input-variables={flowParams}
+                           onstatuschange={handleStatusChange}></lightning-flow>
+                        </div>
+                        </div>
+                        </section>
+                        <div class="slds-backdrop slds-backdrop_open" role="presentation"></div>
+                     </template>
+                  </template>
+                </lightning-button-group>
+                </template>
+                </template>
+            </template>
+        </template>
+            <template if:true={showRefralComment}>
+                <div class=" slds-form-element ">
+                   <br>
+                   <h2><b>{displayMessage} {label.COMMENT_HEADER} </b> </h2>
+                   </br>
+                </div>
+       
+                <div class=" slds-form-element ">
+                   <lightning-textarea name="comment" id='comment1' value={strComment} onchange={changeComment}
+                      maxlength="131000">
+                   </lightning-textarea>
+                </div>
+                <br>
+                <div class="btn-toolbar pull-right dwnloadbutton">
+                   <lightning-button  variant="Neutral" label={label.ADD_REFERRAL_BUTTON} title={label.ADD_REFERRAL_BUTTON}
+                      onclick={referralComment} class="slds-m-left_x-small buttoncls slds-align_absolute-center">
+                   </lightning-button>
+       
+                </div>
+             </template>
+        
+            <template if:true={isRefer}>
+                <div class="bodyClass">
+                <h4><b>Refer To</b></h4>
+                <c-custom-lookup obj-name="User" search-placeholder="Search User" icon-name="standard:user"
+                   onlookupselected={handleUser} onvalueremoved={removeValue}> </c-custom-lookup>
+                </div>
+            </template>
+        
+        <template if:true={showComment}>
+            <div class="bodyClass">
+               </br>
+    
+               <div class=" slds-form-element ">
+                  <template if:true={boolReject}>
+                     <lightning-card>
+                        <div class="slds-m-around_medium">
+                           <lightning-combobox label={label.REJECT_REASON_LABEL} value={rejectReasonValue}
+                              placeholder={label.REJECT_REASON_LABEL} options={rejectReasons}
+                              onchange={handleChange}></lightning-combobox>
+                        </div>
+                     </lightning-card>
+                  </template>
+                 <template if:true={businessUnit}>
+                     <lightning-card>
+                        <div class="slds-m-around_medium">
+                           <lightning-combobox label={label.BUSINESS_UNIT_LABEL} value={businessUnitValue}
+                              placeholder={label.BUSINESS_UNIT_LABEL} options={BusinessUnitValues.data.values}
+                              onchange={handleBusinessUnit}></lightning-combobox>
+                        </div>
+                     </lightning-card>
+                  </template> 
+
+                  <template if:true={isApprove}>
+                     <div class="bodyClass">
+                        <div style="margin-bottom: 12PX;">
+                           <lightning-input type="checkbox" label="Final Approval" onchange={handleFinalApprovalCheckbox} > </lightning-input>
+                        </div>
+                        <template if:false={finalApproval}>
+                        <h4><b>Select Next Approver</b></h4>
+                        <c-custom-lookup obj-name="User" search-placeholder="Search User" icon-name="standard:user"
+                           onlookupselected={handleNextApprover} onvalueremoved={removeValue}> </c-custom-lookup>
+                        </template>
+                     </div>
+                 </template>
+
+                  <h2><b>{displayMessage} {label.COMMENT_HEADER} </b> </h2>
+               </div>
+    
+               <div class=" slds-form-element ">
+                  <lightning-textarea name="comment" id='comment' value={strComment} onchange={changeComment}
+                     maxlength="131000">
+                  </lightning-textarea>
+               </div>
+               <br>
+               <div class="btn-toolbar pull-right dwnloadbutton">
+                     <lightning-button-group class="slds-align_absolute-center">
+                           <template if:false={isRefer}>
+                              <lightning-button variant="Neutral" label={label.SUBMIT_BUTTON} title="Submit For Approval"
+                                 onclick={submitForApproval} disabled={isSubmited}>
+                              </lightning-button>
+                           </template>
+                           <lightning-button variant="Neutral" label={label.CANCEL_BUTTON} title={label.CANCEL_BUTTON}
+                              onclick={cancelApproval}>
+                           </lightning-button>
+                           <template if:true={isRefer}>
+                              <lightning-button variant="Neutral" label={label.REFER_BUTTON} title={label.REFER_BUTTON}
+                                 onclick={referralApproval}>
+                              </lightning-button>
+                           </template>
+                  </lightning-button-group>
+               </div>
+            </div>
+         </template>
+
+
+        <!-- Display fields form fieldset -->
+        <br>
+        <template if:true={blnIsFCUUnderwriterApproval}>
+        <template if:true={showTable}>
+        <div class="slds">
+            <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                <thead>
+                    <tr class="slds-line-height_reset">
+                      <th scope="col">
+                        <div class="slds-truncate" title="Name">Parameter</div>
+                      </th>
+                      <th scope="col">
+                        <div class="slds-truncate" title="Age">Value</div>
+                      </th>
+                    </tr>
+                  </thead>
+              <tbody>
+                <tr class="slds-hint-parent">
+                  <td data-label="Name">Vertical</td>
+                  <td data-label="Age">{displayFields.strVertical}</td>
+                </tr>
+                <!-- <tr class="slds-hint-parent">
+                  <td data-label="Name">Scheme</td>
+                  <td data-label="Age">{displayFields.strScheme}</td>
+                </tr> -->
+                <tr class="slds-hint-parent">
+                    <td data-label="Name">Invoice Amount</td>
+                    <td data-label="Age">{displayFields.strInvoiceAmount}</td>
+                  </tr>
+                  <tr class="slds-hint-parent">
+                    <td data-label="Name">Finance Amount</td>
+                    <td data-label="Age">{displayFields.strFinancemount}</td>
+                  </tr>
+                  <tr class="slds-hint-parent">
+                    <td data-label="Name">LTV</td>
+                    <td data-label="Age">{displayFields.strLTV}</td>
+                  </tr>
+                  <tr class="slds-hint-parent">
+                    <td data-label="Name">Tenure</td>
+                    <td data-label="Age">{displayFields.strTenure}</td>
+                  </tr>
+                  <tr class="slds-hint-parent">
+                    <td data-label="Name">AIR</td>
+                    <td data-label="Age">{displayFields.strAIR}</td>
+                  </tr>
+                  <tr class="slds-hint-parent">
+                    <td data-label="Name">Installment-EMI</td>
+                    <td data-label="Age">{displayFields.strInstallmentEMI}</td>
+                  </tr>
+                  <tr class="slds-hint-parent">
+                    <td data-label="Name">Installment-Frequency</td>
+                    <td data-label="Age">{displayFields.strInstallmentFrequency}</td>
+                  </tr>
+                  <tr class="slds-hint-parent">
+                    <td data-label="Name">Cibil Score</td>
+                    <td data-label="Age">{displayFields.strCibilScore}</td>
+                  </tr>
+              </tbody>
+            </table>
+          </div>
+        </template>
+      </template>
+    </lightning-card>
+</template>

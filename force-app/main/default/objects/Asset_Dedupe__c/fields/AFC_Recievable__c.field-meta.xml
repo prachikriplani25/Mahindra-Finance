@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AFC_Recievable__c</fullName>
+    <description>This field is created as a part of MT-64. This attribute would come out of Vehicle Dedupe API.</description>
+    <label>AFC Recievable</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

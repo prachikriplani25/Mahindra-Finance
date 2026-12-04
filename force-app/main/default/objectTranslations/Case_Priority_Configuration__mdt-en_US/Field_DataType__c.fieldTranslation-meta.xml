@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Field Data Type --></label>
+    <name>Field_DataType__c</name>
+    <picklistValues>
+        <masterLabel>Boolean</masterLabel>
+        <translation><!-- Boolean --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Decimal</masterLabel>
+        <translation><!-- Decimal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Integer</masterLabel>
+        <translation><!-- Integer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>String</masterLabel>
+        <translation><!-- String --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

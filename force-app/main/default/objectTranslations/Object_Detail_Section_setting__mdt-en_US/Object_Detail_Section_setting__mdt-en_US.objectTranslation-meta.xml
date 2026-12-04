@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Object Detail Section setting</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Object Detail Section settings</value>
+    </caseValues>
+    <layouts>
+        <layout>Object Detail Section setting Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Section 2 --></label>
+            <section>Section 2</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

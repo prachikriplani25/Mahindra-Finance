@@ -1,0 +1,9 @@
+.customTable{
+    border-collapse: collapse;
+    margin-top: 10Px;
+}
+.tableRow{
+    border: 1px solid #b2b0b0;
+    text-align: left;
+    padding: 8px;
+}

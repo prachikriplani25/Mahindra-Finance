@@ -1,0 +1,7 @@
+<messaging:emailTemplate subject="Physical file verification completed - {!relatedTo.Name}" recipientType="User" relatedToType="Opportunity">
+<messaging:htmlEmailBody >
+        <c:BranchOpsPendingDocuments opportunityId="{!relatedTo.Id}" opportunityName="{!relatedTo.Application_Id__c}" applicationNumber="{!relatedTo.Application_Number__c}"
+        executiveName="{!relatedTo.MMFSL_Executive_Name__c}" DoIssuenceDate="{!relatedTo.DO_Issuance_Date__c}" branchName="{!relatedTo.Branch__r.Name}"
+        branchOpsPsName="{!relatedTo.Branch_Ops_Personnel__r.Name}" verificationCompletetionDate="{!relatedTo.Physical_Verification_Completion_Date__c}"/>
+    </messaging:htmlEmailBody>
+</messaging:emailTemplate>

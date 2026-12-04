@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "025eeda2-d36d-4b16-aa8b-806cf4359f60",
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "configurationTags" : [ ],
+  "devName" : "Quip_Docs_Related_List",
+  "id" : "fefdb763-2bdf-41a4-9792-454baa093875",
+  "label" : "Quip Docs Related List",
+  "pageAccess" : "UseParent",
+  "routeType" : "extrelated-quip",
+  "type" : "route",
+  "urlPrefix" : "quip"
+}

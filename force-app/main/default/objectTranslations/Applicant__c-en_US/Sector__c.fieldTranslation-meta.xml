@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sector --></label>
+    <name>Sector__c</name>
+    <picklistValues>
+        <masterLabel>Agriculture</masterLabel>
+        <translation><!-- Agriculture --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BPO</masterLabel>
+        <translation><!-- BPO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banking</masterLabel>
+        <translation><!-- Banking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consumer durables</masterLabel>
+        <translation><!-- Consumer durables --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Education</masterLabel>
+        <translation><!-- Education --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FMCG</masterLabel>
+        <translation><!-- FMCG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Finance/Loan</masterLabel>
+        <translation><!-- Finance/Loan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT</masterLabel>
+        <translation><!-- IT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing</masterLabel>
+        <translation><!-- Manufacturing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marketing/Advertising</masterLabel>
+        <translation><!-- Marketing/Advertising --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Media</masterLabel>
+        <translation><!-- Media --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pharma/Medical</masterLabel>
+        <translation><!-- Pharma/Medical --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Real Estate</masterLabel>
+        <translation><!-- Real Estate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service Provider</masterLabel>
+        <translation><!-- Service Provider --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stock Broker</masterLabel>
+        <translation><!-- Stock Broker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Telecomm</masterLabel>
+        <translation><!-- Telecomm --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tourism</masterLabel>
+        <translation><!-- Tourism --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

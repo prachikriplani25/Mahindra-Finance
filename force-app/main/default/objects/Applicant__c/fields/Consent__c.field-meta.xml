@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Consent__c</fullName>
+    <externalId>false</externalId>
+    <formula>&quot;&lt;b&gt;Mandatory&lt;/b&gt;&quot; &amp; BR() &amp;
+&quot;1. &lt;b&gt;[Current Status: &quot; &amp; IF(Age_DV__c, &quot;True&quot;, &quot;False&quot;) &amp; &quot;]&lt;/b&gt; By selecting this required checkbox, you allow us to use your personal information for the purposes described below and in our Privacy Notice. This consent is required for us to provide the products, services, and support you have requested.&quot; &amp; BR() &amp; BR() &amp;
+
+&quot;&lt;b&gt;Optional&lt;/b&gt;&quot; &amp; BR() &amp;
+&quot;2. &lt;b&gt;[Current Status: &quot; &amp; IF(Age_DV__c, &quot;True&quot;, &quot;False&quot;) &amp; &quot;]&lt;/b&gt; The following consent is optional and allows us to keep you informed about relevant products, services and offers, and helps us better understand customer needs so we can continue improving our products, services, and customer experience.&quot; &amp; BR() &amp; BR() &amp;
+
+&quot;By selecting this checkbox, you allow us to:&quot; &amp; BR() &amp;
+&quot;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;a. &lt;b&gt;[Status: &quot; &amp; IF(Age_DV__c, &quot;True&quot;, &quot;False&quot;) &amp; &quot;]&lt;/b&gt; Keeping You Informed About Relevant Products, Services and Offers&quot; &amp; BR() &amp;
+&quot;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;b. &lt;b&gt;[Status: &quot; &amp; IF(Age_DV__c, &quot;True&quot;, &quot;False&quot;) &amp; &quot;]&lt;/b&gt; Understanding Customer Needs and Improving Our Services&quot;</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Consent</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Business Stability --></label>
+    <name>Business_Stability__c</name>
+    <picklistValues>
+        <masterLabel>1 to 5 years</masterLabel>
+        <translation><!-- 1 to 5 years --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>5+ years</masterLabel>
+        <translation><!-- 5+ years --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

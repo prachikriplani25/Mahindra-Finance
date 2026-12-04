@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- LMS IBT Integration Status --></label>
+    <name>LMS_IBT_Integration_Status__c</name>
+    <picklistValues>
+        <masterLabel>Closure API Error</masterLabel>
+        <translation><!-- Closure API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Closure API Not Applicable</masterLabel>
+        <translation><!-- Closure API Not Applicable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Closure API Success</masterLabel>
+        <translation><!-- Closure API Success --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOC Hold API Error</masterLabel>
+        <translation><!-- NOC Hold API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOC Hold API Not Applicable</masterLabel>
+        <translation><!-- NOC Hold API Not Applicable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOC Hold API Success</masterLabel>
+        <translation><!-- NOC Hold API Success --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RJV API Error</masterLabel>
+        <translation><!-- RJV API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RJV API Not Applicable</masterLabel>
+        <translation><!-- RJV API Not Applicable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RJV API Success</masterLabel>
+        <translation><!-- RJV API Success --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

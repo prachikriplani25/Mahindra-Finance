@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field will be used to store the outstanding principle on repayment schedule level. --></help>
+    <label><!-- Outstanding Principal --></label>
+    <name>Outstanding_Principal__c</name>
+</CustomFieldTranslation>

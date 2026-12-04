@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- PL Live Loans Availed In Last 12 Months --></label>
+    <name>PL_Live_Loans_Availed_In_Last_12_Months__c</name>
+</CustomFieldTranslation>

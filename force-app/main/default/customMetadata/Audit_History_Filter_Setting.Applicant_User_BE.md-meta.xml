@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Applicant_User_BE</label>
+    <protected>false</protected>
+    <values>
+        <field>Audit_History_Setting__c</field>
+        <value xsi:type="xsd:string">Applicant</value>
+    </values>
+    <values>
+        <field>Field_Names__c</field>
+        <value xsi:type="xsd:string">Agriculture_Category__c;Allied_Activity_Details__c;Business_Stability__c;Category__c;Customer_Segment__c;Date_of_Birth__c;Declared_Annual_Gross_Income__c;Declared_Annual_Gross_Obligations__c;Employee_Code__c;Employment_Type__c;Father_Name__c;First_Name__c;Gender__c;Income_Proof_Availability__c;Landholding__c;Last_Name__c;Mahindra_Staff__c;Marital_Status__c;Middle_Name__c;PAN_ID__c;POA_ID__c;POI_ID__c;PSL_Category__c;Plant_Machinery_Equipment_Investment__c;Politically_Exposed_Person__c;Spouse_Name__c;Title__c;Turnover__c;UDYAM_Registration_Number__c;Purpose_of_Loan__c</value>
+    </values>
+    <values>
+        <field>Modifier_Profile_Developer_Name__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Modifier_SAP_ID__c</field>
+        <value xsi:type="xsd:string">Admin</value>
+    </values>
+    <values>
+        <field>Owner__c</field>
+        <value xsi:type="xsd:string">BE</value>
+    </values>
+    <values>
+        <field>Type__c</field>
+        <value xsi:type="xsd:string">User</value>
+    </values>
+</CustomMetadata>

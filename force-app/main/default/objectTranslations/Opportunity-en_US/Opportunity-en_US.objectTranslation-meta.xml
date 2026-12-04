@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Loan Application</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Loan Applications</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Disbursement Fields --></label>
+        <name>Disbursement_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Disbursement To Asset --></label>
+        <name>Disbursement_To_Asset</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- FES Disbursement Fields --></label>
+        <name>FES_Disbursement_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Multi Asset Disbursement --></label>
+        <name>Multi_Asset_Disbursement</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- SuperApp Esign Initate Request Callback --></label>
+        <name>SuperApp_Esign_Initate_Request_Callback</name>
+    </fieldSets>
+    <layouts>
+        <layout>CPC Loan Application Layout</layout>
+        <sections>
+            <label><!-- Cash Flow Details --></label>
+            <section>Cash Flow Details</section>
+        </sections>
+        <sections>
+            <label><!-- Deviation, Deferral and Sanction Verified --></label>
+            <section>Deviation, Deferral and Sanction Verified</section>
+        </sections>
+        <sections>
+            <label><!-- Disbursement Details --></label>
+            <section>Disbursement Details</section>
+        </sections>
+        <sections>
+            <label><!-- Disbursement Instructions --></label>
+            <section>Disbursement Instructions</section>
+        </sections>
+        <sections>
+            <label><!-- Documents Verification Details --></label>
+            <section>Documents Verification Details</section>
+        </sections>
+        <sections>
+            <label><!-- Lead Detail --></label>
+            <section>Lead Detail</section>
+        </sections>
+        <sections>
+            <label><!-- Loan Information --></label>
+            <section>Loan Information</section>
+        </sections>
+        <sections>
+            <label><!-- Margin Amount Details --></label>
+            <section>Margin Amount Details</section>
+        </sections>
+        <sections>
+            <label><!-- Resubmission Details --></label>
+            <section>Resubmission Details</section>
+        </sections>
+        <sections>
+            <label><!-- Withdraw Details --></label>
+            <section>Withdraw Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Application Layout</layout>
+        <sections>
+            <label><!-- AI Details --></label>
+            <section>AI Details</section>
+        </sections>
+        <sections>
+            <label><!-- CPC Referral --></label>
+            <section>CPC Referral</section>
+        </sections>
+        <sections>
+            <label><!-- Disbursement Details --></label>
+            <section>Disbursement Details</section>
+        </sections>
+        <sections>
+            <label><!-- Lead Detail --></label>
+            <section>Lead Detail</section>
+        </sections>
+        <sections>
+            <label><!-- Loan Information --></label>
+            <section>Loan Information</section>
+        </sections>
+        <sections>
+            <label><!-- Multi-Asset and CV Specific Data --></label>
+            <section>Multi-Asset and CV Specific Data</section>
+        </sections>
+        <sections>
+            <label><!-- RCU Fraud Score --></label>
+            <section>RCU Fraud Score</section>
+        </sections>
+        <sections>
+            <label><!-- RCU Information --></label>
+            <section>RCU Information</section>
+        </sections>
+        <sections>
+            <label><!-- Sherlock Integration --></label>
+            <section>Sherlock Integration</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>HelpDesk Loan Application Layout</layout>
+        <sections>
+            <label><!-- Detail --></label>
+            <section>Detail</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Loan Application Layout</layout>
+        <sections>
+            <label><!-- Disbursement Details --></label>
+            <section>Disbursement Details</section>
+        </sections>
+        <sections>
+            <label><!-- EMI Details --></label>
+            <section>EMI Details</section>
+        </sections>
+        <sections>
+            <label><!-- Lead Detail --></label>
+            <section>Lead Detail</section>
+        </sections>
+        <sections>
+            <label><!-- Loan Information --></label>
+            <section>Loan Information</section>
+        </sections>
+        <sections>
+            <label><!-- Withdraw Details --></label>
+            <section>Withdraw Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Loan Application Layout - FES</layout>
+        <sections>
+            <label><!-- Disbursement Details --></label>
+            <section>Disbursement Details</section>
+        </sections>
+        <sections>
+            <label><!-- EMI Details --></label>
+            <section>EMI Details</section>
+        </sections>
+        <sections>
+            <label><!-- Lead Detail --></label>
+            <section>Lead Detail</section>
+        </sections>
+        <sections>
+            <label><!-- Loan Information --></label>
+            <section>Loan Information</section>
+        </sections>
+        <sections>
+            <label><!-- Withdraw Details --></label>
+            <section>Withdraw Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>PL FCU Loan Application Layout</layout>
+        <sections>
+            <label><!-- CPC Referral --></label>
+            <section>CPC Referral</section>
+        </sections>
+        <sections>
+            <label><!-- Lead Detail --></label>
+            <section>Lead Detail</section>
+        </sections>
+        <sections>
+            <label><!-- Loan Information --></label>
+            <section>Loan Information</section>
+        </sections>
+        <sections>
+            <label><!-- RCU Fraud Score --></label>
+            <section>RCU Fraud Score</section>
+        </sections>
+        <sections>
+            <label><!-- RCU Information --></label>
+            <section>RCU Information</section>
+        </sections>
+        <sections>
+            <label><!-- Sherlock Integration --></label>
+            <section>Sherlock Integration</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>PL _Loan Application Layout</layout>
+        <sections>
+            <label><!-- Disbursement Details --></label>
+            <section>Disbursement Details</section>
+        </sections>
+        <sections>
+            <label><!-- EMI Details --></label>
+            <section>EMI Details</section>
+        </sections>
+        <sections>
+            <label><!-- Lead Detail --></label>
+            <section>Lead Detail</section>
+        </sections>
+        <sections>
+            <label><!-- Loan Information --></label>
+            <section>Loan Information</section>
+        </sections>
+        <sections>
+            <label><!-- Withdraw Details --></label>
+            <section>Withdraw Details</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Add Notes --></label>
+        <name>Add_Notes</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Proceed --></label>
+        <name>CPC_Proceed</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Send Back --></label>
+        <name>CPC_Send_Back</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Dedupe Result --></label>
+        <name>Dedupe</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- FI Report --></label>
+        <name>FCU_FI_Report</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Proceed --></label>
+        <name>FCU_Proceed</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Review Document Checklist --></label>
+        <name>FCU_Review_Document_Checklist</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- FI Report --></label>
+        <name>FI_Report</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Fetch RC limit --></label>
+        <name>Fetch_Balance_RC_limit</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Fetch IHM Receipts --></label>
+        <name>Fetch_IHM_Receipts</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Get Timble Report --></label>
+        <name>Get_Timble_Report</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Investigate QC --></label>
+        <name>Investigate_QC</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Push Insurance to PDD --></label>
+        <name>Push_Insurance_to_PDD</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Proceed --></label>
+        <name>QC_Proceed</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Send Back --></label>
+        <name>QC_Send_Back</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- RC Send Back --></label>
+        <name>RC_Send_Back</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Reassign Credit User --></label>
+        <name>Reassign_Credit_User</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Recall Approval Process --></label>
+        <name>Recall_Approval_Process</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Refer To RCU --></label>
+        <name>Refer_To_RCU</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Reject Review Reopen --></label>
+        <name>Reject_Review_Reopen</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- SPDC Entry --></label>
+        <name>SPDC_Entry</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- SPDC Entry Checker --></label>
+        <name>SPDC_Entry_Checker</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Send Back to RCU Vendor --></label>
+        <name>Send_Back_to_RCU_Vendor</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Submit Final RCU Sampled Status --></label>
+        <name>Submit_Final_FCU_Sampled_Status</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Upload Files --></label>
+        <name>Upload_Files</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- View RCU Verification Reports --></label>
+        <name>View_RCU_Verification_Reports</name>
+    </quickActions>
+    <recordTypes>
+        <description><!-- This is used for Farm Equipment Sector --></description>
+        <label><!-- FES --></label>
+        <name>FES</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Record Type to segregate the loans coming from FOS and loans coming from OneApp --></description>
+        <label><!-- OneApp --></label>
+        <name>OneApp</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is used for Personal Loans --></description>
+        <label><!-- Personal Loan --></label>
+        <name>Personal_Loan</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Vehicle Loan --></label>
+        <name>Vehicle_Loan</name>
+    </recordTypes>
+    <startsWith>Vowel</startsWith>
+    <validationRules>
+        <errorMessage><!-- Please verify deviation, deferral, sanction comments and mark it as verified before completing post sanction verification --></errorMessage>
+        <name>CPC_Complete_Post_Verification_Flag</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-11 : Disbursement Mode should be &quot;Account Transfer&quot; if Disbursement Type is &quot;Regular&quot; and Disbursement To is &quot;OEM&quot; --></errorMessage>
+        <name>Disb_Mode_must_be_Account_Transfer</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-12 : Disbursement Mode should be &quot;NEFT&quot; if Disbursement Type is &quot;Regular&quot; and Disbursement To is &quot;Dealer&quot; and Net Disbursement Amount is &lt;= 200000 --></errorMessage>
+        <name>Disb_Mode_must_be_NEFT</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-13 : Disbursement Mode should be &quot;RTGS&quot; if Disbursement Type is &quot;Regular&quot; and Disbursement To is &quot;Dealer&quot; and Net Disbursement Amount is &gt; 200000 --></errorMessage>
+        <name>Disb_Mode_must_be_RTGS</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-14 : Disbursement Mode cannot be edited if Disbursement Type is &quot;Trade advance&quot; --></errorMessage>
+        <name>Disb_Mode_must_be_disabled</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The following fields can be updated by FCU sampler only: FCU Sampler Remark, Profile Check --></errorMessage>
+        <name>FCU_Fields_only_Sampler_can_Edit</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: Lead Id, Branch, BE Code, MMFSL Executive Name, Loan Created Date, Stage, Sub Stage, Loan Application Name, Application Id fields are not allowed to be edited. --></errorMessage>
+        <name>FCU_Loan_Application_Fields_Changes</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- FCU Manager Remarks can only be updated by FCU Manager. --></errorMessage>
+        <name>FCU_Manager_Remarks_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- FCU Sampled Status can be updated only by FCU Vendor. --></errorMessage>
+        <name>FCU_Sampled_Status_validation_Rule</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- You are not allowed to change the FCU Sampler Field --></errorMessage>
+        <name>FCU_Sampler_Can_not_be_change</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- FCU Sampler remark is mandatory if FCU Status is &apos;FCU Send Back&apos; --></errorMessage>
+        <name>FCU_Status_Send_Back</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- FCU Sampler can only update the FCU Status as &apos;FCU Sampled&apos; / &apos;FCU Screened&apos; / &apos;FCU Send Back&apos; --></errorMessage>
+        <name>FCU_Status_validation_Rule</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- FCU Vendor Remarks can only be updated by assgined FCU Vendor. --></errorMessage>
+        <name>FCU_Vendor_Remarks_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The following fields are required: Financer Name, Ownership Proof, and If Financer Name is &apos;Other Financer&apos; then Vintage of loan and Current Overdue are also required Fields --></errorMessage>
+        <name>FES_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-04 : Repayment Type, Repayment Mode, Moratorium Days fields cannot be blank at this stage --></errorMessage>
+        <name>Income_Verification_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-01 : Loan Tenure ( in months) should be between 1 to 96 --></errorMessage>
+        <name>Loan_Tenure_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-09 : New Business Unit Name is mandatory if withdrawal reason is &quot;Change of Business Unit&quot; --></errorMessage>
+        <name>New_Business_Unit_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-07 : Sanction Loan Amount, Cash Flow Collectible, Margin Collectible, Margin Amount cannot be blank if the stage is Post Sanction --></errorMessage>
+        <name>Post_Sanction_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This case has been sent back by RCU, please stop processing of this application --></errorMessage>
+        <name>Prevent_CPC_Activity_on_FCU_SendBack</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-03 : Lead Source,Vertical/Sector,Contract Type,Requested Loan Amount,Loan Tenure,EMI Frequency,EMI Due Date,Dealer Subvention,Credit Days fields cannot be blank at this stage --></errorMessage>
+        <name>QDE_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-02 : Requested Loan Amount cannot be less than 0 --></errorMessage>
+        <name>Requested_Loan_Amount_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-06 : Invalid StageName --></errorMessage>
+        <name>StageName_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage>
+            <!-- LA-ERR-10 : These Fields are uneditable Lead Id, BE Code, MMFSL Executive Name, Application Id, Loan Created Date
+These fields are uneditable for CPC User and Sales - Branch, Probability , Opportunity name , Account name ,Close Date, Stage , Sub Stage -->
+        </errorMessage>
+        <name>Uneditable_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- You don&apos;t have access to edit fleet details --></errorMessage>
+        <name>Validate_Fleet_Detail_Update</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-09 : Contract Type should be New Funding if Vertical Sector is BAU , BLM or SOT --></errorMessage>
+        <name>Vertical_Sector_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-05 : Withdraw Reason, Withdraw Comment cannot be blank if the stage is Withdrawn --></errorMessage>
+        <name>Withdraw_Reason_Field_Validation</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- CAM_Report --></label>
+        <name>CAM_Report</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Conduct_TVR --></label>
+        <name>Conduct_TVR</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Dedupe_Review --></label>
+        <name>Dedupe_Review</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Disbursement_Review --></label>
+        <name>Disbursement_Review</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- FCU_Accept_Loan_Application --></label>
+        <name>FCU_Accept_Loan_Application</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- FCU_Application_Form --></label>
+        <name>FCU_Application_Form</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- FCU_CAM_Report --></label>
+        <name>FCU_CAM_Report</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- FCU_Dedupe_Review --></label>
+        <name>FCU_Dedupe_Review</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- FCU_Submit_Approval --></label>
+        <name>FCU_Submit_Approval</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- PL_Application_Form --></label>
+        <name>PL_Application_Form</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Test_Dynamics_365 --></label>
+        <name>Test_Dynamics_365</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Verify_Document --></label>
+        <name>Verify_Document</name>
+    </webLinks>
+</CustomObjectTranslation>

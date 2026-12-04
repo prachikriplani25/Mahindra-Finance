@@ -1,0 +1,75 @@
+<apex:component controller="BranchOpsPendingDocumentsController" access="global">
+    
+    <style>
+    </style>
+    <!-- Get values from email template -->
+    <apex:attribute name="opportunityId" assignTo="{!loanId}" description="This is the opportunity Id passed from the email template." type="Id"/>
+    <apex:attribute name="opportunityName" assignTo="{!applicationId}" description="This is the opportunity Name passed from the email template." type="String" />
+    <apex:attribute name="applicationNumber" assignTo="{!lanId}" description="Lan Number." type="String" />
+    <apex:attribute name="executiveName" assignTo="{!beName}" description="BE Name" type="String" default="BE Name"/>
+    <apex:attribute name="DoIssuenceDate" assignTo="{!doDate}" description="DO Issuance Date" type="Date" />
+    <apex:attribute name="verificationCompletetionDate" assignTo="{!completetionDate}" description="DO Issuance Date" type="Date" />
+    <apex:attribute name="branchName" assignTo="{!branch}" description="Branch Name" type="String" />
+    <apex:attribute name="branchOpsPsName" assignTo="{!branchOpsPs}" description="Branch Ops Personal Name" type="String" />
+    <html>
+        
+        <body>
+            Dear {!beName},
+            <br/>
+            This mail is regarding the completion of physical file verification for loan application number {!applicationId}
+            <br/>
+            <br/>
+            Please find below details regarding the same,<br/>
+            Loan Application Number:  {!applicationId} <br/>
+            Branch Ops Personnel: {!branchOpsPs}<br/>
+            Branch: {!branch}<br/>
+            Date of Completion: 
+            <apex:outputText value="{0,date,MM/dd/yyyy}">
+                <apex:param value="{!completetionDate}" />
+            </apex:outputText><br/>
+            <br/>
+            <br/>
+            <apex:variable value="{!1}" var="count" />
+            <table id="customers" border="1">
+                <tr>
+                    <th>SR No.</th>
+                    <th>Document</th>
+                    <th>Physical Verification Status</th>
+                    <th>Due Date</th>
+                    <th>Completion Date</th>
+                </tr>
+                <apex:repeat value="{!Documents}" var="doc">
+                    <tr>
+                        <td>{!count}
+                            <apex:variable value="{!count+1}" var="count" /> 
+                        </td>
+                        <td>{!doc.Document__c}</td>
+                        <td>{!doc.Physical_Copy_Verification_Status__c}</td>
+                        <td >
+                            <apex:outputText value="{0,date,MM/dd/yyyy}">
+                                <apex:param value="{!if(doc.Physical_Copy_Verification_Status__c == 'Deferred',doc.Physical_Copy_Deferral_Date__c,doDate)}" />
+                            </apex:outputText>
+                        </td>
+                        <td>
+                            <apex:outputText value="{0,date,MM/dd/yyyy}">
+                                <apex:param value="{!doc.Physical_Copy_Verification_Date__c}" />
+                            </apex:outputText></td>                        
+                    </tr>
+                </apex:repeat>
+            </table>
+            <br/>
+            {!IF(isPending,"Please review the above details and rectify/submit any documents marked as ‘discrepant’/
+            ‘deferred’ at the earliest to avoid escalations.","")}
+            <br/>
+            <br/>
+            
+            This is a system generated email. Please do not respond to this mail
+            
+        </body>
+        <br/>
+        <body>
+            Regards, 
+            <br/>Team Mahindra Finance
+        </body>
+    </html>
+</apex:component>

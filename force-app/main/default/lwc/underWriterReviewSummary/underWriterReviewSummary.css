@@ -1,0 +1,7 @@
+.add-row-color {
+    --slds-c-icon-color-foreground: green; /* Or any other color value (HEX, RGB, etc.) */
+}
+
+.remove-row-color {
+    --slds-c-icon-color-foreground: red; /* Or any other color value (HEX, RGB, etc.) */
+}

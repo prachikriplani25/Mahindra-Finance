@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Audit_History_Setting__c</fullName>
+    <description>This is created as a part of MT-10678</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>This links the Setting to Appropriate Audit History Settings for the object</inlineHelpText>
+    <label>Audit History Setting</label>
+    <referenceTo>Audit_History_Setting__mdt</referenceTo>
+    <relationshipLabel>Audit History Filter Settings</relationshipLabel>
+    <relationshipName>Audit_History_Filter_Settings</relationshipName>
+    <required>false</required>
+    <type>MetadataRelationship</type>
+    <unique>false</unique>
+</CustomField>

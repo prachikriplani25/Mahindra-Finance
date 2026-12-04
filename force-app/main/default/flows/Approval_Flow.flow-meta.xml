@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Notify_FOS</name>
+        <label>Notify FOS</label>
+        <locationX>864</locationX>
+        <locationY>384</locationY>
+        <actionName>ApprovalNotification</actionName>
+        <actionType>apex</actionType>
+        <connector>
+            <targetReference>END_ELEMENT_5</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>approval</name>
+            <value>
+                <elementReference>$Record</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>ApprovalNotification</nameSegment>
+        <offset>0</offset>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>58.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>This is added as a part of MT-6082</description>
+        <name>Assign_Existing_Opportunity_Member_Value</name>
+        <label>Assign Existing Opportunity Member Value</label>
+        <locationX>50</locationX>
+        <locationY>600</locationY>
+        <assignmentItems>
+            <assignToReference>Get_Existing_Opportunity_Team_Member.OpportunityAccessLevel</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Read</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_Existing_Opportunity_Member</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_Approval_Status</name>
+        <label>Check Approval Status</label>
+        <locationX>336</locationX>
+        <locationY>276</locationY>
+        <defaultConnector>
+            <targetReference>Disbursement_Approved_Check</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Approval_Final_Action</name>
+            <conditionLogic>(1 OR 2 OR 3) AND 4</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Approval_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Approved</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Approval_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Rejected</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Approval_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Send Back</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Type__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>OneApp Underwriting</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Existing_Opportunity_Team_Member</targetReference>
+            </connector>
+            <label>Approval Final Action</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Approver</name>
+        <label>Check Approver</label>
+        <locationX>996</locationX>
+        <locationY>276</locationY>
+        <defaultConnector>
+            <targetReference>END_ELEMENT_9</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Approver_Present</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Approver__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Notify_FOS</targetReference>
+            </connector>
+            <label>Approver Present</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Existing_Opportunity_Team_Member</name>
+        <label>Check Existing Opportunity Team Member</label>
+        <locationX>182</locationX>
+        <locationY>492</locationY>
+        <defaultConnector>
+            <targetReference>Disbursement_Approved_Check</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Opportunity_Team_Exists</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Existing_Opportunity_Team_Member</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Existing_Opportunity_Member_Value</targetReference>
+            </connector>
+            <label>Opportunity Team Exists</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>Check status is approved and type is disbursement</description>
+        <name>Disbursement_Approved_Check</name>
+        <label>Disbursement Approved Check</label>
+        <locationX>336</locationX>
+        <locationY>984</locationY>
+        <defaultConnector>
+            <targetReference>END_ELEMENT_6</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Disbursement_Approved</name>
+            <conditionLogic>(1 OR 4 ) AND 2 AND 3</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Disbursement</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Approval_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Approved</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Type__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>OneApp Underwriting</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Pre-DO Approval</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Opportunity_Substage_as_CPCVerification</targetReference>
+            </connector>
+            <label>Disbursement Approved</label>
+        </rules>
+        <rules>
+            <name>Disbursement_SentBack</name>
+            <conditionLogic>1 AND (2 OR 3)</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Approval_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Send Back</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Disbursement</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Pre-DO Approval</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Is_Pre_DO_Resubmission_Flag</targetReference>
+            </connector>
+            <label>Disbursement SentBack</label>
+        </rules>
+    </decisions>
+    <description>Record triggered flow on Approval object for task creation and FOS notification</description>
+    <ends>
+        <name>END_ELEMENT_5</name>
+        <locationX>864</locationX>
+        <locationY>492</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_6</name>
+        <locationX>600</locationX>
+        <locationY>1092</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_7</name>
+        <locationX>336</locationX>
+        <locationY>1200</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_8</name>
+        <locationX>72</locationX>
+        <locationY>1200</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_9</name>
+        <locationX>1128</locationX>
+        <locationY>384</locationY>
+    </ends>
+    <environments>Default</environments>
+    <formulas>
+        <name>caseSubject</name>
+        <dataType>String</dataType>
+        <expression>{!$Record.Loan__r.Application_Id__c} &amp;&quot; -  Disbursement&quot;</expression>
+    </formulas>
+    <formulas>
+        <name>IsResubmit</name>
+        <dataType>Boolean</dataType>
+        <expression>AND({!$Record.Loan__r.Is_PreDO_Resubmitted__c} ,ISPICKVAL({!$Record.Loan__r.CPC_Disbursement_Task_Status__c} ,&apos;Send Back&apos;))</expression>
+    </formulas>
+    <interviewLabel>Approval Flow {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Approval Flow</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Existing_Opportunity_Team_Member</name>
+        <label>Get Existing Opportunity Team Member</label>
+        <locationX>182</locationX>
+        <locationY>384</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_Existing_Opportunity_Team_Member</targetReference>
+        </connector>
+        <filterLogic>1 AND 2</filterLogic>
+        <filters>
+            <field>OpportunityId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Loan__c</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>UserId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Approver__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>OpportunityTeamMember</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <description>This is added as part of MT-6082</description>
+        <name>Update_Existing_Opportunity_Member</name>
+        <label>Update Existing Opportunity Member</label>
+        <locationX>50</locationX>
+        <locationY>708</locationY>
+        <connector>
+            <targetReference>Disbursement_Approved_Check</targetReference>
+        </connector>
+        <inputReference>Get_Existing_Opportunity_Team_Member</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <description>This is to update Is Pre-DO Resubmission to false</description>
+        <name>Update_Is_Pre_DO_Resubmission_Flag</name>
+        <label>Update Is Pre-DO Resubmission Flag</label>
+        <locationX>336</locationX>
+        <locationY>1092</locationY>
+        <connector>
+            <targetReference>END_ELEMENT_7</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Is_PreDO_Resubmitted__c</field>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record.Loan__r</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <description>This is to update SubStage as &apos;CPC Verification&apos;</description>
+        <name>Update_Opportunity_Substage_as_CPCVerification</name>
+        <label>Update Opportunity Substage as &apos;CPC Verification&apos;</label>
+        <locationX>72</locationX>
+        <locationY>1092</locationY>
+        <connector>
+            <targetReference>END_ELEMENT_8</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Sub_Stage__c</field>
+            <value>
+                <stringValue>CPC Verification</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record.Loan__r</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>540</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Approval_Status</targetReference>
+        </connector>
+        <filterLogic>1 AND 2 AND 3</filterLogic>
+        <filters>
+            <field>Approval_Status__c</field>
+            <operator>IsChanged</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Approval_Status__c</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue>Submitted</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Type__c</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue>FCU</stringValue>
+            </value>
+        </filters>
+        <object>Approval__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <scheduledPaths>
+            <connector>
+                <targetReference>Check_Approver</targetReference>
+            </connector>
+            <pathType>AsyncAfterCommit</pathType>
+        </scheduledPaths>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>Task</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Task</objectType>
+    </variables>
+</Flow>

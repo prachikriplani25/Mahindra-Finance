@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Non-Equated Based On --></label>
+    <name>Graded_Based_On__c</name>
+    <picklistValues>
+        <masterLabel>Installment Amount Based</masterLabel>
+        <translation><!-- Installment Amount Based --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Installment Percentage Based</masterLabel>
+        <translation><!-- Installment Percentage Based --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Installment amount</masterLabel>
+        <translation><!-- Installment amount --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Installment percentage recovery</masterLabel>
+        <translation><!-- Installment percentage recovery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Principal Percentage Based</masterLabel>
+        <translation><!-- Principal Percentage Based --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Principal percentage recovery</masterLabel>
+        <translation><!-- Principal percentage recovery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step Up Percentage Based</masterLabel>
+        <translation><!-- Step Up Percentage Based --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step-up/Step-down percentage based</masterLabel>
+        <translation><!-- Step-up/Step-down percentage based --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

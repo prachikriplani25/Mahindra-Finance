@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Escalation_Chatter_Post</name>
+        <label>Escalation Chatter Post</label>
+        <locationX>1700</locationX>
+        <locationY>779</locationY>
+        <actionName>chatterPost</actionName>
+        <actionType>chatterPost</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>text</name>
+            <value>
+                <elementReference>PostBody</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>subjectNameOrId</name>
+            <value>
+                <elementReference>MentionedUser</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>chatterPost</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_Message</name>
+        <label>Assign Message</label>
+        <locationX>50</locationX>
+        <locationY>384</locationY>
+        <assignmentItems>
+            <assignToReference>PostMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Label.Case_TouchPoint1_Lv1_Post</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>MentionedUser</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Owner:User.ManagerId</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_For_all_required_fields</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_TouchPoint1Level2Message</name>
+        <label>Assign Message</label>
+        <locationX>578</locationX>
+        <locationY>384</locationY>
+        <assignmentItems>
+            <assignToReference>PostMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Label.Case_TouchPoint1_Lv2_Post</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>MentionedUser</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Owner:User.Manager.Manager.Manager.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_For_all_required_fields</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_TouchPoint2Level2Message</name>
+        <label>Assign Message</label>
+        <locationX>1634</locationX>
+        <locationY>384</locationY>
+        <assignmentItems>
+            <assignToReference>PostMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Label.Case_TouchPoint2_Lv2_Post</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>MentionedUser</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Owner:User.Manager.Manager.Manager.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_For_all_required_fields</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_TouchPoint2Lv1Message</name>
+        <label>Assign Message</label>
+        <locationX>1106</locationX>
+        <locationY>384</locationY>
+        <assignmentItems>
+            <assignToReference>PostMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Label.Case_TouchPoint2_Lv1_Post</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>MentionedUser</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Owner:User.ManagerId</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_For_all_required_fields</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>QC_Assign_Message</name>
+        <label>QC Assign Message</label>
+        <locationX>2162</locationX>
+        <locationY>384</locationY>
+        <assignmentItems>
+            <assignToReference>PostMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Label.Case_TouchPoint1_Lv1_Post</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>MentionedUser</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Owner:User.ManagerId</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_For_all_required_fields</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>QC_Assign_Message_2</name>
+        <label>QC Assign Message 2</label>
+        <locationX>2690</locationX>
+        <locationY>384</locationY>
+        <assignmentItems>
+            <assignToReference>PostMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Label.Case_TouchPoint1_Lv2_Post</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>MentionedUser</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Owner:User.Manager.Manager.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_For_all_required_fields</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>QC_Assign_Message_3</name>
+        <label>QC Assign Message 3</label>
+        <locationX>3218</locationX>
+        <locationY>384</locationY>
+        <assignmentItems>
+            <assignToReference>PostMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Label.Case_TouchPoint2_Lv1_Post</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>MentionedUser</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Owner:User.ManagerId</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_For_all_required_fields</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>QC_Assign_Message_4</name>
+        <label>QC Assign Message 4</label>
+        <locationX>3746</locationX>
+        <locationY>384</locationY>
+        <assignmentItems>
+            <assignToReference>PostMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Label.Case_TouchPoint2_Lv2_Post</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>MentionedUser</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Owner:User.Manager.Manager.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_For_all_required_fields</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_For_all_required_fields</name>
+        <label>Check For all required fields</label>
+        <locationX>1832</locationX>
+        <locationY>671</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Chatter_required_fields</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>MentionedUser</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>FinalPostBody</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Escalation_Chatter_Post</targetReference>
+            </connector>
+            <label>Chatter required fields</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_For_TouchPoint1_Level2_Status</name>
+        <label>Check For TouchPoint1 Level2 Status</label>
+        <locationX>710</locationX>
+        <locationY>276</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>TouchPoint1Level2_Escalated</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In Queue</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Assigned</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_TouchPoint1Level2Message</targetReference>
+            </connector>
+            <label>TouchPoint1Level2 Escalated</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_For_TouchPoint1_Level_1_Status</name>
+        <label>Check For TouchPoint1 Level 1 Status</label>
+        <locationX>182</locationX>
+        <locationY>276</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>TouchPoint1Level1_Escalated</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In Queue</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Assigned</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Message</targetReference>
+            </connector>
+            <label>TouchPoint1Level1 Escalated</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_For_TouchPoint2_Level2_Status</name>
+        <label>Check For TouchPoint2 Level2 Status</label>
+        <locationX>1766</locationX>
+        <locationY>276</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>TouchPoint2Level2_Escalated</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In Progress</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_TouchPoint2Level2Message</targetReference>
+            </connector>
+            <label>TouchPoint2Level2 Escalated</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_For_TouchPoint2Level1_Status</name>
+        <label>Check For TouchPoint2 Level1 Status</label>
+        <locationX>1238</locationX>
+        <locationY>276</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>TouchPoint2Level1_Escalated</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In Progress</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_TouchPoint2Lv1Message</targetReference>
+            </connector>
+            <label>TouchPoint2Level1 Escalated</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>QC_Check_For_TouchPoint1_Level2_Status</name>
+        <label>QC Check For TouchPoint1 Level2 Status</label>
+        <locationX>2822</locationX>
+        <locationY>276</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>QC_TouchPoint1Level2_Escalated</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In Queue</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Assigned</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>QC_Assign_Message_2</targetReference>
+            </connector>
+            <label>QC TouchPoint1Level2 Escalated</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>QC_Check_For_TouchPoint1_Level_1_Status</name>
+        <label>QC Check For TouchPoint1 Level 1 Status</label>
+        <locationX>2294</locationX>
+        <locationY>276</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>QC_TouchPoint1Level1_Escalated</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In Queue</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Assigned</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>QC_Assign_Message</targetReference>
+            </connector>
+            <label>QC TouchPoint1Level1 Escalated</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>QC_Check_For_TouchPoint2_Level1_Status</name>
+        <label>QC Check For TouchPoint2 Level1 Status</label>
+        <locationX>3350</locationX>
+        <locationY>276</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>QC_TouchPoint2Level1_Escalated</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In Progress</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>QC_Assign_Message_3</targetReference>
+            </connector>
+            <label>QC TouchPoint2Level1 Escalated</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>QC_Check_For_TouchPoint2_Level2_Status</name>
+        <label>QC Check For TouchPoint2 Level2 Status</label>
+        <locationX>3878</locationX>
+        <locationY>276</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>QC_TouchPoint2Level2_Escalated</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In Progress</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>QC_Assign_Message_4</targetReference>
+            </connector>
+            <label>QC TouchPoint2Level2 Escalated</label>
+        </rules>
+    </decisions>
+    <description>Flow to Send Escalation Chatter Post for Post Sanction and Pre Do Cases</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>CaseLink</name>
+        <dataType>String</dataType>
+        <expression>LEFT({!$Api.Enterprise_Server_URL_580},FIND(&quot;/services&quot;, {!$Api.Enterprise_Server_URL_580})) +{!$Record.Id}</expression>
+    </formulas>
+    <formulas>
+        <name>FinalPostBody</name>
+        <dataType>String</dataType>
+        <expression>IF(CONTAINS({!PostMessage},&quot;{2}&quot;),SUBSTITUTE({!PostMessage},&quot;{2}&quot;,{!$Record.CaseNumber}),{!PostMessage})</expression>
+    </formulas>
+    <interviewLabel>Case : To Send Escalation Chatter Post {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Case : To Send Escalation Chatter Post</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>1706</locationX>
+        <locationY>0</locationY>
+        <filterLogic>(1 OR 2) AND (3 OR 4)</filterLogic>
+        <filters>
+            <field>Loan_Application_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Post Sanction</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Loan_Application_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Pre-Do</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Status</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Assigned</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Status</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>In Progress</stringValue>
+            </value>
+        </filters>
+        <object>Case</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <scheduledPaths>
+            <name>TouchPoint1_Level1_Escalation</name>
+            <connector>
+                <targetReference>Check_For_TouchPoint1_Level_1_Status</targetReference>
+            </connector>
+            <label>TouchPoint1 Level1 Escalation</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Minutes</offsetUnit>
+            <recordField>Escalation_1st_TouchPoint_L1__c</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <scheduledPaths>
+            <name>TouchPoint1_Level2_Escalation</name>
+            <connector>
+                <targetReference>Check_For_TouchPoint1_Level2_Status</targetReference>
+            </connector>
+            <label>TouchPoint1 Level2 Escalation</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Minutes</offsetUnit>
+            <recordField>Escalation_1stTouchPoint_L2__c</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <scheduledPaths>
+            <name>TouchPoint2_Level1_Escalation</name>
+            <connector>
+                <targetReference>Check_For_TouchPoint2Level1_Status</targetReference>
+            </connector>
+            <label>TouchPoint2 Level1 Escalation</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Minutes</offsetUnit>
+            <recordField>Escalation_2ndTouchPoint_L1__c</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <scheduledPaths>
+            <name>TouchPoint2_Level2_Escalaation</name>
+            <connector>
+                <targetReference>Check_For_TouchPoint2_Level2_Status</targetReference>
+            </connector>
+            <label>TouchPoint2 Level2 Escalaation</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Minutes</offsetUnit>
+            <recordField>Escalation_2ndTouchPoint_L2__c</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <scheduledPaths>
+            <name>QC_First_Touch_Point_Level_1_Escalation</name>
+            <connector>
+                <targetReference>QC_Check_For_TouchPoint1_Level_1_Status</targetReference>
+            </connector>
+            <label>QC First Touch Point Level 1 Escalation</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Months</offsetUnit>
+            <recordField>QC_First_Touch_Point_Level_1_Escalation__c</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <scheduledPaths>
+            <name>QC_First_Touch_Point_Level_2_Escalation</name>
+            <connector>
+                <targetReference>QC_Check_For_TouchPoint1_Level2_Status</targetReference>
+            </connector>
+            <label>QC First Touch Point Level 2 Escalation</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Months</offsetUnit>
+            <recordField>QC_First_Touch_Point_Level_2_Escalation__c</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <scheduledPaths>
+            <name>QC_Second_Touch_Point_Level_1_Escalation</name>
+            <connector>
+                <targetReference>QC_Check_For_TouchPoint2_Level1_Status</targetReference>
+            </connector>
+            <label>QC Second Touch Point Level 1 Escalation</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Months</offsetUnit>
+            <recordField>QC_Second_Touch_Point_Level_1_Escalation__c</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <scheduledPaths>
+            <name>QC_Second_Touch_Point_Level_2_Escalation</name>
+            <connector>
+                <targetReference>QC_Check_For_TouchPoint2_Level2_Status</targetReference>
+            </connector>
+            <label>QC Second Touch Point Level 2 Escalation</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Months</offsetUnit>
+            <recordField>QC_Second_Touch_Point_Level_2_Escalation__c</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>PostBody</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>@[{!MentionedUser}] {!FinalPostBody}</text>
+    </textTemplates>
+    <variables>
+        <name>MentionedUser</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>PostMessage</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

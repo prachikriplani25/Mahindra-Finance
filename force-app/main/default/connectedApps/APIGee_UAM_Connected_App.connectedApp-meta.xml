@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConnectedApp xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>sgour@salesforce.com</contactEmail>
+    <description>This is used for UAM integration</description>
+    <label>APIGee - UAM Connected App</label>
+    <oauthConfig>
+        <callbackUrl>https://test.salesforce.com</callbackUrl>
+        <certificate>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</certificate>
+        <consumerKey>3MVG9gwxgOelbpo_wfPCjg42K7iCnzVHkHZ_3XEZG5_B.e9ct5pv34ev6nPBdo4Z3A7AwZp0a5qD1UOc8Tdc5</consumerKey>
+        <isAdminApproved>true</isAdminApproved>
+        <isClientCredentialEnabled>false</isClientCredentialEnabled>
+        <isCodeCredentialEnabled>false</isCodeCredentialEnabled>
+        <isCodeCredentialPostOnly>false</isCodeCredentialPostOnly>
+        <isConsumerSecretOptional>false</isConsumerSecretOptional>
+        <isDPopEnabled>false</isDPopEnabled>
+        <isDeviceFlowEnabled>false</isDeviceFlowEnabled>
+        <isEnforceRefreshTokenTTL>false</isEnforceRefreshTokenTTL>
+        <isIntrospectAllTokens>false</isIntrospectAllTokens>
+        <isIpBindingEnabled>false</isIpBindingEnabled>
+        <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+        <isPKImTLSEnabled>false</isPKImTLSEnabled>
+        <isPkceRequired>false</isPkceRequired>
+        <isRefreshTokenRotationEnabled>false</isRefreshTokenRotationEnabled>
+        <isSecretRequiredForRefreshToken>false</isSecretRequiredForRefreshToken>
+        <isSecretRequiredForTokenExchange>false</isSecretRequiredForTokenExchange>
+        <isTokenExchangeEnabled>false</isTokenExchangeEnabled>
+        <scopes>Api</scopes>
+        <scopes>Full</scopes>
+        <scopes>RefreshToken</scopes>
+    </oauthConfig>
+    <oauthPolicy>
+        <ipRelaxation>ENFORCE</ipRelaxation>
+        <isTokenExchangeFlowEnabled>false</isTokenExchangeFlowEnabled>
+        <refreshTokenPolicy>infinite</refreshTokenPolicy>
+    </oauthPolicy>
+    <permissionSetName>UAM Permission Set</permissionSetName>
+    <profileName>Salesforce API Only System Integrations</profileName>
+</ConnectedApp>

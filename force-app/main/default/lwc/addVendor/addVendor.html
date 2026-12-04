@@ -1,0 +1,17 @@
+<template>
+        <template if:true={stateValues.data}>
+            <lightning-combobox name="state" label="Selected State" value={selectedState} 
+                options={stateValues.data.values} onchange={handleStateChange} required="true">
+            </lightning-combobox>
+        </template>
+        <template if:true={showVendor}>
+            <lightning-combobox name="vendor" label="Selected Vendor" value={selectedVendor} 
+                options={vendorValues} onchange={handleVendorChange} required="true">
+            </lightning-combobox>
+        </template>
+        <template if:true={showMissingVendorMsg}>
+            <div class="slds-box" style="margin-top:10px ;">
+                The selected state does not have any Vendors available
+            </div>
+        </template>
+</template>

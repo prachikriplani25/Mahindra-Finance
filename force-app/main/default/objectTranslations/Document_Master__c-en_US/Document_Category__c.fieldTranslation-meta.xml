@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Document Category --></label>
+    <name>Document_Category__c</name>
+    <picklistValues>
+        <masterLabel>Approval Justication documents</masterLabel>
+        <translation><!-- Approval Justication documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Inspection</masterLabel>
+        <translation><!-- Asset Inspection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset related documents</masterLabel>
+        <translation><!-- Asset related documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banking</masterLabel>
+        <translation><!-- Banking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Proof</masterLabel>
+        <translation><!-- Business Proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CPV</masterLabel>
+        <translation><!-- CPV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consent</masterLabel>
+        <translation><!-- Consent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Profile</masterLabel>
+        <translation><!-- Customer Profile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disbursement Documents</masterLabel>
+        <translation><!-- Disbursement Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IHM Receipt</masterLabel>
+        <translation><!-- IHM Receipt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Assessment</masterLabel>
+        <translation><!-- Income Assessment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Proof</masterLabel>
+        <translation><!-- Income Proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income document</masterLabel>
+        <translation><!-- Income document --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance</masterLabel>
+        <translation><!-- Insurance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KYC</masterLabel>
+        <translation><!-- KYC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Application</masterLabel>
+        <translation><!-- Loan Application --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PAN</masterLabel>
+        <translation><!-- PAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSL Documents</masterLabel>
+        <translation><!-- PSL Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repayment</masterLabel>
+        <translation><!-- Repayment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repayment Document</masterLabel>
+        <translation><!-- Repayment Document --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanction Document</masterLabel>
+        <translation><!-- Sanction Document --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

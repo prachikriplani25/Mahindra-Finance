@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Loan Asset Details Send Back --></label>
+    <name>LoanAsset_Details_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>Add on Asset Requirement</masterLabel>
+        <translation><!-- Add on Asset Requirement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Cost (ex showroom)</masterLabel>
+        <translation><!-- Asset Cost (ex showroom) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Delivered</masterLabel>
+        <translation><!-- Asset Delivered --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Finance Amount</masterLabel>
+        <translation><!-- Asset Finance Amount --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chassis No.</masterLabel>
+        <translation><!-- Chassis No. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engine No.</masterLabel>
+        <translation><!-- Engine No. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hypothecated To</masterLabel>
+        <translation><!-- Hypothecated To --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Implement Sub-Type</masterLabel>
+        <translation><!-- Implement Sub-Type --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Asset Name</masterLabel>
+        <translation><!-- Loan Asset Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing Month</masterLabel>
+        <translation><!-- Manufacturing Month --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing Year</masterLabel>
+        <translation><!-- Manufacturing Year --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Owner name</masterLabel>
+        <translation><!-- Owner name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partner Code</masterLabel>
+        <translation><!-- Partner Code --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partner Location</masterLabel>
+        <translation><!-- Partner Location --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partner Name</masterLabel>
+        <translation><!-- Partner Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registration No</masterLabel>
+        <translation><!-- Registration No --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Valuation Details</masterLabel>
+        <translation><!-- Valuation Details --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

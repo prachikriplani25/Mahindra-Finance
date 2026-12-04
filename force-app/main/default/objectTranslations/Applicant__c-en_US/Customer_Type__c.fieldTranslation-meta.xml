@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Customer Type --></label>
+    <name>Customer_Type__c</name>
+    <picklistValues>
+        <masterLabel>CAPTIVE</masterLabel>
+        <translation><!-- CAPTIVE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CORPORATE</masterLabel>
+        <translation><!-- CORPORATE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FLEET</masterLabel>
+        <translation><!-- FLEET --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FTB</masterLabel>
+        <translation><!-- FTB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FTU</masterLabel>
+        <translation><!-- FTU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FTU/FTB/Captive</masterLabel>
+        <translation><!-- FTU/FTB/Captive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FTU|FTB</masterLabel>
+        <translation><!-- FTU|FTB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Individual</masterLabel>
+        <translation><!-- Individual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non Individual</masterLabel>
+        <translation><!-- Non Individual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>REPEAT</masterLabel>
+        <translation><!-- REPEAT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail 2-3</masterLabel>
+        <translation><!-- Retail 2-3 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail 2-3 Captive</masterLabel>
+        <translation><!-- Retail 2-3 Captive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail 4-10</masterLabel>
+        <translation><!-- Retail 4-10 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail 4-10 Captive</masterLabel>
+        <translation><!-- Retail 4-10 Captive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SRT 0</masterLabel>
+        <translation><!-- SRT 0 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SRT 1</masterLabel>
+        <translation><!-- SRT 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SRT Captive</masterLabel>
+        <translation><!-- SRT Captive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Strategic</masterLabel>
+        <translation><!-- Strategic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Strategic Captive</masterLabel>
+        <translation><!-- Strategic Captive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Super Strategic</masterLabel>
+        <translation><!-- Super Strategic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Super Strategic Captive</masterLabel>
+        <translation><!-- Super Strategic Captive --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

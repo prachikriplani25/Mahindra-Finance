@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Depreciation Method --></label>
+    <name>Depreciation_Method__c</name>
+    <picklistValues>
+        <masterLabel>Straight Line Method</masterLabel>
+        <translation><!-- Straight Line Method --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Written Down Value Method</masterLabel>
+        <translation><!-- Written Down Value Method --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

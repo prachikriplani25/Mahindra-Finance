@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- PD Mitigant Document Type --></label>
+    <name>PD_Mitigant_Document_Type__c</name>
+    <picklistValues>
+        <masterLabel>Bank Statement</masterLabel>
+        <translation><!-- Bank Statement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employer Letter</masterLabel>
+        <translation><!-- Employer Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GST Certificate</masterLabel>
+        <translation><!-- GST Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gumasta Licence/Trade Licence</masterLabel>
+        <translation><!-- Gumasta Licence/Trade Licence --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gumasta License/Trade License</masterLabel>
+        <translation><!-- Gumasta License/Trade License --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ITR</masterLabel>
+        <translation><!-- ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Implement Invoice &gt; 1,00,000</masterLabel>
+        <translation><!-- Implement Invoice &gt; 1,00,000 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Land Document Proof &gt; 1 Acres</masterLabel>
+        <translation><!-- Land Document Proof &gt; 1 Acres --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Land Document Proof &gt; 3 Acres</masterLabel>
+        <translation><!-- Land Document Proof &gt; 3 Acres --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Photographic evidence of establishment</masterLabel>
+        <translation><!-- Photographic evidence of establishment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC of Four Wheeler</masterLabel>
+        <translation><!-- RC of Four Wheeler --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC of Harvester</masterLabel>
+        <translation><!-- RC of Harvester --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC of Tractor</masterLabel>
+        <translation><!-- RC of Tractor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rent Agreement</masterLabel>
+        <translation><!-- Rent Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary Slip</masterLabel>
+        <translation><!-- Salary Slip --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Udyam Certificate</masterLabel>
+        <translation><!-- Udyam Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Work Contract</masterLabel>
+        <translation><!-- Work Contract --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

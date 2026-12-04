@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Turnover__c</fullName>
+    <description>This field signifies the how much Turnover</description>
+    <label>Turnover</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Not more than Rs 5 Cr</fullName>
+                <default>false</default>
+                <label>Not more than Rs 5 Cr</label>
+            </value>
+            <value>
+                <fullName>Not More than Rs 50 Cr</fullName>
+                <default>false</default>
+                <label>Not More than Rs 50 Cr</label>
+            </value>
+            <value>
+                <fullName>Not More than Rs 250 Cr</fullName>
+                <default>false</default>
+                <label>Not More than Rs 250 Cr</label>
+            </value>
+            <value>
+                <fullName>Above Rs 250 Cr</fullName>
+                <default>false</default>
+                <label>Above Rs 250 Cr</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

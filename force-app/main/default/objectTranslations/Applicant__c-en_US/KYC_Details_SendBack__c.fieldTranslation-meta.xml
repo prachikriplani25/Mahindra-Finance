@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- KYC Details Send Back --></label>
+    <name>KYC_Details_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>KYC Mode</masterLabel>
+        <translation><!-- KYC Mode --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PAN ID</masterLabel>
+        <translation><!-- PAN ID --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POA ID</masterLabel>
+        <translation><!-- POA ID --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POI ID</masterLabel>
+        <translation><!-- POI ID --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Type of Address</masterLabel>
+        <translation><!-- Type of Address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Type of Identity</masterLabel>
+        <translation><!-- Type of Identity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Use Form 97?</masterLabel>
+        <translation><!-- Use Form 97? --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

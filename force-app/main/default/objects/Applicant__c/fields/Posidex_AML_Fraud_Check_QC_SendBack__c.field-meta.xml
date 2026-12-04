@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Posidex_AML_Fraud_Check_QC_SendBack__c</fullName>
+    <description>Send back field for Internal Posidex/AML/Fraud Check section for QC.</description>
+    <label>Posidex/AML/Fraud Check QC Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agreed With CPC</fullName>
+                <default>false</default>
+                <label>Agreed With CPC</label>
+            </value>
+            <value>
+                <fullName>Posidex Output</fullName>
+                <default>false</default>
+                <label>Posidex Output</label>
+            </value>
+            <value>
+                <fullName>External Fraud check score</fullName>
+                <default>false</default>
+                <label>External Fraud check score</label>
+            </value>
+            <value>
+                <fullName>Name Match Percentage</fullName>
+                <default>false</default>
+                <label>Name Match Percentage</label>
+            </value>
+            <value>
+                <fullName>Name match threshold</fullName>
+                <default>false</default>
+                <label>Name match threshold</label>
+            </value>
+            <value>
+                <fullName>Name match percentage face Auth</fullName>
+                <default>false</default>
+                <label>Name match percentage face Auth</label>
+            </value>
+            <value>
+                <fullName>AML matched</fullName>
+                <default>false</default>
+                <label>AML matched</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

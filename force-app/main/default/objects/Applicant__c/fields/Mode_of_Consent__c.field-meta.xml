@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mode_of_Consent__c</fullName>
+    <description>This field is used to signify how the consent is sent to customer.
+Used For: Sole Proprietor, PV</description>
+    <label>Mode of Consent</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Link</fullName>
+                <default>false</default>
+                <label>Link</label>
+            </value>
+            <value>
+                <fullName>Form</fullName>
+                <default>false</default>
+                <label>Form</label>
+            </value>
+            <value>
+                <fullName>OTR</fullName>
+                <default>false</default>
+                <label>OTR</label>
+            </value>
+            <value>
+                <fullName>Super App</fullName>
+                <default>false</default>
+                <label>Super App</label>
+            </value>
+            <value>
+                <fullName>EntityApproval</fullName>
+                <default>false</default>
+                <label>Entity Approval</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

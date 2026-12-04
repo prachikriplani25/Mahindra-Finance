@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Vehicle Industry CV --></label>
+    <name>Vehicle_Industry_CV__c</name>
+    <picklistValues>
+        <masterLabel>Agriculture and Allied Industries</masterLabel>
+        <translation><!-- Agriculture and Allied Industries --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Automobiles &amp; Auto Components</masterLabel>
+        <translation><!-- Automobiles &amp; Auto Components --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aviation &amp; Ports</masterLabel>
+        <translation><!-- Aviation &amp; Ports --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banking &amp; Financial Services</masterLabel>
+        <translation><!-- Banking &amp; Financial Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cement, Metal, Steel etc.</masterLabel>
+        <translation><!-- Cement, Metal, Steel etc. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consumer Durables</masterLabel>
+        <translation><!-- Consumer Durables --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ecommerce &amp; logistics</masterLabel>
+        <translation><!-- Ecommerce &amp; logistics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Education - Colleges &amp; Schools</masterLabel>
+        <translation><!-- Education - Colleges &amp; Schools --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engineering and Capital Goods</masterLabel>
+        <translation><!-- Engineering and Capital Goods --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hardware</masterLabel>
+        <translation><!-- Hardware --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Healthcare &amp; Pharmaceuticals</masterLabel>
+        <translation><!-- Healthcare &amp; Pharmaceuticals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT/BPO/KPO Service</masterLabel>
+        <translation><!-- IT/BPO/KPO Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Infrastructure &amp; Construction</masterLabel>
+        <translation><!-- Infrastructure &amp; Construction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing</masterLabel>
+        <translation><!-- Manufacturing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Media and Entertainment</masterLabel>
+        <translation><!-- Media and Entertainment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mining</masterLabel>
+        <translation><!-- Mining --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Municipal &amp; Utility Services</masterLabel>
+        <translation><!-- Municipal &amp; Utility Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oil and Gas</masterLabel>
+        <translation><!-- Oil and Gas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passenger Transportation</masterLabel>
+        <translation><!-- Passenger Transportation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Power</masterLabel>
+        <translation><!-- Power --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Railways</masterLabel>
+        <translation><!-- Railways --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Real Estate</masterLabel>
+        <translation><!-- Real Estate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Renewable Energy</masterLabel>
+        <translation><!-- Renewable Energy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail</masterLabel>
+        <translation><!-- Retail --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail &amp; FMCG</masterLabel>
+        <translation><!-- Retail &amp; FMCG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Telecommunications</masterLabel>
+        <translation><!-- Telecommunications --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Textile</masterLabel>
+        <translation><!-- Textile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tourism and Hospitality</masterLabel>
+        <translation><!-- Tourism and Hospitality --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

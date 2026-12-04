@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Field_To_Display_In_Error_Message__c</fullName>
+    <description>This field signifies what field info should we append in error message in case of validation fails to identify the record in case of multiple records</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>This field signifies what field info should we append in error message in case of validation fails to identify the record in case of multiple records</inlineHelpText>
+    <label>Field To Display In Error Message</label>
+    <length>255</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

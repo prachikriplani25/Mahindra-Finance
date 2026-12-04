@@ -1,0 +1,11 @@
+{
+  "activeViewId" : null,
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "configurationTags" : [ ],
+  "devName" : "Loan_Application_Detail__c",
+  "id" : "2874eaec-434f-44ec-a596-e010dc017fa1",
+  "label" : "Loan Application Detail",
+  "routeType" : "detail-006",
+  "type" : "route",
+  "urlPrefix" : "opportunity"
+}

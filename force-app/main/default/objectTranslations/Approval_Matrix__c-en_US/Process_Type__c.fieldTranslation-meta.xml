@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Process Type --></label>
+    <name>Process_Type__c</name>
+    <picklistValues>
+        <masterLabel>ABM RC</masterLabel>
+        <translation><!-- ABM RC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAT A</masterLabel>
+        <translation><!-- CAT A --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAT B</masterLabel>
+        <translation><!-- CAT B --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAT C</masterLabel>
+        <translation><!-- CAT C --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

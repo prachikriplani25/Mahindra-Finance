@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- AI Application Process Status --></label>
+    <name>AI_Application_Process_Status__c</name>
+    <picklistValues>
+        <masterLabel>Eligible Post Sanction</masterLabel>
+        <translation><!-- Eligible Post Sanction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Eligible Pre DO</masterLabel>
+        <translation><!-- Eligible Pre DO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Eligible Pre Sanction</masterLabel>
+        <translation><!-- Eligible Pre Sanction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Eligible Post Sanction</masterLabel>
+        <translation><!-- Not Eligible Post Sanction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Eligible Pre DO</masterLabel>
+        <translation><!-- Not Eligible Pre DO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Eligible Pre Sanction</masterLabel>
+        <translation><!-- Not Eligible Pre Sanction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Processed For AI</masterLabel>
+        <translation><!-- Not Processed For AI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ready For AI Execution</masterLabel>
+        <translation><!-- Ready For AI Execution --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Residence Construction --></label>
+    <name>Residence_Construction__c</name>
+    <picklistValues>
+        <masterLabel>Kacha</masterLabel>
+        <translation><!-- Kacha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pakka</masterLabel>
+        <translation><!-- Pakka --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Semi Pakka</masterLabel>
+        <translation><!-- Semi Pakka --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

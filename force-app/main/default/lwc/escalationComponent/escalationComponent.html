@@ -1,0 +1,86 @@
+<!--
+  @description       : This is the html file for the component we are generating a SLDS table on the basis of data fetched.
+  @author            : Rohit Goel
+  @group             : 
+  @last modified on  : 24-11-2023
+  @last modified by  : Rohit Goel
+-->
+
+<template>
+   <!-- Actual Table Block-->
+   <div if:false={errorBlock}>
+    <lightning-card variant="narrow" icon-name="standard:opportunity">
+        <div slot="title">
+            Escalation Table
+        </div>
+        <table class="slds-table slds-table_cell-buffer slds-table_bordered" aria-labelledby="element-with-table-label other-element-with-table-label">
+            <thead>
+               <tr class="slds-line-height_reset">
+                  <th class="" scope="col" rowspan="2">
+                     <div class="slds-truncate" title="Business Executive">Business Executive</div>
+                  </th>
+                  <th class="" scope="col" rowspan="2">
+                     <div class="slds-truncate" title="SAP Code">SAP Code</div>
+                  </th>
+                  <th class="" scope="col" colspan="4">
+                     <div class="slds-truncate" title="Ageing (Days past due)">Ageing (Days past due)</div>
+                  </th>
+               </tr>
+               <tr class="slds-line-height_reset">
+                 <th class="" scope="col" >
+                    <div class="slds-truncate" title="3-5 Days">3-5 Days</div>
+                 </th>
+                 <th class="" scope="col" >
+                    <div class="slds-truncate" title="5-15 Days">5-15 Days</div>
+                 </th>
+                 <th class="" scope="col" >
+                    <div class="slds-truncate" title="15-30 Days">15-30 Days</div>
+                 </th>
+                 <th class="" scope="col" >
+                     <div class="slds-truncate" title="30 days above">30 days above</div>
+                  </th>
+              </tr>
+            </thead>
+            <tbody>
+             <template for:each={fetchedData} for:item="fd">
+                 <tr class="slds-hint-parent"  key={fd.beSAPCode}>
+                     <td data-label="BE Name">
+                        <div class="slds-truncate" title={fd.beName}>{fd.beName}</div>
+                     </td>
+                     <td data-label="BE Code">
+                        <div class="slds-truncate" title={fd.beSAPCode}>{fd.beSAPCode}</div>
+                     </td>
+                     <td data-label="Bucket 1">
+                        <div class="slds-truncate" title={fd.countAgeing1}>{fd.countAgeing1}</div>
+                     </td>
+                     <td data-label="Bucket 2">
+                        <div class="slds-truncate" title={fd.countAgeing2}>{fd.countAgeing2}</div>
+                     </td>
+                     <td data-label="Bucket 3">
+                        <div class="slds-truncate" title={fd.countAgeing3}>{fd.countAgeing3}</div>
+                     </td>
+                     <td data-label="Bucket 4">
+                         <div class="slds-truncate" title={fd.countAgeing4}>{fd.countAgeing4}</div>
+                      </td>
+                  </tr>
+             </template>
+            </tbody>
+         </table>
+
+         <div slot="footer">
+            For More Details  : <lightning-icon 
+            icon-name="standard:report"  
+            size="xx-small" 
+            title="Detailed Report"
+            variant="inverse"
+            onclick={handleClick}
+            class ="pointer"
+          ></lightning-icon>
+         </div>
+    </lightning-card>
+   </div>
+    <!-- Error block in case any error is thrown from Apex-->
+    <div if:true={errorBlock}>
+      <c-error-panel-component message={constantMessage} errors={error}></c-error-panel-component>
+  </div>
+</template>

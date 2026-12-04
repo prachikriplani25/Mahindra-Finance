@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sanctioned Conditions QC Send Back --></label>
+    <name>Sanctioned_Conditions_QC_Send_Back__c</name>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanctioned Conditions</masterLabel>
+        <translation><!-- Sanctioned Conditions --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

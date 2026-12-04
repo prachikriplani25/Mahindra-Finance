@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>
+        <!-- 50065853-AUTOMOTIVE LOANS = BAU
+50065850-CAR LOANS = BLM -->
+    </help>
+    <label><!-- Vertical --></label>
+    <name>Vertical__c</name>
+</CustomFieldTranslation>

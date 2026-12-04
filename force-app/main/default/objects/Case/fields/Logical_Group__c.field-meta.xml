@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Logical_Group__c</fullName>
+    <description>This field will capture Logical Group.</description>
+    <label>Logical Group</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>LOG 1</fullName>
+                <default>false</default>
+                <label>LOG 1</label>
+            </value>
+            <value>
+                <fullName>LOG 8</fullName>
+                <default>false</default>
+                <label>LOG 8</label>
+            </value>
+            <value>
+                <fullName>LOG 10</fullName>
+                <default>false</default>
+                <label>LOG 10</label>
+            </value>
+            <value>
+                <fullName>LOG 14</fullName>
+                <default>false</default>
+                <label>LOG 14</label>
+            </value>
+            <value>
+                <fullName>CPC Executives</fullName>
+                <default>true</default>
+                <label>CPC Executives</label>
+            </value>
+            <value>
+                <fullName>Logical_Group_CV</fullName>
+                <default>false</default>
+                <label>Logical Group CV</label>
+            </value>
+            <value>
+                <fullName>Logical_Group_CV_1</fullName>
+                <default>false</default>
+                <label>Logical Group CV-1</label>
+            </value>
+            <value>
+                <fullName>Logical_Group_CV_2</fullName>
+                <default>false</default>
+                <label>Logical Group CV-2</label>
+            </value>
+            <value>
+                <fullName>Logical_Group_NIMA_2</fullName>
+                <default>false</default>
+                <label>Logical Group NIMA-2</label>
+            </value>
+            <value>
+                <fullName>Logical_Group_NIMA_1</fullName>
+                <default>false</default>
+                <label>Logical Group NIMA-1</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Application_Number__c</fullName>
+    <description>This field signifies Application Id of the related Loan Application</description>
+    <externalId>false</externalId>
+    <formula>Loan_Application__r.Application_Id__c</formula>
+    <label>Loan Application Number</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

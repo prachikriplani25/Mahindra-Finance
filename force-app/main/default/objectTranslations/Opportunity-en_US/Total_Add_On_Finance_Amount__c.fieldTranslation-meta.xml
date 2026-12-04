@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This is sum of add-on asset cost. where Add to Loan = Yes --></help>
+    <label><!-- Total Add-On Asset Finance Amount --></label>
+    <name>Total_Add_On_Finance_Amount__c</name>
+</CustomFieldTranslation>

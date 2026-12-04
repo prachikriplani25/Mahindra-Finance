@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <isExposed>true</isExposed>
+    <targets>
+        <!-- Usable on record pages (Opportunity / Credit Approval) -->
+        <target>lightning__RecordPage</target>
+        <!-- Usable on App pages for standalone testing -->
+        <target>lightning__AppPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__RecordPage">
+            <!-- Persona type can be wired from the record or set statically in App Builder -->
+            <property
+                name="personaType"
+                type="String"
+                label="Persona Type"
+                description="Applicant persona resolved from SFDC (e.g. Private Limited Company, Individual). Controls bureau section visibility." />
+            <property
+                name="applicationId"
+                type="String"
+                label="Application / Opportunity ID"
+                description="Used as the reference ID on the submitted bureau payload." />
+            <property
+                name="agencyOptionsJson"
+                type="String"
+                label="Agency Options JSON (optional)"
+                description="Override the default CIBIL/CRIF list. Provide a JSON array: [label CIBIL\value\ CIBIL Leave blank to use defaults." />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

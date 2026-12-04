@@ -1,0 +1,19 @@
+<template>
+    <div>
+        <div class="slds-form-element">
+            <div class="slds-form-element__control">
+                <div class="slds-combobox_container">
+                    <lightning-combobox
+                    name="Approver"
+                    label="Approver"
+                    placeholder="Choose Approver"
+                    onchange={handleChange}
+                    options={recordsToBeDisplayed}
+                    required
+                >
+                </lightning-combobox>
+                </div>
+            </div>
+        </div>
+    </div>
+</template>

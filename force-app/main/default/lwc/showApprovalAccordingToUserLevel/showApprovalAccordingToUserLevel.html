@@ -1,0 +1,629 @@
+<!--
+@description       : this component is used to Handle the Approval process.
+@author            : Rohit Goel
+@group             : 
+@last modified on  : 24-11-2024
+@last modified by  : Nikhil kulkarni
+-->
+<template>
+<lightning-card>
+   <!-- Approval on load Component-->
+    <c-approval-on-load-component record-id={recordId}></c-approval-on-load-component>
+   
+   <!--This Component handles the FCU and OneApp Underwriter Approvals-->
+   <template if:true={blnIsFCUUnderwriterApproval}>
+      <template if:true={isFcuProcessingBlocked}>
+         <p class="sendback-message">{label.FCU_WITHDRAWN_REJECTED_ERROR_MESSAGE}</p>
+      </template>
+      <template if:false={isFcuProcessingBlocked}>
+         <template if:true={approvalWrapperData}>
+            <c-approval-For-Fcu-Underwriter record-id={recordId} object-api-name={objectApiName} approval-record-data={wiredApprovalData} approval-wrapper-data={approvalWrapperData} onrefreshcompoent={refreshComponent}>
+            </c-approval-For-Fcu-Underwriter>
+         </template>
+      </template>
+   </template>
+<!--The below code handles the Udaan Approvals-->
+   <template if:false={blnIsFCUUnderwriterApproval}>
+
+      <template if:true={blnShowReporButtons}>
+         <c-approval-reports record-id={recordId} oncamrepotviewed={handleCamReportViewed}>  </c-approval-reports>
+      </template>
+      
+      <template if:true={boolReferral}>
+      <template if:true={showSpinner}>
+         <div class="spinner-overlay">
+            <lightning-spinner variant="brand" alternative-text="Loading"></lightning-spinner>
+         </div>
+      </template>
+         <!--Approval CMP-->
+         <c-refer-Approval-Cmp record-id={recordId} onlookupselected={handleUser}></c-refer-Approval-Cmp>
+         <!--Approval CMp-->
+      <div class=" slds-form-element ">
+         <br>
+         <h2><b>{label.COMMENT_HEADER}</b></h2>
+         </br>
+      </div>
+
+      <div class=" slds-form-element ">
+         <lightning-textarea name="comment" id='comment1' value={strComment} onchange={changeComment}
+            maxlength="131000">
+         </lightning-textarea>
+      </div>
+      <div class="btn-toolbar pull-right dwnloadbutton">
+         <lightning-button variant="Neutral" label={label.ADD_REFERRAL_BUTTON} title={label.ADD_REFERRAL_BUTTON}
+            onclick={referralComment} class="slds-m-left_x-small buttoncls">
+         </lightning-button>
+      </div>
+   </template>
+
+   <template if:true={fcuSendBackFlag}>
+       <p class="sendback-message">{label.FCU_SEND_BACK_APPROVAL_SCREEN_MESSAGE}</p>
+   </template>
+
+<template if:true={showModalForRecordId}>
+   <template if:true={showSpinner}>
+      <div class="spinner-overlay">
+         <lightning-spinner variant="brand" alternative-text="Loading"></lightning-spinner>
+      </div>
+   </template>
+      <template if:true={showModal}>
+         <div class="bodyClass">
+            </br>
+            <template for:each={objResponse} for:item="eachId">
+               <div key={eachId.recIdForObject} class="slds-form-element">
+                  <div>
+                     <div class="headerClass">
+                     <h2><b>Awaiting Approval</b></h2>
+                     <br>
+                     </div>
+                  </div>
+                  <div key={eachId.recIdForObject} class=" slds-form-element slds-form-element_horizontal">
+                     <a key={eachId.recIdForObject} name={eachId.recIdForObject} data-id={eachId.recIdForObject}
+                        onclick={openRecordPage} data-value={eachId.recIdForObject}>{eachId.strNameForObject}</a>
+                     <template if:false={isSampledCase}>
+                        <div class="submitclass1">
+                           {eachId.strObjectName} - Submitted by {eachId.strSubmitterName} - Assigned to
+                           {eachId.strApproverName} - Submitted Time {eachId.strApprovalDate} - Final Sales Approving
+                           Authority Level : <b>{getHighestSalesApprover}</b>
+                        </div>
+                     </template>
+                     <!--in sampled case-->
+                     <template if:true={isSampledCase}>
+                        <div class="submitclass1">
+                           {eachId.strObjectName} - Submitted by {eachId.strSubmitterName} - Assigned to
+                           {eachId.strApproverName} - Submitted Time {eachId.strApprovalDate} - Final Credit Approving
+                           Authority Level : <b>{getHighestCreditApprover}</b> - Final Sales Approving Authority Level : <b>{getHighestSalesApprover}</b>
+                        </div>
+                     </template>
+                     <div class="submitclass1">
+                     <b>BE Sanction Remarks - {eachId.strBERemarks} </b>
+                     </div>
+                     
+                     <div if:false={showComment} class="slds-form-element__control " style="padding:0;">
+                        <!-- <template if:false={eachId.boolSubmitter}> -->
+
+                           <div class="slds-m-top_x-small">
+                              <template if:false={boolReferral}>
+                                 <template if:true={blnReferredLocked}>  
+                                 <div class="buttonDiv">
+                                    <template if:true={showApprovalButtons}>
+                                    <lightning-button-group>
+                                          <!-- SN-12726 START: Generate Offer beside existing approval actions. -->
+                                          <template if:true={showGenerateOffer}>
+                                             <lightning-button key={eachId.recIdForObject}
+                                                label={generateOfferLabel} title={generateOfferLabel}
+                                                variant="Neutral" onclick={handleGenerateOffer}
+                                                disabled={disableGenerateOffer}>
+                                             </lightning-button>
+                                          </template>
+                                          <!-- SN-12726 END -->
+                                          <template if:true={isPaxplProduct}>
+                                             <lightning-button key={eachId.recIdForObject} name={eachId.recIdForObject}
+                                                data-value={eachId.recIdForObject} variant="Neutral" label={label.APPROVE_BUTTON}
+                                                title={label.APPROVE_BUTTON} onclick={approveTheRecord} disabled={blnDisableApprove}>
+                                             </lightning-button>
+                                             <lightning-button key={eachId.recIdForObject} name={eachId.recIdForObject}
+                                                data-value={eachId.recIdForObject} variant="Neutral"
+                                                label={label.REJECT_BUTTON} title={label.REJECT_BUTTON}
+                                                onclick={RejectTheRecord} disabled={blnDisableReject}>
+                                             </lightning-button>
+                                             <lightning-button key={eachId.recIdForObject} name={eachId.recIdForObject}
+                                                data-value={eachId.recIdForObject} variant="Neutral"
+                                                label="Assign to BE" title="Assign to BE"
+                                                onclick={handlePaxplAssignToBE}>
+                                             </lightning-button>
+                                          </template>
+                                          <template if:false={isPaxplProduct}>
+                                             <lightning-button key={eachId.recIdForObject} name={eachId.recIdForObject}
+                                                data-value={eachId.recIdForObject} variant="Neutral" label={label.REFER_BUTTON}
+                                                title={label.REFER_BUTTON} onclick={forwardTheRecord} disabled={blnDisabledRefer}>
+                                             </lightning-button>
+                                             <lightning-button key={eachId.recIdForObject} name={eachId.recIdForObject}
+                                                data-value={eachId.recIdForObject} variant="Neutral" label={label.APPROVE_BUTTON}
+                                                title={label.APPROVE_BUTTON} onclick={approveTheRecord} disabled={blnDisableApprove}>
+                                             </lightning-button>
+                                             <lightning-button key={eachId.recIdForObject} name={eachId.recIdForObject}
+                                                data-value={eachId.recIdForObject} variant="Neutral"
+                                                label={label.SENDBACK_BUTTON} title={label.SENDBACK_BUTTON}
+                                                onclick={returnToLZeroUser} class="sendBack" disabled={blnDisabledSndBack}>
+                                             </lightning-button>
+                                             <lightning-button key={eachId.recIdForObject} name={eachId.recIdForObject}
+                                                data-value={eachId.recIdForObject} variant="Neutral"
+                                                label={label.REJECT_BUTTON} title={label.REJECT_BUTTON}
+                                                onclick={RejectTheRecord} disabled={blnDisableReject}>
+                                             </lightning-button>
+                                          </template>
+                                          <template if:false={isPaxplProduct}></template>
+                                          <template if:false={isPaxplProduct}>
+                                             <template if:true={blnOriginalOwnerButton}>
+                                                <lightning-button key={eachId.recIdForObject} name={eachId.recIdForObject}
+                                                   data-value={eachId.recIdForObject} variant="Neutral"
+                                                   label='Transfer to Original Approver' title='Transfer to Original Approver'
+                                                   onclick={showDelegateOriginalWindow}>
+                                                </lightning-button>
+                                             </template>
+                                             <template if:true={blnShowForwordApproval}>
+                                                <lightning-button key={eachId.recIdForObject} name={eachId.recIdForObject}
+                                                   data-value={eachId.recIdForObject} variant="Neutral"
+                                                   label='Recommend Approval' title='Recommend Approval'
+                                                   onclick={forwordApproval} disabled={blnDisableForward}>
+                                                </lightning-button>
+                                             </template>
+                                             <template if:true={blnShowOASApprovalButtons}>
+                                                <lightning-button
+                                                   data-value={eachId.recIdForObject}
+                                                   variant="Neutral"
+                                                   label="Manual Deviations"
+                                                   title="Manual Deviations"
+                                                   onclick={openManualDeviationFlow}>
+                                                </lightning-button>
+                                                <!--<lightning-button
+                                                   data-value={eachId.recIdForObject}
+                                                   variant="Neutral"
+                                                   label="Delete Manual Deviations"
+                                                   title="Delete Manual Deviations"
+                                                   onclick={openDeleteManualDeviationFlow}>
+                                             </lightning-button>-->
+                                             </template>
+                                             <template if:true={showBureauReportUploadCmp}>
+                                                <lightning-button
+                                                   label="Add Bureau Data"
+                                                   icon-name="utility:add"
+                                                   variant="brand"
+                                                   onclick={openModal}>
+                                                </lightning-button>
+                                             </template>
+                                          </template>
+                              </lightning-button-group>
+                              </template>
+                                 </div>
+                              </template>
+                           </template>
+                           </div>
+                        <!-- </template> -->
+                      <!-- <template if:true={eachId.boolSubmitter}>
+                            <lightning-button key={eachId.recIdForObject} name={eachId.recIdForObject}
+                              data-value={eachId.recIdForObject} variant="Neutral" label={label.RECALL_BUTTON}
+                              title={label.RECALL_BUTTON} onclick={recallTheRecord}
+                              class="slds-m-left_x-small buttoncls">
+                           </lightning-button> 
+                        </template> -->
+
+                     </div>
+                  </div>
+               </div>
+            </template>
+            <template if:true={showViewAllForLoanItems}>
+               <div class="slds-truncate viewAll" title="View All">
+                  <a onclick={selectViewAllForLoan}>View All</a>
+               </div>
+            </template>
+         </div>
+      </template>
+
+   <!-- SN-12726 START: Show the clicked offer action's current status below the approval buttons. -->
+   <c-salpl-generate-offer record-id={recordId}
+       onofferstatechange={handleOfferStateChange}
+       onofferrunsettled={refreshComponent}></c-salpl-generate-offer>
+   <!-- SN-12726 END -->
+
+   <!-- Full Accordion with Limits - Shows editable section on Approve -->
+   <template if:true={showDocumentUploadOption}>
+      <template if:true={isApprove}>
+         <div class="slds-m-top_medium slds-m-bottom_small slds-box">
+            <lightning-accordion active-section-name="dealerRecommendation" allow-multiple-sections-open>
+               <lightning-accordion-section name="dealerRecommendation" label="Dealer Recommendation">
+                  <c-document-upload-on-check 
+                     record-id={recordId}
+                     dealer-recomended={dealerRecommendedValue}
+                     disable-dealer-recomendation={disableDealerRecomendation}
+                     dealer-limit-info={dealerLimitInfo}
+                     existing-document-info={existingDocumentInfo}
+                     ondocumentuploaded={handleDocUpload}
+                     ondocumentremoved={handleDocRemoved}
+                     oncheckedchange={handleCheckBox}>
+                  </c-document-upload-on-check>
+               </lightning-accordion-section>
+            </lightning-accordion>
+         </div>
+      </template>
+   </template>
+
+         <template if:true={searchUser}>
+         <template if:true={blnReferredLocked}>
+            <div class="bodyClass">
+               <!--Approval CMP-->
+            <c-refer-Approval-Cmp record-id={recordId} onlookupselected={handleUser} onvalueremoved={removeValue}></c-refer-Approval-Cmp>
+            <!--Approval CMp-->
+            
+            </div>
+         </template>
+         </template>
+      
+      
+      <template if:true={showComment}>
+         <div class="bodyClass">
+            
+               <template if:true={isApprove}>
+                  <template if:true={ShowHighestApprovalComponent}>
+                     <c-assign-higher-credit-approver record-id={recordId} approval-record={wiredApprovalData} onapproverselected={handlehigherApproverSelection}>
+                     </c-assign-higher-credit-approver>
+                  </template>
+                  <template if:true={showCreditList}>
+                     <c-searchable-dropdown
+                        options-map={creditC1Users}
+                        label="Select Credit (C1) User To Proceed"
+                        placeholder="Select a user..."
+                        search-placeholder="Search user..."
+                        onoptionselect={handleCreditC1UserSelection}>
+                        </c-searchable-dropdown>
+                  </template>
+               </template>
+         </br>
+            <div class=" slds-form-element ">
+               <template if:true={boolSendBack}>
+                  <lightning-card>
+                     <div class="slds-m-around_medium">
+                        <lightning-combobox label={label.SENDBACK_REASON_LABEL} value={value}
+                              placeholder={label.SENDBACK_REASON_LABEL} options={sendBackReasonOptions}
+                           onchange={handleSendBackChange}></lightning-combobox>
+                     </div>
+                     
+                  </lightning-card>
+               </template>
+               <template if:true={boolReject}>
+                  <template if:false={isPaxplProduct}>
+                  <lightning-card>
+                     <div class="slds-m-around_medium">
+                        <lightning-combobox label={label.REJECT_REASON_LABEL} value={value}
+                              placeholder={label.REJECT_REASON_LABEL} options={rejectedReason}
+                           onchange={handleChange}></lightning-combobox>
+                     </div>
+                  </lightning-card>
+                  </template>
+               </template>
+               <template if:true={businessUnit}>
+                  <template if:false={isPaxplProduct}>
+                  <lightning-card>
+                     <div class="slds-m-around_medium">
+                        <lightning-combobox label={label.BUSINESS_UNIT_LABEL} value={value1}
+                           placeholder={label.BUSINESS_UNIT_LABEL} options={BusinessUnitValues.data.values}
+                           onchange={handleBusinessUnit}></lightning-combobox>
+                     </div>
+                  </lightning-card>
+                  </template>
+               </template>
+
+               <template if:true={showForwardLookup}>
+               <h2><b> Forward Approval </b> </h2>
+               <br>
+               <template if:true={forwardUsers}>
+                   <c-flexi-combo-box-cmp options={forwardUsers} dynamic-label="Select user to Forward" onoptionselected={handleForwardUser} ontypeahead={handleTypeahead}></c-flexi-combo-box-cmp>
+                  </template>
+               </template>
+               <template if:true={isPaxplAssignToBE}>
+                  <div class="slds-m-top_small">
+                     <lightning-input type="text" label="BE SAP Code" value={beSapCode} onchange={handleBeSapCodeChange}></lightning-input>
+                  </div>
+               </template>
+            </div>
+            <br>
+            <!-- //PL-1943 START: Keep the existing CPV control beside configured uploads. -->
+            <div class="slds-grid slds-wrap slds-gutters">
+               <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+            <!-- //PL-1943 END -->
+            <template if:true={showPqxplCpvUpload}>
+                  <div class="slds-form-element slds-m-bottom_small">
+                     <lightning-input type="file" label="Upload File" data-id="paxplCpvFile" required={isCpvFileRequired} onchange={handlePaxplFileChange}></lightning-input>
+                     <template if:true={selectedPaxplFileName}>
+                        <div class="slds-m-top_x-small slds-grid slds-grid_vertical-align-center">
+                           <span class="slds-text-body_small">Selected file: {selectedPaxplFileName}</span>
+                           <lightning-button class="slds-m-left_small" variant="neutral" label="Delete" title="Delete selected file" icon-name="utility:delete" onclick={handleRemovePaxplFile}></lightning-button>
+                        </div>
+                     </template>
+                  </div>
+            </template>
+            <!-- //PL-1943 START: Select metadata documents for upload on Submit. -->
+               </div>
+               <div class="slds-col slds-size_1-of-1 slds-medium-size_2-of-3">
+                  <template if:true={showConfiguredDocumentUpload}>
+                     <div class="slds-grid slds-wrap slds-gutters slds-m-bottom_small">
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                           <lightning-combobox label="Document Type" value={selectedConfiguredDocument}
+                              placeholder="Select a document" options={configuredDocumentOptions}
+                              disabled={configuredDocumentControlsDisabled} onchange={handleConfiguredDocumentChange}>
+                           </lightning-combobox>
+                        </div>
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                           <lightning-input type="file" label="Select File" data-id="configuredDocumentFile"
+                              disabled={configuredFileDisabled} onchange={handleConfiguredFileChange}>
+                           </lightning-input>
+                        </div>
+                     </div>
+                     <template for:each={configuredSelectedFiles} for:item="selectedFile">
+                        <div key={selectedFile.key} class="slds-m-top_x-small slds-grid slds-grid_vertical-align-center">
+                           <span class="slds-text-body_small">{selectedFile.label}: {selectedFile.fileName}</span>
+                           <lightning-button class="slds-m-left_small" variant="neutral" label="Delete"
+                              title="Delete selected file" icon-name="utility:delete" data-document-key={selectedFile.key}
+                              disabled={configuredDocumentControlsDisabled} onclick={handleRemoveConfiguredFile}>
+                           </lightning-button>
+                        </div>
+                     </template>
+                     <template if:true={isDocumentConfigLoading}>
+                        <p role="status" class="slds-m-top_x-small">Loading document status...</p>
+                     </template>
+                     <template if:true={documentConfigError}>
+                        <p role="alert" class="slds-text-color_error slds-m-top_x-small">{documentConfigError}</p>
+                     </template>
+                  </template>
+               </div>
+            </div>
+            <!-- //PL-1943 END -->
+            <div class=" slds-form-element ">
+               <h2><b> {label.COMMENT_HEADER} </b> </h2>
+               <lightning-textarea name="comment" id='comment' value={strComment} onchange={changeComment}
+                  maxlength="131000">
+               </lightning-textarea>
+            </div>
+            <div class="btn-toolbar pull-right dwnloadbutton">
+                  <lightning-button-group>
+                        <template if:false={searchUser}>
+                           <lightning-button variant="Neutral" label={label.SUBMIT_BUTTON} title="Submit For Approval"
+                              onclick={submitForApproval} disabled={isSubmited}>
+                           </lightning-button>
+                        </template>
+                        <template if:true={searchUser}>
+                           <lightning-button variant="Neutral" label={label.REFER_BUTTON} title={label.REFER_BUTTON}
+                              onclick={referralApproval}>
+                           </lightning-button>
+                        </template>
+                        <lightning-button variant="Neutral" label={label.CANCEL_BUTTON} title={label.CANCEL_BUTTON}
+                           onclick={cancelApproval}>
+                        </lightning-button>
+                        
+               </lightning-button-group>
+            </div>
+         </div>
+      </template>
+      <br />
+
+      
+
+
+      <template if:true={showError}>
+         <br />
+         <article
+            class="slds-box slds-size_1-of-3 slds-timeline__item_details slds-theme_shade slds-theme_warning slds-m-top_x-small slds-m-horizontal_xx-small slds-p-around_medium headercls1"
+            aria-hidden="false">
+            <div>
+               <p style="font-weight: bold;">{errorMsgForUI}</p>
+            </div>
+         </article>
+      </template>
+   
+   </template>
+
+   <!-- Screen Flow Modal: Create_Manual_Deviations -->
+<template if:true={showManualDeviationFlow}>
+    <section role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="manual-dev-flow" class="slds-modal slds-fade-in-open">
+        <div class="slds-modal__container">
+
+            <!-- Close Button -->
+            <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" onclick={closeManualDeviationFlow}>
+                <lightning-icon icon-name="utility:close" alternative-text="Close" title="Close" class="slds-icon-text-default" size="small"></lightning-icon>
+                <span class="slds-assistive-text">Cancel and close</span>
+            </button>
+
+            <!-- Modal Content -->
+            <div class="slds-modal__content slds-p-around_medium" id="manual-dev-flow">
+                <c-deviation-selector record-id={recordId}></c-deviation-selector>
+            </div>
+
+        </div>
+    </section>
+    <div class="slds-backdrop slds-backdrop_open" role="presentation"></div>
+</template>
+
+   <!-- Screen Flow Modal: Delete_Manual_Deviations -->
+   <template if:true={showDeleteManualDeviationFlow}>
+      <section role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="delete-manual-dev-flow" class="slds-modal slds-fade-in-open">
+         <div class="slds-modal__container">
+            <button class="slds-button slds-button_icon slds-modal__close" onclick={closeDeleteManualDeviationFlow}>
+               <lightning-icon icon-name="utility:close" alternative-text="Close" title="Close" variant="bare" size="x-small"></lightning-icon>
+               <span class="slds-assistive-text">Cancel and close</span>
+            </button>
+            <div class="slds-modal__content slds-p-around_medium" id="delete-manual-dev-flow">
+               <lightning-flow
+                  flow-api-name="Delete_Manual_Deviations"
+                  flow-input-variables={deleteManualDeviationFlowParams}
+                  onstatuschange={handleDeleteManualDeviationFlowStatus}>
+               </lightning-flow>
+            </div>
+         </div>
+      </section>
+      <div class="slds-backdrop slds-backdrop_open" role="presentation"></div>
+   </template>
+
+   <div class="buttonDiv">
+      <template if:true={blnReassignButton}>
+         <lightning-button-group>
+            <lightning-button name="reassign"
+               data-value="reassign" variant="Neutral"
+               label={label.REASSIGN_BUTTON} title={label.REASSIGN_BUTTON}
+               onclick={showReassignWindow}>
+            </lightning-button>
+         </lightning-button-group>
+      </template>
+   </div>
+</template>
+
+<!-- Dealer Recommendation Status Display (Read-only) -->
+
+ <template if:false={isApprove}>
+   
+   <!--  Shows current Dealer Recommendation status (Hidden when Approve is clicked) -->
+   <template if:true={isBFESector}>
+       <template if:true={loanAssetData}>
+            <div class="slds-m-top_small slds-m-bottom_small">
+           
+             <lightning-input variant="label-inline"
+               value={loanAssetData.Dealer_Green_Channel__c}
+               label="Dealer Green Channel"
+            readonly ></lightning-input>
+           </div>
+        </template>
+         <div class="slds-m-top_small slds-m-bottom_small">
+            <lightning-input variant="label-inline"
+               value={dealerRecommendedValue}
+               label="Is Dealer Recommended?"
+            readonly ></lightning-input>
+         </div>
+   </template>
+ </template>
+
+
+
+<c-applicant-summary-component loan-application-id={recordId} ></c-applicant-summary-component>
+<c-colending-summary-component loan-application-id={recordId} ></c-colending-summary-component>
+<br/>
+<template if:true={showProposalSummery}>
+   <template if:true={approvalWrapperData}>
+      <c-approval-proposal-summary-component str-comment={strComment} oncommentchange={handleCommentChange} approval-wrapper-data={approvalWrapperData} is-readonly={isReadonly} ondisableapprove ={handleBlnDisableApprove} >
+      </c-approval-proposal-summary-component>
+   </template>
+   </template>
+<br/>
+
+<template if:true={showHistory}>
+   <lightning-card>
+      <div class="headerClass">
+         <h2><b>Approval History</b></h2>
+      </div>
+      <br />
+      <template if:true={approvaldata}>
+
+         <div class="apptable">
+            <div class=" slds-form-element ">
+               <div class="slds-col slds-size_1-of-1" style="overflow-y: scroll;">
+                  <table class="slds-table slds-table--bordered" width="100%">
+                     <thead>
+                        <tr>
+                           <th width="10%">
+                              <div class="slds-col"><span>{label.DATE_HEADER}</span></div>
+                           </th>
+                           <th width="10%"><div class="slds-col"><span>{label.TYPE_HEADER}</span></div></th>
+                           <th width="10%"><div class="slds-col"><span>{label.STATUS_HEADER}</span></div></th>
+                           <th width="10%"> <div class="slds-col"><span>{label.ASSIGNED_BY_HEADER}</span></div></th>
+                           <th width="10%"><div class="slds-col"><span>{label.ASSIGNED_TO_HEADER}</span></div></th>
+                           <th width="60%"><div class="slds-col"><span>{label.COMMENTS_HEADER}</span></div></th>
+                        </tr>
+                     </thead>
+                     <tbody class="slds-text-body_regular">
+
+                        <template for:each={approvaldata} for:item="eachApprover">
+                           <tr key={eachApprover.strNodeId}>
+
+                              <td data-label='Date' class="slds-cell-wrap">{eachApprover.strCreatedDate}</td>
+                              <td data-label='Type' class="slds-cell-wrap">{eachApprover.strType}</td>
+                              <td data-label='Status' class="slds-cell-wrap">{eachApprover.strStatus}</td>
+                              <td data-label='Actual Approver' class="slds-cell-wrap">{eachApprover.strActualApproverName}</td>
+                              <td data-label='Assigned To' class="slds-cell-wrap">{eachApprover.strAssignedToName}</td>
+                              <td data-label='Comments' class="slds-cell-wrap" style="max-height:4em; line-height: 1.5em; overflow-y: auto; overflow-x: hidden;">
+                                 <template if:true={eachApprover.strComments}>
+                                    <p style="margin-bottom: 0.5em;"><b> {eachApprover.strActualApproverName} ({eachApprover.strFromUserLevel})</b></p>
+                                    <p style="white-space: pre-wrap; line-height: 1.5em; margin: 0;">
+                                       {eachApprover.strComments}
+                                    </p>
+                                 </template>
+                              </td>
+                           </tr>
+                        </template>
+                     </tbody>
+                  </table>
+               </div>
+            </div>
+         </div>
+         <br />
+         <template if:true={showViewAll}>
+            <div class="slds-truncate viewAll" title="View All">
+               <a onclick={selectViewAll}>View All</a>
+            </div>
+         </template>
+
+      </template>
+   </lightning-card>
+</template>
+
+<template if:true={showReassignSelecttionScreen}>
+   <c-user-selection-screen
+   record-id={recordId}
+   showspinner = {showReassignSpinner}
+   onwindowclose = {handleCloseReassign}
+   ontoaststatus = {handleToastStatus}
+   onshowspinner = {showReassginSpinner}
+   >
+   </c-user-selection-screen>
+</template>
+
+<template if:true={showDelegateReturnOriginalScreen}>
+   <c-delegate-return-original-screen
+   record-id={recordId}
+   showspinner = {showReassignSpinner}
+   onwindowclose = {handleCloseDelegateOriginal}
+   ontoaststatus = {handleToastStatus}
+   onshowspinner = {showReassginSpinner}
+   >
+   </c-delegate-return-original-screen>
+</template>
+
+ <template if:true={isModalOpen}>
+        <section role="dialog" tabindex="-1" aria-modal="true" aria-label="Add Bureau Report"
+            class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+ 
+                <!-- Modal Header -->
+                <header class="slds-modal__header">
+                    <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse"
+                        title="Close" onclick={closeModal}>
+                        <lightning-icon icon-name="utility:close" size="small"></lightning-icon>
+                        <span class="slds-assistive-text">Close</span>
+                    </button>
+                    <h2 class="slds-modal__title slds-hyphenate">Add Bureau Data</h2>
+                </header>
+ 
+                <!-- Modal Body -->
+                <div class="slds-modal__content slds-p-around_medium">
+                    <c-credit-bureau-section
+                        persona-type={personaType}
+                        application-id={recordId}
+                        onbureauvalidated={handleBureauValidated}>
+                    </c-credit-bureau-section>
+                </div>
+ 
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+
+</lightning-card>
+</template>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Age__c</fullName>
+    <description>This is age of the applicant which is calculated based on Date of Birth.</description>
+    <externalId>false</externalId>
+    <formula>IF( OR( ISPICKVAL( Entity_Type__c , &apos;Individual&apos;),(AND(ISPICKVAL( Entity_Type__c , &apos;Non-Individual&apos;), ISPICKVAL( Constitution__c , &apos;PROPFERM&apos;)))), IF(NOT(ISNULL( Date_of_Birth__c )), IF(MONTH(TODAY()) &gt; MONTH(Date_of_Birth__c), YEAR(TODAY())-YEAR(Date_of_Birth__c), IF(AND(MONTH(TODAY()) = MONTH(Date_of_Birth__c), DAY(TODAY()) &gt;= DAY(Date_of_Birth__c)), YEAR(TODAY())-YEAR(Date_of_Birth__c), (YEAR(TODAY())-YEAR(Date_of_Birth__c))-1)), NULL), IF(NOT(ISNULL( Date_of_Incorporation__c )), IF(MONTH(TODAY()) &gt; MONTH(Date_of_Incorporation__c), YEAR(TODAY())-YEAR(Date_of_Incorporation__c), IF(AND(MONTH(TODAY()) = MONTH(Date_of_Incorporation__c), DAY(TODAY()) &gt;= DAY(Date_of_Incorporation__c)), YEAR(TODAY())-YEAR(Date_of_Incorporation__c), (YEAR(TODAY())-YEAR(Date_of_Incorporation__c))-1)),NULL))</formula>
+    <label>Age</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- I hereby declare that customer is not related to any Director or Senior Management Employee of MMFSL --></help>
+    <label><!-- Declaration of Not Related to Director --></label>
+    <name>Declaration_of_Related_To_Senior_Officer__c</name>
+</CustomFieldTranslation>

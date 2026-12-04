@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sub_Vertical --></label>
+    <name>Sub_Vertical__c</name>
+    <picklistValues>
+        <masterLabel>BAU_CVLMM</masterLabel>
+        <translation><!-- BAU_CVLMM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BAU_PV</masterLabel>
+        <translation><!-- BAU_PV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BLM_Maruti</masterLabel>
+        <translation><!-- BLM_Maruti --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BLM_Non-Maruti</masterLabel>
+        <translation><!-- BLM_Non-Maruti --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FES_FDI</masterLabel>
+        <translation><!-- FES_FDI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FES_SDR</masterLabel>
+        <translation><!-- FES_SDR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOT</masterLabel>
+        <translation><!-- SOT --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

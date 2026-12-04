@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_of_Bank_statements_to_be_considered__c</fullName>
+    <description>This field is created as a part of MT-166,MT-168,MT-190</description>
+    <externalId>false</externalId>
+    <label>No. of Bank statements to be considered</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Get_Business_Hours</name>
+        <label>Get Business Hours</label>
+        <locationX>242</locationX>
+        <locationY>600</locationY>
+        <actionName>OpportunitySLACalculationHelper</actionName>
+        <actionType>apex</actionType>
+        <connector>
+            <targetReference>Update_Case_Next_Reminder_Time</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>branchId</name>
+            <value>
+                <elementReference>$Record.Loan_Application__r.Branch__c</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>branchSate</name>
+            <value>
+                <elementReference>$Record.Loan_Application__r.Branch__r.Branch_State__c</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>slaInMinutes</name>
+            <value>
+                <elementReference>reminderTimeInMinutes</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>OpportunitySLACalculationHelper</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <actionCalls>
+        <name>Post_to_Chatter</name>
+        <label>Post to Chatter</label>
+        <locationX>242</locationX>
+        <locationY>384</locationY>
+        <actionName>chatterPost</actionName>
+        <actionType>chatterPost</actionType>
+        <connector>
+            <targetReference>Get_Reminder_Hours</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>text</name>
+            <value>
+                <elementReference>posterMessage</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>subjectNameOrId</name>
+            <value>
+                <elementReference>$Record.OwnerId</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>chatterPost</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>58.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Check_Case_Status_and_Reminder_Time</name>
+        <label>Check Case Status and Reminder Time</label>
+        <locationX>374</locationX>
+        <locationY>276</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Send_Reminder</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>On Hold</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Post_to_Chatter</targetReference>
+            </connector>
+            <label>Send Reminder</label>
+        </rules>
+    </decisions>
+    <description>This flow is used  to send reminder to Case Owner when status is On Hold</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>currentDateTime</name>
+        <dataType>DateTime</dataType>
+        <expression>NOW()</expression>
+    </formulas>
+    <formulas>
+        <name>loanRecordLink</name>
+        <dataType>String</dataType>
+        <expression>LEFT({!$Api.Enterprise_Server_URL_580},FIND(&quot;/services&quot;, {!$Api.Enterprise_Server_URL_580})) +{!$Record.Loan_Application__c}</expression>
+    </formulas>
+    <formulas>
+        <name>nextReminderTime</name>
+        <dataType>DateTime</dataType>
+        <expression>{!Get_Business_Hours}</expression>
+    </formulas>
+    <formulas>
+        <name>reminderTimeInMinutes</name>
+        <dataType>Number</dataType>
+        <expression>CEILING(VALUE({!Get_Reminder_Hours.Value__c}) * 60)</expression>
+        <scale>0</scale>
+    </formulas>
+    <interviewLabel>Case : To send reminder to Case Owner when status is On Hold {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Case : To send reminder to Case Owner when status is On Hold</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Reminder_Hours</name>
+        <label>Get Reminder Hours</label>
+        <locationX>242</locationX>
+        <locationY>492</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Business_Hours</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>TVR_Case_Hold_Reminder_Hours</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>App_Constants__mdt</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Case_Next_Reminder_Time</name>
+        <label>Update Case Next Reminder Time</label>
+        <locationX>242</locationX>
+        <locationY>708</locationY>
+        <inputAssignments>
+            <field>Next_Unhold_Reminder_Time__c</field>
+            <value>
+                <elementReference>nextReminderTime</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterFormula>AND (TEXT({!$Record.Status}) = &apos;On Hold&apos;, NOT(ISNULL({!$Record.Next_Unhold_Reminder_Time__c})), {!$Record.Next_Unhold_Reminder_Time__c} &gt;= NOW(),TEXT({!$Record.Type})=&apos;TVR&apos;)</filterFormula>
+        <object>Case</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <scheduledPaths>
+            <name>Check_Next_Reminder_Time</name>
+            <connector>
+                <targetReference>Check_Case_Status_and_Reminder_Time</targetReference>
+            </connector>
+            <label>Check Next Reminder Time</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Minutes</offsetUnit>
+            <recordField>Next_Unhold_Reminder_Time__c</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>posterMessage</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>@[{!$Record.OwnerId}]
+{!$Label.TVR_Case_Hold_Reminder_Message}  - {!$Record.Loan_Application__r.Application_Id__c}
+Link to Loan Application : {!loanRecordLink}</text>
+    </textTemplates>
+</Flow>

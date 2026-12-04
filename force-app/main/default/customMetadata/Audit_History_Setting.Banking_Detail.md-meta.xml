@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Banking_Detail__c</label>
+    <protected>false</protected>
+    <values>
+        <field>Field_List__c</field>
+        <value xsi:type="xsd:string">Created</value>
+    </values>
+    <values>
+        <field>Filter_Condition__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Identifier__c</field>
+        <value xsi:type="xsd:string">Name</value>
+    </values>
+    <values>
+        <field>Relationship_Field__c</field>
+        <value xsi:type="xsd:string">Applicant__r.Loan__c</value>
+    </values>
+</CustomMetadata>

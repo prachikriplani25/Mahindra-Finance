@@ -1,0 +1,70 @@
+.modal-dialog {
+    height:600px !important;
+  }
+
+.container {
+    overflow: scroll;
+}
+.slds-modal__container {   
+    width: 80% !important;
+    max-width:80%!important;    
+}
+.container {
+    overflow: scroll;
+}
+
+.button-wrapper .btn {
+    margin-bottom:10px;
+}
+
+th, td {
+    overflow: inherit !important;
+}
+
+.slds-scrollable_y, .slds-scrollable--y {
+    -webkit-overflow-scrolling: touch;
+    max-height: 100%;
+    overflow: auto !important; 
+    overflow-y: auto;
+}
+
+.containeroverflow{
+    max-height: 100%;
+    overflow-y: auto;
+}
+
+.slds-grid{
+    float:left !important;
+    width: 1000px !important;
+    overflow-y: auto !important;
+    height: 100px !important;
+}
+
+.row-color{
+    background:lightcyan;
+}
+.errormsgcls{
+    font-weight: bold;
+   text-align: center;
+  margin-top: -17px;
+}
+
+.headercls1{
+    height: 30px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 15px;
+    margin-left: 200px;
+    text-align: center!important;
+}
+.slds-box {
+    max-height: 50px!important;
+    text-align: center!important;
+    margin-left: 101px!important;
+    margin-bottom: 20px!important;
+    margin-top: 20px!important;
+    background-color: lightgoldenrodyellow!important;
+}
+.bodyClass{
+    width:500px;
+}

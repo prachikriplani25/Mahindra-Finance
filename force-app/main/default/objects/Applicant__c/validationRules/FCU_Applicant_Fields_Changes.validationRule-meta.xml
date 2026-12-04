@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Applicant_Fields_Changes</fullName>
+    <active>true</active>
+    <description>This Validation rule is to block Update in required fields in FCU.</description>
+    <errorConditionFormula>IF(  AND(RecordType.DeveloperName==&apos;FCU_Applicant&apos;, NOT($Setup.Bypass_Validation_Rules__c.FCU_Applicant_Validation_Rules__c), OR($Profile.Name ==&apos;FCU OneApp Salesforce User&apos;, $Profile.Name ==&apos;FCU Portal User&apos;)),  OR(ISCHANGED(Constitution__c), ISCHANGED(Loan__c), ISCHANGED( Title__c ), ISCHANGED(Name), ISCHANGED(Applicant_Type__c), ISCHANGED(Consent_Language_Preference__c), ISCHANGED(Mobile_Number__c), ISCHANGED( Marital_Status__c), ISCHANGED(First_Name__c ),ISCHANGED( Last_Name__c )), false)</errorConditionFormula>
+    <errorMessage>APP-ERR01-FCU: Constitution, Loan Application, Title/Salutation, Applicant, Applicant Type, Consent Language Preference, Mobile Number, Marital Status, First Name, and Last Name fields are not allowed to be edited.</errorMessage>
+</ValidationRule>

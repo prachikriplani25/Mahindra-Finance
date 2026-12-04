@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Channel to publish latest integration status record Id to parent component</description>
+    <isExposed>true</isExposed>
+    <lightningMessageFields>
+        <description>This is the record Id that changed</description>
+        <fieldName>integrationStatusRecordId</fieldName>
+    </lightningMessageFields>
+    <masterLabel>PublishLatestIntegrationStatusId</masterLabel>
+</LightningMessageChannel>

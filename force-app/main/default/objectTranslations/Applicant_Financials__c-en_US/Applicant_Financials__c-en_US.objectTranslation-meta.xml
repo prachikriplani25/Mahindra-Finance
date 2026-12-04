@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Applicant Financials</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Applicant Financials</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Applicant Financial Sendback Fields --></label>
+        <name>Applicant_Financial_Sendback_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Applicant Financilas field set --></label>
+        <name>Applicant_Financilas_field_set</name>
+    </fieldSets>
+    <layouts>
+        <layout>Applicant Financials Layout</layout>
+        <sections>
+            <label><!-- Bank Details --></label>
+            <section>Bank Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- ITR Details --></label>
+            <section>ITR Details</section>
+        </sections>
+        <sections>
+            <label><!-- ITR Details(For Salaried) --></label>
+            <section>ITR Details(For Salaried)</section>
+        </sections>
+        <sections>
+            <label><!-- ITR Details(For Self Employed Business) --></label>
+            <section>ITR Details(For Self Employed Business)</section>
+        </sections>
+        <sections>
+            <label><!-- Income Details --></label>
+            <section>Income Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>CPC Applicant Financials Layout</layout>
+        <sections>
+            <label><!-- Bank Details --></label>
+            <section>Bank Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- ITR Details for accessing  Income Tax Department portal --></label>
+            <section>ITR Details for accessing  Income Tax Department portal</section>
+        </sections>
+        <sections>
+            <label><!-- Income Details --></label>
+            <section>Income Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Applicant Financials Layout</layout>
+        <sections>
+            <label><!-- Bank Details --></label>
+            <section>Bank Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Details --></label>
+            <section>Details</section>
+        </sections>
+        <sections>
+            <label><!-- Income Details --></label>
+            <section>Income Details</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- This record type is created for FCU OneApp --></description>
+        <label><!-- FCU Applicant Financials --></label>
+        <name>FCU_Applicant_Financials</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This is added as part of PL-153 --></description>
+        <label><!-- PL Applicant Financials --></label>
+        <name>PL_Applicant_Financials</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is used for udaan application --></description>
+        <label><!-- Applicant Financials --></label>
+        <name>V_Applicant_Financials</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- APF-ERR-01 : If Type of Income Proof = Account Aggregator then AA Consent on Applicant Financials cannot be No --></errorMessage>
+        <name>AA_Consent_Mandatory</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: Applicant Field is not allowed to be edited --></errorMessage>
+        <name>FCU_Applicant_Financials_Fields_Changes</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This case has been sent back by RCU, please stop processing of this application --></errorMessage>
+        <name>Prevent_CPC_Activity_on_FCU_SendBack</name>
+    </validationRules>
+</CustomObjectTranslation>

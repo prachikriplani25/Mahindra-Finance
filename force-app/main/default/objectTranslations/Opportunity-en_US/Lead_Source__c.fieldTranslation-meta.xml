@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Lead Source --></label>
+    <name>Lead_Source__c</name>
+    <picklistValues>
+        <masterLabel>BRANCH</masterLabel>
+        <translation><!-- BRANCH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BROKER</masterLabel>
+        <translation><!-- BROKER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BUSINESS DIRECT</masterLabel>
+        <translation><!-- BUSINESS DIRECT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DEALER</masterLabel>
+        <translation><!-- DEALER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DIRECT MARKETING</masterLabel>
+        <translation><!-- DIRECT MARKETING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MFCWL</masterLabel>
+        <translation><!-- MFCWL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMART BRANCH</masterLabel>
+        <translation><!-- SMART BRANCH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Super App</masterLabel>
+        <translation><!-- Super App --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Super App - Web</masterLabel>
+        <translation><!-- Super App - Web --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,29 @@
+<template>
+      <div class="slds-box slds-theme_default">
+        <lightning-card title= {title} icon-name={iconName}>
+            <div class="slds-p-bottom_x-small">
+                <template if:true={showSpinner}>
+                    <lightning-spinner alternative-text="Loading" size="small"></lightning-spinner>
+                </template>
+                <template if:false={hasRecords}>
+                    <div style="width:100%" class="slds-theme_error slds-theme_alert-texture">
+                        <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small">No data to display !</div> 
+                    </div>
+                  </template>
+                <template if:true={hasRecords}>
+                    <div class="dataTable slds-scrollable_y">
+                    <lightning-datatable class="related-list slds-max-medium-table_stacked"
+                                        columns={columns}
+                                        data={records}
+                                        key-field="Id"
+                                        onsave={handleSave}
+                                        draft-values={draftValues}
+                                        hide-checkbox-column="true"
+                                        resize-column-disabled="true">
+                    </lightning-datatable>   
+                    </div>
+            </template>
+            </div>
+       </lightning-card>
+      </div>
+</template>

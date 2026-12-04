@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Bank Branch Master --></label>
+    <name>Bank_Branch_Master__c</name>
+    <relationshipLabel><!-- Banking Details --></relationshipLabel>
+</CustomFieldTranslation>

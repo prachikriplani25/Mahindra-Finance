@@ -1,0 +1,157 @@
+<!--
+  @description       : 
+  @author            : Gutha Yashwanth
+  @group             : 
+  @last modified on  : 02-05-2024
+  @last modified by  : Gutha Yashwanth
+-->
+<template>
+  <lightning-card
+          variant="narrow"
+          icon-name="standard:opportunity">
+    <h1 slot="title">Asset Inspection</h1>
+    
+    <div style="width:95%;padding-left:20px;">
+      <div class="slds-box1" style="border: 1px solid #ccc;Background-color:#D6F0FF;padding: 5px;">
+        <div class="row">
+            <div class="column1">
+              <b>Asset Inspection</b>
+            </div>
+            <div class="column2">
+              <b>Completed</b>
+            </div>
+          </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Asset_Name}
+          </div>
+          <div class="column2">
+            {assetName}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Mfg_Year_Month}
+          </div>
+          <div class="column2">
+            {mfgYearAndMonth}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Vehicle_Registration_Number}
+          </div>
+          <div class="column2">
+            {vehicleRegistrationNumber}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Engine_Number}
+          </div>
+          <div class="column2">
+            {engineNumber}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Chassis_Number}
+          </div>
+          <div class="column2">
+            {chassisNumber}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Serial_Number}
+          </div>
+          <div class="column2">
+            {serialNumber}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Meter_Reading}
+          </div>
+          <div class="column2">
+            {meterReading}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Tyre_Condition}
+          </div>
+          <div class="column2">
+            {tyreCondition}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Body_Condition}
+          </div>
+          <div class="column2">
+            {bodyCondition}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Colour}
+          </div>
+          <div class="column2">
+            {colour}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Installation_Completed}
+          </div>
+          <div class="column2">
+            {installationCompleted}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.Inspection_Date}
+          </div>
+          <div class="column2">
+            {inspectionDate}
+          </div>
+        </div>
+      </div>
+      <div class="slds-box">
+        <div class="row">
+          <div class="column1">
+            {label.MMFSL_Executive_Name}
+          </div>
+          <div class="column2">
+            {mmfslExecutiveName}
+          </div>
+        </div>
+      </div>
+    </div>
+  </lightning-card>
+</template>

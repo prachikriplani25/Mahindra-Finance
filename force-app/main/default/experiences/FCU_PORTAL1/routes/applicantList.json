@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "4a2320dd-eb51-4801-8621-0e4854be97e3",
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "configurationTags" : [ ],
+  "devName" : "Applicant_List__c",
+  "id" : "1cc5d412-d0a4-4401-969a-be62e9e21ffb",
+  "label" : "Applicant List",
+  "objectApiName" : "Applicant__c",
+  "routeType" : "list-a04",
+  "type" : "route",
+  "urlPrefix" : "applicant"
+}

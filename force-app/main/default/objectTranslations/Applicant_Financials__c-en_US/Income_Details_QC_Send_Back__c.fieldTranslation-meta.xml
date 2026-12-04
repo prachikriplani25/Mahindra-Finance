@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Income Details QC Send Back --></label>
+    <name>Income_Details_QC_Send_Back__c</name>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Average Salary</masterLabel>
+        <translation><!-- Average Salary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Declared Annual Gross Income</masterLabel>
+        <translation><!-- Declared Annual Gross Income --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No of Salary Slip/Certificate</masterLabel>
+        <translation><!-- No of Salary Slip/Certificate --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

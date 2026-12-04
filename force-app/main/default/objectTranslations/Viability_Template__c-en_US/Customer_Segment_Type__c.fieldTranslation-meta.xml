@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Customer Segment/Type --></label>
+    <name>Customer_Segment_Type__c</name>
+    <picklistValues>
+        <masterLabel>Agriculture</masterLabel>
+        <translation><!-- Agriculture --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business</masterLabel>
+        <translation><!-- Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Earn &amp; Pay</masterLabel>
+        <translation><!-- Earn &amp; Pay --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non Individual/Corporate</masterLabel>
+        <translation><!-- Non Individual/Corporate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Individual Corporate</masterLabel>
+        <translation><!-- Non-Individual Corporate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Profile</masterLabel>
+        <translation><!-- Other Profile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salaried</masterLabel>
+        <translation><!-- Salaried --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self Employed - Business</masterLabel>
+        <translation><!-- Self Employed - Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self Employed - Professional</masterLabel>
+        <translation><!-- Self Employed - Professional --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self Employed Professional</masterLabel>
+        <translation><!-- Self Employed Professional --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

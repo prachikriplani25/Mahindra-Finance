@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Type of the task, value should be same as Task object type field value --></help>
+    <label><!-- Task Type --></label>
+    <name>Task_Type__c</name>
+    <picklistValues>
+        <masterLabel>Disbursement Entry Review</masterLabel>
+        <translation><!-- Disbursement Entry Review --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Sanction CPC Review</masterLabel>
+        <translation><!-- Post Sanction CPC Review --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pre-DO CPC Verification</masterLabel>
+        <translation><!-- Pre-DO CPC Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Probable Match Review</masterLabel>
+        <translation><!-- Probable Match Review --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TVR Review</masterLabel>
+        <translation><!-- TVR Review --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

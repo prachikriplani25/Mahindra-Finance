@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Valuation &amp; Insurance QC Send Back --></label>
+    <name>Valuation_Insurance_QC_Send_Back__c</name>
+    <picklistValues>
+        <masterLabel>Add on funding</masterLabel>
+        <translation><!-- Add on funding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chassis Number</masterLabel>
+        <translation><!-- Chassis Number --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engine Number</masterLabel>
+        <translation><!-- Engine Number --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance Company Name</masterLabel>
+        <translation><!-- Insurance Company Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance Policy Number</masterLabel>
+        <translation><!-- Insurance Policy Number --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance declared value</masterLabel>
+        <translation><!-- Insurance declared value --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance in the name of</masterLabel>
+        <translation><!-- Insurance in the name of --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MMFSL endorsement in Insurance</masterLabel>
+        <translation><!-- MMFSL endorsement in Insurance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Number of Ownership</masterLabel>
+        <translation><!-- Number of Ownership --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Policy End date</masterLabel>
+        <translation><!-- Policy End date --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Premium</masterLabel>
+        <translation><!-- Premium --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registration Number</masterLabel>
+        <translation><!-- Registration Number --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

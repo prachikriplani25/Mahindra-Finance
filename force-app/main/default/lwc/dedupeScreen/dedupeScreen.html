@@ -1,0 +1,213 @@
+<!--
+  @description       : 
+  @author            : ChangeMeIn@UserSettingsUnder.SFDoc
+  @group             : 
+  @last modified on  : 11-16-2026
+  @last modified by  : ChangeMeIn@UserSettingsUnder.SFDoc
+-->
+<template>
+  <template if:true={isError}>
+    <div class="slds-box slds-theme_shade slds-theme_alert-texture">
+        <div class="slds-text-heading_large slds-text-align_center slds-text-color_error">Something went wrong. Please refresh the browser.</div> 
+        <div class="slds-align_absolute-center">Error Description: {error}</div> 
+    </div>
+</template>
+<template if:false={isError}>
+  <template if:true={isEmpty}>
+    <div class="slds-theme_shade slds-theme_alert-texture">
+        <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small slds-text-heading_small">{noCaseOrDedupeMsg}</div> 
+    </div>
+  </template> 
+  <template if:false={isEmpty}>
+  <lightning-card icon-name="standard:opportunity">
+        <h1 slot="title">Dedupe Screen: <a href={newPageUrl} >{newPagename}</a></h1>
+        <div slot="actions" lwc:if={showAction}>
+                <!--Button Group Up and Down-->
+              <lightning-button-group>
+                <lightning-button lwc:if={showSendBack} label="Send Back" variant="destructive" onclick={sendbackLoanApplication} class="sendback" disabled={disableSendBack}></lightning-button>
+                <lightning-button label="Proceed" variant="brand" onclick={proceedWithLoanApplication} class="procced" disabled={disableProceed}></lightning-button>
+              </lightning-button-group>
+			   </div> 
+         <template if:true={isNoDedupeFound}>
+          <div class="slds-theme_shade slds-theme_alert-texture">
+              <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small slds-text-heading_small">{noCaseOrDedupeMsg}</div> 
+          </div>
+          <!-- PL-2010 : remark input hidden for BOT PL -->
+          <template lwc:if={showCPCRemarksInput}>
+          <div class="slds-size_12-of-12 slds-chat-listitem slds-chat-listitem_outbound">
+                <div class="slds-size_12-of-12 slds-chat-message">
+                  <div class="slds-size_12-of-12 slds-chat-message__body slds-p-left_medium slds-p-right_medium">
+                    <div class="slds-chat-message__meta slds-text-align_left slds-p-bottom_xx-small" aria-label="Enter CPC Remarks :">Enter CPC Remarks :</div>
+                    <lightning-textarea class="slds-size_12-of-12 slds-form-element noDedupeCPCRemarks" variant="label-hidden" onchange={updateDisableFlags} data-id={noDedupesendBackApplicant} name={noDedupesendBackApplicant} value={noDedupeRemarkValue} required message-when-value-missing="CPC Remarks is required when no dedupe records are found." lwc:if={showAction}></lightning-textarea>
+                    <lightning-textarea class="slds-size_12-of-12 slds-form-element " variant="label-hidden" onchange={updateDisableFlags} data-id={noDedupesendBackApplicant} name={noDedupesendBackApplicant} value={noDedupeRemarkValue} lwc:else disabled></lightning-textarea>
+                  </div>  
+                </div>
+            </div>
+          </template>
+                        
+        </template>   
+       <template if:false={isNoDedupeFound}>
+        <div class="slds-border_bottom slds-border_right slds-border_left slds-border_top slds-m-left_medium slds-m-right_medium slds-m-bottom_medium">
+              <div class="slds-m-left_medium slds-m-right_medium slds-m-bottom_medium">
+              
+                <lightning-accordion active-section-name={activeSectionName} allow-multiple-sections-open>
+                  <template for:each={dataToDisplay} for:item="applicantRecord">
+                        <lightning-accordion-section key={applicantRecord.applicantRecordId} label={applicantRecord.applicantName} name={applicantRecord.applicantId} class="slds-m-top_medium --slds-c-accordion-summary-color-background --slds-c-accordion-heading-font-size --slds-c-accordion-sizing-border  --slds-c-accordion-color-border  --slds-c-accordion-section-spacing-block-start slds-size_12-of-12">
+                    <!-- Applicant Details -->
+                    <div class="slds-m-left_medium slds-m-right_medium slds-m-bottom_medium slds-m-top_large">
+                        <div class="slds-section slds-is-open slds-box slds-p-around_none slds-m-bottom_medium" data-id="applicantDetails">
+                          <h3 class="slds-section__title">
+                              <button type="button" aria-controls="Applicant Details" class="slds-button slds-section__title-action" data-buttonid="applicantDetails"
+                                  onclick={toggleSection}>
+                                  <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                                      class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                                  <span class="slds-truncate" title="Applicant Details">Applicant Details</span>
+                              </button>
+                          </h3>
+                          <div class="slds-section__content">
+                              <c-related-data-table-view sobject-api-name="Applicant__c" 
+                              record-id={recordId}
+                              field-set-name="Applicant_Fields_for_DedupeScreen"
+                              related-field-api-name="Loan__c"
+                              filter-conditions={applicantRecord.filterConditionForApplicant}></c-related-data-table-view>
+                          </div>
+                      </div>
+                      <div class="slds-m-bottom_large"></div>
+                      <!-- Dedupe Match Result Details -->
+                        <div class="slds-section slds-is-open slds-box slds-p-around_none slds-m-bottom_medium" data-id="dedupeDetails">
+                          <h3 class="slds-section__title">
+                              <button type="button" aria-controls="Dedupe Match Results" class="slds-button slds-section__title-action" data-buttonid="dedupeDetails"
+                                  onclick={toggleSection}>
+                                  <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                                      class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                                  <span class="slds-truncate">Dedupe Match Results ({applicantRecord.dedupeRecordCount})</span>
+                              </button>
+                          </h3>
+                          <div class="slds-section__content">
+                            <div class="dedupe-table-scroll">
+                              <lightning-datatable key-field="Id" data={applicantRecord.dedupeRecords} columns={columns} hide-checkbox-column="true" column-widths-mode="fixed" onrowaction={handleRowActions} onsave={handleCpcDedupeSave}></lightning-datatable>
+                            </div>
+                          </div>
+                      </div>
+                      <div class="slds-m-bottom_large"></div>
+                    <!-- Address Details -->
+                        <template if:true={applicantRecord.showAddress}>
+                        
+                            <div class="slds-section slds-is-open slds-box slds-p-around_none slds-m-bottom_medium" data-id="addressDetails">
+                              <h3 class="slds-section__title">
+                                  <button type="button" aria-controls="Address Details" class="slds-button slds-section__title-action" data-buttonid="addressDetails"
+                                      onclick={toggleSection}>
+                                      <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                                          class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                                      <span class="slds-truncate" title="Address Details">Address Details for UCIC : {currentDedupeRecordUCICForAddress}</span>
+                                  </button>
+                              </h3>
+                              <div class="slds-section__content">
+                                <c-address-data-table de-dupe-rec-id={currentDedupeRecordIdForAddress}></c-address-data-table>
+                              </div>
+                          </div>
+                        
+                        </template>
+                        <div class="slds-m-bottom_large"></div>
+                        <!-- Dedupe Contract Details -->
+                        <template if:true={applicantRecord.showContracts}>
+                          
+                            <div class="slds-section slds-is-open slds-box slds-p-around_none slds-m-bottom_medium" data-id="contractDetails">
+                              <h3 class="slds-section__title">
+                                  <button type="button" aria-controls="Dedupe Contract Details" class="slds-button slds-section__title-action" data-buttonid="contractDetails"
+                                      onclick={toggleSection}>
+                                      <lightning-icon icon-name="utility:switch" alternative-text="button icon" size="x-small"
+                                          class="slds-section__title-action-icon slds-button__icon_left"></lightning-icon>
+                                      <span class="slds-truncate" title="Dedupe Contract Details">Dedupe Contract Details for UCIC : {currentDedupeRecordUCICForContract}</span>
+                                  </button>
+                              </h3>
+                              <div class="slds-section__content">
+                                <c-contract-table ucic={currentDedupeRecordUCICForContract} applicant={applicantRecord.applicantRecordId}></c-contract-table>
+                              </div>
+                          </div>
+                        </template>
+                
+                        <div class="slds-size_12-of-12 slds-p-horizontal_medium">
+                          <!-- <template if:true={applicantRecord.remarksListPresent}-->
+                            <section role="log" class="slds-chat slds-size_12-of-12" >
+                              <ul class="slds-chat-list" >
+                              <template for:each={applicantRecord.remarksList} for:item="remark">
+                            
+                              <template lwc:if={remark.isRemarkByBE}> 
+                                <li class="slds-chat-listitem slds-chat-listitem_inbound" key={remark.remarksText}>
+                                  <div class="slds-chat-message slds-m-left_large" >
+                                    <div class="slds-chat-message__body">
+                                      <div class="slds-chat-message__text slds-chat-message__text_inbound">
+                                        <span>{remark.remarksText}</span>
+                                      </div>
+                                      <template lwc:if={remark.dateTimeRemarks}> 
+                                          <div class="slds-chat-message__meta" aria-label="said Business Executive at 4:59 PM">Business Executive • {remark.dateTimeRemarks}</div>
+                                      </template>
+                                      <template lwc:else>
+                                          <div class="slds-chat-message__meta" aria-label="said Business Executive at 4:59 PM">Business Executive</div>
+                                      </template>
+                                    </div>
+                                  </div>
+                                </li>
+                              </template>
+                              <template lwc:else>
+                                <li class="slds-chat-listitem slds-chat-listitem_outbound" key={remark.remarksText}>
+                                  <div class="slds-chat-message slds-p-left_medium" >
+                                    <div class="slds-chat-message__body">
+                                      <div class="slds-chat-message__text slds-chat-message__text_outbound-agent">
+                                        <span>{remark.remarksText}</span>
+                                      </div>
+                                      <template lwc:if={remark.dateTimeRemarks}>
+                                        <div class="slds-chat-message__meta" aria-label="said CPC Executive at 4:59 PM">CPC Executive • {remark.dateTimeRemarks}</div>
+                                      </template>
+                                      <template lwc:else>
+                                        <div class="slds-chat-message__meta" aria-label="said CPC Executive at 4:59 PM">CPC Executive</div>
+                                      </template>
+                                    </div>
+                                  </div>
+                                </li>
+                                </template>
+                              
+                          </template>
+                        </ul>
+                        <!-- PL-2010 : remark input hidden for BOT PL -->
+                          <template lwc:if={showCPCRemarksInput}>
+                          <div class="slds-size_12-of-12 slds-chat-listitem slds-chat-listitem_outbound">
+                              <div class="slds-size_12-of-12 slds-chat-message">
+                                <div class="slds-size_12-of-12 slds-chat-message__body">
+                                  <div class="slds-chat-message__meta slds-text-align_left slds-p-bottom_xx-small" aria-label="Enter CPC Remarks :">Enter CPC Remarks :</div>
+                                  <lightning-textarea class="slds-size_12-of-12 slds-form-element" variant="label-hidden" onchange={updateDisableFlags} data-id={applicantRecord.applicantRecordId} name={applicantRecord.applicantRecordId} lwc:if={showAction}>{applicantRecord.currentCPCRemarks}</lightning-textarea>
+                                  <lightning-textarea class="slds-size_12-of-12 slds-form-element" variant="label-hidden" onchange={updateDisableFlags} data-id={applicantRecord.applicantRecordId} name={applicantRecord.applicantRecordId} lwc:else disabled>{applicantRecord.currentCPCRemarks}</lightning-textarea>
+                                </div>
+                              </div>
+                          </div>
+                          </template>
+                                
+                            </section>
+                          </div>
+                      </div>
+                    </lightning-accordion-section>
+        
+                  </template>
+                </lightning-accordion>
+              </div>
+        </div>
+       </template>
+<footer class="slds-card__footer">
+   <div class="slds-clearfix">
+  <div class="slds-float_right slds-var-m-top_large" lwc:if={showAction}>
+      <!--Button Group Up and Down-->
+              <lightning-button-group>
+                <lightning-button lwc:if={showSendBack} label="Send Back" variant="destructive" onclick={sendbackLoanApplication} class="sendback" disabled={disableSendBack}></lightning-button>
+                <lightning-button label="Proceed" variant="brand" onclick={proceedWithLoanApplication} class="procced" disabled={disableProceed}></lightning-button>
+              </lightning-button-group>
+        
+  </div>
+</div>
+  </footer>
+
+
+  </lightning-card>
+</template>
+  </template>
+</template>

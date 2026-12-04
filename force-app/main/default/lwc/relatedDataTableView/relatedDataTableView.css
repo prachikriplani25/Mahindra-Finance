@@ -1,0 +1,10 @@
+.div-border{
+    border-left:1px solid #dddbda;
+    border-right:1px solid #dddbda;
+    border-top:1px solid #dddbda;
+}
+
+.card-style{
+    margin :0px;
+    padding :0px;
+}

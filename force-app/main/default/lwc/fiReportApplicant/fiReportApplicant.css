@@ -1,0 +1,64 @@
+.outerDiv{
+  margin:5%;
+}
+
+.innerTable{
+  margin:2%;
+  border-spacing: 0px 4px;
+}
+.innerDiv{
+  Font-weight:Bold; 
+  color:#0b0a0aa2; 
+  margin:1%;
+}
+.erroDiv{
+  Font-weight:Bold; 
+  color:#0b0a0aa2; 
+  margin:5%;
+  font-size:15px;
+}
+table {
+  border-collapse: collapse;
+  text-align: center;
+  width:90%;
+}
+
+table td {
+  
+  width: 27px;
+  height: 30px;
+  padding-left: 10px;
+  padding-top: 10px;
+  padding-Bottom: 10px;
+}
+table th {
+  height: 30px;
+  padding-left: 10px;
+  padding-top: 10px;
+  padding-Bottom: 10px;
+}
+
+table td:first-of-type{
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+table td:last-of-type{
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+.tdleft{
+  font-weight:bold;
+  width:30% !important;
+}
+tr{
+  margin:10px;
+  border: 1px  #ECECEC solid;
+}
+.lastDiv{
+  display: block;
+}
+.mainTabContent {
+  border-bottom: 3px solid var(--lwc-brandPrimary, rgba(248, 96, 96, 1));
+}

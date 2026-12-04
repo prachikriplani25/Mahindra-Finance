@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Loan Purpose --></label>
+    <name>Loan_Purpose__c</name>
+    <picklistValues>
+        <masterLabel>Education</masterLabel>
+        <translation><!-- Education --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Medical Treatment</masterLabel>
+        <translation><!-- Medical Treatment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Personal Need</masterLabel>
+        <translation><!-- Other Personal Need --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Purchase of Property</masterLabel>
+        <translation><!-- Purchase of Property --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Renovation/Repairs</masterLabel>
+        <translation><!-- Renovation/Repairs --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

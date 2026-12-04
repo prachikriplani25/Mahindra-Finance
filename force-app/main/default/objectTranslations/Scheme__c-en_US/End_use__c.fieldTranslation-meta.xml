@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- End use --></label>
+    <name>End_use__c</name>
+    <picklistValues>
+        <masterLabel>Personal and Commercial use</masterLabel>
+        <translation><!-- Personal and Commercial use --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

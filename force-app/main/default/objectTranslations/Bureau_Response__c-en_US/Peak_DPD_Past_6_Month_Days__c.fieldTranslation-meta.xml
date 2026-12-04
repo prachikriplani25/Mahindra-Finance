@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Peak DPD Past 6 Month (Days) --></label>
+    <name>Peak_DPD_Past_6_Month_Days__c</name>
+</CustomFieldTranslation>

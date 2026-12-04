@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Enter Child Relationship Name of the Object with &quot;__r&quot; ex: Applicants__r --></help>
+    <label><!-- Child Relationship Name of Object --></label>
+    <name>Child_Relationship_Name_of_Object__c</name>
+</CustomFieldTranslation>

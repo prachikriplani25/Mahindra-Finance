@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Residence_Ownership_Is_Mandatory</fullName>
+    <active>true</active>
+    <description>Ownership is mandatory if address type is other than Work</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Address_Validation_Rules__c),
+ TEXT(Address_Type__c)!=&apos;Work&apos;,
+ISBLANK(TEXT(Ownership__c))
+)</errorConditionFormula>
+    <errorMessage>ADD-ERR-10 : Ownership is mandatory If address type is other than Work</errorMessage>
+</ValidationRule>

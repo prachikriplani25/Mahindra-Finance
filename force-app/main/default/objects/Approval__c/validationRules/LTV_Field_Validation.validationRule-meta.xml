@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LTV_Field_Validation</fullName>
+    <active>false</active>
+    <description>LTV should be between 1 to 100</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Approval_Validation_Rules__c),
+OR(
+Approved_LTV__c &lt; 0.01,
+Approved_LTV__c &gt; 1,
+
+Offered_LTV__c &lt; 0.01,
+Offered_LTV__c &gt; 1,
+
+Requested_LTV__c &lt; 0.01,
+Requested_LTV__c &gt; 1
+)
+)</errorConditionFormula>
+    <errorMessage>APPR-ERR-02 : LTV should be between 1 to 100</errorMessage>
+</ValidationRule>

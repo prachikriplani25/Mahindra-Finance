@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field holds the Final Credit Approving authority level after comparing the levels as per deviations and CAD limit. --></help>
+    <label><!-- Final Credit Approving Authority Level --></label>
+    <name>Highest_Credit_Approving_Authority_Level__c</name>
+    <picklistValues>
+        <masterLabel>C1</masterLabel>
+        <translation><!-- C1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C2</masterLabel>
+        <translation><!-- C2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C3</masterLabel>
+        <translation><!-- C3 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C4</masterLabel>
+        <translation><!-- C4 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C5</masterLabel>
+        <translation><!-- C5 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C6</masterLabel>
+        <translation><!-- C6 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C7</masterLabel>
+        <translation><!-- C7 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C8</masterLabel>
+        <translation><!-- C8 --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

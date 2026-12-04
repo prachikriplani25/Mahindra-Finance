@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Banking Detail</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Banking Details</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Banking details sendback Fields --></label>
+        <name>Banking_details_sendback_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Disbursement Banking Fields --></label>
+        <name>Disbursement_Banking_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- fields to display on Applicant detail --></label>
+        <name>fields_to_display_on_Applicant_detail</name>
+    </fieldSets>
+    <layouts>
+        <layout>Banking Detail Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Mandate Details --></label>
+            <section>Mandate Details</section>
+        </sections>
+        <sections>
+            <label><!-- Penny Drop Details --></label>
+            <section>Penny Drop Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>CPC Banking Detail Layout</layout>
+        <sections>
+            <label><!-- Banking Details --></label>
+            <section>Banking Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Mandate Details --></label>
+            <section>Mandate Details</section>
+        </sections>
+        <sections>
+            <label><!-- Penny Drop Details --></label>
+            <section>Penny Drop Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Banking Detail Layout</layout>
+        <sections>
+            <label><!-- AI Details --></label>
+            <section>AI Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- This record type is created for FCU One App --></description>
+        <label><!-- FCU Banking Detail --></label>
+        <name>FCU_Banking_Detail</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is used for udaan application --></description>
+        <label><!-- Banking Detail --></label>
+        <name>V_Banking_Detail</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- BD-ERR-1 : These Fields are uneditable Account Holder Name, Bank Name, Account Type, Account Number, Bank Details For, Applicant, IFSC Code --></errorMessage>
+        <name>Banking_Details_Uneditable_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: Applicant Field is not allowed to be edited. --></errorMessage>
+        <name>FCU_Banking_Detail_Fields_Changes</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- BD-ERR-3 :  Account Holders Name , Account Number , Account type , Bank Name , IFSC Code and Bank Branch Master are mandatory fields --></errorMessage>
+        <name>FOS_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This case has been sent back by RCU, please stop processing of this application. --></errorMessage>
+        <name>Prevent_CPC_Activity_on_FCU_SendBack</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- BD-ERR-2 :  Send Back and CPC Remarks Fields can only be edited in Post-Sanction Stage --></errorMessage>
+        <name>Restrict_User_to_Edit_PostSanction_field</name>
+    </validationRules>
+</CustomObjectTranslation>

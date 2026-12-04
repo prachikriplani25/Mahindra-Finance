@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Banks</fullName>
+    <active>true</active>
+    <description>This is to denote the banks</description>
+    <label>Banks</label>
+    <picklistValues>
+        <picklist>Approval_Status__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submitted</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Bank_Name__c</picklist>
+        <values>
+            <fullName>A U Housing Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AXIS BANK LTD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AXIS Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aadhar Housing Finance Private Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aditya Birla Housing Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Akme Star Housing Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aptus Value Housing Finance India Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aspire Home Finance Corporation Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BANK OF MAHARASHTRA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bank of India</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CITI Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Can Fin Homes Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Capital First Home Finance Private Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cent Bank Home Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DHFL Vysya Housing Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DMI Housing Finance Private Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dewan Housing Finance Corporation Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Edelweiss Housing Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Equitas Housing Finance Private Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FEDERAL Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GIC Housing Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GRUH Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HBN Housing Finance Ltd</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HDFC Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HSBC Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Habitat Micro Build India Housing Finance Company Private Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Home First Finance Company India Private Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Housing Development Finance Corporation Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Housing and Urban Development Corporation Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ICICI Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ICICI Home Finance Company Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IDBI Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>INDIAN BANK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>INDUSIND Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ind Bank Housing Ltd</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>India Home Loans Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>India Infoline Housing Finance Limited %28IIHFL%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>India Shelter Finance Corporation Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indiabulls Housing Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KARNATAKA Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kerala Housing Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>L%26T Housing Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LIC Housing Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MAS Rural Housing and Mortgage Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Magma Housing Finance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mahindra Rural Housing Finance Ltd</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mamta Housing Finance Company Private Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manappuram Home Finance P Ltd</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manipal Housing Finance Syndicate Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mentor India Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Micro Housing Finance Corporation Ltd%2E %28MHFCL%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Muthoot Homefin %28India%29 Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Muthoot Housing Finance Company Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>National Trust Housing Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Habitat Housing Finance and Development Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>North East Region Housing Finance Company Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oneapp Default Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Orange City Housing Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PNB Housing Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PUNJAB NATIONAL BANK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Panthoibi Housing Finance Company Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RAAS Housing Finance %28India%29 Private Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>REPCO Home Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reliance Home Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Religare Housing Development Finance Corporation Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SCB Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SEWA Grih Rin Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SRG Housing Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>STATE BANK OF INDIA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saral Home Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shriram Housing Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shubham Housing Development Finance Company Private Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sundaram BNP Paribas Home Finance Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swagat Housing Finance Company Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swarna Pragati Housing Micro Finance Private Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tata Capital Housing Finance Limited%28TCHFL%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>USB Housing Finance Corporation Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VIVA Home Finance Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vastu Housing Finance Corporation Ltd%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YES Bank</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

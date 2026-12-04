@@ -1,0 +1,18 @@
+.outerDiv{
+    margin:10px;
+  }
+  .container{
+    width: 70%;
+    margin: auto;
+  }
+  .innerDiv{
+    Font-weight:Bold; 
+    color:#0b0a0aa2; 
+    margin:1%;
+  }
+  .erroDiv{
+    Font-weight:Bold; 
+    color:#0b0a0aa2; 
+    margin:5%;
+    font-size:15px;
+  }

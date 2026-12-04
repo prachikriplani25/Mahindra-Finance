@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Basic_Customer_Profile_QC_SendBack__c</fullName>
+    <description>This field is Created as part of UDBTEY-1860.This field will have send back picklist values for Primary Details Section.</description>
+    <label>Basic Customer Profile QC Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agreed With CPC</fullName>
+                <default>false</default>
+                <label>Agreed With CPC</label>
+            </value>
+            <value>
+                <fullName>Customer_Segment__c</fullName>
+                <default>false</default>
+                <label>Customer Segment/Type</label>
+            </value>
+            <value>
+                <fullName>Employment_Type__c</fullName>
+                <default>false</default>
+                <label>Employment Type</label>
+            </value>
+            <value>
+                <fullName>Mahindra_Staff__c</fullName>
+                <default>false</default>
+                <label>Mahindra Staff?</label>
+            </value>
+            <value>
+                <fullName>Employee_Code__c</fullName>
+                <default>false</default>
+                <label>Employee Code</label>
+            </value>
+            <value>
+                <fullName>Business_Stability__c</fullName>
+                <default>false</default>
+                <label>Business Stability</label>
+            </value>
+            <value>
+                <fullName>Income_Proof_Availability_del__c</fullName>
+                <default>false</default>
+                <label>Income Proof Availability</label>
+            </value>
+            <value>
+                <fullName>Declared_Annual_Gross_Income__c</fullName>
+                <default>false</default>
+                <label>Declared Annual Gross Income</label>
+            </value>
+            <value>
+                <fullName>Declared_Annual_Gross_Obligations__c</fullName>
+                <default>false</default>
+                <label>Declared Annual Gross Obligations</label>
+            </value>
+            <value>
+                <fullName>Fleet_Details__c</fullName>
+                <default>false</default>
+                <label>Fleet Details</label>
+            </value>
+            <value>
+                <fullName>Nature_of_Business__c</fullName>
+                <default>false</default>
+                <label>Nature of Business</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

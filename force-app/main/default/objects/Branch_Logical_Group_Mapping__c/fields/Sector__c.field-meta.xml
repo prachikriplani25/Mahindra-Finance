@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sector__c</fullName>
+    <description>This field signifies the industry or sector in a regional setup.</description>
+    <label>Vertical/Sector</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BAU</fullName>
+                <default>false</default>
+                <label>BAU</label>
+            </value>
+            <value>
+                <fullName>BLM</fullName>
+                <default>false</default>
+                <label>BLM</label>
+            </value>
+            <value>
+                <fullName>SOT</fullName>
+                <default>false</default>
+                <label>SOT</label>
+            </value>
+            <value>
+                <fullName>All</fullName>
+                <default>false</default>
+                <label>All</label>
+            </value>
+            <value>
+                <fullName>BCV</fullName>
+                <default>false</default>
+                <label>BCV</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

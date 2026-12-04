@@ -1,0 +1,9 @@
+.buttonDiv{
+    display:flex;
+    justify-content:center;
+    margin-bottom:0.5rem;
+}
+.button_last {
+    padding-inline: 6px ;
+    width: auto;
+}

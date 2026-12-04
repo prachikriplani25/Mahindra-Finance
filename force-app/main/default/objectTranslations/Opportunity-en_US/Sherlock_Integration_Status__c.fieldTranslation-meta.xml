@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sherlock Integration Status --></label>
+    <name>Sherlock_Integration_Status__c</name>
+    <picklistValues>
+        <masterLabel>Not Started</masterLabel>
+        <translation><!-- Not Started --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sherlock API Error</masterLabel>
+        <translation><!-- Sherlock API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sherlock Internal API Error</masterLabel>
+        <translation><!-- Sherlock Internal API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sherlock Internal API Success</masterLabel>
+        <translation><!-- Sherlock Internal API Success --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sherlock Issue API Error</masterLabel>
+        <translation><!-- Sherlock Issue API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sherlock Issue API Success</masterLabel>
+        <translation><!-- Sherlock Issue API Success --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

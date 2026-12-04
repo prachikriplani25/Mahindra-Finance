@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Withdraw/Rejection Reason --></label>
+    <name>Withdraw_Rejection_Reason__c</name>
+    <picklistValues>
+        <masterLabel>ABB norms not met</masterLabel>
+        <translation><!-- ABB norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AML Match found</masterLabel>
+        <translation><!-- AML Match found --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Age less than min criteria</masterLabel>
+        <translation><!-- Age less than min criteria --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Age more than max criteria</masterLabel>
+        <translation><!-- Age more than max criteria --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Age norms not met</masterLabel>
+        <translation><!-- Age norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Already Finance by other Bank/NBFC/FI</masterLabel>
+        <translation><!-- Already Finance by other Bank/NBFC/FI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any DPD &gt; 15 on existing MMFSL loan</masterLabel>
+        <translation><!-- Any DPD &gt; 15 on existing MMFSL loan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any DPD &gt; 30 on existing MMFSL loan</masterLabel>
+        <translation><!-- Any DPD &gt; 30 on existing MMFSL loan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any active parallel loan from MMFSL</masterLabel>
+        <translation><!-- Any active parallel loan from MMFSL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any other reason</masterLabel>
+        <translation><!-- Any other reason --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any overdue should not be more than 5000</masterLabel>
+        <translation><!-- Any overdue should not be more than 5000 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset in Poor Condition</masterLabel>
+        <translation><!-- Asset in Poor Condition --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset norms not met</masterLabel>
+        <translation><!-- Asset norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Automatically withdrawn after 60 days</masterLabel>
+        <translation><!-- Automatically withdrawn after 60 days --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banking norms not met</masterLabel>
+        <translation><!-- Banking norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Borrower is Non Individual entity</masterLabel>
+        <translation><!-- Borrower is Non Individual entity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Borrower is under Notice Period/PIP</masterLabel>
+        <translation><!-- Borrower is under Notice Period/PIP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bureau Enquiries more than norms</masterLabel>
+        <translation><!-- Bureau Enquiries more than norms --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bureau Vintage less than 12 months</masterLabel>
+        <translation><!-- Bureau Vintage less than 12 months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bureau norms not met</masterLabel>
+        <translation><!-- Bureau norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bureau profile with more than 4 enquires</masterLabel>
+        <translation><!-- Bureau profile with more than 4 enquires --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CC overdue should not be more than 5000</masterLabel>
+        <translation><!-- CC overdue should not be more than 5000 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CPV Negative</masterLabel>
+        <translation><!-- CPV Negative --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Case withdrawn due to negative cluster</masterLabel>
+        <translation><!-- Case withdrawn due to negative cluster --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Change in address</masterLabel>
+        <translation><!-- Change in address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Change of Business Unit</masterLabel>
+        <translation><!-- Change of Business Unit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contract Employees not allowed</masterLabel>
+        <translation><!-- Contract Employees not allowed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Credit card overdue should not be more than 5000</masterLabel>
+        <translation><!-- Credit card overdue should not be more than 5000 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Credit score norms not met</masterLabel>
+        <translation><!-- Credit score norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Current FOIR is more than limit assigned as per policy</masterLabel>
+        <translation><!-- Current FOIR is more than limit assigned as per policy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Current salary statement</masterLabel>
+        <translation><!-- Current salary statement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer not available for tele PD</masterLabel>
+        <translation><!-- Customer not available for tele PD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer not interested</masterLabel>
+        <translation><!-- Customer not interested --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dedupe NPA matched</masterLabel>
+        <translation><!-- Dedupe NPA matched --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dedupe match negative</masterLabel>
+        <translation><!-- Dedupe match negative --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Down payment/Margin Money Issue</masterLabel>
+        <translation><!-- Down payment/Margin Money Issue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Duplicate lead</masterLabel>
+        <translation><!-- Duplicate lead --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Eligibility norm not met</masterLabel>
+        <translation><!-- Eligibility norm not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FI negative</masterLabel>
+        <translation><!-- FI negative --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fraud/fake Documents</masterLabel>
+        <translation><!-- Fraud/fake Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>If loan offer amount is less than 50000</masterLabel>
+        <translation><!-- If loan offer amount is less than 50000 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income norms not met</masterLabel>
+        <translation><!-- Income norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Interest rate is high</masterLabel>
+        <translation><!-- Interest rate is high --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Internal Loan Written off / Settled</masterLabel>
+        <translation><!-- Internal Loan Written off / Settled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Inward, outward and EMI bounce in the latest  one months</masterLabel>
+        <translation><!-- Inward, outward and EMI bounce in the latest  one months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LTV norms not met</masterLabel>
+        <translation><!-- LTV norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Last loan taken should not be between 0 &amp; 90 days &gt; 20000</masterLabel>
+        <translation><!-- Last loan taken should not be between 0 &amp; 90 days &gt; 20000 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Live loan DPD greater than 15 or 60 in last 6 or 12 months respective then reject</masterLabel>
+        <translation><!-- Live loan DPD greater than 15 or 60 in last 6 or 12 months respective then reject --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan having dpd greater than 0 in last 12 months</masterLabel>
+        <translation><!-- Loan having dpd greater than 0 in last 12 months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan having dpd greater than 90 in last 24 months off us</masterLabel>
+        <translation><!-- Loan having dpd greater than 90 in last 24 months off us --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loans having RST/WO/SETTLED/SOLD/PURCHASED in last 12 months</masterLabel>
+        <translation><!-- Loans having RST/WO/SETTLED/SOLD/PURCHASED in last 12 months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loans having RST/WO/SETTLED/SOLD/PURCHASED in last 24 months</masterLabel>
+        <translation><!-- Loans having RST/WO/SETTLED/SOLD/PURCHASED in last 24 months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loans having SMA/SUB/DBT/LSS in last 12 months</masterLabel>
+        <translation><!-- Loans having SMA/SUB/DBT/LSS in last 12 months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loans having SMA/SUB/DBT/LSS in last 24 months</masterLabel>
+        <translation><!-- Loans having SMA/SUB/DBT/LSS in last 24 months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lost to competition</masterLabel>
+        <translation><!-- Lost to competition --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MMFSL Repayment norms not met</masterLabel>
+        <translation><!-- MMFSL Repayment norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manipulated Asset documents</masterLabel>
+        <translation><!-- Manipulated Asset documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manipulated Income documents</masterLabel>
+        <translation><!-- Manipulated Income documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manipulated KYC documents</masterLabel>
+        <translation><!-- Manipulated KYC documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manipulated business documents</masterLabel>
+        <translation><!-- Manipulated business documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manipulated property documents</masterLabel>
+        <translation><!-- Manipulated property documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Max DPD for Active loans should not be more than 0</masterLabel>
+        <translation><!-- Max DPD for Active loans should not be more than 0 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Max DPD for Active loans should not be more than 1</masterLabel>
+        <translation><!-- Max DPD for Active loans should not be more than 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Max DPD for Credit Card should not be &gt; 15</masterLabel>
+        <translation><!-- Max DPD for Credit Card should not be &gt; 15 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Max DPD for Credit Card should not be &gt; 30</masterLabel>
+        <translation><!-- Max DPD for Credit Card should not be &gt; 30 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Minimum Bureau Score</masterLabel>
+        <translation><!-- Minimum Bureau Score --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Minimum Income &lt; than 20000</masterLabel>
+        <translation><!-- Minimum Income &lt; than 20000 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monthly Income should be more than 20000</masterLabel>
+        <translation><!-- Monthly Income should be more than 20000 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>More than 2 instances of DPD &gt; 7 and &lt; 15 on existing MMFSL loan</masterLabel>
+        <translation><!-- More than 2 instances of DPD &gt; 7 and &lt; 15 on existing MMFSL loan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NTC Customers not allowed</masterLabel>
+        <translation><!-- NTC Customers not allowed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Name mismatch in HRMS and Application</masterLabel>
+        <translation><!-- Name mismatch in HRMS and Application --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Need Higher Loan Amount</masterLabel>
+        <translation><!-- Need Higher Loan Amount --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Negative Area</masterLabel>
+        <translation><!-- Negative Area --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Negative pin codes</masterLabel>
+        <translation><!-- Negative pin codes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Offer found</masterLabel>
+        <translation><!-- No Offer found --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Tradelines data present with bureau when cust is ETC</masterLabel>
+        <translation><!-- No Tradelines data present with bureau when cust is ETC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No eligibility in any program</masterLabel>
+        <translation><!-- No eligibility in any program --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not doable (negative area/ unserviceable area)</masterLabel>
+        <translation><!-- Not doable (negative area/ unserviceable area) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not eligible/poor bureau track</masterLabel>
+        <translation><!-- Not eligible/poor bureau track --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not more than 3 loans taken in last 12 months</masterLabel>
+        <translation><!-- Not more than 3 loans taken in last 12 months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not posted in India Employees not allowed</masterLabel>
+        <translation><!-- Not posted in India Employees not allowed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not satisfied with ROI</masterLabel>
+        <translation><!-- Not satisfied with ROI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PIP Flag Employees not allowed</masterLabel>
+        <translation><!-- PIP Flag Employees not allowed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Policy Norms not met</masterLabel>
+        <translation><!-- Policy Norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Postpone the plan</masterLabel>
+        <translation><!-- Postpone the plan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Process with market Place platform</masterLabel>
+        <translation><!-- Process with market Place platform --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU Negative/ Hunter/Sherlock Negative match</masterLabel>
+        <translation><!-- RCU Negative/ Hunter/Sherlock Negative match --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repayment norms not met</masterLabel>
+        <translation><!-- Repayment norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary data for permanent employee is less than 6 months</masterLabel>
+        <translation><!-- Salary data for permanent employee is less than 6 months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary data for probation employee is less than 3 months</masterLabel>
+        <translation><!-- Salary data for probation employee is less than 3 months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stability norms not met</masterLabel>
+        <translation><!-- Stability norms not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Suit Filed or wilfil default should not be more than 0</masterLabel>
+        <translation><!-- Suit Filed or wilfil default should not be more than 0 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Suspicious Profile</masterLabel>
+        <translation><!-- Suspicious Profile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TVR Negative</masterLabel>
+        <translation><!-- TVR Negative --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tele PD / Agency PD Negative</masterLabel>
+        <translation><!-- Tele PD / Agency PD Negative --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Third party usage confirmed in verification/TVR</masterLabel>
+        <translation><!-- Third party usage confirmed in verification/TVR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vehicle availability issue</masterLabel>
+        <translation><!-- Vehicle availability issue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vehicle delivery Postponed/Cancelled</masterLabel>
+        <translation><!-- Vehicle delivery Postponed/Cancelled --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

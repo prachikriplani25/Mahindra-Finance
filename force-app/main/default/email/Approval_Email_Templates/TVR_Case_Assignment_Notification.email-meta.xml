@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>60.0</apiVersion>
+    <available>true</available>
+    <description>Email Template for TVR case assignment notification to branch operations users</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>TVR Case Assignment Notification</name>
+    <style>none</style>
+    <subject>TVR Case Assignment - {!relatedTo.Application_Id__c}</subject>
+    <type>visualforce</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

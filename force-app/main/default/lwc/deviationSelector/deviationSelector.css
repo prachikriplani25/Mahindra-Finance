@@ -1,0 +1,476 @@
+/* ============================================================
+   Manual Deviation Selector — LWC CSS
+   Shadow-DOM safe: targets only custom class names we own.
+   lightning-datatable internals are left to SLDS defaults.
+   ============================================================ */
+
+:host {
+    display: block;
+}
+
+/* ── Card Shell ── */
+.mds-card {
+    background: #ffffff;
+    border: 1px solid #dde3ed;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,.07), 0 1px 3px rgba(0,0,0,.04);
+    font-family: 'Salesforce Sans', Arial, sans-serif;
+
+    /* Flex column: header+search fixed, table scrolls, footer pinned */
+    display: flex;
+    flex-direction: column;
+    max-height: 80vh;
+    min-height: 0;
+}
+
+/* ── Card Header ── */
+.mds-card__header {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .875rem 1.25rem;
+    background: #ffffff;
+    border-bottom: 1px solid #dde3ed;
+}
+
+.mds-card__header-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #0176d3 0%, #014486 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.mds-card__title {
+    font-size: .9375rem;
+    font-weight: 700;
+    color: #1a2638;
+    letter-spacing: -.01em;
+    margin: 0;
+}
+
+/* ── Search Section ── */
+.mds-search-section {
+    background: #f0f3f8;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid #dde3ed;
+}
+
+.mds-search-wrap {
+    position: relative;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: .375rem;
+}
+
+.mds-search-label {
+    font-size: .75rem;
+    font-weight: 600;
+    color: #5a6a80;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    order: -1;
+}
+
+.mds-search-icon {
+    position: absolute;
+    left: .7rem;
+    bottom: .65rem;
+    width: 14px;
+    height: 14px;
+    color: #9aaabb;
+    pointer-events: none;
+}
+
+.mds-search-input {
+    height: 38px;
+    padding: 0 .875rem 0 2.2rem;
+    border: 1px solid #dde3ed;
+    border-radius: 6px;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: .875rem;
+    color: #1a2638;
+    box-shadow: 0 1px 4px rgba(0,0,0,.05);
+    transition: border-color .15s, box-shadow .15s;
+    outline: none;
+    width: 100%;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.mds-search-input:focus {
+    border-color: #0176d3;
+    box-shadow: 0 0 0 3px rgba(1,118,211,.15);
+}
+
+.mds-search-input::placeholder {
+    color: #9aaabb;
+}
+
+/* ── Table Section ── */
+.mds-table-section {
+    background: #f0f3f8;
+    padding: 1rem 1.25rem 1.25rem;
+    /* calc: 80vh total - ~70px header - ~80px search - ~54px footer */
+    height: calc(80vh - 204px);
+    min-height: 200px;    /* safety floor so it never collapses */
+    overflow-y: auto;
+}
+
+.mds-table-wrap {
+    background: #ffffff;
+    border: 1px solid #dde3ed;
+    border-radius: 10px;
+    overflow-x: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,.06);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+}
+
+/* Styled scrollbar — Webkit (Chrome, Safari, new Edge) */
+.mds-table-wrap::-webkit-scrollbar {
+    width: 6px;
+}
+
+.mds-table-wrap::-webkit-scrollbar-track {
+    background: #f0f3f8;
+    border-radius: 0 10px 10px 0;
+}
+
+.mds-table-wrap::-webkit-scrollbar-thumb {
+    background: #c0cad8;
+    border-radius: 6px;
+}
+
+.mds-table-wrap::-webkit-scrollbar-thumb:hover {
+    background: #0176d3;
+}
+
+/* Firefox scrollbar */
+.mds-table-wrap {
+    scrollbar-width: thin;
+    scrollbar-color: #c0cad8 #f0f3f8;
+}
+
+/* ── Footer — always visible, never pushed off screen ── */
+.mds-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .75rem 1.25rem;
+    background: linear-gradient(135deg, #f8f9fb 0%, #ffffff 100%);
+    border-top: 1px solid #dde3ed;
+    min-height: 54px;
+    flex-wrap: wrap;
+    gap: .5rem;
+    flex-shrink: 0;       /* never compress or scroll away */
+}
+
+.mds-footer__meta {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+}
+
+.mds-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.5rem;
+    height: 1.5rem;
+    padding: 0 .45rem;
+    background: #0176d3;
+    color: #ffffff;
+    border-radius: 2rem;
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .02em;
+    line-height: 1;
+}
+
+.mds-footer__selected-label {
+    font-size: .8125rem;
+    font-weight: 600;
+    color: #1a2638;
+}
+
+.mds-footer__dot {
+    display: inline-block;
+    width: 3px;
+    height: 3px;
+    background: #9aaabb;
+    border-radius: 50%;
+}
+
+.mds-footer__total {
+    font-size: .8125rem;
+    color: #5a6a80;
+}
+
+.mds-footer__actions {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+/* ── Custom Buttons ── */
+.mds-btn {
+    height: 34px;
+    padding: 0 1.1rem;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: .8125rem;
+    font-weight: 600;
+    letter-spacing: .02em;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease, opacity .15s;
+    outline: none;
+    white-space: nowrap;
+}
+
+.mds-btn:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* Primary action — Add to Opportunity */
+.mds-btn--brand {
+    background: #0176d3;
+    color: #ffffff;
+}
+
+.mds-btn--brand:not(:disabled):hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(1,118,211,.38);
+}
+
+.mds-btn--brand:not(:disabled):active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* Neutral action — Update Remarks */
+.mds-btn--neutral {
+    background: #ffffff;
+    color: #0176d3;
+    border: 1px solid #0176d3;
+}
+
+.mds-btn--neutral:not(:disabled):hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(1,118,211,.2);
+    background: #f0f7ff;
+}
+
+.mds-btn--neutral:not(:disabled):active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* Mixed action — Add some + Remove some simultaneously */
+.mds-btn--mixed {
+    background: #0e7a6e;
+    color: #ffffff;
+}
+
+.mds-btn--mixed:not(:disabled):hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(14,122,110,.35);
+}
+
+.mds-btn--mixed:not(:disabled):active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* Destructive action — Remove */
+.mds-btn--destructive {
+    background: #c23934;
+    color: #ffffff;
+}
+
+.mds-btn--destructive:not(:disabled):hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(194,57,52,.35);
+}
+
+.mds-btn--destructive:not(:disabled):active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* ── Remarks Edit Modal ── */
+
+.mds-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .4);
+    z-index: 8000;
+}
+
+.mds-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 8001;
+    width: min(680px, 90vw);
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.25), 0 4px 16px rgba(0,0,0,.12);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    font-family: 'Salesforce Sans', Arial, sans-serif;
+}
+
+.mds-modal__header {
+    display: flex;
+    align-items: center;
+    gap: .625rem;
+    padding: 1rem 1.25rem;
+    background: #f0f3f8;
+    border-bottom: 1px solid #dde3ed;
+    flex-shrink: 0;
+}
+
+.mds-modal__header-icon {
+    --lwc-colorTextIconDefault: #0176d3;
+    flex-shrink: 0;
+}
+
+.mds-modal__title {
+    flex: 1;
+    font-size: .9375rem;
+    font-weight: 700;
+    color: #1a2638;
+    margin: 0;
+    letter-spacing: -.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mds-modal__close {
+    width: 28px;
+    height: 28px;
+    border: none;
+    background: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5a6a80;
+    flex-shrink: 0;
+    transition: background .15s;
+}
+
+.mds-modal__close:hover {
+    background: #dde3ed;
+}
+
+.mds-modal__body {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+/* Make lightning-textarea fill the modal width and give it enough height */
+.mds-lightning-textarea {
+    width: 100%;
+}
+
+.mds-lightning-textarea textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.mds-textarea-label {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    font-size: .8125rem;
+    font-weight: 700;
+    color: #3e3e3c;
+    letter-spacing: .02em;
+    text-transform: uppercase;
+}
+
+.mds-textarea-label__hint {
+    font-size: .75rem;
+    font-weight: 400;
+    color: #9aaabb;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+/* Character counter */
+.mds-char-count {
+    font-size: .75rem;
+    font-weight: 600;
+    color: #5a6a80;
+    text-align: right;
+    transition: color .2s;
+}
+
+.mds-char-count__remaining {
+    font-weight: 400;
+    color: #9aaabb;
+}
+
+/* Turns red when < 100 chars remain */
+.mds-char-count--warning {
+    color: #c23934;
+}
+
+.mds-char-count--warning .mds-char-count__remaining {
+    color: #c23934;
+}
+
+.mds-modal__footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: .625rem;
+    padding: .875rem 1.25rem;
+    background: #f8f9fb;
+    border-top: 1px solid #dde3ed;
+    flex-shrink: 0;
+}
+
+/* ── Already-added row highlight ── */
+/* cellAttributes.class applies to the div inside each <td>.              */
+/* With Salesforce synthetic shadow this selector reaches into datatable. */
+.row-already-added {
+    background-color: #edf7ee !important;  /* light green fill */
+}
+
+/* ── Error Banner ── */
+.error-banner {
+    display: flex;
+    align-items: center;
+    gap: .625rem;
+    padding: .875rem 1.125rem;
+    background: #fff5f5;
+    border-left: 4px solid #c23934;
+    border-radius: 6px;
+    margin: .75rem;
+}
+
+.error-text {
+    color: #8a1a17;
+    font-size: .8125rem;
+    font-weight: 500;
+}

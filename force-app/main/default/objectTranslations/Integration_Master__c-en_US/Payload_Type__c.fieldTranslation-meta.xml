@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Payload Type --></label>
+    <name>Payload_Type__c</name>
+    <picklistValues>
+        <masterLabel>Common Callout Event</masterLabel>
+        <translation><!-- Common Callout Event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Common Large Payload Event</masterLabel>
+        <translation><!-- Common Large Payload Event --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

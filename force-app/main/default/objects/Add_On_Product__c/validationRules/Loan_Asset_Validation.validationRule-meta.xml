@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Asset_Validation</fullName>
+    <active>true</active>
+    <description>This validation rule is created to make sure Loan Asset is mandatory for Other record Type</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Add_On_Product_Validation_Rules__c),
+ISBLANK(Loan_Asset__c),
+RecordType.DeveloperName = &apos;Other&apos;
+)</errorConditionFormula>
+    <errorMessage>PR-ERR-04 : Loan Asset is mandatory for Add-On Product for Type as &apos;Other&apos;</errorMessage>
+</ValidationRule>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Address_Type__c</fullName>
+    <description>This field is created as part of LMS Implementation. This field denotes the type of address of applicant</description>
+    <label>Address Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Current</fullName>
+                <default>false</default>
+                <label>Current</label>
+            </value>
+            <value>
+                <fullName>Permanent</fullName>
+                <default>false</default>
+                <label>Permanent</label>
+            </value>
+            <value>
+                <fullName>Work</fullName>
+                <default>false</default>
+                <label>Work</label>
+            </value>
+            <value>
+                <fullName>Registered Office Address</fullName>
+                <default>false</default>
+                <label>Registered Office Address</label>
+            </value>
+            <value>
+                <fullName>Communication Address</fullName>
+                <default>false</default>
+                <label>Communication Address</label>
+            </value>
+            <value>
+                <fullName>Office Address</fullName>
+                <default>false</default>
+                <label>Office Address</label>
+            </value>
+            <value>
+                <fullName>Principal Place of Business</fullName>
+                <default>false</default>
+                <label>Principal Place of Business</label>
+            </value>
+            <value>
+                <fullName>Permanent Address</fullName>
+                <default>false</default>
+                <label>Permanent Address</label>
+            </value>
+            <value>
+                <fullName>KYC Address</fullName>
+                <default>false</default>
+                <label>KYC Address</label>
+            </value>
+            <value>
+                <fullName>Other Address</fullName>
+                <default>false</default>
+                <label>Other Address</label>
+            </value>
+            <value>
+                <fullName>Business Address</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Business Address</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

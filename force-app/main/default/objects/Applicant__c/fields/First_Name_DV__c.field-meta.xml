@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>First_Name_DV__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is used to identify if the First Name is Digitally Verified.
+Used For: PV, Sole Proprietor</description>
+    <label>First Name DV</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

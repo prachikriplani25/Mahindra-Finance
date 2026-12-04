@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Branch Logical Group Mapping</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Branch Logical Group Mappings</value>
+    </caseValues>
+    <layouts>
+        <layout>Branch Logical Group Mapping Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Branch . Activity Type and Sector is required --></errorMessage>
+        <name>Branch_Required</name>
+    </validationRules>
+</CustomObjectTranslation>

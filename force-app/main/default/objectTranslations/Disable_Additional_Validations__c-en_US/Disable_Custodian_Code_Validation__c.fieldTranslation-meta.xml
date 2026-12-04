@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Disable Custodian Code Validation --></label>
+    <name>Disable_Custodian_Code_Validation__c</name>
+</CustomFieldTranslation>

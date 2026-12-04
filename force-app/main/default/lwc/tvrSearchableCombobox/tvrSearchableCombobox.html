@@ -1,0 +1,127 @@
+<template>
+    <div class="slds-form-element">
+        <label class="slds-form-element__label" for={inputId}>
+            <template if:true={required}>
+                <span class="slds-required">*</span>
+            </template>
+            {label}
+        </label>
+        
+        <div class="slds-form-element__control">
+            <div class="slds-combobox_container">
+                <div class={comboboxClass} role="combobox" aria-expanded={isOpen} aria-haspopup="listbox">
+                    
+                    <!-- Search Input -->
+                    <div class="slds-combobox__form-element slds-input-has-icon slds-input-has-icon_right">
+                        <input 
+                            id={inputId}
+                            class="slds-input slds-combobox__input"
+                            type="text"
+                            placeholder={placeholder}
+                            value={displayValue}
+                            aria-autocomplete="list"
+                            aria-describedby={helpTextId}
+                            role="textbox"
+                            oninput={handleInput}
+                            onfocus={handleFocus}
+                            onblur={handleBlur}
+                            onkeydown={handleKeyDown}
+                        />
+                        
+                        <!-- Search Icon -->
+                        <span class="slds-icon_container slds-icon-utility-search slds-input__icon slds-input__icon_right">
+                            <template if:true={isLoading}>
+                                <lightning-spinner alternative-text="Searching..." size="x-small"></lightning-spinner>
+                            </template>
+                            <template if:false={isLoading}>
+                                <lightning-icon 
+                                    icon-name="utility:search" 
+                                    size="x-small"
+                                    alternative-text="Search">
+                                </lightning-icon>
+                            </template>
+                        </span>
+                    </div>
+                    
+                    <!-- Dropdown Results -->
+                    <template if:true={showDropdown}>
+                        <div class="slds-dropdown slds-dropdown_length-5 slds-dropdown_fluid" role="listbox">
+                            <ul class="slds-listbox slds-listbox_vertical" role="presentation">
+                                
+                                <!-- Loading State -->
+                                <template if:true={isLoading}>
+                                    <li role="presentation" class="slds-listbox__item">
+                                        <div class="slds-media slds-listbox__option slds-listbox__option_plain slds-media_center">
+                                            <span class="slds-media__figure">
+                                                <lightning-spinner alternative-text="Loading..." size="x-small"></lightning-spinner>
+                                            </span>
+                                            <span class="slds-media__body">
+                                                <span class="slds-truncate">Loading users...</span>
+                                            </span>
+                                        </div>
+                                    </li>
+                                </template>
+                                
+                                <!-- No Results -->
+                                <template if:true={showNoResults}>
+                                    <li role="presentation" class="slds-listbox__item">
+                                        <div class="slds-media slds-listbox__option slds-listbox__option_plain slds-media_center">
+                                            <span class="slds-media__figure">
+                                                <lightning-icon icon-name="utility:info" size="x-small"></lightning-icon>
+                                            </span>
+                                            <span class="slds-media__body">
+                                                <span class="slds-truncate">{noResultsMessage}</span>
+                                            </span>
+                                        </div>
+                                    </li>
+                                </template>
+                                
+                                <!-- Options List -->
+                                <template for:each={filteredOptions} for:item="option" for:index="index">
+                                    <li key={option.value} role="presentation" class="slds-listbox__item">
+                                        <div class={option.cssClass}
+                                             role="option"
+                                             data-value={option.value}
+                                             data-index={index}
+                                             onclick={handleOptionClick}
+                                             onmouseenter={handleOptionHover}>
+                                            
+                                            <span class="slds-media__figure">
+                                                <lightning-icon icon-name="standard:user" size="x-small"></lightning-icon>
+                                            </span>
+                                            
+                                            <span class="slds-media__body">
+                                                <span class="slds-listbox__option-text slds-listbox__option-text_entity">
+                                                    {option.label}
+                                                </span>
+                                                <template if:true={option.description}>
+                                                    <span class="slds-listbox__option-meta slds-listbox__option-meta_entity">
+                                                        {option.description}
+                                                    </span>
+                                                </template>
+                                            </span>
+                                        </div>
+                                    </li>
+                                </template>
+                            </ul>
+                        </div>
+                    </template>
+                </div>
+            </div>
+            
+            <!-- Help Text -->
+            <template if:true={fieldLevelHelp}>
+                <div id={helpTextId} class="slds-form-element__help">
+                    {fieldLevelHelp}
+                </div>
+            </template>
+            
+            <!-- Error Message -->
+            <template if:true={errorMessage}>
+                <div class="slds-form-element__help slds-form-element__help_text-color-error">
+                    {errorMessage}
+                </div>
+            </template>
+        </div>
+    </div>
+</template>

@@ -1,0 +1,32 @@
+<template>
+
+        <lightning-button variant={variant}
+           label={label}
+           title={label}
+           onclick={openModalBox}
+           class="slds-m-left_x-small"></lightning-button>
+      
+        <template if:true={showPopup}>
+           <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+              <div class="slds-modal__container">
+    
+                 <header class="slds-modal__header">
+                    
+                        <template if:false={job}><h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">New Job</h2></template>
+                        <template if:true={job}><h2 id="modal-heading-02" class="slds-text-heading_medium slds-hyphenate">Update Job</h2></template>
+                </header>
+    
+                <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                    <!--Component to update/create new job-->
+                     <c-delete-jobs job={job}></c-delete-jobs>
+                 </div>
+    
+                 <footer class="slds-modal__footer">
+                    <button class="slds-button slds-button_neutral" onclick={closeModalBox}>Cancel</button>
+                 </footer>
+              </div>
+           </section>
+           <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+      
+     </template>

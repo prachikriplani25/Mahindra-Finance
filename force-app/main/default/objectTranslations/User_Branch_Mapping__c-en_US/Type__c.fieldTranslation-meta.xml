@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type --></label>
+    <name>Type__c</name>
+    <picklistValues>
+        <masterLabel>Area Business Manager</masterLabel>
+        <translation><!-- Area Business Manager --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Credit Manager</masterLabel>
+        <translation><!-- Credit Manager --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Divisional Manager</masterLabel>
+        <translation><!-- Divisional Manager --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Executives</masterLabel>
+        <translation><!-- FCU Executives --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Manager</masterLabel>
+        <translation><!-- FCU Manager --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>User Branch Right</masterLabel>
+        <translation><!-- User Branch Right --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

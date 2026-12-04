@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <description>This action is used to delete the Applicant and its child records when marked as Inactice</description>
+        <name>Delete_Inactive_Applicant_and_its_child_records</name>
+        <label>Delete Inactive Applicant and its child records</label>
+        <locationX>50</locationX>
+        <locationY>731</locationY>
+        <actionName>DeleteApplicantRelatedObjectsInvocable</actionName>
+        <actionType>apex</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>inputVariables</name>
+            <value>
+                <elementReference>$Record</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>DeleteApplicantRelatedObjectsInvocable</nameSegment>
+    </actionCalls>
+    <apiVersion>57.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Check_Applicant_Active_Status</name>
+        <label>Check Applicant Active Status</label>
+        <locationX>182</locationX>
+        <locationY>623</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Applicant_Inactive</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Is_Active__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Applicant_Type__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Applicant</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Delete_Inactive_Applicant_and_its_child_records</targetReference>
+            </connector>
+            <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+            <label>Applicant Inactive</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Applicant_Type</name>
+        <label>Check Applicant Type</label>
+        <locationX>182</locationX>
+        <locationY>323</locationY>
+        <defaultConnector>
+            <targetReference>Check_Applicant_Active_Status</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Applicant_Type_Applicant</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Applicant_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Applicant</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Primary_Applicant_on_Loan_Application</targetReference>
+            </connector>
+            <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+            <label>Applicant Type = Applicant</label>
+        </rules>
+    </decisions>
+    <description>This flow is created to send updates to a related record</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>ApplicantName</name>
+        <dataType>String</dataType>
+        <expression>LEFT(({!$Record.First_Name__c} + &apos; &apos; + {!$Record.Middle_Name__c} + &apos; &apos; + {!$Record.Last_Name__c}),80)</expression>
+    </formulas>
+    <formulas>
+        <name>RTName</name>
+        <dataType>String</dataType>
+        <expression>IF(ISPICKVAL({!$Record.Applicant_Type__c}, &apos;Applicant&apos;), &apos;Applicant&apos;,
+IF(ISPICKVAL({!$Record.Applicant_Type__c}, &apos;Co-Applicant&apos;), &apos;Co-Applicant&apos;,
+IF(ISPICKVAL({!$Record.Applicant_Type__c}, &apos;Guarantor&apos;), &apos;Guarantor&apos;, &apos;Reference&apos;
+)))</expression>
+    </formulas>
+    <interviewLabel>Applicant Flow {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Applicant Flow</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Primary_Applicant_on_Loan_Application</name>
+        <label>Update Primary Applicant on Loan Application</label>
+        <locationX>50</locationX>
+        <locationY>431</locationY>
+        <connector>
+            <targetReference>Check_Applicant_Active_Status</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Loan__r.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Primary_Applicant__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Opportunity</object>
+    </recordUpdates>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Applicant_Type</targetReference>
+        </connector>
+        <object>Applicant__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>varRecordTypeId</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

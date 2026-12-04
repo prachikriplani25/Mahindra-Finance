@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Branch_Code__c</fullName>
+    <description>BCIF Branch Code - Used for CRN creation interface
+Joshna, 19 Apr - Post discussion with BSG updated length to 255 as these branch codes will be converted using MDB to required length</description>
+    <encryptionScheme>None</encryptionScheme>
+    <externalId>false</externalId>
+    <inlineHelpText>BCIF Branch Code - Used for CRN creation interface</inlineHelpText>
+    <label>Branch Code</label>
+    <length>255</length>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

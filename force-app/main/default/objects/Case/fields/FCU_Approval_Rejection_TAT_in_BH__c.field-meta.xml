@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Approval_Rejection_TAT_in_BH__c</fullName>
+    <defaultValue>0</defaultValue>
+    <description>This field holds the FCU Approval/Rejection TAT in Business Hours minutes, accumulated across all FCU Hold cycles.</description>
+    <externalId>false</externalId>
+    <label>FCU Approval/Rejection TAT in BH</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

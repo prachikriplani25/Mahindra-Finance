@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Valuation &amp; Insurance</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Valuations &amp; Insurances</value>
+    </caseValues>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- This case has been sent back by RCU, please stop processing of this application. --></errorMessage>
+        <name>Prevent_CPC_Activity_on_FCU_SendBack</name>
+    </validationRules>
+</CustomObjectTranslation>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Approval Type --></label>
+    <name>Type__c</name>
+    <picklistValues>
+        <masterLabel>Disbursement</masterLabel>
+        <translation><!-- Disbursement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pre-DO Approval</masterLabel>
+        <translation><!-- Pre-DO Approval --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU</masterLabel>
+        <translation><!-- RCU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanction</masterLabel>
+        <translation><!-- Sanction --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

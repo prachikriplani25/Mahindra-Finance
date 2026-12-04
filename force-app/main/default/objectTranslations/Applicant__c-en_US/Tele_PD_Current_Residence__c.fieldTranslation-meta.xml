@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Current Residence --></label>
+    <name>Tele_PD_Current_Residence__c</name>
+    <picklistValues>
+        <masterLabel>Company Leased</masterLabel>
+        <translation><!-- Company Leased --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Company Provided Accomodation</masterLabel>
+        <translation><!-- Company Provided Accomodation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Family Owned</masterLabel>
+        <translation><!-- Family Owned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Govt Quarters</masterLabel>
+        <translation><!-- Govt Quarters --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Owned</masterLabel>
+        <translation><!-- Owned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relative Owned</masterLabel>
+        <translation><!-- Relative Owned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rented Alone</masterLabel>
+        <translation><!-- Rented Alone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rented Bach Accomodation</masterLabel>
+        <translation><!-- Rented Bach Accomodation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rented with Family</masterLabel>
+        <translation><!-- Rented with Family --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

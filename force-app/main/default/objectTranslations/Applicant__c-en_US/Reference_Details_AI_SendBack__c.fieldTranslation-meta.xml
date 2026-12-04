@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Reference Details AI Send Back --></label>
+    <name>Reference_Details_AI_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reference Mobile Number 1</masterLabel>
+        <translation><!-- Reference Mobile Number 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reference Mobile Number 2</masterLabel>
+        <translation><!-- Reference Mobile Number 2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reference Name 1</masterLabel>
+        <translation><!-- Reference Name 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reference Name 2</masterLabel>
+        <translation><!-- Reference Name 2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relationship with Customer 1</masterLabel>
+        <translation><!-- Relationship with Customer 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relationship with Customer 2</masterLabel>
+        <translation><!-- Relationship with Customer 2 --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

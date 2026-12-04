@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Income_Proof_Type__c</fullName>
+    <description>This field signifies mode of income verification</description>
+    <label>Income Proof Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ITR</fullName>
+                <default>false</default>
+                <label>ITR</label>
+            </value>
+            <value>
+                <fullName>Form 16</fullName>
+                <default>false</default>
+                <label>Form 16</label>
+            </value>
+            <value>
+                <fullName>Salary Slip</fullName>
+                <default>false</default>
+                <label>Salary Slip</label>
+            </value>
+            <value>
+                <fullName>Salary Certificate</fullName>
+                <default>false</default>
+                <label>Salary Certificate</label>
+            </value>
+            <value>
+                <fullName>Letter from company</fullName>
+                <default>false</default>
+                <label>Letter from company</label>
+            </value>
+            <value>
+                <fullName>Salary credits in Bank statement</fullName>
+                <default>false</default>
+                <label>Salary credits in Bank statement</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>None</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

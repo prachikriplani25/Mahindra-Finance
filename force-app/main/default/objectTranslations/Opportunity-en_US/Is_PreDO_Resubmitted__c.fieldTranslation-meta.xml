@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field will indicate the Resubmitted opportunity which was sent back from Pre-DO Stage --></help>
+    <label><!-- Is Pre-DO Resubmitted --></label>
+    <name>Is_PreDO_Resubmitted__c</name>
+</CustomFieldTranslation>

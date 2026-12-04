@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Address_Proof_Type__c</fullName>
+    <description>This field is used to identify the type of Address Proof
+Used For: Sole Proprietor</description>
+    <label>Address Proof Type</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>RentAgr</fullName>
+                <default>false</default>
+                <label>Rent Agreement</label>
+            </value>
+            <value>
+                <fullName>LtrAllot</fullName>
+                <default>false</default>
+                <label>Letter of Allotment from Corp or Gover Body.</label>
+            </value>
+            <value>
+                <fullName>GasBill</fullName>
+                <default>false</default>
+                <label>Piped Gas Bill.</label>
+            </value>
+            <value>
+                <fullName>MobBill</fullName>
+                <default>false</default>
+                <label>Postpaid Mobile / Landline Bill.</label>
+            </value>
+            <value>
+                <fullName>TaxRecpt</fullName>
+                <default>false</default>
+                <label>Property Tax Receipt.</label>
+            </value>
+            <value>
+                <fullName>ElectBill</fullName>
+                <default>false</default>
+                <label>Residence/Office Electricity Bill.</label>
+            </value>
+            <value>
+                <fullName>WtrBill</fullName>
+                <default>false</default>
+                <label>Water Bill.</label>
+            </value>
+            <value>
+                <fullName>Aadhar</fullName>
+                <default>false</default>
+                <label>Aadhar</label>
+            </value>
+            <value>
+                <fullName>DL</fullName>
+                <default>false</default>
+                <label>Driving License</label>
+            </value>
+            <value>
+                <fullName>Passport</fullName>
+                <default>false</default>
+                <label>Passport</label>
+            </value>
+            <value>
+                <fullName>VoterID</fullName>
+                <default>false</default>
+                <label>Voter ID</label>
+            </value>
+            <value>
+                <fullName>NREGA</fullName>
+                <default>false</default>
+                <label>NREGA</label>
+            </value>
+            <value>
+                <fullName>Gas Bill</fullName>
+                <default>false</default>
+                <label>Gas Bill</label>
+            </value>
+            <value>
+                <fullName>Electricity Bill</fullName>
+                <default>false</default>
+                <label>Electricity Bill</label>
+            </value>
+            <value>
+                <fullName>Water Bill</fullName>
+                <default>false</default>
+                <label>Water Bill</label>
+            </value>
+            <value>
+                <fullName>Udyam Registration Certificate</fullName>
+                <default>false</default>
+                <label>Udyam Registration Certificate</label>
+            </value>
+            <value>
+                <fullName>Shop &amp; Establishment license</fullName>
+                <default>false</default>
+                <label>Shop &amp; Establishment license</label>
+            </value>
+            <value>
+                <fullName>IEC certificate</fullName>
+                <default>false</default>
+                <label>IEC certificate</label>
+            </value>
+            <value>
+                <fullName>Driving Licence</fullName>
+                <default>false</default>
+                <label>Driving Licence</label>
+            </value>
+            <value>
+                <fullName>Voter ID Card</fullName>
+                <default>false</default>
+                <label>Voter ID Card</label>
+            </value>
+            <value>
+                <fullName>Passport Copy</fullName>
+                <default>false</default>
+                <label>Passport Copy</label>
+            </value>
+            <value>
+                <fullName>NREGA Job Card</fullName>
+                <default>false</default>
+                <label>NREGA Job Card</label>
+            </value>
+            <value>
+                <fullName>Title Deed / Purchase agreement</fullName>
+                <default>false</default>
+                <label>Title Deed / Purchase agreement</label>
+            </value>
+            <value>
+                <fullName>Property Tax Receipt</fullName>
+                <default>false</default>
+                <label>Property Tax Receipt</label>
+            </value>
+            <value>
+                <fullName>Rent Agreement (Notarised / Registered)</fullName>
+                <default>false</default>
+                <label>Rent Agreement (Notarised / Registered)</label>
+            </value>
+            <value>
+                <fullName>Nationalized/Post office Bank statement</fullName>
+                <default>false</default>
+                <label>Nationalized/Post office Bank statement</label>
+            </value>
+            <value>
+                <fullName>Letter of Allotment from Corporate or Government</fullName>
+                <default>false</default>
+                <label>Letter of Allotment from Corporate or Government</label>
+            </value>
+            <value>
+                <fullName>Authorised Letter (Sarpanch/Block)</fullName>
+                <default>false</default>
+                <label>Authorised Letter (Sarpanch/Block)</label>
+            </value>
+            <value>
+                <fullName>Residence/Office Electricity Bill</fullName>
+                <default>false</default>
+                <label>Residence/Office Electricity Bill</label>
+            </value>
+            <value>
+                <fullName>Aadhar Card</fullName>
+                <default>false</default>
+                <label>Aadhar Card</label>
+            </value>
+            <value>
+                <fullName>Company Registration Certificate</fullName>
+                <default>false</default>
+                <label>Company Registration Certificate</label>
+            </value>
+            <value>
+                <fullName>Passport Number</fullName>
+                <default>false</default>
+                <label>Passport Number</label>
+            </value>
+            <value>
+                <fullName>Post office Bank statement with customer photo</fullName>
+                <default>false</default>
+                <label>Post office Bank statement with customer photo</label>
+            </value>
+            <value>
+                <fullName>Piped Gas Bill</fullName>
+                <default>false</default>
+                <label>Piped Gas Bill</label>
+            </value>
+            <value>
+                <fullName>Postpaid Mobile / Landline Bill</fullName>
+                <default>false</default>
+                <label>Postpaid Mobile / Landline Bill</label>
+            </value>
+            <value>
+                <fullName>Letter of Allotment from Corp or Gover Body</fullName>
+                <default>false</default>
+                <label>Letter of Allotment from Corp or Gover Body</label>
+            </value>
+            <value>
+                <fullName>NPR</fullName>
+                <default>false</default>
+                <label>NPR</label>
+            </value>
+            <value>
+                <fullName>MOA</fullName>
+                <default>false</default>
+                <label>MOA</label>
+            </value>
+            <value>
+                <fullName>AOA</fullName>
+                <default>false</default>
+                <label>AOA</label>
+            </value>
+            <value>
+                <fullName>CIN_No</fullName>
+                <default>false</default>
+                <label>CIN</label>
+            </value>
+            <value>
+                <fullName>Partnership Agreement</fullName>
+                <default>false</default>
+                <label>Partnership Agreement</label>
+            </value>
+            <value>
+                <fullName>GST</fullName>
+                <default>false</default>
+                <label>GST</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

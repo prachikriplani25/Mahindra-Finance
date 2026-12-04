@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Source of Income --></label>
+    <name>Source_of_Income__c</name>
+    <picklistValues>
+        <masterLabel>Agriculture</masterLabel>
+        <translation><!-- Agriculture --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business</masterLabel>
+        <translation><!-- Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salaried</masterLabel>
+        <translation><!-- Salaried --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self Employeed</masterLabel>
+        <translation><!-- Self Employeed --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

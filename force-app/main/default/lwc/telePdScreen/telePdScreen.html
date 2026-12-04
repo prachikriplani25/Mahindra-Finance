@@ -1,0 +1,204 @@
+<template>
+    <lightning-card title="Credit Tele PD" icon-name="standard:contact">
+
+        <template if:true={isLoading}>
+            <lightning-spinner
+                alternative-text="Loading Tele PD"
+                size="medium">
+            </lightning-spinner>
+        </template>
+
+        <template if:false={isLoading}>
+
+            <template if:false={showForm}>
+                <div class="slds-p-around_medium">
+                    <lightning-formatted-text
+                        value={message}>
+                    </lightning-formatted-text>
+                </div>
+            </template>
+
+            <template if:true={showForm}>
+                <div class="slds-p-around_medium">
+
+                    <h2 class="slds-text-heading_medium slds-m-bottom_medium">
+                        {applicantName}
+                    </h2>
+
+                    <template if:true={isCompleted}>
+                        <div class="slds-box slds-m-bottom_medium">
+                            Tele PD has been submitted.
+                            The questionnaire is now read-only.
+                        </div>
+                    </template>
+
+                    <div class="slds-m-bottom_medium">
+                        <lightning-button
+                            label="Initiate Call"
+                            onclick={handleInitiateCall}>
+                        </lightning-button>
+
+                        <lightning-button
+                            class="slds-m-left_small"
+                            label="Call History"
+                            onclick={handleCallHistory}>
+                        </lightning-button>
+                    </div>
+
+                    <h3 class="slds-text-heading_small slds-m-bottom_medium">
+                        Applicant & Loan Details
+                    </h3>
+
+                    <div class="slds-grid slds-wrap slds-gutters">
+
+                        <template for:each={autoFields} for:item="field">
+                            <div
+                                key={field.key}
+                                class="slds-col slds-size_1-of-2 slds-m-bottom_small">
+
+                                <lightning-input
+                                    type="text"
+                                    label={field.label}
+                                    value={field.value}
+                                    disabled>
+                                </lightning-input>
+
+                            </div>
+                        </template>
+
+                    </div>
+
+                    <h3 class="slds-text-heading_small slds-m-vertical_medium">
+                        Tele PD Questionnaire
+                    </h3>
+
+                    <div class="slds-grid slds-wrap slds-gutters">
+
+                        <template for:each={questionFields} for:item="field">
+                            <div
+                                key={field.api}
+                                class="slds-col slds-size_1-of-2 slds-m-bottom_medium">
+
+                                <template if:true={field.isPicklist}>
+                                    <lightning-combobox
+                                        label={field.label}
+                                        data-field={field.api}
+                                        value={field.value}
+                                        options={field.options}
+                                        onchange={handleFieldChange}
+                                        disabled={field.disabled}>
+                                    </lightning-combobox>
+                                </template>
+
+                                <template if:true={field.isText}>
+                                    <lightning-input
+                                        type="text"
+                                        label={field.label}
+                                        data-field={field.api}
+                                        value={field.value}
+                                        maxlength="255"
+                                        onchange={handleFieldChange}
+                                        disabled={field.disabled}>
+                                    </lightning-input>
+                                </template>
+
+                                <template if:true={field.isTextArea}>
+                                    <lightning-textarea
+                                        label={field.label}
+                                        data-field={field.api}
+                                        value={field.value}
+                                        maxlength="1000"
+                                        onchange={handleFieldChange}
+                                        disabled={field.disabled}>
+                                    </lightning-textarea>
+                                </template>
+
+                            </div>
+                        </template>
+
+                    </div>
+
+                    <h3 class="slds-text-heading_small slds-m-vertical_medium">
+                        Remarks History
+                    </h3>
+
+                    <template if:true={remarksHistory}>
+                        <div
+                            class="slds-box slds-m-bottom_medium slds-scrollable_y"
+                            style="max-height: 200px;">
+
+                            <lightning-formatted-text
+                                value={remarksHistory}>
+                            </lightning-formatted-text>
+
+                        </div>
+                    </template>
+
+                    <template if:false={showRemarkInput}>
+                        <lightning-button
+                            label="Add Remarks"
+                            onclick={handleAddRemark}>
+                        </lightning-button>
+                    </template>
+
+                    <template if:true={showRemarkInput}>
+
+                        <lightning-textarea
+                            label="New Remark"
+                            value={newRemark}
+                            onchange={handleRemarkChange}>
+                        </lightning-textarea>
+
+                        <div class="slds-m-top_small">
+
+                            <lightning-button
+                                label="Cancel"
+                                onclick={handleCancelRemark}>
+                            </lightning-button>
+
+                            <lightning-button
+                                class="slds-m-left_small"
+                                variant="brand"
+                                label="Save Remark"
+                                disabled={isSaving}
+                                onclick={handleSaveRemark}>
+                            </lightning-button>
+
+                        </div>
+                    </template>
+
+                </div>
+            </template>
+
+        </template>
+
+        <div class="slds-p-around_medium slds-text-align_right">
+
+            <lightning-button
+                label="Close"
+                onclick={handleClose}>
+            </lightning-button>
+
+            <template if:true={showSaveSubmit}>
+
+                <lightning-button
+                    class="slds-m-left_small"
+                    label="Save"
+                    disabled={isSaving}
+                    onclick={handleSave}>
+                </lightning-button>
+
+                <lightning-button
+                    class="slds-m-left_small"
+                    variant="brand"
+                    label="Submit"
+                    disabled={isSaving}
+                    onclick={handleSubmit}>
+                </lightning-button>
+
+            </template>
+
+        </div>
+
+    </lightning-card>
+</template>

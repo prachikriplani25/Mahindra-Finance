@@ -1,0 +1,9 @@
+<aura:component implements="lightning:actionOverride,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction" access="global" >
+	<!-- Attribute for Flow name -->
+    <aura:attribute name="flowName" type="String" default="Create_New_Market_Share_Record_Flow"/>
+    
+    <lightning:flow aura:id="flowData" onstatuschange="{!c.handleStatusChange}"/>
+
+    <!-- Load Flow on init -->
+    <aura:handler name="init" value="{!this}" action="{!c.init}"/>
+</aura:component>

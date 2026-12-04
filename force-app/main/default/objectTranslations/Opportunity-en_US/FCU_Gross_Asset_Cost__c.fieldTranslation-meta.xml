@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Gross Asset Cost --></label>
+    <name>FCU_Gross_Asset_Cost__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Used for CIR Document Generation --></help>
+    <label><!-- Address --></label>
+    <name>Address__c</name>
+    <relationshipLabel><!-- Bank Branch Masters --></relationshipLabel>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Capture time in minutes --></help>
+    <label><!-- Allow Manual Initiate After --></label>
+    <name>Allow_Manual_Initiate_After__c</name>
+</CustomFieldTranslation>

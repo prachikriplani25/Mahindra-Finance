@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "eff10b5a-5298-44dd-9ae3-fbfc30eede75",
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "configurationTags" : [ ],
+  "devName" : "Document_Checklist_List__c",
+  "id" : "f075d0c8-7a2c-4e63-aae0-479e5de343bc",
+  "label" : "Document Checklist List",
+  "objectApiName" : "Document_Checklist__c",
+  "routeType" : "list-a0S",
+  "type" : "route",
+  "urlPrefix" : "document-checklist"
+}

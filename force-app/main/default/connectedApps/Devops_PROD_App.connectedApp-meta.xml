@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConnectedApp xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>jenkins.mmfsl@mahindra.com</contactEmail>
+    <label>Devops_PROD_App</label>
+    <oauthConfig>
+        <callbackUrl>https://login.salesforce.com/services/oauth2/callback</callbackUrl>
+        <certificate>MIIDcjCCAloCCQCRyZ6clRy4kzANBgkqhkiG9w0BAQsFADB7MQswCQYDVQQGEwJJTjELMAkGA1UECBMCUE4xCzAJBgNVBAcTAk1CMQswCQYDVQQKEwJORzELMAkGA1UECxMCTUYxDjAMBgNVBAMTBU1PSElUMSgwJgYJKoZIhvcNAQkBFhltb2hpdC5hcm9yYTA0QG5hZ2Fycm8uY29tMB4XDTIzMTAyNTEwMDAzOVoXDTI0MTAyNDEwMDAzOVowezELMAkGA1UEBhMCSU4xCzAJBgNVBAgTAlBOMQswCQYDVQQHEwJNQjELMAkGA1UEChMCTkcxCzAJBgNVBAsTAk1GMQ4wDAYDVQQDEwVNT0hJVDEoMCYGCSqGSIb3DQEJARYZbW9oaXQuYXJvcmEwNEBuYWdhcnJvLmNvbTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALE1UsmXa9hQoTxHZI3kV14qflszHaQBVJq+xBu66mI3n/3jxnMPyR4S7bRg6f3kesShnNELocDn9Q6i90pRyF3wZkklmD1OlC1Pcx9iu8YiRXZ9YYIQ5lEhW3B9Mpe7DjVZW14Gw4X4dMcWLWK9XZ9RlLEC9kJXZiNZFtrP7s5Zyy4m22l+ayhpyKFUWQweDMHoeUPcw6i4gjrLeXm+VimuEQ7dAqcZZvaBDyM4fHxu49nBZ8IX/T0RQv4OyXbU65Vr5BU+8CC5+cUiWXSsAs+NdVcMn6tujbiBxHoRf4eqiA18fvQBg2tVOE7MAhsQjkMOckpF1gvYbJWKxyjGxjMCAwEAATANBgkqhkiG9w0BAQsFAAOCAQEAoJOK4KDphIA7tXqhv/81VM/4yCqadynM5k5cKw3bYioWl4xJiWrU1Q1o+dhw0pDSLFKoJu0Tj79NeUAXxZing4k9DVBz4Hs1w+n9Ysv/e1M8EhNeyHuuuYB3RdsNHqhvrcFl3tRJ/78Co0cQ0nx8x13R5YKigQtyu/lkfAAJTxn1ULmucuarsHK9oLzEf7+q5w402N3C/yuScjEoW0/Wpv9yDNNHRaXPRewg8OVLWJbX0rdLAccZX2OiZnL0exmUAazsLvxOIF2Zw9Uq42o5xIyJyq6fDNqVMbKCE2EFvMZ80vpYrogFVxauux8YPp1TisihjIrsIuN8WRmxO9fLdg==</certificate>
+        <consumerKey>3MVG9gwxgOelbpo_wfPCjg42K7iCnzVHkHZ_3xGYuUff6oE28uNU8n3.tHsLu6MHt1_wrND88dxdmqLh3I6tA</consumerKey>
+        <isAdminApproved>true</isAdminApproved>
+        <isClientCredentialEnabled>false</isClientCredentialEnabled>
+        <isCodeCredentialEnabled>false</isCodeCredentialEnabled>
+        <isCodeCredentialPostOnly>false</isCodeCredentialPostOnly>
+        <isConsumerSecretOptional>false</isConsumerSecretOptional>
+        <isDPopEnabled>false</isDPopEnabled>
+        <isDeviceFlowEnabled>false</isDeviceFlowEnabled>
+        <isEnforceRefreshTokenTTL>false</isEnforceRefreshTokenTTL>
+        <isIntrospectAllTokens>false</isIntrospectAllTokens>
+        <isIpBindingEnabled>false</isIpBindingEnabled>
+        <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+        <isPKImTLSEnabled>false</isPKImTLSEnabled>
+        <isPkceRequired>false</isPkceRequired>
+        <isRefreshTokenRotationEnabled>false</isRefreshTokenRotationEnabled>
+        <isSecretRequiredForRefreshToken>false</isSecretRequiredForRefreshToken>
+        <isSecretRequiredForTokenExchange>false</isSecretRequiredForTokenExchange>
+        <isTokenExchangeEnabled>false</isTokenExchangeEnabled>
+        <scopes>Basic</scopes>
+        <scopes>Api</scopes>
+        <scopes>Web</scopes>
+        <scopes>RefreshToken</scopes>
+    </oauthConfig>
+    <oauthPolicy>
+        <ipRelaxation>ENFORCE</ipRelaxation>
+        <isTokenExchangeFlowEnabled>false</isTokenExchangeFlowEnabled>
+        <refreshTokenPolicy>infinite</refreshTokenPolicy>
+    </oauthPolicy>
+    <profileName>System Administrator</profileName>
+</ConnectedApp>

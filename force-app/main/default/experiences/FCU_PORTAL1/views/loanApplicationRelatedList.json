@@ -1,0 +1,39 @@
+{
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "187d1ac9-2c6c-402a-8ba5-d84a0ee4a045",
+  "label" : "Loan Application Related List",
+  "regions" : [ {
+    "id" : "de6e2ae5-2f76-4cdd-b3f5-090c0c47738b",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "3410749b-cb08-45b4-9d3d-2b6278af4351",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "ef13e357-0bce-47f6-97b5-fe20b233fb58",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "7a6c1346-d558-4970-b11f-a348a5120558",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-006"
+}

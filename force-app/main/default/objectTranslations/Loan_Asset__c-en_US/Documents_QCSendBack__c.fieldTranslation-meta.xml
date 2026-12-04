@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Documents QC Send Back --></label>
+    <name>Documents_QCSendBack__c</name>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DL mandatory</masterLabel>
+        <translation><!-- DL mandatory --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC/mParivahan/Form6B</masterLabel>
+        <translation><!-- RC/mParivahan/Form6B --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Work order document</masterLabel>
+        <translation><!-- Work order document --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

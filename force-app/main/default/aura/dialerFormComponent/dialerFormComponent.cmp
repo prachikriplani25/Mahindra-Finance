@@ -1,0 +1,19 @@
+<aura:component implements="lightning:isUrlAddressable" description="c:dialerForm component" controller="DialerFormController">
+    <aura:attribute name="pageReference" type="Object"/>
+    <aura:handler name="init" value="{!this}" action="{!c.init}"></aura:handler>
+	<aura:handler name="change" value="{!v.pageReference}" action="{!c.init}"></aura:handler>
+    <aura:attribute name="ApplNo" type="string"/>
+    <aura:attribute name="CallParams" type="string"/>
+    <aura:attribute name="CallType" type="string"/>
+    <aura:attribute name="appConstants" type="object"/>
+    		<form id="myForm" action="{!v.appConstants.actionUrl}" method="POST"> 
+				<input id="UserId"  name="UserId" value="{!v.appConstants.UserId}" type="text" />
+				<input id="ApplNo"  name="ApplNo" value="{!v.ApplNo}" type="text" />
+				<input id="branchCd"  name="branchCd" value="{!v.appConstants.branchCd}" type="text" />
+        		<input id="ModuleCode"  name="ModuleCode" value="{!v.appConstants.ModuleCode}" type="text" />
+				<input id="didtype"  name="didtype" value="{!v.appConstants.didtype}" type="text" />
+				<input id="CallParams"  name="CallParams" value="{!v.CallParams}" type="text" />
+				<input id="CallType"  name="CallType" value="{!v.appConstants.CallType}" type="text" />
+        		<input id="NoType"  name="NoType" value="{!v.appConstants.NoType}" type="text" />
+			</form>	
+</aura:component>

@@ -1,0 +1,238 @@
+<template>
+    <!-- Spinner -->
+    <template if:true={showSpinner}>
+        <div class="viewer-card">
+            <div class="viewer-card__header">
+                <span class="viewer-card__title">{computedCardTitle}</span>
+            </div>
+            <div class="state-loading">
+                <lightning-spinner alternative-text="Loading" size="small" variant="brand"></lightning-spinner>
+                <p>Loading verification data…</p>
+            </div>
+        </div>
+    </template>
+
+    <template if:false={showSpinner}>
+
+        <!-- No record ID -->
+        <template if:true={hasNoRecordId}>
+            <div class="viewer-card">
+                <div class="viewer-card__header">
+                    <span class="viewer-card__title">{computedCardTitle}</span>
+                </div>
+                <div class="state-info">
+                    <lightning-icon icon-name="utility:info" size="medium" class="state-info__icon"></lightning-icon>
+                    <p class="state-info__title">Place this component on a Document Checklist record page to display verification data.</p>
+                </div>
+            </div>
+        </template>
+
+        <!-- Not authorised -->
+        <template if:true={isNotAuthorized}>
+            <div class="viewer-card">
+                <div class="viewer-card__header">
+                    <span class="viewer-card__title">{computedCardTitle}</span>
+                </div>
+                <div class="state-error">
+                    <lightning-icon icon-name="utility:lock" size="medium" class="state-error__icon"></lightning-icon>
+                    <p class="state-error__title">You are not authorised to view the verification details.</p>
+                </div>
+            </div>
+        </template>
+
+        <!-- No config found -->
+        <template if:true={isMissingConfiguration}>
+            <template if:true={isAuthorized}>
+                <div class="viewer-card">
+                    <div class="viewer-card__header">
+                        <span class="viewer-card__title">{computedCardTitle}</span>
+                    </div>
+                    <div class="state-info">
+                        <lightning-icon icon-name="utility:info" size="medium" class="state-info__icon"></lightning-icon>
+                        <p class="state-info__title">{missingConfigurationMessage}</p>
+                    </div>
+                </div>
+            </template>
+        </template>
+
+        <!-- Error -->
+        <template if:true={hasError}>
+            <template if:true={isAuthorized}>
+                <div class="viewer-card">
+                    <div class="viewer-card__header">
+                        <span class="viewer-card__title">{computedCardTitle}</span>
+                    </div>
+                    <div class="state-error">
+                        <lightning-icon icon-name="utility:error" size="medium" class="state-error__icon"></lightning-icon>
+                        <p class="state-error__title">{errorMessage}</p>
+                    </div>
+                </div>
+            </template>
+        </template>
+
+        <!-- Table mode -->
+        <template if:true={showTableMode}>
+            <lightning-card icon-name="standard:document">
+
+                <!-- Title -->
+                <h1 slot="title">
+                    {computedCardTitle}
+                    <template if:true={headerApplicantName}>
+                        &nbsp;|&nbsp;{headerApplicantName}
+                    </template>
+                    <template if:true={loanRecordUrl}>
+                        &nbsp;|&nbsp;<a href={loanRecordUrl} class="title-link">{loanName}</a>
+                    </template>
+                </h1>
+
+                <!-- Response count badge -->
+                <div slot="actions" class="card-actions">
+                    <template if:true={hasVersionCount}>
+                        <span class="version-badge">{versionCountLabel}</span>
+                    </template>
+                </div>
+
+                <!-- Data table -->
+                <template if:true={hasTableData}>
+                    <div class="table-scroll-wrapper">
+                        <table class="viewer-table">
+                            <thead>
+                                <tr>
+                                    <th class="th-field">Field</th>
+                                    <template for:each={tableHeaders} for:item="hdr">
+                                        <th key={hdr.key} class={hdr.thClass}>
+                                            <div class="version-header">
+                                                <span class="version-header__label">{hdr.title}</span>
+                                                <span class="version-header__date">{hdr.subtitle}</span>
+                                            </div>
+                                        </th>
+                                    </template>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <template for:each={groupedTableRows} for:item="row">
+                                    <tr key={row.key} class={row.rowClass}>
+                                        <template if:true={row.isGroupHeader}>
+                                            <td colspan={totalColumnsSpan} class="group-header-cell">
+                                                <div class="group-header-inner">
+                                                    <lightning-icon icon-name={row.iconName} size="xx-small" class="slds-m-right_xx-small group-icon"></lightning-icon>
+                                                    <span>{row.label}</span>
+                                                </div>
+                                            </td>
+                                        </template>
+                                        <template if:false={row.isGroupHeader}>
+                                            <td class="td-field">
+                                                <span class="field-label">{row.label}</span>
+                                            </td>
+                                            <template for:each={row.values} for:item="val">
+                                                <td key={val.key} class={val.tdClass}>
+                                                    
+                                                    <!-- Standard text values -->
+                                                    <template if:false={val.isTable}>
+                                                        <span class={val.valueClass}>{val.value}</span>
+                                                    </template>
+
+                                                    <!-- Nested Data Table for Arrays -->
+                                                    <template if:true={val.isTable}>
+                                                        <div class="nested-table-container">
+                                                            <lightning-datatable
+                                                                key-field="id"
+                                                                data={val.tableRows}
+                                                                columns={val.tableColumns}
+                                                                hide-checkbox-column>
+                                                            </lightning-datatable>
+                                                        </div>
+                                                    </template>
+
+                                                </td>
+                                            </template>
+                                        </template>
+                                    </tr>
+                                </template>
+                            </tbody>
+                        </table>
+                    </div>
+                </template>
+
+                <!-- No data -->
+                <template if:true={hasNoData}>
+                    <div class="state-warning">
+                        <lightning-icon icon-name="utility:warning" size="medium" class="state-warning__icon"></lightning-icon>
+                        <p class="state-warning__title">{noDataMessage}</p>
+                        <p class="state-warning__hint">{noDataHint}</p>
+                    </div>
+                </template>
+
+            </lightning-card>
+        </template>
+
+        <!-- Card mode -->
+        <template if:true={showCardMode}>
+            <lightning-card icon-name="standard:document">
+
+                <h1 slot="title">
+                    {computedCardTitle}
+                    <template if:true={headerApplicantName}>
+                        &nbsp;|&nbsp;{headerApplicantName}
+                    </template>
+                    <template if:true={loanRecordUrl}>
+                        &nbsp;|&nbsp;<a href={loanRecordUrl} class="title-link">{loanName}</a>
+                    </template>
+                </h1>
+
+                <div slot="actions" class="card-actions">
+                    <template if:true={hasVersionCount}>
+                        <span class="version-badge">{versionCountLabel}</span>
+                    </template>
+                </div>
+
+                <template if:true={hasVersions}>
+                    <lightning-accordion
+                        active-section-name={defaultOpenSections}
+                        allow-multiple-sections-open>
+                        <template for:each={versions} for:item="ver">
+                            <lightning-accordion-section
+                                key={ver.key}
+                                name={ver.name}
+                                label={ver.sectionLabel}>
+                                <div class="slds-form slds-form_stacked slds-grid slds-wrap slds-p-around_x-small">
+                                    <template for:each={ver.rows} for:item="row">
+                                        <template if:false={row.isTable}>
+                                            <div key={row.rowKey} class={fieldRowClass}>
+                                                <span class="slds-form-element__label">{row.label}</span>
+                                                <div class="slds-form-element__control">
+                                                    <span class="slds-form-element__static">{row.value}</span>
+                                                </div>
+                                            </div>
+                                        </template>
+                                        <template if:true={row.isTable}>
+                                            <div key={row.rowKey} class="slds-col slds-size_1-of-1 slds-m-top_x-small">
+                                                <p class="slds-form-element__label">{row.label}</p>
+                                                <lightning-datatable
+                                                    key-field="id"
+                                                    data={row.tableRows}
+                                                    columns={row.tableColumns}
+                                                    hide-checkbox-column>
+                                                </lightning-datatable>
+                                            </div>
+                                        </template>
+                                    </template>
+                                </div>
+                            </lightning-accordion-section>
+                        </template>
+                    </lightning-accordion>
+                </template>
+
+                <template if:true={hasNoData}>
+                    <div class="state-warning">
+                        <lightning-icon icon-name="utility:warning" size="medium" class="state-warning__icon"></lightning-icon>
+                        <p class="state-warning__title">{noDataMessage}</p>
+                        <p class="state-warning__hint">{noDataHint}</p>
+                    </div>
+                </template>
+
+            </lightning-card>
+        </template>
+
+    </template>
+</template>

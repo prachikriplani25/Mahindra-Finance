@@ -1,0 +1,13 @@
+<template>
+    <lightning-card class="slds-p-around_medium">
+        <template if:true={showSpinner}>
+            <lightning-spinner
+                alternative-text="Loading..." variant="brand" size="medium">
+            </lightning-spinner>
+        </template>
+
+        <lightning-button if:false={showSpinner} class="slds-align_absolute-center" label="Back to Loan Application" variant="brand" onclick={navigateToLoan}>
+        </lightning-button>
+    </lightning-card>
+       
+</template>

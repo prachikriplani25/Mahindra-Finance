@@ -1,0 +1,24 @@
+<!--
+  @description       : Created this component to show tasks of record type notes in data table
+  @author            : Rohit Goel
+  @group             : 
+  @last modified on  : 31-10-2023
+  @last modified by  : Rohit Goel
+-->
+<template>
+    <lightning-card icon-name="standard:task" variant="base">
+      <div slot="title">
+        {label.postSanctionLabel}
+      </div>
+      <div>
+        <lightning-datatable 
+              key-field="Id"
+              data={taskData}
+              columns={columns}
+              onsave={handleSave}
+              draft-values={draftValues}
+              hide-checkbox-column="true">
+        </lightning-datatable>
+      </div>
+    </lightning-card>
+</template>

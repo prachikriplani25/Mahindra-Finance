@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>
+        <!-- Provide the filter condition like the same way we used to filter the records in SOQL query.
+This object filter supports the same way in SOQL as we use this filter in querying the records. -->
+    </help>
+    <label><!-- Filter Condition --></label>
+    <name>Filter_Condition__c</name>
+</CustomFieldTranslation>

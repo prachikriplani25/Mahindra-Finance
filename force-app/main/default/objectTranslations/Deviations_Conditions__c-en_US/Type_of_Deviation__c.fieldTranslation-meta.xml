@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type --></label>
+    <name>Type_of_Deviation__c</name>
+    <picklistValues>
+        <masterLabel>Asset Inspection Deferral</masterLabel>
+        <translation><!-- Asset Inspection Deferral --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BRE Deviation</masterLabel>
+        <translation><!-- BRE Deviation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank Rate Below Threshold</masterLabel>
+        <translation><!-- Bank Rate Below Threshold --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CPV Geo Tag</masterLabel>
+        <translation><!-- CPV Geo Tag --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DMT Dealer Payout</masterLabel>
+        <translation><!-- DMT Dealer Payout --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disbursement</masterLabel>
+        <translation><!-- Disbursement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Document Deferral</masterLabel>
+        <translation><!-- Document Deferral --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Document Deviation</masterLabel>
+        <translation><!-- Document Deviation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GST_NOT_ACTIVE</masterLabel>
+        <translation><!-- GST_NOT_ACTIVE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hold Disbursement</masterLabel>
+        <translation><!-- Hold Disbursement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LOAN_DISCOVERY</masterLabel>
+        <translation><!-- LOAN_DISCOVERY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAS Not Added</masterLabel>
+        <translation><!-- MAS Not Added --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MLS Not Added</masterLabel>
+        <translation><!-- MLS Not Added --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manual Deviation</masterLabel>
+        <translation><!-- Manual Deviation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Bank Account Available</masterLabel>
+        <translation><!-- No Bank Account Available --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non DMT Secondary Payout</masterLabel>
+        <translation><!-- Non DMT Secondary Payout --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-PSL</masterLabel>
+        <translation><!-- Non-PSL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repayment Mode</masterLabel>
+        <translation><!-- Repayment Mode --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tax or Fitness Validity expired</masterLabel>
+        <translation><!-- Tax or Fitness Validity expired --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Communication_Address__c</fullName>
+    <description>This field signifies whether the address is being used for communication.</description>
+    <label>Communication Address?</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Yes</fullName>
+                <default>false</default>
+                <label>Yes</label>
+            </value>
+            <value>
+                <fullName>No</fullName>
+                <default>false</default>
+                <label>No</label>
+            </value>
+            <value>
+                <fullName>Permanent Address</fullName>
+                <default>false</default>
+                <label>Permanent Address</label>
+            </value>
+            <value>
+                <fullName>Communication Address</fullName>
+                <default>false</default>
+                <label>Communication Address</label>
+            </value>
+            <value>
+                <fullName>Office Address</fullName>
+                <default>false</default>
+                <label>Office Address</label>
+            </value>
+            <value>
+                <fullName>Business Address</fullName>
+                <default>false</default>
+                <label>Business Address</label>
+            </value>
+            <value>
+                <fullName>KYC Address</fullName>
+                <default>false</default>
+                <label>KYC Address</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

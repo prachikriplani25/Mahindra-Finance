@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type of Income Proof --></label>
+    <name>Type_of_Income_Proof__c</name>
+    <picklistValues>
+        <masterLabel>Account aggregator</masterLabel>
+        <translation><!-- Account aggregator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Digital API</masterLabel>
+        <translation><!-- Digital API --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Document Analyzer</masterLabel>
+        <translation><!-- Document Analyzer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

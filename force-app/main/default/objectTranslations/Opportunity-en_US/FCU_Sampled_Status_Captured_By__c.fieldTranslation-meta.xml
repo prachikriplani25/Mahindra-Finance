@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- RCU Sampled Status Captured By --></label>
+    <name>FCU_Sampled_Status_Captured_By__c</name>
+    <relationshipLabel><!-- Loan Applications (RCU Sampled Status Captured By) --></relationshipLabel>
+</CustomFieldTranslation>

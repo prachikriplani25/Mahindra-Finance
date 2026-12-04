@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Relationship with Customer --></label>
+    <name>Party_Relationship__c</name>
+    <picklistValues>
+        <masterLabel>Aunt</masterLabel>
+        <translation><!-- Aunt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Brother</masterLabel>
+        <translation><!-- Brother --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Brother&apos;s wife</masterLabel>
+        <translation><!-- Brother&apos;s wife --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Associate</masterLabel>
+        <translation><!-- Business Associate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Partner</masterLabel>
+        <translation><!-- Business Partner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Co-parceners</masterLabel>
+        <translation><!-- Co-parceners --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Daughter</masterLabel>
+        <translation><!-- Daughter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Daughter-in-law</masterLabel>
+        <translation><!-- Daughter-in-law --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Director</masterLabel>
+        <translation><!-- Director --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Director (NI)</masterLabel>
+        <translation><!-- Director (NI) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employee</masterLabel>
+        <translation><!-- Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employee NI</masterLabel>
+        <translation><!-- Employee NI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Father</masterLabel>
+        <translation><!-- Father --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Friend</masterLabel>
+        <translation><!-- Friend --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grand Child</masterLabel>
+        <translation><!-- Grand Child --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grand Father</masterLabel>
+        <translation><!-- Grand Father --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grand Mother</masterLabel>
+        <translation><!-- Grand Mother --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Holding Company</masterLabel>
+        <translation><!-- Holding Company --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Husband</masterLabel>
+        <translation><!-- Husband --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karta</masterLabel>
+        <translation><!-- Karta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manager</masterLabel>
+        <translation><!-- Manager --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mother</masterLabel>
+        <translation><!-- Mother --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Neighbour</masterLabel>
+        <translation><!-- Neighbour --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nephew</masterLabel>
+        <translation><!-- Nephew --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Office Employee</masterLabel>
+        <translation><!-- Office Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Officer</masterLabel>
+        <translation><!-- Officer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Person</masterLabel>
+        <translation><!-- Other Person --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others (IN)</masterLabel>
+        <translation><!-- Others (IN) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others (NI)</masterLabel>
+        <translation><!-- Others (NI) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others (NN)</masterLabel>
+        <translation><!-- Others (NN) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partner</masterLabel>
+        <translation><!-- Partner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partner (NI)</masterLabel>
+        <translation><!-- Partner (NI) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Power of Attorney</masterLabel>
+        <translation><!-- Power of Attorney --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Power of Attorney Holder</masterLabel>
+        <translation><!-- Power of Attorney Holder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Principal</masterLabel>
+        <translation><!-- Principal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Proprietor</masterLabel>
+        <translation><!-- Proprietor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Related Entity</masterLabel>
+        <translation><!-- Related Entity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relative</masterLabel>
+        <translation><!-- Relative --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relative - Others</masterLabel>
+        <translation><!-- Relative - Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relatives or Friends</masterLabel>
+        <translation><!-- Relatives or Friends --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self</masterLabel>
+        <translation><!-- Self --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self Duplicate</masterLabel>
+        <translation><!-- Self Duplicate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sister</masterLabel>
+        <translation><!-- Sister --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sister_Concern</masterLabel>
+        <translation><!-- Sister_Concern --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Son</masterLabel>
+        <translation><!-- Son --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spouse</masterLabel>
+        <translation><!-- Spouse --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Third Party</masterLabel>
+        <translation><!-- Third Party --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trustee</masterLabel>
+        <translation><!-- Trustee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Uncle</masterLabel>
+        <translation><!-- Uncle --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wife</masterLabel>
+        <translation><!-- Wife --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

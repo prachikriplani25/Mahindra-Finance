@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- EMI Due Date --></label>
+    <name>EMI_Dues_Date__c</name>
+    <picklistValues>
+        <masterLabel>05th</masterLabel>
+        <translation><!-- 05th --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>10th</masterLabel>
+        <translation><!-- 10th --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>15th</masterLabel>
+        <translation><!-- 15th --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>20th</masterLabel>
+        <translation><!-- 20th --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>25th</masterLabel>
+        <translation><!-- 25th --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

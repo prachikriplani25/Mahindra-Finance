@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Repayment Type --></label>
+    <name>Repayment_Type__c</name>
+    <picklistValues>
+        <masterLabel>Balloon</masterLabel>
+        <translation><!-- Balloon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bullet</masterLabel>
+        <translation><!-- Bullet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EMI</masterLabel>
+        <translation><!-- EMI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step Down</masterLabel>
+        <translation><!-- Step Down --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step Up</masterLabel>
+        <translation><!-- Step Up --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

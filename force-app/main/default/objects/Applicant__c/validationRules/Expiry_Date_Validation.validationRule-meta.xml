@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expiry_Date_Validation</fullName>
+    <active>true</active>
+    <description>Expiry Date field should be mandatory only if above field is DL or Passport and this should not be a past date</description>
+    <errorConditionFormula>AND( 
+NOT(
+$Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+OR(
+POI_Expiry_Date__c &lt;  TODAY() ,
+ISBLANK(POI_Expiry_Date__c)
+),
+OR(
+ISPICKVAL(POI_Type__c,&apos;DL&apos;),
+ISPICKVAL(POI_Type__c,&apos;Passport&apos;)
+)
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-21 : Expiry Date is mandatory and should not be a past date if Type of Identity is DL or Passport</errorMessage>
+</ValidationRule>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Documents QC Send Back --></label>
+    <name>Documents_QC_SendBack_PreDO__c</name>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DOGH</masterLabel>
+        <translation><!-- DOGH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAS Form</masterLabel>
+        <translation><!-- MAS Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MLS Form</masterLabel>
+        <translation><!-- MLS Form --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

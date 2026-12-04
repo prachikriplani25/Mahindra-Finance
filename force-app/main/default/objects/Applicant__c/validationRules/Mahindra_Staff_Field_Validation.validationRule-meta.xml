@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mahindra_Staff_Field_Validation</fullName>
+    <active>true</active>
+    <description>To validate Mahindra Staff field</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+ISPICKVAL(Customer_Segment__c ,&apos;Salaried&apos;),
+ISBLANK(TEXT(Mahindra_Staff__c))
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-09 : Mahindra Staff field cannot be blank if Customer Segment/Type is Salaried</errorMessage>
+</ValidationRule>

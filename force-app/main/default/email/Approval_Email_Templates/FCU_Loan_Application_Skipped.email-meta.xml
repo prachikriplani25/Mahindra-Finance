@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>UTF-8</encodingKey>
+    <letterhead>Mahindra</letterhead>
+    <name>FCU Loan Application Skipped</name>
+    <style>freeForm</style>
+    <subject>FCU Skipped: Loan {!Opportunity.Name}</subject>
+    <textOnly>Hello Team,
+
+Loan {!Opportunity.Name} has been escalated as it has been over {!Opportunity.SLA_Duration__c} and there has been no action taken.
+
+Contract Type : {!Opportunity.Contract_Type__c}
+Loan Amount To Be Offered : {!Opportunity.00N9H000000WCkP}
+
+Click here for complete Loan Details : {!Opportunity.Link}
+
+Regards,
+Mahindra Finance Team</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

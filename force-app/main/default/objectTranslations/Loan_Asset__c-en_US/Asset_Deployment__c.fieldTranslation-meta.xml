@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Asset Deployment --></label>
+    <name>Asset_Deployment__c</name>
+    <picklistValues>
+        <masterLabel>Agriculture produce</masterLabel>
+        <translation><!-- Agriculture produce --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Canal/Well digging</masterLabel>
+        <translation><!-- Canal/Well digging --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Car/TW carrier</masterLabel>
+        <translation><!-- Car/TW carrier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cement transportation</masterLabel>
+        <translation><!-- Cement transportation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coal mining/transportation</masterLabel>
+        <translation><!-- Coal mining/transportation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construction/Road/RMC</masterLabel>
+        <translation><!-- Construction/Road/RMC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Container movement</masterLabel>
+        <translation><!-- Container movement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Essential goods</masterLabel>
+        <translation><!-- Essential goods --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Liquid cargo/Gas/Chemical tanker/ Petroleum</masterLabel>
+        <translation><!-- Liquid cargo/Gas/Chemical tanker/ Petroleum --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Market load</masterLabel>
+        <translation><!-- Market load --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mining activities</masterLabel>
+        <translation><!-- Mining activities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Port operations</masterLabel>
+        <translation><!-- Port operations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Railways/Metro contracts</masterLabel>
+        <translation><!-- Railways/Metro contracts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Route Bus transportation</masterLabel>
+        <translation><!-- Route Bus transportation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>School Bus</masterLabel>
+        <translation><!-- School Bus --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Staff transportation</masterLabel>
+        <translation><!-- Staff transportation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stone/Sand/Steel transportation</masterLabel>
+        <translation><!-- Stone/Sand/Steel transportation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>White goods transportation</masterLabel>
+        <translation><!-- White goods transportation --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>KYC_Mode_Change_Reasons_Trial__c</fullName>
+    <description>Field to hold the audit trial of KYC mode changes in FOS app as comma separated values</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>KYC Mode Change Reasons Trial</label>
+    <length>32768</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- PD Mitigants --></label>
+    <name>PD_Mitigants__c</name>
+    <picklistValues>
+        <masterLabel>Agri Allied Activities</masterLabel>
+        <translation><!-- Agri Allied Activities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bureau &gt; 730</masterLabel>
+        <translation><!-- Bureau &gt; 730 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business</masterLabel>
+        <translation><!-- Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Farming (Cereal Crops)</masterLabel>
+        <translation><!-- Farming (Cereal Crops) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Farming (Horticulture Crops &amp; Cash Crops)</masterLabel>
+        <translation><!-- Farming (Horticulture Crops &amp; Cash Crops) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC- Previous Vehicle Owned</masterLabel>
+        <translation><!-- RC- Previous Vehicle Owned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SENP - Business</masterLabel>
+        <translation><!-- SENP - Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary Income &gt; 15000 pm</masterLabel>
+        <translation><!-- Salary Income &gt; 15000 pm --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

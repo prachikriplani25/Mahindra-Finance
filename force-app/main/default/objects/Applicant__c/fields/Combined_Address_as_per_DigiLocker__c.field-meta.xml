@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Combined_Address_as_per_DigiLocker__c</fullName>
+    <description>This field is created as part of MT-661 story to capture Combined Address as per DigiLocker</description>
+    <encryptionScheme>ProbabilisticEncryption</encryptionScheme>
+    <label>Address as per DigiLocker</label>
+    <length>500</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

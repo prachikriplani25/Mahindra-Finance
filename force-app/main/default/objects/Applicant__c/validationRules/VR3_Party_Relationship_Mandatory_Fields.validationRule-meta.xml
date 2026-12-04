@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR3_Party_Relationship_Mandatory_Fields</fullName>
+    <active>true</active>
+    <description>This validation rule is created as part of LMS Implementation. We are making party relationship mandatory for Co-Applicant and Guarantor</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+OR(
+RecordType.Name =&apos;Guarantor&apos;,
+RecordType.Name =&apos;Co-Applicant&apos;
+),
+ISBLANK(TEXT(Party_Relationship__c))
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-27 : Party Relationship is mandatory for Co-Applicant and Guarantor.</errorMessage>
+</ValidationRule>

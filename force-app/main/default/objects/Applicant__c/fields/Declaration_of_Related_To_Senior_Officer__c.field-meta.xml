@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Declaration_of_Related_To_Senior_Officer__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is declaration from customer that he is not related to any director or any senior officer of any bank/NBFC</description>
+    <inlineHelpText>I hereby declare that customer is not related to any Director or Senior Management Employee of MMFSL</inlineHelpText>
+    <label>Declaration of Not Related to Director</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

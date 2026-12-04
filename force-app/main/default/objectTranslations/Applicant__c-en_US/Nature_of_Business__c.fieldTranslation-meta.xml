@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Nature of Business --></label>
+    <name>Nature_of_Business__c</name>
+    <picklistValues>
+        <masterLabel>Builder/Developer</masterLabel>
+        <translation><!-- Builder/Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Building/Construction Material Supplier</masterLabel>
+        <translation><!-- Building/Construction Material Supplier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commission Agent</masterLabel>
+        <translation><!-- Commission Agent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Educational Institute</masterLabel>
+        <translation><!-- Educational Institute --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Government Contractor</masterLabel>
+        <translation><!-- Government Contractor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jeweller</masterLabel>
+        <translation><!-- Jeweller --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local Contractor</masterLabel>
+        <translation><!-- Local Contractor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturer</masterLabel>
+        <translation><!-- Manufacturer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mining</masterLabel>
+        <translation><!-- Mining --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Minning</masterLabel>
+        <translation><!-- Minning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Money Lender</masterLabel>
+        <translation><!-- Money Lender --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Real Estate agent</masterLabel>
+        <translation><!-- Real Estate agent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retailer/Shop Owner</masterLabel>
+        <translation><!-- Retailer/Shop Owner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>School bus operator</masterLabel>
+        <translation><!-- School bus operator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stock Broker</masterLabel>
+        <translation><!-- Stock Broker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tours and travel operator</masterLabel>
+        <translation><!-- Tours and travel operator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trader/Distributor</masterLabel>
+        <translation><!-- Trader/Distributor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transporter</masterLabel>
+        <translation><!-- Transporter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wholeseller</masterLabel>
+        <translation><!-- Wholeseller --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

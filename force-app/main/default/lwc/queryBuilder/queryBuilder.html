@@ -1,0 +1,76 @@
+<template>
+    <lightning-card variant="Narrow"  title="Generate Query">
+        <lightning-layout>
+            <lightning-layout-item padding="around-small" >
+                <div class="page-section page-right">
+                    <lightning-combobox
+                        name="ObjectName"
+                        label="Object"
+                        value={objectName}
+                        options={objects}
+                        onchange={handleChange} >
+                    </lightning-combobox>
+                </div>
+            </lightning-layout-item>
+        </lightning-layout>
+        <lightning-layout>
+            <lightning-layout-item padding="around-small" >
+                <lightning-layout>
+                    <lightning-layout-item>
+                        <div class="page-section page-right">
+                            <span class="page-section page-right">   Filter results by: </span>
+                        </div>
+                    </lightning-layout-item>
+                </lightning-layout>
+                <lightning-layout>
+                    <lightning-layout-item padding="around-small" >
+                        <div class="page-section page-right">
+                            <lightning-combobox
+                            name="fieldName"
+                            value={fieldName}
+                            options={fields}
+                            onchange={handleChange}
+                            placeholder="Fields" ></lightning-combobox>
+                        </div>
+                    </lightning-layout-item>
+                    <lightning-layout-item padding="around-small" >
+                        <div class="page-section page-right">
+                            <template if:true={fieldName}>
+                            <lightning-combobox
+                            name="operator"
+                            value={operator}
+                            options={operators}
+                            onchange={handleChange} ></lightning-combobox>
+                            </template>
+                        </div>
+                    </lightning-layout-item>
+                    <lightning-layout-item padding="around-small" >
+                        <div class="page-section page-right">
+                            <template if:true={fieldName}>
+                                <lightning-input type="text"  value={stringLit} name="stringLit" onchange={handleChange} ></lightning-input>
+                            </template>
+                        </div>
+                    </lightning-layout-item>
+                </lightning-layout>
+                <lightning-layout>
+                    <lightning-layout-item padding="around-small" >
+                        <div class="page-section page-right">
+                            <lightning-button label="Add" value="Add" disabled={disableButton} onclick={updateQuery}></lightning-button>
+                        </div>
+                    </lightning-layout-item>
+                </lightning-layout>
+            </lightning-layout-item>
+        </lightning-layout>
+        <lightning-layout>
+            <lightning-layout-item padding="around-small" size="9">
+                <div class="page-section page-right">
+                    <span style="color: brown">*</span>Query<lightning-textarea  placeholder="Type something interesting" name="query" value={query} onchange={handleChange} >
+                    </lightning-textarea>
+                    <template if:true={showMessage}>
+                        <p  style="color: brown"> {message} </p>
+                    </template>
+                </div>
+            </lightning-layout-item>
+        </lightning-layout> 
+    </lightning-card>
+</template>

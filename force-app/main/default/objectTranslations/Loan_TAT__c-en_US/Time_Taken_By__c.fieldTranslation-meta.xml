@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Time Taken By --></label>
+    <name>Time_Taken_By__c</name>
+    <picklistValues>
+        <masterLabel>FCU Approver</masterLabel>
+        <translation><!-- FCU Approver --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Manager</masterLabel>
+        <translation><!-- FCU Manager --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Queue</masterLabel>
+        <translation><!-- FCU Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Sampler</masterLabel>
+        <translation><!-- FCU Sampler --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Vendor</masterLabel>
+        <translation><!-- FCU Vendor --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

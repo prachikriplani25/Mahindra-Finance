@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Add-On Product Details Send Back --></label>
+    <name>AddOn_Product_Details_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>Add On Asset Cost</masterLabel>
+        <translation><!-- Add On Asset Cost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Add on Funding Amount</masterLabel>
+        <translation><!-- Add on Funding Amount --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Banking Details QC Send Back --></label>
+    <name>Banking_Details_QC_Send_Back_AF__c</name>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amount of Credit</masterLabel>
+        <translation><!-- Amount of Credit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank Statement End Date</masterLabel>
+        <translation><!-- Bank Statement End Date --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank Statement Start Date</masterLabel>
+        <translation><!-- Bank Statement Start Date --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Is Repayment Account</masterLabel>
+        <translation><!-- Is Repayment Account --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

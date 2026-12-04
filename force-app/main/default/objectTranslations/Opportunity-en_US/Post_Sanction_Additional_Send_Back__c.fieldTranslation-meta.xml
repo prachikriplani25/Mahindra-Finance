@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Post Sanction Validation Send Back --></label>
+    <name>Post_Sanction_Additional_Send_Back__c</name>
+    <picklistValues>
+        <masterLabel>Another application in pipeline</masterLabel>
+        <translation><!-- Another application in pipeline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset already part of DO Issued Application</masterLabel>
+        <translation><!-- Asset already part of DO Issued Application --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Duplicate Applicants added for Loan Application</masterLabel>
+        <translation><!-- Duplicate Applicants added for Loan Application --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Duplicate Insurance Add-On</masterLabel>
+        <translation><!-- Duplicate Insurance Add-On --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECC API Error</masterLabel>
+        <translation><!-- ECC API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Eligibility Validation Failure</masterLabel>
+        <translation><!-- Eligibility Validation Failure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>First EMI Invalid Date</masterLabel>
+        <translation><!-- First EMI Invalid Date --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Group Exposure API Error</masterLabel>
+        <translation><!-- Group Exposure API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Group Exposure Validation Error</masterLabel>
+        <translation><!-- Group Exposure Validation Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Minimum Installment Validation failure</masterLabel>
+        <translation><!-- Minimum Installment Validation failure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOC API Error</masterLabel>
+        <translation><!-- NOC API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOC API Validation Error</masterLabel>
+        <translation><!-- NOC API Validation Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Net Disbursement Validation Failure</masterLabel>
+        <translation><!-- Net Disbursement Validation Failure --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PCL API Error</masterLabel>
+        <translation><!-- PCL API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rate Mismatch</masterLabel>
+        <translation><!-- Rate Mismatch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repayment/Partial Update API Error</masterLabel>
+        <translation><!-- Repayment/Partial Update API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOH Mismatch</masterLabel>
+        <translation><!-- SOH Mismatch --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

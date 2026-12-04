@@ -1,0 +1,375 @@
+/* ── Card shell ─────────────────────────────── */
+.viewer-card {
+    background: #ffffff;
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.viewer-card__header {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #16325c;
+    border-bottom: 1px solid #0d1f3c;
+    padding: 0.65rem 1rem;
+}
+
+.viewer-card__title {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #ffffff;
+    flex: 1;
+}
+
+.title-icon {
+    --slds-c-icon-color-foreground-default: #ffffff;
+}
+
+/* lightning-card actions slot */
+.card-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* Back links inside the lightning-card title slot */
+.title-link {
+    font-size: 0.8125rem;
+    color: #0176d3;
+    text-decoration: none;
+}
+.title-link:hover {
+    text-decoration: underline;
+    color: #014486;
+}
+
+.version-badge {
+    background: var(--lwc-colorBrand, #0176d3);
+    color: #ffffff;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    padding: 0.125rem 0.6rem;
+    white-space: nowrap;
+}
+
+/* ── Themed state banners ────────────────────── */
+
+/* Loading state */
+.state-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 2rem 1.5rem;
+    min-height: 140px;
+    background: #f4f6f9;
+    color: #3e3e3c;
+}
+
+.state-loading p {
+    font-size: 0.8125rem;
+    color: #706e6b;
+    margin: 0;
+}
+
+/* Missing configuration — blue/info theme */
+.state-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 2rem 1.5rem;
+    min-height: 140px;
+    background: #eaf5fe;
+    border-top: 3px solid #0176d3;
+}
+
+.state-info__icon {
+    --slds-c-icon-color-foreground-default: #0176d3;
+}
+
+.state-info__title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #032d60;
+    text-align: center;
+    margin: 0;
+}
+
+.state-info__hint {
+    font-size: 0.75rem;
+    color: #1b5297;
+    text-align: center;
+    max-width: 380px;
+    line-height: 1.4;
+    margin: 0;
+    opacity: 0.85;
+}
+
+/* Error state — red theme */
+.state-error {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 2rem 1.5rem;
+    min-height: 140px;
+    background: #fef1ee;
+    border-top: 3px solid #c23934;
+}
+
+.state-error__icon {
+    --slds-c-icon-color-foreground-default: #c23934;
+}
+
+.state-error__title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #8e1b0e;
+    text-align: center;
+    margin: 0;
+}
+
+/* No-data / warning state — amber theme */
+.state-warning {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 2rem 1.5rem;
+    min-height: 140px;
+    background: #fffaed;
+    border-top: 3px solid #f0a500;
+}
+
+.state-warning__icon {
+    --slds-c-icon-color-foreground-default: #f0a500;
+}
+
+.state-warning__title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #5c3d00;
+    text-align: center;
+    margin: 0;
+}
+
+.state-warning__hint {
+    font-size: 0.75rem;
+    color: #7a5300;
+    text-align: center;
+    max-width: 380px;
+    line-height: 1.4;
+    margin: 0;
+    opacity: 0.85;
+}
+
+/* ── Table wrapper ───────────────────────────── */
+.table-scroll-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 0.75rem 1rem 1rem;
+}
+
+/* ── Table base ──────────────────────────────── */
+.viewer-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8125rem;
+    color: #181818;
+}
+
+/* ── Header row ──────────────────────────────── */
+.viewer-table thead tr {
+    background: #16325c;
+}
+
+.viewer-table thead th {
+    padding: 0.6rem 0.75rem;
+    text-align: left;
+    font-weight: 600;
+    color: #ffffff;
+    white-space: nowrap;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.viewer-table thead th:last-child {
+    border-right: none;
+}
+
+/* Field heading (first col in header) */
+.th-field {
+    min-width: 180px;
+    background: #16325c;
+    position: sticky;
+    left: 0;
+    z-index: 2;
+}
+
+/* ── Version header cell content ─────────────── */
+.version-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    min-width: 150px;
+}
+
+.version-header__label {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.version-header__date {
+    font-size: 0.6875rem;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+/* ── Group header row ────────────────────────── */
+.group-header-row td {
+    padding: 0;
+}
+
+.group-header-cell {
+    background: #e8f4fd;
+    border-top: 2px solid var(--lwc-colorBrand, #0176d3);
+    border-bottom: 1px solid rgba(1, 118, 211, 0.2);
+    padding: 0.4rem 0.75rem !important;
+}
+
+.group-header-inner {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #032d60;
+}
+
+.group-icon {
+    --slds-c-icon-color-foreground-default: var(--lwc-colorBrand, #0176d3);
+}
+
+/* ── Data rows ───────────────────────────────── */
+.viewer-table tbody tr.data-row:hover {
+    background: #f0f8ff;
+    transition: background 0.12s ease;
+}
+
+.viewer-table tbody tr.data-row:nth-child(even) {
+    background: #fafafa;
+}
+
+.viewer-table tbody tr.data-row:nth-child(even):hover {
+    background: #f0f8ff;
+}
+
+/* ── Field label column (sticky) ─────────────── */
+.td-field {
+    background: #f3f3f3;
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    min-width: 180px;
+    padding: 0.5rem 0.75rem;
+    border-right: 1px solid #dddbda;
+    border-bottom: 1px solid #e8e8e8;
+    box-shadow: 2px 0 4px -2px rgba(0, 0, 0, 0.12);
+}
+
+.field-label {
+    font-weight: 600;
+    color: #3e3e3c;
+    font-size: 0.8125rem;
+}
+
+/* ── Value cells ─────────────────────────────── */
+.viewer-table tbody td:not(.td-field):not(.group-header-cell) {
+    padding: 0.5rem 0.75rem;
+    border-right: 1px solid #e8e8e8;
+    border-bottom: 1px solid #e8e8e8;
+    vertical-align: middle;
+    min-width: 150px;
+}
+
+.viewer-table tbody td:last-child {
+    border-right: none;
+}
+
+.value-text {
+    color: #181818;
+}
+
+.value-empty {
+    color: #aeaeae;
+    font-style: italic;
+}
+
+/* Latest column highlight */
+.td-latest {
+    background: #f8fcff;
+}
+/* ── Nested Data Table ───────────────────────────── 
+.nested-table-container {
+    --slds-c-datatable-shadow: none;
+    --slds-c-datatable-border-radius: 0;
+    --slds-c-datatable-border-color: transparent;
+    --slds-c-datatable-header-color-background: #f8fcff;
+    --slds-c-datatable-header-text-color: #032d60;
+    --slds-c-datatable-row-border-color: #e8e8e8;
+    --slds-c-datatable-color-background: #ffffff;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 0.35rem;
+    margin: 0.35rem 0;
+    overflow: hidden;
+}
+.nested-table-container lightning-datatable {
+    font-size: 0.8125rem;
+}
+*/
+
+/* ── Nested Data Table ───────────────────────────── */
+.nested-table-container {
+    /* 1. Snap the table flush to the edges of the parent td */
+    margin: -0.5rem -0.75rem; 
+    
+    /* 2. Remove the custom "card" look */
+    border: none;
+    border-radius: 0;
+
+    /* 3. Table Header: Lighter version of #0176d3 */
+    --lwc-tableColorBackgroundHeader: #eaf5fe; /* Pale blue */
+    --lwc-tableColorBackgroundHeaderHover: #dceefe; /* Slightly darker pale blue on hover */
+    --lwc-colorTextLabel: #0176d3; /* Bold brand blue for the column text */
+    
+    /* 4. Data Fields: Greenish tint */
+    --lwc-colorBackgroundTable: #f4fbf5; /* Subtle greenish tint for data cells */
+    
+    /* 5. Row Hover: Slightly deeper green to indicate interactivity */
+    --lwc-tableColorBackgroundRowHover: #e6f5e9; 
+    
+    /* 6. Clean up the borders to match the new tints */
+    --lwc-colorBorder: transparent; /* Removes heavy outer border */
+    --lwc-colorBorderSeparator: #dcf0df; /* Soft green inner border between rows */
+}
+
+.nested-table-container lightning-datatable {
+    display: block;
+    font-size: 0.8125rem;
+}
+
+/* Hide the native bottom border of the datatable to prevent double-borders */
+.nested-table-container lightning-datatable::part(table) {
+    border-bottom: none;
+}

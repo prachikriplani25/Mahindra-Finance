@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ApprovalProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <allowRecall>true</allowRecall>
+    <allowedSubmitters>
+        <type>allInternalUsers</type>
+    </allowedSubmitters>
+    <allowedSubmitters>
+        <type>owner</type>
+    </allowedSubmitters>
+    <approvalPageFields>
+        <field>Name</field>
+        <field>Owner</field>
+        <field>Amount</field>
+        <field>Credit_Approver__c</field>
+        <field>CloseDate</field>
+        <field>Credit_Approval_Status__c</field>
+        <field>Tenure__c</field>
+    </approvalPageFields>
+    <approvalStep>
+        <allowDelegate>false</allowDelegate>
+        <assignedApprover>
+            <approver>
+                <name>FCU_Approver__c</name>
+                <type>relatedUserField</type>
+            </approver>
+            <whenMultipleApprovers>FirstResponse</whenMultipleApprovers>
+        </assignedApprover>
+        <label>FCU Approval</label>
+        <name>FCU_Approval</name>
+    </approvalStep>
+    <description>This Approval Process is used in FCU Approval Process journey</description>
+    <enableMobileDeviceAccess>false</enableMobileDeviceAccess>
+    <entryCriteria>
+        <formula>AND(
+FCU_Approver__c != null,
+FCU_Sampler__c != null ,
+FCU_Vendor__c != null,
+OR(RecordType.DeveloperName = &apos;OneApp&apos;,
+RecordType.DeveloperName = &apos;Vehicle_Loan&apos;),
+NOT(ISBLANK(TEXT(FCU_Sampled_Status__c)))
+)</formula>
+    </entryCriteria>
+    <finalApprovalActions>
+        <action>
+            <name>Credit_Approval_Status</name>
+            <type>FieldUpdate</type>
+        </action>
+        <action>
+            <name>Update_Approved_time</name>
+            <type>FieldUpdate</type>
+        </action>
+        <action>
+            <name>Update_FCU_Status</name>
+            <type>FieldUpdate</type>
+        </action>
+    </finalApprovalActions>
+    <finalApprovalRecordLock>false</finalApprovalRecordLock>
+    <finalRejectionActions>
+        <action>
+            <name>Reject_Approval_Status</name>
+            <type>FieldUpdate</type>
+        </action>
+        <action>
+            <name>Update_Approved_time</name>
+            <type>FieldUpdate</type>
+        </action>
+        <action>
+            <name>Update_FCU_Status_Rejected</name>
+            <type>FieldUpdate</type>
+        </action>
+    </finalRejectionActions>
+    <finalRejectionRecordLock>false</finalRejectionRecordLock>
+    <initialSubmissionActions>
+        <action>
+            <name>FCU_Approval_In_Progress</name>
+            <type>FieldUpdate</type>
+        </action>
+    </initialSubmissionActions>
+    <label>FCU  Approval</label>
+    <processOrder>5</processOrder>
+    <recordEditability>AdminOrCurrentApprover</recordEditability>
+    <showApprovalHistory>true</showApprovalHistory>
+</ApprovalProcess>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Mode for ACH Mandate --></label>
+    <name>Mode_for_ACH_Mandate__c</name>
+    <picklistValues>
+        <masterLabel>E-Mandate</masterLabel>
+        <translation><!-- E-Mandate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>E-NACH</masterLabel>
+        <translation><!-- E-NACH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scanned NACH</masterLabel>
+        <translation><!-- Scanned NACH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UPI</masterLabel>
+        <translation><!-- UPI --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

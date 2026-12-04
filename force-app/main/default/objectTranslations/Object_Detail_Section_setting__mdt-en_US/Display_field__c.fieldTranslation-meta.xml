@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- field Name to display on Section --></help>
+    <label><!-- Display field --></label>
+    <name>Display_field__c</name>
+</CustomFieldTranslation>

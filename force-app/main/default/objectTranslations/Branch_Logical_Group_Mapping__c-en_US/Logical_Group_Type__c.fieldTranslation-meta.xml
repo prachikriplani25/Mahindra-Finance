@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This is used QC Module to differentiate the Logical Groups --></help>
+    <label><!-- Logical Group Type --></label>
+    <name>Logical_Group_Type__c</name>
+    <picklistValues>
+        <masterLabel>Off Roll</masterLabel>
+        <translation><!-- Off Roll --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>On Roll</masterLabel>
+        <translation><!-- On Roll --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

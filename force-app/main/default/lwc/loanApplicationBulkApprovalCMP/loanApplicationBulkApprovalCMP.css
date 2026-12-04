@@ -1,0 +1,68 @@
+.slds-table td {
+    vertical-align: middle;
+}
+lightning-textarea {
+    width: 250px;
+}
+.child-container {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    display: block;
+    border-radius: 0.5rem;
+    background-color: #fafafa;
+}
+
+/* Ensure child fits within card boundaries */
+c-loan-application-bulk-approval-child {
+    display: block;
+    min-width: 600px;
+}
+
+.lightning-card {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.full-width-textarea {
+    width: 100%;
+    min-height: 3rem;
+}
+.card-shadow-wrap {
+  display: block;                /* ensures block layout */
+  margin-bottom: 1rem;           /* spacing between cards */
+  border-radius: 0.5rem;        /* match inner card radius */
+  overflow: visible;             /* allow shadow to be visible */
+  /* subtle shadow */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transition: box-shadow 0.22s ease, transform 0.18s ease;
+}
+
+/* Slight lift on hover */
+.card-shadow-wrap:hover {
+  box-shadow: 0 10px 28px rgba(0,0,0,0.18);
+  transform: translateY(-3px);
+}
+
+/* Prevent inner card from showing its own border radius as square */
+.card-shadow-wrap .inner-card {
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+/* If you want the inner card to fill wrapper width */
+.card-shadow-wrap .inner-card {
+  display: block;
+  width: 100%;
+}
+/* yourComponent.css */
+.filter-combo {
+    min-width: 250px;
+}
+
+.slds-form-element__label {
+    align-self: center;
+}
+.bold-label .slds-form-element__label {
+    font-weight: bold;
+}

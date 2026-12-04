@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Market Share</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Market Shares</value>
+    </caseValues>
+    <layouts>
+        <layout>Market Share Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- You cant enter date less than 5 days --></errorMessage>
+        <name>Date_Cant_be_less_than_5_days</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Future dates are not allowed. --></errorMessage>
+        <name>Future_date_can_not_be_selected</name>
+    </validationRules>
+</CustomObjectTranslation>

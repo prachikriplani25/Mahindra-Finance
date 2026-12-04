@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>
+        <!-- a. If Margin money is collectible then,
+Formula: Gross Amount = Finance amount (Sr. No.1 ) + Margin amount (Sr. No.2)
+
+b. If Margin money is not collectible then, 
+Formula: Gross amount = Finance amount 
+
+In Case of MAS/MLS funding , amount should not be considered in calculation of gross amount. -->
+    </help>
+    <label><!-- Gross Amount --></label>
+    <name>Gross_Amount__c</name>
+</CustomFieldTranslation>

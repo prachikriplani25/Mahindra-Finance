@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Disbursement Mode --></label>
+    <name>Disbursement_Mode__c</name>
+    <picklistValues>
+        <masterLabel>Account Transfer</masterLabel>
+        <translation><!-- Account Transfer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NEFT</masterLabel>
+        <translation><!-- NEFT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RTGS</masterLabel>
+        <translation><!-- RTGS --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

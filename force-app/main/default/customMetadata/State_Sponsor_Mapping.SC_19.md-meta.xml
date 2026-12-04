@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>WEST BENGAL</label>
+    <protected>false</protected>
+    <values>
+        <field>Custodian_Code__c</field>
+        <value xsi:type="xsd:string">CAMS_YESB</value>
+    </values>
+    <values>
+        <field>Sponsor_Name__c</field>
+        <value xsi:type="xsd:string">ICIC0TREA00</value>
+    </values>
+    <values>
+        <field>Utility_Code__c</field>
+        <value xsi:type="xsd:string">YESB00617000014082</value>
+    </values>
+</CustomMetadata>

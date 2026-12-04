@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field signifies what field info should we append in error message in case of validation fails to identify the record in case of multiple records --></help>
+    <label><!-- Field To Display In Error Message --></label>
+    <name>Field_To_Display_In_Error_Message__c</name>
+</CustomFieldTranslation>

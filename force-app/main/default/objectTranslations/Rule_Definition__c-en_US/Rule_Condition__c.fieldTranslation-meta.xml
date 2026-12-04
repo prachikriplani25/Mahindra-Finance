@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Rule Condition --></label>
+    <name>Rule_Condition__c</name>
+    <picklistValues>
+        <masterLabel>Between</masterLabel>
+        <translation><!-- Between --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contains</masterLabel>
+        <translation><!-- Contains --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Does not Contains</masterLabel>
+        <translation><!-- Does not Contains --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ends With</masterLabel>
+        <translation><!-- Ends With --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Equals</masterLabel>
+        <translation><!-- Equals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Excludes</masterLabel>
+        <translation><!-- Excludes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Greater Than</masterLabel>
+        <translation><!-- Greater Than --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Greater or equal</masterLabel>
+        <translation><!-- Greater or equal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Includes</masterLabel>
+        <translation><!-- Includes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Less Than</masterLabel>
+        <translation><!-- Less Than --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Less or equal</masterLabel>
+        <translation><!-- Less or equal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Equals</masterLabel>
+        <translation><!-- Not Equals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Starts With</masterLabel>
+        <translation><!-- Starts With --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

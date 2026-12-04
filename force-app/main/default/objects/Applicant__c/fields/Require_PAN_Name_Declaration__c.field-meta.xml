@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_PAN_Name_Declaration__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates if PAN name declaration is required for this applicant</description>
+    <label>Require PAN Name Declaration</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Income Proof Type --></label>
+    <name>Income_Proof_Type__c</name>
+    <picklistValues>
+        <masterLabel>Form 16</masterLabel>
+        <translation><!-- Form 16 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ITR</masterLabel>
+        <translation><!-- ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Letter from company</masterLabel>
+        <translation><!-- Letter from company --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary Certificate</masterLabel>
+        <translation><!-- Salary Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary Slip</masterLabel>
+        <translation><!-- Salary Slip --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary credits in Bank statement</masterLabel>
+        <translation><!-- Salary credits in Bank statement --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

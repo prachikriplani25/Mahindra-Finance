@@ -1,0 +1,53 @@
+:host {
+    --slds-c-accordion-summary-color-background: #f3f3f3;
+  }
+.applicant_header
+{
+    padding-left: 10px;
+}
+.editIcon{
+    position: relative;
+    bottom: -10px;
+    margin-right: 5px;
+}
+.message-container {
+    position: relative;
+    z-index: 1; /* Ensure the message container is on top of other elements */
+}
+.spinner{
+    z-index: 1; 
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    
+}
+.slds-docked-form-footer {
+    position: sticky;
+    bottom: 40px;
+    width: 100%;
+    background-color: #f3f4f6; /* Optional: Add background color */
+    z-index: 2; /* Ensure the footer is above other content */
+}
+.section2{
+    margin-top: 15px;
+    padding-left: 10px;
+}
+.slds-input_height{
+    margin-bottom: -5px;
+
+}
+.boxShadow{
+    border-radius: 4px;
+}
+.sectionBtn{
+    padding-left: 12px;
+}
+.bgColor{
+    background-color: #f3f3f3;
+}
+.Margin{
+    margin-top: -30px;
+    margin-bottom: -25px;
+}

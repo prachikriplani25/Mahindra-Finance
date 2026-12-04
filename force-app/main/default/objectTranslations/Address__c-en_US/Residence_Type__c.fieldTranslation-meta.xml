@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Residence Type --></label>
+    <name>Residence_Type__c</name>
+    <picklistValues>
+        <masterLabel>BANGALOW/ROW HOUSE</masterLabel>
+        <translation><!-- BANGALOW/ROW HOUSE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bungalow</masterLabel>
+        <translation><!-- Bungalow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chawl</masterLabel>
+        <translation><!-- Chawl --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Flat</masterLabel>
+        <translation><!-- Flat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HUTMENT</masterLabel>
+        <translation><!-- HUTMENT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hut</masterLabel>
+        <translation><!-- Hut --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INDEPENDENT HOUSE</masterLabel>
+        <translation><!-- INDEPENDENT HOUSE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MULTITENENT HOUSE</masterLabel>
+        <translation><!-- MULTITENENT HOUSE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi Story</masterLabel>
+        <translation><!-- Multi Story --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PART - INDEP HOUSE</masterLabel>
+        <translation><!-- PART - INDEP HOUSE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Row House</masterLabel>
+        <translation><!-- Row House --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TEMP SHED</masterLabel>
+        <translation><!-- TEMP SHED --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

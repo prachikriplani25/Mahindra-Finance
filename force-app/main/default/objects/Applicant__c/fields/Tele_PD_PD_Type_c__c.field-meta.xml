@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tele_PD_PD_Type_c__c</fullName>
+    <label>PD Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>TELE PD</fullName>
+                <default>false</default>
+                <label>TELE PD</label>
+            </value>
+            <value>
+                <fullName>VIDEO PD</fullName>
+                <default>false</default>
+                <label>VIDEO PD</label>
+            </value>
+            <value>
+                <fullName>PHYSICAL PD</fullName>
+                <default>false</default>
+                <label>PHYSICAL PD</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

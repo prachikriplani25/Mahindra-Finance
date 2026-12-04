@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Hold Reason --></label>
+    <name>Hold_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Body Funding Case</masterLabel>
+        <translation><!-- Body Funding Case --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Delivery Challan Pending</masterLabel>
+        <translation><!-- Delivery Challan Pending --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Genset Installation Report</masterLabel>
+        <translation><!-- Genset Installation Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PDD Pending (Invoice, Insurance)</masterLabel>
+        <translation><!-- PDD Pending (Invoice, Insurance) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Pending</masterLabel>
+        <translation><!-- RC Pending --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

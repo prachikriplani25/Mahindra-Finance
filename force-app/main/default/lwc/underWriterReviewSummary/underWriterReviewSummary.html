@@ -1,0 +1,100 @@
+<template>
+    <lightning-card title="UW Remarks">
+        <div class="slds-p-around_small">
+        <!-- <div class="slds-col slds-medium-size_1-of-2 slds-small-size_1-of-1"> -->
+            <template for:each={rows} for:item="row" for:index="index">
+                <div key={row.id} class="slds-grid slds-gutters slds-m-bottom_small slds-align_absolute-center">
+
+                    <!-- Section Name -->
+                    <!-- <div class="slds-col slds-size_1-of-3"> -->
+                    <div class="slds-col slds-size_2-of-8">
+                        <lightning-combobox
+                            label="Section Name"
+                            value={row.section}
+                            data-index={index}
+                            options={sectionOptions}
+                            onchange={handleSectionChange}
+                            disabled={row.isFromBackend}>
+                        </lightning-combobox>
+                    </div>
+
+                    <!-- UW Remarks -->
+                    <!-- <div class="slds-col slds-size_2-of-3"> -->
+                    <div class="slds-col slds-size_4-of-8">
+                        <lightning-textarea
+                            label="UW Remarks"
+                            value={row.remarks}
+                            data-index={index}
+                            onchange={handleRemarksChange}
+                            disabled={row.disableRemarks}>
+                        </lightning-textarea>
+                    </div>
+
+                    <!-- Actions -->
+                    <!-- <div class="slds-col slds-size_1-of-12 slds-m-top_large"> -->
+                    <div class="slds-col slds-size_2-of-8">
+                        <template if:true={row.isFirstRow}> 
+                            <lightning-button-icon
+                                icon-name="utility:add"
+                                alternative-text="Add Row"
+                                title="Add Row"
+                                onclick={addRow}
+                                disabled={disableAdd}
+                                class="add-row-color">
+                            </lightning-button-icon>
+                        </template>
+                    <!-- </div> 
+                    <div class="slds-col slds-size_1-of-8"> -->
+                        <template if:true={row.isFromBackend}>
+                            <lightning-button-icon
+                                icon-name="utility:edit"
+                                alternative-text="Edit Row"
+                                title="Edit Row"
+                                data-index={index}
+                                onclick={handleEdit}
+                                disabled={row.disableEdit}
+                                class="slds-accordion__section">
+                            </lightning-button-icon>
+                        </template>
+                        <template if:false={row.isFromBackend}>
+                            <lightning-button-icon
+                                icon-name="utility:delete"
+                                alternative-text="Remove Row"
+                                title="Remove Row"
+                                data-index={index}
+                                onclick={removeRow}
+                                disabled={isSingleRow}
+                                class="slds-accordion__section remove-row-color">
+                            </lightning-button-icon>
+                        </template>
+                    </div>
+
+                </div>
+            </template>
+
+            <!-- Save -->
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Saving" size="medium"> </lightning-spinner>
+            </template>
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col slds-size_2-of-8"></div>
+                <div class="slds-col slds-size_4-of-8 slds-align_absolute-center">
+                        <lightning-button
+                            variant="brand"
+                            label="Save"
+                            onclick={handleSave}
+                            disabled={disableSave}>
+                        </lightning-button>
+                        <lightning-button
+                            class="slds-accordion__section"
+                            variant="neutral"
+                            label="Cancel"
+                            onclick={handleCancel}
+                            disabled={disableCancel}>
+                        </lightning-button>
+                </div>
+                <div class="slds-col slds-size_2-of-8"></div>
+            </div>
+        </div>
+    </lightning-card>
+</template>

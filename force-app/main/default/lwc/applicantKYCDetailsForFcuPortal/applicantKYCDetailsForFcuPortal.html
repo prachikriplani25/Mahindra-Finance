@@ -1,0 +1,13 @@
+<template>
+    <lightning-card>
+        <c-applicant-k-y-c-details record-id={recordId} onhasdata={handleHasData}></c-applicant-k-y-c-details>
+
+        <template if:true={dataChecked}>
+            <template if:false={hasData}>
+                <div class="slds-align_absolute-center slds-p-around_large slds-text-color_weak">
+                    No data to display
+                </div>
+            </template>
+        </template>
+    </lightning-card>
+</template>

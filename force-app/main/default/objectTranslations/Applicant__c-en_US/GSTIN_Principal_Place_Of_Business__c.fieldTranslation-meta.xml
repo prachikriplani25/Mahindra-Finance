@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- GSTIN Principal Place Of Business --></label>
+    <name>GSTIN_Principal_Place_Of_Business__c</name>
+</CustomFieldTranslation>

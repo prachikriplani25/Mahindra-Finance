@@ -1,0 +1,24 @@
+<template>
+    <lightning-card title="Bureau Summary">
+        <template if:true={errorMessage}>
+            <div class="slds-p-around_medium slds-text-color_error">{errorMessage}</div>
+        </template>
+
+        <template if:false={errorMessage}>
+            <template if:true={hasBureauResponses}>
+                <template for:each={bureauResponses} for:item="bureauResponse">
+                    <div class="bureau-section slds-p-around_medium" key={bureauResponse.id}>
+                        <div class="slds-text-heading_small slds-p-bottom_small">
+                            {bureauResponse.applicantName} - {bureauResponse.name}
+                        </div>
+                        <c-consumer-credit-data-table record-id={bureauResponse.id}></c-consumer-credit-data-table>
+                    </div>
+                </template>
+            </template>
+
+            <template if:false={hasBureauResponses}>
+                <div class="slds-p-around_medium">No active bureau responses found for this Opportunity.</div>
+            </template>
+        </template>
+    </lightning-card>
+</template>

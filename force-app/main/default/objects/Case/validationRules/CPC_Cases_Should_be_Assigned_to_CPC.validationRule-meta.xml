@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CPC_Cases_Should_be_Assigned_to_CPC</fullName>
+    <active>true</active>
+    <description>This validation rules fires when the User trying to assign a CPC Case to a non CPC user</description>
+    <errorConditionFormula>AND(NOT( $Setup.Bypass_Validation_Rules__c.Case_Validation_Rules__c),
+ISCHANGED(OwnerId),
+RecordType.Name = &apos;CPC Activity&apos;,
+Owner:User.UserRole.Name !=&apos;CPC Executive&apos;, Owner:User.Profile.Name !=&apos;Branch Ops User&apos;,
+Owner:Queue.QueueName=&quot;&quot;,
+TEXT(Type) != &apos;TVR&apos;)</errorConditionFormula>
+    <errorDisplayField>OwnerId</errorDisplayField>
+    <errorMessage>CPC case cannot be assigned to a non-CPC user.</errorMessage>
+</ValidationRule>

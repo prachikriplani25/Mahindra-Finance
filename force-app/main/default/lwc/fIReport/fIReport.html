@@ -1,0 +1,39 @@
+<!--
+  @description       : 
+  @author            : Rohit Goel
+  @group             : 
+  @last modified on  : 08-11-2023
+  @last modified by  : Rohit Goel
+-->
+<template >
+    <div class="container">
+    <lightning-card
+            variant="narrow"
+            icon-name="standard:opportunity">
+        <h1 slot="title">FI Report :
+            <a href={newPageUrl} lwc:if={urlLoaded}>  {newPagename}</a>
+        </h1>
+     
+     <div class="outerDiv" if:false={siteURL} >
+        <template if:true={applicantData}>
+            <template for:each={applicantData} for:item="app" >
+                <c-expandable-section key={app.applicantType} icon="standard:people" label={app.applicantType} if:true={app.fiReportList}>
+                    <lightning-tabset  style="margin:1%;" class="slds-p-around_small">
+                        <template for:each={app.fiReportList} for:item="fi">
+                            <lightning-tab label={fi.addressType} key={fi.sectionId1} value={fi.sectionId1}>
+                                <c-fi-report-applicant key={fi.sectionId1} app={app} fi={fi}></c-fi-report-applicant>
+                            </lightning-tab>
+                        </template>
+                    </lightning-tabset>
+                </c-expandable-section>
+            </template>
+         </template> 
+         <template if:false={wiredApplicantData}>
+            <div class="erroDiv">
+                No FI Data Available
+            </div>
+        </template>
+     </div> 
+    </lightning-card>      
+     </div>
+</template>

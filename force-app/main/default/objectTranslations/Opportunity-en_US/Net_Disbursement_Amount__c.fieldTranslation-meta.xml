@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>
+        <!-- a. If cashflow is not collectible
+Formula : Gross amount (Sr.No 4) - Total Cashflow (Sr.No 5) -  Dealer Subvention = Net disbursement amount
+
+b. If Cashflow is collectible
+Formula : Gross amount (Sr.No 4) -  Dealer Subvention = Net disbursement amount -->
+    </help>
+    <label><!-- Net Disbursement Amount --></label>
+    <name>Net_Disbursement_Amount__c</name>
+</CustomFieldTranslation>

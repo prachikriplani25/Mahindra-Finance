@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- PSL Category --></label>
+    <name>PSL_Category__c</name>
+    <picklistValues>
+        <masterLabel>Agriculture - With Land Holding</masterLabel>
+        <translation><!-- Agriculture - With Land Holding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agriculture - With No Land Holding</masterLabel>
+        <translation><!-- Agriculture - With No Land Holding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan for Distress person up to Rs 1 lac</masterLabel>
+        <translation><!-- Loan for Distress person up to Rs 1 lac --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Micro Small Medium Enterprises (MSME)</masterLabel>
+        <translation><!-- Micro Small Medium Enterprises (MSME) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non PSL</masterLabel>
+        <translation><!-- Non PSL --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- this will stamp the user assigned as highest Credit from C1 --></help>
+    <label><!-- Assigned Highest Credit User --></label>
+    <name>Assigned_Highest_Credit_User__c</name>
+    <relationshipLabel><!-- Approvals (Assigned Highest Credit User) --></relationshipLabel>
+</CustomFieldTranslation>

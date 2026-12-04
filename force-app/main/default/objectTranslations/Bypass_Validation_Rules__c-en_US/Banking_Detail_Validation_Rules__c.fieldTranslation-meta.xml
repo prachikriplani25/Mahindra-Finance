@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This setting will be used to enable/disable Banking Detail Object validation rules. --></help>
+    <label><!-- Banking Detail Validation Rules --></label>
+    <name>Banking_Detail_Validation_Rules__c</name>
+</CustomFieldTranslation>

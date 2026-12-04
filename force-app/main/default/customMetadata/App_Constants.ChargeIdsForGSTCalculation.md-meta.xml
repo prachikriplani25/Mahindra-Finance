@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>ChargeIdsForGSTCalculation</label>
+    <protected>false</protected>
+    <values>
+        <field>Description__c</field>
+        <value xsi:type="xsd:string">GST calculation should now work for all loan charges. Hence adding “ALL” in value. If in future, we need to do GST calculation for charges, then we will add Charge Ids in this metadata.</value>
+    </values>
+    <values>
+        <field>Name__c</field>
+        <value xsi:type="xsd:string">ChargeIdsForGSTCalculation</value>
+    </values>
+    <values>
+        <field>Sort_Order__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Value_Long__c</field>
+        <value xsi:type="xsd:string">400274,5201005,3,92,10,5200926,5201025,5200387,5200390,5200389,5200360,5200440,5200381,5200394,5200391,5200361,110040,245,5200203,5200362,5000766,5000000,5000880,5200380</value>
+    </values>
+    <values>
+        <field>Value__c</field>
+        <value xsi:type="xsd:string">400274,5201005,3,92,10,5200926,5201025,5200387,5200390,5200389,5200360,5200440,5200381,5200394,5200391,5200361,110040,245,5200203,5200362,5000766,5000000,5000880,5200380</value>
+    </values>
+</CustomMetadata>

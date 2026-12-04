@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Contract Type --></label>
+    <name>Contract_Type__c</name>
+    <picklistValues>
+        <masterLabel>PQXPL</masterLabel>
+        <translation><!-- PQXPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SAL PL</masterLabel>
+        <translation><!-- SAL PL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SuvidhaPQ</masterLabel>
+        <translation><!-- SuvidhaPQ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>XPL</masterLabel>
+        <translation><!-- XPL --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

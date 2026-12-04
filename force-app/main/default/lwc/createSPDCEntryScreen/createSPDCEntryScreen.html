@@ -1,0 +1,97 @@
+<template>
+    <div class="slds-box slds-theme_default" style="margin:2%;">
+        <lightning-card title="SPDC Entry" variant="narrow" icon-name="standard:opportunity">
+            <!-- <h1 slot="title">
+                SPDC Entry
+            </h1> -->
+            <template if:true={showSpinner}>
+                <lightning-spinner alternative-text="Loading" size="small"></lightning-spinner>
+            </template>
+            <div if:true={allowCPCActions} slot="actions">
+                <lightning-button-group>
+                    <lightning-button label="Proceed" onclick={handleProceed}></lightning-button>
+                    <lightning-button label="Send Back" onclick={handleSendBack}></lightning-button>
+                </lightning-button-group>
+            </div>
+            <template if:true={error}>
+                <div style="width:100%" class="slds-theme_error slds-theme_alert-texture">
+                    <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small">{error}</div> 
+                </div>
+            </template>
+            <template if:true={showWarning}>
+                <div style="width:100%" class="slds-theme_warning slds-theme_alert-texture">
+                    <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small slds-text-heading_small">{warningMessage}</div> 
+                </div>
+            </template>
+            <template if:false={hideDetails}>
+            <div style="margin:5%;">
+                <lightning-record-edit-form object-api-name="Document_Checklist__c" 
+                                            record-id={docId} onsuccess={handleSuccess}
+                                            onsubmit={createSPDCEntry}
+                                            onerror={handleError}
+                                            >
+                    <span style="margin-bottom:2%; margin-left:1%;">View SPDC Document: </span>
+                    <lightning-formatted-rich-text value={contentDocumentId}></lightning-formatted-rich-text>
+                    <lightning-input-field field-name="SPDC_Account_Holder_Name__c" name='accntHolder' value={accntHolder}  required="true" disabled={isViewMode}></lightning-input-field>
+                    <lightning-input-field field-name="SPDC_Account_Number__c" name='accntNum' class="SPDCAccountNum" value={accntNumber} required="true" disabled={isViewMode}></lightning-input-field>
+                    <lightning-input-field field-name="SPDC_Account_Type__c" name='accntType' class="SPDCAccountType" value={accntType} required="true" disabled={isViewMode}></lightning-input-field>
+                    <lightning-input-field field-name="SPDC_IFSC_Code__c" class="SPDCIfsc" name='ifsc' value={ifsc} onchange={ifscCode} required="true" disabled={isViewMode}></lightning-input-field>
+                    <lightning-input-field  value={bankName}  field-name="SPDC_Bank_Name__c" name='bankName' class="SPDCBankName" required="true" disabled=true></lightning-input-field>
+                    <lightning-input-field  value={branch} field-name="SPDC_Branch__c" name='branch' class="SPDCBranch" required="true" disabled=true></lightning-input-field>
+                    <div if:true={showComments} class="slds-form- slds-p-left_small">
+                        <lightning-textarea  label="CPC User Comments for Send Back" name="comment" id='comment2' value={strComment} onchange={changeComment} maxlength="10000" disabled>
+                        </lightning-textarea>
+                    </div>   
+                    <div style="text-align: right; margin-top: 2%">
+                            <lightning-button-group>
+                                <template if:false={isViewMode}>
+                                    <lightning-button class="slds-p-around_xxx-small" variant="brand" type="submit" label="Submit" title="Submit"></lightning-button>           
+                                    <!--<lightning-button class="slds-p-around_xxx-small"  label="Enter Cheque Details" variant="Brand" onclick={openChequeDetails}></lightning-button>-->  
+                                </template>
+                                <template if:true={isViewMode}>
+                                    <!--<lightning-button class="slds-p-around_xxx-small"  label="View Cheque Details" variant="Brand" onclick={openChequeDetails}></lightning-button>-->  
+                                </template>
+                            </lightning-button-group>
+                        </div>
+                </lightning-record-edit-form>
+            </div>
+           
+            </template>
+        </lightning-card>
+    </div>
+    <!-- To capture the CPC Remarks incase of sendback-->
+    <template if:true={showCommentSection}>
+        <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+            <!-- modal header start -->
+              <header class="slds-modal__header">
+                 <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={hideCommentSection}>
+                    <lightning-icon icon-name="utility:close"
+                       alternative-text="close"
+                       variant="inverse"
+                       size="small" ></lightning-icon>
+                    <span class="slds-assistive-text">Close</span>
+                 </button>
+                 <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">SendBack Remarks</h2>
+              </header>
+            
+              <!-- modal body start -->
+              <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                <div class="slds-form-element ">
+                    <lightning-textarea required label="Comments" name="comment" id='comment1' value={strComment} onchange={changeComment} maxlength="10000">
+                    </lightning-textarea>
+                </div>
+              </div>
+              <!-- modal footer start-->
+              <footer class="slds-modal__footer">
+                  <lightning-button label="Save & Submit" variant="brand" onclick={handleSave}></lightning-button>
+                  <lightning-button class="slds-p-left_small" variant="neutral" label="Cancel" onclick={hideCommentSection}></lightning-button>
+              </footer>
+            </div>
+            </section>
+            <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+    <template if:true={chequeDetails}>
+        <c-child-checklists document-checklist-id={docId} application-id={recordId} master-id={masterId} document-name={documentName} view-mode={isViewMode}></c-child-checklists>
+    </template>
+</template>

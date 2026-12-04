@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Deviations &amp; Conditions</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Deviations &amp; Conditions</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Bulk Approval Fields --></label>
+        <name>Bulk_Approval_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- fields for approvals tab --></label>
+        <name>fields_for_approvals_tab</name>
+    </fieldSets>
+    <layouts>
+        <layout>CPC Deviations &amp; Conditions Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Deviations &amp; Conditions --></label>
+            <section>Deviations &amp; Conditions</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Deviations &amp; Conditions Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- This case has been sent back by RCU, please stop processing of this application --></errorMessage>
+        <name>Prevent_CPC_Activity_on_FCU_SendBack</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- DC-ERR-3: Mitigant Remarks has exceeded the maximum allowed limit of 200 characters. Please shorten the remarks to proceed. --></errorMessage>
+        <name>Restrict_Mitigant_Remarks_Length</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- DC-ERR-4: Only Credit users are permitted to add Mitigant remarks when approval is Pending. --></errorMessage>
+        <name>Restrict_Mitigant_Remarks_NonCreditUsers</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- DC-ERR-1 : Send Back and CPC Remarks Fields can only be edited in Post-Sanction Stage --></errorMessage>
+        <name>Restrict_User_to_Edit_PostSanction_field</name>
+    </validationRules>
+</CustomObjectTranslation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field indicates the Link between Viability Template and Crop. --></help>
+    <label><!-- Income Assessment --></label>
+    <name>Viability_Template__c</name>
+    <relationshipLabel><!-- Crops --></relationshipLabel>
+</CustomFieldTranslation>

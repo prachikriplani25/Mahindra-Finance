@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Repayment_Frequency_Converstion_Mapping</label>
+    <protected>false</protected>
+    <values>
+        <field>Description__c</field>
+        <value xsi:type="xsd:string">This contain Repayment frequency conversion to integer in months</value>
+    </values>
+    <values>
+        <field>Name__c</field>
+        <value xsi:type="xsd:string">Repayment_Frequency_Converstion_Mapping</value>
+    </values>
+    <values>
+        <field>Sort_Order__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Value_Long__c</field>
+        <value xsi:type="xsd:string">{&quot;Monthly&quot;:1, &quot;Quaterly&quot;:3, &quot;Half-yearly&quot;:6, &quot;Yearly&quot;: 12, &quot;Half Yearly&quot;: 6, &quot;Quarterly&quot; :3, &quot;M&quot;:1, &quot;Q&quot;:3, &quot;H&quot;:6,&quot;Y&quot;:12}</value>
+    </values>
+    <values>
+        <field>Value__c</field>
+        <value xsi:nil="true"/>
+    </values>
+</CustomMetadata>

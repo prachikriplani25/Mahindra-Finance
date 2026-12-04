@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Applicant</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Applicants</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Applicant Fields for DedupeScreen --></label>
+        <name>Applicant_Fields_for_DedupeScreen</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Applicant Related List --></label>
+        <name>Applicant_Related_List</name>
+    </fieldSets>
+    <layouts>
+        <layout>Applicant Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Employment Details --></label>
+            <section>Employment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Internal/Posidex/AML/Fraud Checks --></label>
+            <section>Internal/Posidex/AML/Fraud Checks</section>
+        </sections>
+        <sections>
+            <label><!-- KYC Details --></label>
+            <section>KYC Details</section>
+        </sections>
+        <sections>
+            <label><!-- Other Details --></label>
+            <section>Other Details</section>
+        </sections>
+        <sections>
+            <label><!-- Personal Details --></label>
+            <section>Personal Details</section>
+        </sections>
+        <sections>
+            <label><!-- Primary Details --></label>
+            <section>Primary Details</section>
+        </sections>
+        <sections>
+            <label><!-- Priority Sector Lending Details --></label>
+            <section>Priority Sector Lending Details</section>
+        </sections>
+        <sections>
+            <label><!-- Proof of Business --></label>
+            <section>Proof of Business</section>
+        </sections>
+        <sections>
+            <label><!-- Reference Details --></label>
+            <section>Reference Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>CPC Applicant Layout</layout>
+        <sections>
+            <label><!-- Address Details --></label>
+            <section>Address Details</section>
+        </sections>
+        <sections>
+            <label><!-- Basic Customer Profile --></label>
+            <section>Basic Customer Profile</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Customer Consent --></label>
+            <section>Customer Consent</section>
+        </sections>
+        <sections>
+            <label><!-- Documents Verification --></label>
+            <section>Documents Verification</section>
+        </sections>
+        <sections>
+            <label><!-- Internal/Posidex/AML/Fraud Checks --></label>
+            <section>Internal/Posidex/AML/Fraud Checks</section>
+        </sections>
+        <sections>
+            <label><!-- KYC Details --></label>
+            <section>KYC Details</section>
+        </sections>
+        <sections>
+            <label><!-- Personal &amp; Contact Details --></label>
+            <section>Personal &amp; Contact Details</section>
+        </sections>
+        <sections>
+            <label><!-- Priority Sector Lending Details --></label>
+            <section>Priority Sector Lending Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Applicant Layout</layout>
+        <sections>
+            <label><!-- AI Details --></label>
+            <section>AI Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Personal Details --></label>
+            <section>Personal Details</section>
+        </sections>
+        <sections>
+            <label><!-- Primary Details --></label>
+            <section>Primary Details</section>
+        </sections>
+        <sections>
+            <label><!-- Proof Of Business --></label>
+            <section>Proof Of Business</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Personal Loan Applicant Layout</layout>
+        <sections>
+            <label><!-- Additional Information --></label>
+            <section>Additional Information</section>
+        </sections>
+        <sections>
+            <label><!-- Basic Customer Profile --></label>
+            <section>Basic Customer Profile</section>
+        </sections>
+        <sections>
+            <label><!-- CKYC Details --></label>
+            <section>CKYC Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Digilocker Details --></label>
+            <section>Digilocker Details</section>
+        </sections>
+        <sections>
+            <label><!-- Existing Customer checks --></label>
+            <section>Existing Customer checks</section>
+        </sections>
+        <sections>
+            <label><!-- Income Assesment Summary --></label>
+            <section>Income Assesment Summary</section>
+        </sections>
+        <sections>
+            <label><!-- Internal/Posidex/AML/Fraud Checks --></label>
+            <section>Internal/Posidex/AML/Fraud Checks</section>
+        </sections>
+        <sections>
+            <label><!-- KYC Details --></label>
+            <section>KYC Details</section>
+        </sections>
+        <sections>
+            <label><!-- Personal and Contact Details --></label>
+            <section>Personal and Contact Details</section>
+        </sections>
+        <sections>
+            <label><!-- Primary Details --></label>
+            <section>Primary Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Other Applicant Layout</layout>
+        <sections>
+            <label><!-- Address Details --></label>
+            <section>Address Details</section>
+        </sections>
+        <sections>
+            <label><!-- Basic Customer Profile --></label>
+            <section>Basic Customer Profile</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Customer Consent --></label>
+            <section>Customer Consent</section>
+        </sections>
+        <sections>
+            <label><!-- Documents Verification --></label>
+            <section>Documents Verification</section>
+        </sections>
+        <sections>
+            <label><!-- Internal/Posidex/AML/Fraud Checks --></label>
+            <section>Internal/Posidex/AML/Fraud Checks</section>
+        </sections>
+        <sections>
+            <label><!-- KYC Details --></label>
+            <section>KYC Details</section>
+        </sections>
+        <sections>
+            <label><!-- Personal &amp; Contact Details --></label>
+            <section>Personal &amp; Contact Details</section>
+        </sections>
+        <sections>
+            <label><!-- Priority Sector Lending Details --></label>
+            <section>Priority Sector Lending Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Personal Loan Applicant Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Employment Details --></label>
+            <section>Employment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Internal/Posidex/AML/Fraud Checks --></label>
+            <section>Internal/Posidex/AML/Fraud Checks</section>
+        </sections>
+        <sections>
+            <label><!-- KYC Details --></label>
+            <section>KYC Details</section>
+        </sections>
+        <sections>
+            <label><!-- Other Details --></label>
+            <section>Other Details</section>
+        </sections>
+        <sections>
+            <label><!-- Personal Details --></label>
+            <section>Personal Details</section>
+        </sections>
+        <sections>
+            <label><!-- Primary Details --></label>
+            <section>Primary Details</section>
+        </sections>
+        <sections>
+            <label><!-- Priority Sector Lending Details --></label>
+            <section>Priority Sector Lending Details</section>
+        </sections>
+        <sections>
+            <label><!-- Proof of Business --></label>
+            <section>Proof of Business</section>
+        </sections>
+        <sections>
+            <label><!-- Reference Details --></label>
+            <section>Reference Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>SALPL Loan Applicant Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Employment Details --></label>
+            <section>Employment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Internal/Posidex/AML/Fraud Checks --></label>
+            <section>Internal/Posidex/AML/Fraud Checks</section>
+        </sections>
+        <sections>
+            <label><!-- KYC Details --></label>
+            <section>KYC Details</section>
+        </sections>
+        <sections>
+            <label><!-- Other Details --></label>
+            <section>Other Details</section>
+        </sections>
+        <sections>
+            <label><!-- Personal Details --></label>
+            <section>Personal Details</section>
+        </sections>
+        <sections>
+            <label><!-- Primary Details --></label>
+            <section>Primary Details</section>
+        </sections>
+        <sections>
+            <label><!-- Priority Sector Lending Details --></label>
+            <section>Priority Sector Lending Details</section>
+        </sections>
+        <sections>
+            <label><!-- Proof of Business --></label>
+            <section>Proof of Business</section>
+        </sections>
+        <sections>
+            <label><!-- Reference Details --></label>
+            <section>Reference Details</section>
+        </sections>
+        <sections>
+            <label><!-- SALPL WEB --></label>
+            <section>SALPL WEB</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- Applicant Record Type --></description>
+        <label><!-- Applicant --></label>
+        <name>Applicant</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Co-Applicant Record Type --></description>
+        <label><!-- Co-Applicant --></label>
+        <name>Co_Applicant</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is created for FCU One App --></description>
+        <label><!-- FCU Applicant --></label>
+        <name>FCU_Applicant</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Guarantor Record Type --></description>
+        <label><!-- Guarantor --></label>
+        <name>Guarantor</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Other Record Type --></description>
+        <label><!-- Other --></label>
+        <name>Other</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is used for Personal Loan Applicant --></description>
+        <label><!-- Personal Loan Applicant --></label>
+        <name>PL_Personal_Loan_Applicant</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Reference Record Type --></description>
+        <label><!-- Reference --></label>
+        <name>Reference</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-01 : Age should be &gt;=18 --></errorMessage>
+        <name>Age_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-17 : Agriculture Category cannot be blank if the PSL category is Agriculture - With Land Holding --></errorMessage>
+        <name>Agriculture_Category_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-16 : Allied Activity Details cannot be blank if the Purpose of the loan is Agri Allied Activities --></errorMessage>
+        <name>Allied_Activity_Details_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-03 : Alternate Mobile Number should be 10 digit and can only starts with 6/7/8/9 --></errorMessage>
+        <name>Alternate_Mobile_Number_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage>
+            <!-- AP-ERR-41 : These Fields are uneditable Title/Salutation,First Name,Last Name,Constitution,Marital Status,Category,Applicant Type 
+These fields are uneditable for CPC User and Sales - Mode Of Consent, Mobile Number and Consent Language Preference -->
+        </errorMessage>
+        <name>Applicant_Uneditable_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-05 : Date of Birth cannot be greater or equals to today&apos;s date --></errorMessage>
+        <name>DOB_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-02 : Declared Annual Gross Income should be greater than 0 --></errorMessage>
+        <name>DeclaredAnnualGrossIncomeFieldValidation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-04 : Declared Annual Gross Obligations should be greater than equal to 0 --></errorMessage>
+        <name>DeclaredAnnualGrossObligationsValidation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-14 : Dedupe Check Result cannot be blank when application sub-stage is Dedupe --></errorMessage>
+        <name>Dedupe_Check_Result_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-06 : Employee Code cannot be blank for Mahindra Staff --></errorMessage>
+        <name>Employee_Code_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-07 : Employment Type cannot be blank, if Customer Segment/Type is Salaried --></errorMessage>
+        <name>Employment_Type_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-29 : Entity Name is mandatory if Constitution is Sole Proprietor --></errorMessage>
+        <name>Entity_Name_Mandatory</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-29 : Entity Name,Office Phone Number is mandatory if Constitution is Sole Proprietor --></errorMessage>
+        <name>Entity_Name_Office_Phone_Mandatory</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-21 : Expiry Date is mandatory and should not be a past date if Type of Identity is DL or Passport --></errorMessage>
+        <name>Expiry_Date_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-24 : Expiry Date is mandatory and should not be a past date if Type of Address is DL or Passport --></errorMessage>
+        <name>Expiry_Date_Validation_POA</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: Constitution, Loan Application, Title/Salutation, Applicant, Applicant Type, Consent Language Preference, Mobile Number, Marital Status, First Name, and Last Name fields are not allowed to be edited. --></errorMessage>
+        <name>FCU_Applicant_Fields_Changes</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-22 : Considered for financial eligibility should not be Yes for Guarantor or Reference and should  be Yes for an Applicant --></errorMessage>
+        <name>Guarantor_Financial_Eligibility</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-08 : Type of Address, Type of Identity, PAN KYC Verification Date, POI KYC Verification Date, POA KYC Verification Date, POA ID, POI ID cannot be blank at this Application stage --></errorMessage>
+        <name>KYC_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-39: LEI Code is mandatory if sum of total current balance and Sanction amount &gt;= 10 crores in Post Sanction DDE stage. --></errorMessage>
+        <name>LEI_Code_is_Mandatory</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-40: LEI Date is mandatory if sum of total current balance and Sanction amount &gt; 25 crores in Post Sanction DDE stage. --></errorMessage>
+        <name>LEI_Date_is_Mandatory</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-18 : Landholding cannot be blank if the PSL category is Agriculture - With Land Holding --></errorMessage>
+        <name>Landholding_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-09 : Mahindra Staff field cannot be blank if Customer Segment/Type is Salaried --></errorMessage>
+        <name>Mahindra_Staff_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-10 : Mobile Number should be 10 digit and can only starts with 6/7/8/9 --></errorMessage>
+        <name>Mobile_Number_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-30 : Proof of Business 1 and 2 Cannot be same --></errorMessage>
+        <name>POB_Both_Proof_Business_Cannot_Be_Same</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-32 : GSTIN Number and   CST/VAT/GST Certificate is mandatory if  CST/VAT/GST Certificate is selected in any proof of business. --></errorMessage>
+        <name>POB_CST_GST_VAT_Mendatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-37 : IE Code is mandatory if  Importer Exporter Code (IEC) issued by DGFT is selected in any proof of business. --></errorMessage>
+        <name>POB_IEC_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-38 : POB1 and POB2 Both are mandatory if Constitution is Sole Proprietor. --></errorMessage>
+        <name>POB_Mandatory_For_Sole_Properiter</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-35 : Tax Registration Number is mandatory if  Sales and ITR is selected in any proof of business. --></errorMessage>
+        <name>POB_Sales_ITR_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-34 : State Code and Certificate Number is mandatory if  Shop &amp; Establishment license/ Trade license is selected in any proof of business. --></errorMessage>
+        <name>POB_Shop_Establishment_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-31 : UAM Is mandatory if  Udyam Registration Certificate is selected in any proof of business --></errorMessage>
+        <name>POB_Udyam_Registration_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-33 : Utility Bills is mandatory if  Utility Bills is selected in any proof of business. --></errorMessage>
+        <name>POB_Utility_Bills_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-23 : If PSL Category = &apos;Micro Small Medium Enterprises (MSME)&apos; then the field  Plant &amp; Machinery or Equipment ,Turnover and UDYAM Registration Number should be mandatory --></errorMessage>
+        <name>PSL_Category_Micro_Small_Medium</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This case has been sent back by RCU, please stop processing of this application --></errorMessage>
+        <name>Prevent_CPC_Activity_on_FCU_SendBack</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-11 : DOB,Gender,Customer Segment,Customer Sub-Segment,Total Employment, Declared Annual Gross Income,Declared Annual Gross Obligations,Nationality,Politically Exposed Person cannot be blank at this Application stage --></errorMessage>
+        <name>QDE_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-19 : ReKYC is required if a customer is an Existing Customer --></errorMessage>
+        <name>ReKYC_Required_for_Existing_Customer</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-43 : IsActive can be set to false only for Co-Applicant and Guarantor before Post Sanction Stage. --></errorMessage>
+        <name>Restrict_Applicant_IsActive_Field</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-42 : Send Back and CPC Remarks Fields can only be edited in Post-Sanction Stage --></errorMessage>
+        <name>Restrict_User_to_Edit_PostSanction_field</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-14 : External Fraud Check Score, Fraud Check Threshold cannot be blank at this Application stage --></errorMessage>
+        <name>Sanction_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-12 : Total Employment Must be greater than 0 or less than age --></errorMessage>
+        <name>Total_Employment_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-13 : Total Experience Must be greater than 0 or less than age --></errorMessage>
+        <name>Total_Experience_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-20 : If PAN is not available then the Use Form 60 must be selected as Yes --></errorMessage>
+        <name>Use_Form_60_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-25 : Industry is mandatory in case Applicant is salaried --></errorMessage>
+        <name>VR1_Salaried_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-27 : Party Relationship is mandatory for Co-Applicant and Guarantor. --></errorMessage>
+        <name>VR3_Party_Relationship_Mandatory_Fields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- AP-ERR-28 : CIF Number is mandatory when Posidex Output is Exact Match; Category is mandatory for Individual --></errorMessage>
+        <name>VR4_CIF_Number_Mandatory</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Initiate_Tele_PD --></label>
+        <name>Initiate_Tele_PD</name>
+    </webLinks>
+</CustomObjectTranslation>

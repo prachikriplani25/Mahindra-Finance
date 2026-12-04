@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>This is to add the related loan charge to the collection</description>
+        <name>Add_Related_Loan_Charge_to_Collection</name>
+        <label>Add Related Loan Charge to Collection</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RelatedLoanChargesCollection</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>RelatedLoanChargeRecord</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_over_loan_charges</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>This is to assign loan Charge Details to Clone it for Related Loan Application</description>
+        <name>Loan_Charge_Assignment</name>
+        <label>Loan Charge Assignment</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RelatedLoanChargeRecord</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_over_loan_charges</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Remove_Loan_Charge_Field_Data</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>This is to remove the data for non required fields on Loan Charge</description>
+        <name>Remove_Loan_Charge_Field_Data</name>
+        <label>Remove Loan Charge Field Data</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RelatedLoanChargeRecord.Id</assignToReference>
+            <operator>Assign</operator>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>RelatedLoanChargeRecord.Is_Primary__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>RelatedLoanChargeRecord.Related_Loan_Application__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>RelatedLoanChargeRecord.External_Id__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>RelatedLoanChargeExternalId</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Add_Related_Loan_Charge_to_Collection</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>This is to check if related loan charges are present/.</description>
+        <name>Check_Related_Loan_Charges_Are_Present</name>
+        <label>Check Related Loan Charges, Are Present?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Related_Loan_Charges_Present</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>RelatedLoanChargesCollection</leftValueReference>
+                <operator>IsEmpty</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Create_Related_Loan_Charges</targetReference>
+            </connector>
+            <label>Related Loan Charges Present</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>This is added to check if Main Loan Application have related Loan Charges</description>
+        <name>Loan_Charges_If_Present</name>
+        <label>Loan Charges, If Present?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Loan_Charges_Present</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Loan_Charges_Record</leftValueReference>
+                <operator>IsEmpty</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Loop_over_loan_charges</targetReference>
+            </connector>
+            <label>Loan Charges Present</label>
+        </rules>
+    </decisions>
+    <description>This is created as a part of MT-14284 - To perform related update after insert</description>
+    <environments>Default</environments>
+    <formulas>
+        <description>This is to compute external Id for the loan Charge</description>
+        <name>RelatedLoanChargeExternalId</name>
+        <dataType>String</dataType>
+        <expression>{!$Record.Loan_Account_Number__c} + &apos;-&apos; + {!Loop_over_loan_charges.Charge_Id__c}</expression>
+    </formulas>
+    <interviewLabel>Related Loan Application | After Insert {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Related Loan Application | After Insert</label>
+    <loops>
+        <description>This is to loop over fetched loan charges</description>
+        <name>Loop_over_loan_charges</name>
+        <label>Loop over loan charges</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <collectionReference>Get_Loan_Charges_Record</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Loan_Charge_Assignment</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Check_Related_Loan_Charges_Are_Present</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <description>This is to create the records for Loan Charges present in RelatedLoanChargesCollection</description>
+        <name>Create_Related_Loan_Charges</name>
+        <label>Create Related Loan Charges</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputReference>RelatedLoanChargesCollection</inputReference>
+    </recordCreates>
+    <recordLookups>
+        <description>This is used to get Loan Charges Record From Mail Loan Application (Opportunity)</description>
+        <name>Get_Loan_Charges_Record</name>
+        <label>Get Loan Charges Record</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Loan_Charges_If_Present</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Loan__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Parent_Loan_Application__c</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Is_Active__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>Loan_Charge__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Loan_Charges_Record</targetReference>
+        </connector>
+        <object>Related_Loan_Application__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <description>This is to hold single loan charge which we need to add to RelatedLoanChargesCollection</description>
+        <name>RelatedLoanChargeRecord</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Loan_Charge__c</objectType>
+    </variables>
+    <variables>
+        <description>This is to store the records to be inserted against related loan application.</description>
+        <name>RelatedLoanChargesCollection</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Loan_Charge__c</objectType>
+    </variables>
+</Flow>

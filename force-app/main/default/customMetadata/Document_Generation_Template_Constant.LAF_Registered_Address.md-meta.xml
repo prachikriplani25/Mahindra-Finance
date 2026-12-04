@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>LAF_Registered_Address</label>
+    <protected>false</protected>
+    <values>
+        <field>Description__c</field>
+        <value xsi:type="xsd:string">This constant is used in Loan Application Form template</value>
+    </values>
+    <values>
+        <field>Document_Template_Type__c</field>
+        <value xsi:type="xsd:string">Loan Application Form</value>
+    </values>
+    <values>
+        <field>Name__c</field>
+        <value xsi:type="xsd:string">registered_office</value>
+    </values>
+    <values>
+        <field>Value_Long__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Value__c</field>
+        <value xsi:type="xsd:string">Gateway Building, Apollo Bunder, Mumbai - 400001, Maharashtra, India</value>
+    </values>
+</CustomMetadata>

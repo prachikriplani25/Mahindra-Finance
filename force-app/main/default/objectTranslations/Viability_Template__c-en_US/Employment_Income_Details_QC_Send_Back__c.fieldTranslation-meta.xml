@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Employment/Income Details QC Send Back --></label>
+    <name>Employment_Income_Details_QC_Send_Back__c</name>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Land Details(in Acres)</masterLabel>
+        <translation><!-- Land Details(in Acres) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Land Holding Applicant&apos;s Name (In Acres)</masterLabel>
+        <translation><!-- Land Holding Applicant&apos;s Name (In Acres) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Land Holding In Family&apos;s Name (In Acres)</masterLabel>
+        <translation><!-- Land Holding In Family&apos;s Name (In Acres) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Total Land Holding (in Acres)</masterLabel>
+        <translation><!-- Total Land Holding (in Acres) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

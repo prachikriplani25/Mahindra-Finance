@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- TAT Type --></label>
+    <name>TAT_Type__c</name>
+    <picklistValues>
+        <masterLabel>Post Sanction Verification</masterLabel>
+        <translation><!-- Post Sanction Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pre-DO Verification</masterLabel>
+        <translation><!-- Pre-DO Verification --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

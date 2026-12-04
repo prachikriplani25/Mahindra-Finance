@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Body Type --></label>
+    <name>Body_Type__c</name>
+    <picklistValues>
+        <masterLabel>Ambulance Body</masterLabel>
+        <translation><!-- Ambulance Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Body</masterLabel>
+        <translation><!-- Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Box/container body</masterLabel>
+        <translation><!-- Box/container body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bulker Body</masterLabel>
+        <translation><!-- Bulker Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bullet Tanker Body</masterLabel>
+        <translation><!-- Bullet Tanker Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bus Body</masterLabel>
+        <translation><!-- Bus Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Caravan</masterLabel>
+        <translation><!-- Caravan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash van</masterLabel>
+        <translation><!-- Cash van --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Container Body</masterLabel>
+        <translation><!-- Container Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Crane body</masterLabel>
+        <translation><!-- Crane body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Flat Bed Trailor</masterLabel>
+        <translation><!-- Flat Bed Trailor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food trucks</masterLabel>
+        <translation><!-- Food trucks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Open Truck Body</masterLabel>
+        <translation><!-- Open Truck Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Open load body</masterLabel>
+        <translation><!-- Open load body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poultry/fishery truck body</masterLabel>
+        <translation><!-- Poultry/fishery truck body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Refrigerated Container</masterLabel>
+        <translation><!-- Refrigerated Container --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Safari</masterLabel>
+        <translation><!-- Safari --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>School Bus body</masterLabel>
+        <translation><!-- School Bus body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service body</masterLabel>
+        <translation><!-- Service body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Side Wall Trailor</masterLabel>
+        <translation><!-- Side Wall Trailor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tanker Body</masterLabel>
+        <translation><!-- Tanker Body --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tip Trailor</masterLabel>
+        <translation><!-- Tip Trailor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tipper Body</masterLabel>
+        <translation><!-- Tipper Body --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

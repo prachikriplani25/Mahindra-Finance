@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- RCU Risk Categorization --></label>
+    <name>RCU_Risk_Categorization__c</name>
+    <picklistValues>
+        <masterLabel>High Risk</masterLabel>
+        <translation><!-- High Risk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Low Risk</masterLabel>
+        <translation><!-- Low Risk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Medium Risk</masterLabel>
+        <translation><!-- Medium Risk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Very High Risk</masterLabel>
+        <translation><!-- Very High Risk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Very Low Risk</masterLabel>
+        <translation><!-- Very Low Risk --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Instrument_PDC_RepaymentMode</label>
+    <protected>false</protected>
+    <values>
+        <field>Asset_Segment__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Asset_Vertical__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Contract_Type__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Description__c</field>
+        <value xsi:type="xsd:string">This field is created to store the mapping of LMS</value>
+    </values>
+    <values>
+        <field>Field_Name__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>LMS_Contract_Type__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>LMS_Field__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Loan_Purpose__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Module__c</field>
+        <value xsi:type="xsd:string">PV</value>
+    </values>
+    <values>
+        <field>Product_Type_Code__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Scheme_Code__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Section__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Type__c</field>
+        <value xsi:type="xsd:string">Constant</value>
+    </values>
+    <values>
+        <field>Value__c</field>
+        <value xsi:type="xsd:string">P</value>
+    </values>
+</CustomMetadata>

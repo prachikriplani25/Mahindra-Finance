@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Physical File Submission Branch --></label>
+    <name>Physical_File_Submission_Branch__c</name>
+    <relationshipLabel><!-- Loan Applications (Branch Ops Branch) --></relationshipLabel>
+</CustomFieldTranslation>

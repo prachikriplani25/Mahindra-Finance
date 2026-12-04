@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Conversion Logic Applied For --></label>
+    <name>Conversion_Logic_Applied_For__c</name>
+    <picklistValues>
+        <masterLabel>Data Type Change</masterLabel>
+        <translation><!-- Data Type Change --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Picklist Value Change</masterLabel>
+        <translation><!-- Picklist Value Change --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

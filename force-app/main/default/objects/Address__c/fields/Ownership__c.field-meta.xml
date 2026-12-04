@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ownership__c</fullName>
+    <description>This field signifies the property ownership type.</description>
+    <label>Ownership</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>RENTED</fullName>
+                <default>false</default>
+                <label>Rented</label>
+            </value>
+            <value>
+                <fullName>SELF</fullName>
+                <default>false</default>
+                <label>Self-Owned</label>
+            </value>
+            <value>
+                <fullName>PARENTAL</fullName>
+                <default>false</default>
+                <label>Family owned</label>
+            </value>
+            <value>
+                <fullName>Own House</fullName>
+                <default>false</default>
+                <label>Own House</label>
+            </value>
+            <value>
+                <fullName>Tenant</fullName>
+                <default>false</default>
+                <label>Tenant</label>
+            </value>
+            <value>
+                <fullName>Relatives or Friends</fullName>
+                <default>false</default>
+                <label>Relatives or Friends</label>
+            </value>
+            <value>
+                <fullName>Family Owned</fullName>
+                <default>false</default>
+                <label>Family Owned OneApp</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Owned</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Owned</label>
+            </value>
+            <value>
+                <fullName>sdfee42</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>sdfee42</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

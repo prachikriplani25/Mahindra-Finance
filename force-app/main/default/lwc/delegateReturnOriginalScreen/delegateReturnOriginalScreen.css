@@ -1,0 +1,11 @@
+.slds-modal__content {
+    overflow: visible;
+    overflow-y: visible;
+}
+
+.layout_item{
+    display: flex;
+    vertical-align: center;
+    align-items: center;
+    justify-content: center;
+}

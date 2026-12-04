@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Loan Charge Payment Code --></label>
+    <name>Loan_Charge_Payment_Code__c</name>
+</CustomFieldTranslation>

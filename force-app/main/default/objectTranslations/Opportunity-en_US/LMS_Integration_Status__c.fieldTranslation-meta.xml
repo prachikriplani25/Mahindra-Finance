@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- LMS Integration Status --></label>
+    <name>LMS_Integration_Status__c</name>
+    <picklistValues>
+        <masterLabel>Create Instrument API error</masterLabel>
+        <translation><!-- Create Instrument API error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Create Instrument API successful</masterLabel>
+        <translation><!-- Create Instrument API successful --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO Enquiry API Error</masterLabel>
+        <translation><!-- DO Enquiry API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO Enquiry API Successful</masterLabel>
+        <translation><!-- DO Enquiry API Successful --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disbursal API Error</masterLabel>
+        <translation><!-- Disbursal API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disbursal API Initiated</masterLabel>
+        <translation><!-- Disbursal API Initiated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disbursal API Successful</masterLabel>
+        <translation><!-- Disbursal API Successful --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECM API Error</masterLabel>
+        <translation><!-- ECM API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECM API Successful</masterLabel>
+        <translation><!-- ECM API Successful --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LAN Number API Error</masterLabel>
+        <translation><!-- LAN Number API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LAN Number API Successful</masterLabel>
+        <translation><!-- LAN Number API Successful --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Started</masterLabel>
+        <translation><!-- Not Started --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PCL API Error</masterLabel>
+        <translation><!-- PCL API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PCL API Success</masterLabel>
+        <translation><!-- PCL API Success --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partial Update API Error</masterLabel>
+        <translation><!-- Partial Update API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partial Update API Success</masterLabel>
+        <translation><!-- Partial Update API Success --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Limit Update API Error</masterLabel>
+        <translation><!-- RC Limit Update API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Limit Update API Successful</masterLabel>
+        <translation><!-- RC Limit Update API Successful --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reciept API Error</masterLabel>
+        <translation><!-- Reciept API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reciept API Successful</masterLabel>
+        <translation><!-- Reciept API Successful --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repayment API Error</masterLabel>
+        <translation><!-- Repayment API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repayment API Success</masterLabel>
+        <translation><!-- Repayment API Success --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Update API Error</masterLabel>
+        <translation><!-- Update API Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Update API Successful</masterLabel>
+        <translation><!-- Update API Successful --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Agricultural Seasons --></label>
+    <name>Agricultural_Seasons__c</name>
+    <picklistValues>
+        <masterLabel>Kharif</masterLabel>
+        <translation><!-- Kharif --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rabi</masterLabel>
+        <translation><!-- Rabi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Zaid</masterLabel>
+        <translation><!-- Zaid --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tagging_of_NPA__c</fullName>
+    <description>This field is created to store NPA value.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Enter value in this value for NPA/suit-filed/Loss/Sub-standard etc</inlineHelpText>
+    <label>Tagging of NPA/suit-filed/Loss etc</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

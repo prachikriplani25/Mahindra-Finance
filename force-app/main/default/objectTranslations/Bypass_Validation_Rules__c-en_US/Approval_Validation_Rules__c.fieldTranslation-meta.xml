@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This setting will be used to enable/disable Approval Object validation rules. --></help>
+    <label><!-- Approval Validation Rules --></label>
+    <name>Approval_Validation_Rules__c</name>
+</CustomFieldTranslation>

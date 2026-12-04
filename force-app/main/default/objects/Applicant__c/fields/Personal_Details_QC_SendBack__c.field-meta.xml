@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Personal_Details_QC_SendBack__c</fullName>
+    <description>This field is Created as part of UDBTEY-1860.This field will have send back picklist values for Personal Details Section.</description>
+    <label>Personal &amp; Contact Details QC Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agreed With CPC</fullName>
+                <default>false</default>
+                <label>Agreed With CPC</label>
+            </value>
+            <value>
+                <fullName>Title__c</fullName>
+                <default>false</default>
+                <label>Title/Salutation</label>
+            </value>
+            <value>
+                <fullName>First_Name__c</fullName>
+                <default>false</default>
+                <label>First Name</label>
+            </value>
+            <value>
+                <fullName>Middle_Name__c</fullName>
+                <default>false</default>
+                <label>Middle Name</label>
+            </value>
+            <value>
+                <fullName>Last_Name__c</fullName>
+                <default>false</default>
+                <label>Last Name</label>
+            </value>
+            <value>
+                <fullName>Date_of_Birth__c</fullName>
+                <default>false</default>
+                <label>Date of Birth</label>
+            </value>
+            <value>
+                <fullName>Age__c</fullName>
+                <default>false</default>
+                <label>Age</label>
+            </value>
+            <value>
+                <fullName>Gender__c</fullName>
+                <default>false</default>
+                <label>Gender</label>
+            </value>
+            <value>
+                <fullName>Nationality__c</fullName>
+                <default>false</default>
+                <label>Nationality</label>
+            </value>
+            <value>
+                <fullName>Spouse_Name__c</fullName>
+                <default>false</default>
+                <label>Spouse&apos;s Name</label>
+            </value>
+            <value>
+                <fullName>Father_Name__c</fullName>
+                <default>false</default>
+                <label>Father&apos;s Name</label>
+            </value>
+            <value>
+                <fullName>Politically_Exposed_Person__c</fullName>
+                <default>false</default>
+                <label>Politically Exposed Person</label>
+            </value>
+            <value>
+                <fullName>Entity_Name__c</fullName>
+                <default>false</default>
+                <label>Entity Name</label>
+            </value>
+            <value>
+                <fullName>Date_of_Incorporation__c</fullName>
+                <default>false</default>
+                <label>Date of Incorporation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Same_as_Registered_Address__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is used to check if Address is same as Registered address
+Used For: Sole Proprietor</description>
+    <label>Same as Registered Office Address</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

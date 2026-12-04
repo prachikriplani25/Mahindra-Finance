@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Applicant_IsActive_Field</fullName>
+    <active>true</active>
+    <description>To restrict the Applicant IsActive field to be set false only for Co-Applicant and Guarantor till Post Sanction Stage</description>
+    <errorConditionFormula>AND( 
+NOT($Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+AND(
+    AND(Is_Active__c = false,ISCHANGED(Is_Active__c)),
+    OR(
+        ISPICKVAL(Applicant_Type__c,&apos;Applicant&apos;),
+        NOT(
+            OR(ISPICKVAL(Loan__r.StageName,&apos;Login&apos;),
+            ISPICKVAL(Loan__r.StageName,&apos;KYC&apos;),
+            ISPICKVAL(Loan__r.StageName,&apos;Quick Data entry 1&apos;),
+            ISPICKVAL(Loan__r.StageName,&apos;Sanction&apos;),
+            ISPICKVAL(Loan__r.StageName,&apos;Income Verification&apos;),
+            ISPICKVAL(Loan__r.StageName,&apos;Income Assessment&apos;)
+            )
+        )
+    ) 
+)
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-43 : IsActive can be set to false only for Co-Applicant and Guarantor before Post Sanction Stage.</errorMessage>
+</ValidationRule>

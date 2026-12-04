@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Label of 2nd section --></help>
+    <label><!-- Section Label 2 --></label>
+    <name>Section_Label_2__c</name>
+</CustomFieldTranslation>

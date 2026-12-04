@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <description>If no existing Personal Discussion record was found for the Applicant, create one.</description>
+        <name>Check_Personal_Discussion_Exists</name>
+        <label>Check Personal Discussion Exists</label>
+        <locationX>182</locationX>
+        <locationY>431</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>No_Personal_Discussion_Exists</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Existing_Personal_Discussion</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Create_Personal_Discussion_Record</targetReference>
+            </connector>
+            <label>No Personal Discussion Exists</label>
+        </rules>
+    </decisions>
+    <description>Creates a Personal Discussion record for an Applicant when the Applicant has just been assigned the PL_Personal_Loan_Applicant record type (insert or record-type change) and no Personal Discussion record already exists for that Applicant.</description>
+    <environments>Default</environments>
+    <interviewLabel>Create Personal Discussion for PL Applicant {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Create Personal Discussion for PL Applicant</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <description>Insert a new Personal Discussion record linked to the current Applicant and its parent Loan Application.</description>
+        <name>Create_Personal_Discussion_Record</name>
+        <label>Create Personal Discussion Record</label>
+        <locationX>50</locationX>
+        <locationY>539</locationY>
+        <inputAssignments>
+            <field>Applicant__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Loan_Application__c</field>
+            <value>
+                <elementReference>$Record.Loan__c</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Personal_Discussion__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordLookups>
+        <description>Look up any existing Personal Discussion record already linked to this Applicant so we never create a duplicate.</description>
+        <name>Get_Existing_Personal_Discussion</name>
+        <label>Get Existing Personal Discussion</label>
+        <locationX>182</locationX>
+        <locationY>323</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_Personal_Discussion_Exists</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Applicant__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Personal_Discussion__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Existing_Personal_Discussion</targetReference>
+        </connector>
+        <filterFormula>AND({!$Record.RecordType.DeveloperName} = &apos;PL_Personal_Loan_Applicant&apos;, OR(ISNEW(), ISCHANGED({!$Record.RecordTypeId})))</filterFormula>
+        <object>Applicant__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

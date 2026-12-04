@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BE_Deviation_Remark__c</fullName>
+    <description>This field is created as part of MT-800. This field will hold BE Deviation Remarks for particular applicant</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>BE Deviation Remark</label>
+    <length>5000</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

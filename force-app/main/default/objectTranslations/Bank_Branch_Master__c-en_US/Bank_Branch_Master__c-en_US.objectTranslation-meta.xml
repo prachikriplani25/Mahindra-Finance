@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Bank Master</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Bank Masters</value>
+    </caseValues>
+    <layouts>
+        <layout>Bank Branch Master Layout</layout>
+        <sections>
+            <label><!-- Bank details --></label>
+            <section>Bank details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Bank Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Branch Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- This is to denote the banks --></description>
+        <label><!-- Banks --></label>
+        <name>Banks</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This is to denote the branches of a bank --></description>
+        <label><!-- Branches --></label>
+        <name>Branches</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

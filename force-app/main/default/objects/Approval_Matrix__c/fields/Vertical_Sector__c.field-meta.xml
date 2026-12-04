@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vertical_Sector__c</fullName>
+    <description>This field is used to capture the Vertical/Sector on the Approval Matrix</description>
+    <label>Vertical/Sector</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BAU</fullName>
+                <default>false</default>
+                <label>BAU</label>
+            </value>
+            <value>
+                <fullName>BLM</fullName>
+                <default>false</default>
+                <label>BLM</label>
+            </value>
+            <value>
+                <fullName>SOT</fullName>
+                <default>false</default>
+                <label>SOT</label>
+            </value>
+            <value>
+                <fullName>BFE</fullName>
+                <default>false</default>
+                <label>BFE</label>
+            </value>
+            <value>
+                <fullName>SOT LOANS</fullName>
+                <default>false</default>
+                <label>SOT LOANS</label>
+            </value>
+            <value>
+                <fullName>CAR LOANS</fullName>
+                <default>false</default>
+                <label>CAR LOANS</label>
+            </value>
+            <value>
+                <fullName>FES</fullName>
+                <default>false</default>
+                <label>FES</label>
+            </value>
+            <value>
+                <fullName>Automotive</fullName>
+                <default>false</default>
+                <label>Automotive</label>
+            </value>
+            <value>
+                <fullName>CV</fullName>
+                <default>false</default>
+                <label>CV</label>
+            </value>
+            <value>
+                <fullName>Direct Marketing</fullName>
+                <default>false</default>
+                <label>Direct Marketing</label>
+            </value>
+            <value>
+                <fullName>Pre-Owned Car Loans</fullName>
+                <default>false</default>
+                <label>Pre-Owned Car Loans</label>
+            </value>
+            <value>
+                <fullName>Two Wheeler</fullName>
+                <default>false</default>
+                <label>Two Wheeler</label>
+            </value>
+            <value>
+                <fullName>Personal Loan</fullName>
+                <default>false</default>
+                <label>Personal Loan</label>
+            </value>
+            <value>
+                <fullName>BRE</fullName>
+                <default>false</default>
+                <label>BRE</label>
+            </value>
+            <value>
+                <fullName>BCV</fullName>
+                <default>false</default>
+                <label>BCV</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

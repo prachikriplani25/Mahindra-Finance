@@ -1,0 +1,280 @@
+/* =========================================================
+   Searchable Dropdown – Component Styles
+   Design: refined dark-glass utility aesthetic
+   ========================================================= */
+
+:host {
+    --sd-font:           'DM Sans', 'Segoe UI', system-ui, sans-serif;
+
+    /* Colour palette */
+    --sd-bg:             #ffffff;
+    --sd-border:         #d1d5db;
+    --sd-border-focus:   #6366f1;
+    --sd-text:           #111827;
+    --sd-placeholder:    #9ca3af;
+    --sd-panel-bg:       #ffffff;
+    --sd-panel-shadow:   0 8px 32px rgba(0,0,0,.12), 0 2px 8px rgba(0,0,0,.06);
+    --sd-option-hover:   #f5f3ff;
+    --sd-option-sel:     #ede9fe;
+    --sd-option-sel-txt: #4f46e5;
+    --sd-accent:         #6366f1;
+    --sd-accent-light:   #e0e7ff;
+    --sd-footer-bg:      #f9fafb;
+    --sd-footer-txt:     #6b7280;
+    --sd-radius:         10px;
+    --sd-radius-sm:      6px;
+    --sd-transition:     150ms cubic-bezier(.4,0,.2,1);
+
+    display: block;
+    position: relative;
+    font-family: var(--sd-font);
+}
+
+/* ── Label ───────────────────────────────────────────────── */
+.dropdown-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: .8125rem;
+    font-weight: 600;
+    letter-spacing: .02em;
+    color: var(--sd-text);
+}
+
+/* ── Wrapper ─────────────────────────────────────────────── */
+.dropdown-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+/* ── Trigger ─────────────────────────────────────────────── */
+.dropdown-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 14px;
+    background: var(--sd-bg);
+    border: 1.5px solid var(--sd-border);
+    border-radius: var(--sd-radius);
+    cursor: pointer;
+    user-select: none;
+    transition: border-color var(--sd-transition), box-shadow var(--sd-transition);
+    min-height: 44px;
+}
+.dropdown-trigger:hover {
+    border-color: #a5b4fc;
+}
+.dropdown-trigger.is-open {
+    border-color: var(--sd-border-focus);
+    box-shadow: 0 0 0 3px var(--sd-accent-light);
+}
+.dropdown-trigger.has-value {
+    border-color: var(--sd-border);
+}
+
+.trigger-text {
+    flex: 1;
+    font-size: .9375rem;
+    font-weight: 500;
+    color: var(--sd-text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.trigger-placeholder {
+    flex: 1;
+    font-size: .9375rem;
+    color: var(--sd-placeholder);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ── Icons area ──────────────────────────────────────────── */
+.dropdown-icons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.clear-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    background: #e5e7eb;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: .65rem;
+    color: #6b7280;
+    transition: background var(--sd-transition), color var(--sd-transition);
+    padding: 0;
+    line-height: 1;
+}
+.clear-btn:hover {
+    background: #fecaca;
+    color: #dc2626;
+}
+
+/* CSS-only chevron */
+.chevron {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid #6b7280;
+    border-bottom: 2px solid #6b7280;
+    transition: transform var(--sd-transition);
+}
+.chevron-down {
+    transform: rotate(45deg) translateY(-2px);
+}
+.chevron-up {
+    transform: rotate(-135deg) translateY(-2px);
+}
+
+/* ── Backdrop ────────────────────────────────────────────── */
+.backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    cursor: default;
+}
+
+/* ── Dropdown Panel ──────────────────────────────────────── */
+.dropdown-panel {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: var(--sd-panel-bg);
+    border: 1.5px solid #e5e7eb;
+    border-radius: var(--sd-radius);
+    box-shadow: var(--sd-panel-shadow);
+    overflow: hidden;
+    animation: panelReveal 160ms cubic-bezier(.4,0,.2,1);
+}
+
+@keyframes panelReveal {
+    from { opacity: 0; transform: translateY(-6px) scale(.98); }
+    to   { opacity: 1; transform: translateY(0)    scale(1); }
+}
+
+/* ── Search Box ──────────────────────────────────────────── */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border-bottom: 1px solid #f3f4f6;
+    background: #fafafa;
+}
+.search-icon {
+    font-size: .95rem;
+    opacity: .5;
+    flex-shrink: 0;
+}
+.search-input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    font-family: var(--sd-font);
+    font-size: .875rem;
+    color: var(--sd-text);
+    outline: none;
+    min-width: 0;
+}
+.search-input::placeholder {
+    color: var(--sd-placeholder);
+}
+.search-clear {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--sd-placeholder);
+    font-size: .75rem;
+    padding: 2px 4px;
+    border-radius: 4px;
+    transition: color var(--sd-transition), background var(--sd-transition);
+}
+.search-clear:hover {
+    color: #ef4444;
+    background: #fee2e2;
+}
+
+/* ── Options List ────────────────────────────────────────── */
+.options-list {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    max-height: 220px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #d1d5db transparent;
+}
+.options-list::-webkit-scrollbar         { width: 4px; }
+.options-list::-webkit-scrollbar-thumb   { background: #d1d5db; border-radius: 2px; }
+
+/* ── Option Item ─────────────────────────────────────────── */
+.option-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 14px;
+    cursor: pointer;
+    transition: background var(--sd-transition);
+    font-size: .9rem;
+    color: var(--sd-text);
+}
+.option-item:hover,
+.option-item.is-hovered {
+    background: var(--sd-option-hover);
+}
+.option-item.is-selected {
+    background: var(--sd-option-sel);
+    color: var(--sd-option-sel-txt);
+    font-weight: 600;
+}
+.option-item.is-selected:hover {
+    background: #ddd6fe;
+}
+
+.option-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.option-checkmark {
+    font-size: .85rem;
+    color: var(--sd-accent);
+    flex-shrink: 0;
+    margin-left: 8px;
+}
+
+/* ── No Results ──────────────────────────────────────────── */
+.no-results {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 16px;
+    color: var(--sd-placeholder);
+    font-size: .875rem;
+    cursor: default;
+}
+.no-results-icon {
+    font-size: 1.2rem;
+    opacity: .6;
+}
+
+/* ── Footer ──────────────────────────────────────────────── */
+.dropdown-footer {
+    padding: 6px 14px;
+    background: var(--sd-footer-bg);
+    border-top: 1px solid #f3f4f6;
+    font-size: .75rem;
+    color: var(--sd-footer-txt);
+    letter-spacing: .02em;
+}

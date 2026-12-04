@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_Record_Type</name>
+        <label>Assign Record Type</label>
+        <locationX>401</locationX>
+        <locationY>426</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.RecordTypeId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>varRecordTypeId</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description>This flow is created to assign record types based on Custom Segment selected on Viability Template</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>RTName</name>
+        <dataType>String</dataType>
+        <expression>IF(ISPICKVAL({!$Record.Customer_Segment_Type__c}, &apos;Salaried&apos;), &apos;Salaried&apos;, IF(ISPICKVAL({!$Record.Customer_Segment_Type__c}, &apos;SelfEmployedProfessional&apos;), &apos;SelfEmployedProfessional&apos;, IF(ISPICKVAL({!$Record.Customer_Segment_Type__c}, &apos;SelfEmployedBusiness&apos;), &apos;SelfEmployedBusiness&apos;, 
+IF(ISPICKVAL({!$Record.Customer_Segment_Type__c}, &apos;Agriculture&apos;), &apos;Agriculture&apos;, 
+IF(ISPICKVAL({!$Record.Customer_Segment_Type__c}, &apos;EarnAndPay&apos;), &apos;EarnAndPay&apos;, &apos;Salaried&apos;
+)
+)
+)
+)
+)</expression>
+    </formulas>
+    <interviewLabel>Assign Record Type Based on Customer Segment on Viability Template {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Assign Record Type Based on Customer Segment on Viability Template</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Viability_Template_Record_Type</name>
+        <label>Get Viability Template Record Type</label>
+        <locationX>539</locationX>
+        <locationY>307</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Assign_Record_Type</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Name</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>RTName</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>SobjectType</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Viability_Template__c</stringValue>
+            </value>
+        </filters>
+        <object>RecordType</object>
+        <outputAssignments>
+            <assignToReference>varRecordTypeId</assignToReference>
+            <field>Id</field>
+        </outputAssignments>
+    </recordLookups>
+    <start>
+        <locationX>410</locationX>
+        <locationY>48</locationY>
+        <connector>
+            <targetReference>Get_Viability_Template_Record_Type</targetReference>
+        </connector>
+        <filterFormula>{!$Record.Applicant__r.RecordType.DeveloperName} != &apos;FCU_Applicant&apos;</filterFormula>
+        <object>Viability_Template__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>varRecordTypeId</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

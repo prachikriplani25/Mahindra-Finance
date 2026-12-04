@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Derive NSM --></label>
+    <name>Derive_NSM__c</name>
+    <picklistValues>
+        <masterLabel>Assets Master</masterLabel>
+        <translation><!-- Assets Master --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Circle</masterLabel>
+        <translation><!-- Circle --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contract type</masterLabel>
+        <translation><!-- Contract type --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturer Code</masterLabel>
+        <translation><!-- Manufacturer Code --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Process Type</masterLabel>
+        <translation><!-- Process Type --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vertical</masterLabel>
+        <translation><!-- Vertical --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Documents_QCRemarks_PreDO__c</fullName>
+    <description>This is created as part of MT-3073, to hold QC Remarks for Applicant related Document at PreDO stage</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Documents QC Remarks</label>
+    <length>5000</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

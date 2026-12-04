@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Loan Asset Details QC Send Back --></label>
+    <name>Loan_Asset_Details_QC_Send_Back__c</name>
+    <picklistValues>
+        <masterLabel>Add on Asset Requirement</masterLabel>
+        <translation><!-- Add on Asset Requirement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Cost (ex showroom)</masterLabel>
+        <translation><!-- Asset Cost (ex showroom) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Delivered</masterLabel>
+        <translation><!-- Asset Delivered --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Finance Amount</masterLabel>
+        <translation><!-- Asset Finance Amount --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chassis number</masterLabel>
+        <translation><!-- Chassis number --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dealer/Broker Name</masterLabel>
+        <translation><!-- Dealer/Broker Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dealer_Location__c</masterLabel>
+        <translation><!-- Dealer_Location__c --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engine Number</masterLabel>
+        <translation><!-- Engine Number --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hypothecated To</masterLabel>
+        <translation><!-- Hypothecated To --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Implement Sub-Type</masterLabel>
+        <translation><!-- Implement Sub-Type --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Asset Name</masterLabel>
+        <translation><!-- Loan Asset Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing Month</masterLabel>
+        <translation><!-- Manufacturing Month --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing Year</masterLabel>
+        <translation><!-- Manufacturing Year --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Owner name</masterLabel>
+        <translation><!-- Owner name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partner Name &amp; Code</masterLabel>
+        <translation><!-- Partner Name &amp; Code --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registration No</masterLabel>
+        <translation><!-- Registration No --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Valuation Details</masterLabel>
+        <translation><!-- Valuation Details --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

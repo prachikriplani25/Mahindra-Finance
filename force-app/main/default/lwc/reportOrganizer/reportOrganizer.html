@@ -1,0 +1,123 @@
+<template>
+    <template if:true={isError}>
+        <div class="slds-box slds-theme_shade slds-theme_alert-texture">
+            <div class="slds-text-heading_large slds-text-align_center slds-text-color_error">Something went wrong. Please refresh the browser.</div> 
+            <div class="slds-align_absolute-center">Error Description: {error}</div> 
+        </div>
+    </template>
+    <template if:false={isError}>
+    <lightning-card  title="Reports" icon-name="standard:report">
+    <lightning-layout horizontal-align="space" class="slds-grid slds-wrap">
+        <lightning-layout-item padding="around-small" class="slds-col slds-size_12-of-12">
+            <lightning-combobox
+            name="progress"
+            label="Select Applicant"
+            value={value}
+            placeholder="Select Applicant"
+            options={comboOptions}
+            onchange={handleChange} ></lightning-combobox>
+        </lightning-layout-item>
+        <lightning-layout-item class="slds-p-left_small slds-size_12-of-12">
+            <div class="slds-grid slds-wrap">
+                <div class="slds-col slds-size_4-of-12">
+                    <a class="slds-button" name={recordId} data-value={recordId} title="CAM Report" onclick={navigateToCAMReport}>
+                        <span class="slds-icon_container slds-icon-standard-expense-report">
+                            <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+                            <use xlink:href="/_slds/icons/standard-sprite/svg/symbols.svg#expense_report"></use>
+                        </svg>
+                       </span>
+                       <span class="slds-m-left_x-small">CAM Report</span> 
+                        
+                    </a>
+                </div>
+                <div class="slds-col slds-size_4-of-12">
+                    <a class="slds-button" name={recordId} data-value={recordId} title="Bureau Report" onclick={navigateToBureauReport}>
+                        <span class="slds-icon_container slds-icon-standard-service-report">
+                            <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+                                <use xlink:href="/_slds/icons/standard-sprite/svg/symbols.svg#service_report"></use>
+                            </svg>
+                        </span>
+                       <span class="slds-m-left_x-small">Bureau Report</span> 
+                        
+                    </a>
+                </div>
+                <div class="slds-col slds-size_4-of-12">
+                    <a class="slds-button" name={recordId} data-value={recordId} title="SOA Report" onclick={showSOAReports}>
+                        <span class="slds-icon_container slds-icon-standard-report">
+                            <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+                                <use xlink:href="/_slds/icons/standard-sprite/svg/symbols.svg#report"></use>
+                            </svg>
+                        </span>
+                       <span class="slds-m-left_x-small">SOA Report</span> 
+                    </a>
+                </div>
+                <div class="slds-col slds-size_4-of-12">
+                    <a class="slds-button" name={recordId} data-value={recordId} title="FI Report" onclick={navigateToFIReport}>
+                        <span class="slds-icon_container slds-icon-standard-report-type">
+                            <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+                                <use xlink:href="/_slds/icons/standard-sprite/svg/symbols.svg#report_type"></use>
+                            </svg>
+                        </span>
+                       <span class="slds-m-left_x-small">FI Report</span>  
+                    </a>
+               
+                </div>
+                <template if:true={isInspectionReportVisible}>
+                    <div class="slds-col slds-size_4-of-12">
+                        <a class="slds-button" name={recordId} data-value={recordId} title="Inspection Report" onclick={navigateToInspectionReport}>
+                            <span class="slds-icon_container slds-icon-standard-insights">
+                                <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+                                    <use xlink:href="/_slds/icons/standard-sprite/svg/symbols.svg#insights"></use>
+                                </svg>
+                            </span>
+                        <span class="slds-m-left_x-small">Inspection Report</span>  
+                        </a>
+                    </div>
+                </template>
+        </div>
+        </lightning-layout-item>
+    </lightning-layout>
+    </lightning-card>
+    <!-- modal start -->      
+    <template if:true={showModal}>
+
+        <!--
+            I Used SLDS for this code
+            Here is link https://www.lightningdesignsystem.com/components/modals/
+        --> 
+
+    <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+    <div class="slds-modal__container">
+    <!-- modal header start -->
+   <header class="slds-modal__header slds-theme_shade">
+        <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={hideModalBox}>
+            <lightning-icon icon-name="utility:close"
+            alternative-text="close"
+            variant="inverse"
+            size="small" ></lightning-icon>
+            <span class="slds-assistive-text">Close</span>
+        </button>
+        <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">SOA Reports</h2>
+    </header>
+
+    <!-- modal body start -->
+    <div class="slds-theme_shade slds-wrap">
+                <c-document-checklist-table sobject-api-name="Document_Checklist__c" 
+                                        record-id={recordId}
+                                        field-set-name="Report_Organizer"
+                                        related-field-api-name="Loan__c"
+                                        filter-conditions={filterCondition}
+                                        ></c-document-checklist-table>
+    </div>
+    <!-- modal footer start-->
+    <footer class="slds-modal__footer slds-theme_shade">
+        <button class="slds-button slds-button_neutral" onclick={hideModalBox}>Close</button>
+    </footer>
+
+    </div>
+    </section>
+    <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+    <!-- modal end -->
+    </template>
+</template>

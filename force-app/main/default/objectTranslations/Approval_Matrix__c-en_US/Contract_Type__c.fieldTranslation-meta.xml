@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Contract Type --></label>
+    <name>Contract_Type__c</name>
+    <picklistValues>
+        <masterLabel>External Refinance</masterLabel>
+        <translation><!-- External Refinance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Internal Balance Transfer / Refinance</masterLabel>
+        <translation><!-- Internal Balance Transfer / Refinance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New</masterLabel>
+        <translation><!-- New --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New/Old</masterLabel>
+        <translation><!-- New/Old --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Refinance</masterLabel>
+        <translation><!-- Refinance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SECOND HAND</masterLabel>
+        <translation><!-- SECOND HAND --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sale Purchase</masterLabel>
+        <translation><!-- Sale Purchase --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>USED</masterLabel>
+        <translation><!-- USED --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

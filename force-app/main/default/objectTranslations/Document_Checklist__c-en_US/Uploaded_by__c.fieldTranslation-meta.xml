@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Uploaded by --></label>
+    <name>Uploaded_by__c</name>
+    <picklistValues>
+        <masterLabel>Credit User</masterLabel>
+        <translation><!-- Credit User --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales User</masterLabel>
+        <translation><!-- Sales User --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Employment Stability --></label>
+    <name>Employment_Stability__c</name>
+    <picklistValues>
+        <masterLabel>Min 2 Years of employment experience proof to be documented</masterLabel>
+        <translation><!-- Min 2 Years of employment experience proof to be documented --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not required for Agri profile</masterLabel>
+        <translation><!-- Not required for Agri profile --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Nature of Employment --></label>
+    <name>Nature_of_Employment__c</name>
+    <picklistValues>
+        <masterLabel>Manufacturing</masterLabel>
+        <translation><!-- Manufacturing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stock Broker</masterLabel>
+        <translation><!-- Stock Broker --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

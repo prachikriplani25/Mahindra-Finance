@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <description>This is added as a part of MT-14111</description>
+        <name>Upload_GCP_Doc_to_DMS</name>
+        <label>Upload GCP Doc to DMS</label>
+        <locationX>50</locationX>
+        <locationY>539</locationY>
+        <actionName>UploadGCPDocToDMSQueueble</actionName>
+        <actionType>apex</actionType>
+        <flowTransactionModel>Automatic</flowTransactionModel>
+        <inputParameters>
+            <name>docCheckList</name>
+            <value>
+                <elementReference>$Record</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>UploadGCPDocToDMSQueueble</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>58.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Document_Changed</name>
+        <label>Document Changed</label>
+        <locationX>182</locationX>
+        <locationY>431</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Check_GCP_Identifier_Changed</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.GCP_Identifier__c</leftValueReference>
+                <operator>IsChanged</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Upload_GCP_Doc_to_DMS</targetReference>
+            </connector>
+            <label>Check GCP Identifier Changed</label>
+        </rules>
+    </decisions>
+    <description>Record triggered flow on Document_Checklist__c to run when FCU_Status is Sampled on update</description>
+    <environments>Default</environments>
+    <interviewLabel>Document Checklist : To perform related actions when FCU status updated to Sampled {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Document Checklist : To perform related actions when FCU status updated to Sampled</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Previous_DMS_Identifier</name>
+        <label>Update Previous DMS Identifier</label>
+        <locationX>182</locationX>
+        <locationY>323</locationY>
+        <connector>
+            <targetReference>Document_Changed</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Previous_DMS_Identifier__c</field>
+            <value>
+                <elementReference>$Record__Prior.DMS_Identifier__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Previous_GCP_Identifier__c</field>
+            <value>
+                <elementReference>$Record__Prior.GCP_Identifier__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Previous_DMS_Identifier</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>FCU_Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Sampled</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>FCU_Status__c</field>
+            <operator>IsChanged</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <object>Document_Checklist__c</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <triggerOrder>1</triggerOrder>
+</Flow>

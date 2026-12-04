@@ -1,0 +1,30 @@
+.pd-container {
+    padding: 1rem;
+}
+
+.pd-section-title {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #3e3e3c;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    background-color: #f3f3f3;
+    border-bottom: 1px solid #dddbda;
+    border-radius: 4px 4px 0 0;
+}
+
+lightning-accordion-section {
+    background-color: #ffffff;
+}
+
+.slds-card {
+    border: 1px solid #dddbda;
+    border-radius: 4px;
+    box-shadow: none;
+}
+
+.slds-text-color_success {
+    color: #2e844a;
+    font-size: 0.875rem;
+    vertical-align: middle;
+}

@@ -1,0 +1,58 @@
+<template>
+    <div style ='width:70%; margin-left:15%;'>
+        <lightning-card  variant="narrow" icon-name="standard:opportunity">
+            <h1 slot="title">Asset Inspection Report :
+                <a href={newPageUrl} lwc:if={urlLoaded}>  {newPagename}{applicationId}</a>
+            </h1>
+            <div class="outerDiv slds-p-around_x-small ">
+                <template if:true={hasAsset}>
+                    <template for:each={loanAssets} for:item="asset">
+                        <lightning-accordion key={asset.Id} active-section-name={asset.Id} allow-multiple-sections-open>
+                            <lightning-accordion-section style ='background :#f3f3f3; --lwc-brandAccessibleActive: black;' name={asset.Id} label={asset.Id}>
+                                <div>
+                                    <div>
+                                        <div class="slds-box slds-theme_default slds-form">
+                                            
+                                            <template for:each={asset.record} for:item="item" for:index="index">
+                                                <div class={item.class} key={item.label}>
+                                                    <div class="slds-col slds-size_1-of-3">
+                                                        <b>{item.label}</b>
+                                                    </div>
+                                                    <div class="slds-col slds-size_2-of-3">
+                                                        {item.value}
+                                                    </div>
+                                                </div>
+                                            </template>
+                                        </div>
+                                </div>
+                                </div>
+                            </lightning-accordion-section>
+                        </lightning-accordion>
+                    </template>
+                </template>
+                <template if:false={hasAsset}>
+                    <p><lightning-formatted-text value="No loan asset record exits for this loan application. " ></lightning-formatted-text></p>
+                </template>
+            </div>
+            <div class="slds-p-around_x-small">
+                <template if:true={hasDocuments}>
+                    <lightning-accordion allow-multiple-sections-open>
+                        <lightning-accordion-section style ='background :#f3f3f3; --lwc-brandAccessibleActive: black;' name='Documents' label='Documents'>
+                            <div>
+                                <lightning-datatable
+                                        key-field="id"
+                                        data={documents}
+                                        columns={columns}
+                                        hide-checkbox-column>
+                                </lightning-datatable>
+                            </div>
+                        </lightning-accordion-section>
+                    </lightning-accordion>
+                </template>
+                <template if:false={hasDocuments}>
+                    <p><lightning-formatted-text value="No asset inspection documents exits for this loan application. " ></lightning-formatted-text></p>
+                </template>
+            </div>
+        </lightning-card>
+    </div>
+</template>

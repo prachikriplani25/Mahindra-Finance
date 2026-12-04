@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Account Type --></label>
+    <name>Account_Type__c</name>
+    <picklistValues>
+        <masterLabel>CURRENT ACCOUNT</masterLabel>
+        <translation><!-- CURRENT ACCOUNT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash Credit</masterLabel>
+        <translation><!-- Cash Credit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Current</masterLabel>
+        <translation><!-- Current --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>JOINT ACCOUNT</masterLabel>
+        <translation><!-- JOINT ACCOUNT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SAVINGS ACCOUNT</masterLabel>
+        <translation><!-- SAVINGS ACCOUNT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Savings</masterLabel>
+        <translation><!-- Savings --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

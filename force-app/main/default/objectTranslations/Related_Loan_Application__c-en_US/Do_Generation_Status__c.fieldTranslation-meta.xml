@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Do Generation Status --></label>
+    <name>Do_Generation_Status__c</name>
+    <picklistValues>
+        <masterLabel>Completed</masterLabel>
+        <translation><!-- Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Do Document Generation Failed</masterLabel>
+        <translation><!-- Do Document Generation Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Do Number Generation Failed</masterLabel>
+        <translation><!-- Do Number Generation Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Started</masterLabel>
+        <translation><!-- Not Started --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

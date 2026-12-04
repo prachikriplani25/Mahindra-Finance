@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Maximum_Vehicles_Funded__c</fullName>
+    <description>This field is created to capture the data by Underwriter on Ratios screen. Formula : Proposed # of vehicles / Total fleet size</description>
+    <externalId>false</externalId>
+    <label>Maximum Vehicles Funded</label>
+    <precision>10</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

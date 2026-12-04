@@ -1,0 +1,2641 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>ABM_Bucket</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ABM_Bucket</shortDescription>
+        <value>5</value>
+    </labels>
+    <labels>
+        <fullName>ABM_Reminder_Notification_Body</fullName>
+        <categories>Escalation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ABM_Reminder_Notification_Body</shortDescription>
+        <value>This notification is generated to remind you for non submission of documents for all these applications</value>
+    </labels>
+    <labels>
+        <fullName>ABM_Reminder_Notification_Title</fullName>
+        <categories>Escalation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ABM_Reminder_Notification_Title</shortDescription>
+        <value>Reminder Notification</value>
+    </labels>
+    <labels>
+        <fullName>AIR_ERROR</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>AIR_ERROR</shortDescription>
+        <value>AIR value should be between 1 and 100</value>
+    </labels>
+    <labels>
+        <fullName>API_Key</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>API Key</shortDescription>
+        <value>AlAJKRdQ4xWcAnn1hk0sBcrofyY2ZM42Qb1VX2RsYcJcScmg</value>
+    </labels>
+    <labels>
+        <fullName>Aadhaar_Number_issued_by_UIDAI_if_available</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Aadhaar Number issued by UIDAI (if available)</shortDescription>
+        <value>Aadhaar Number issued by UIDAI (if available)</value>
+    </labels>
+    <labels>
+        <fullName>Additional_Validations_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Additional Validations Error</shortDescription>
+        <value>There are 1 or more Additional Validations Failures. Please Send Back !</value>
+    </labels>
+    <labels>
+        <fullName>Agricultural_income_Rs</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Agricultural income (Rs.)</shortDescription>
+        <value>Agricultural income (Rs.)</value>
+    </labels>
+    <labels>
+        <fullName>Amount_of_transaction_Rs</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Amount of transaction (Rs.)</shortDescription>
+        <value>Amount of transaction (Rs.)</value>
+    </labels>
+    <labels>
+        <fullName>Approval_Screen_FCU_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approval Screen RCU SendBack Message</shortDescription>
+        <value>Loan Application Sent Back by RCU</value>
+    </labels>
+    <labels>
+        <fullName>Area_Locality</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Area/Locality</shortDescription>
+        <value>Area/Locality</value>
+    </labels>
+    <labels>
+        <fullName>Asset_Finance_Details_fieldSet</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Asset_Finance_Details_fieldSet</shortDescription>
+        <value>Asset_Finance_Details</value>
+    </labels>
+    <labels>
+        <fullName>Audit_History</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit History</shortDescription>
+        <value>Audit History</value>
+    </labels>
+    <labels>
+        <fullName>BE_Reminder_Email_Body1</fullName>
+        <categories>Escalation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BE_Reminder_Email_Body1</shortDescription>
+        <value>Gentle reminder 
+
+Please note that the submission of the physical file for loan application number</value>
+    </labels>
+    <labels>
+        <fullName>BE_Reminder_Email_Body2</fullName>
+        <categories>Escalation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BE_Reminder_Email_Body2</shortDescription>
+        <value>is still pending. Please submit the same to the Branch at the earliest, to avoid escalations.
+
+
+&lt;This is a system generated email. Please do not respond to this mail&gt;</value>
+    </labels>
+    <labels>
+        <fullName>BE_Reminder_Email_Subject</fullName>
+        <categories>Escalation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BE_Reminder_Email_Subject</shortDescription>
+        <value>Subject: Physical file submission pending -</value>
+    </labels>
+    <labels>
+        <fullName>BE_Reminder_TAT</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BE_Reminder_TAT</shortDescription>
+        <value>1</value>
+    </labels>
+    <labels>
+        <fullName>BH_Bucket</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BH_Bucket</shortDescription>
+        <value>8</value>
+    </labels>
+    <labels>
+        <fullName>BUSINESS_UNIT_LABEL</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BUSINESS_UNIT_LABEL</shortDescription>
+        <value>Select a New Business Unit Name</value>
+    </labels>
+    <labels>
+        <fullName>BUSINESS_UNIT_MANDATORY</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BUSINESS_UNIT_MANDATORY</shortDescription>
+        <value>Business Unit Name is Mandatory</value>
+    </labels>
+    <labels>
+        <fullName>Banking_Deviation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Banking Deviation</shortDescription>
+        <value>Banking not available deviation</value>
+    </labels>
+    <labels>
+        <fullName>Base_Business_Hour</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Base_Business_Hour</shortDescription>
+        <value>Default</value>
+    </labels>
+    <labels>
+        <fullName>Block_Name_No</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Block Name/No.</shortDescription>
+        <value>Block Name/No.</value>
+    </labels>
+    <labels>
+        <fullName>Branch_Ops_Deferred_Date_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Branch_Ops_Deferred_Date_Error</shortDescription>
+        <value>Deferred Date is required for deferred document</value>
+    </labels>
+    <labels>
+        <fullName>Branch_Ops_PDC_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Branch_Ops_PDC_Error</shortDescription>
+        <value>Number Of Cheques must be greater then cheques provided by BE and not greater then instalments for PDC</value>
+    </labels>
+    <labels>
+        <fullName>Branch_Ops_SPDC_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Branch_Ops_SPDC_Error</shortDescription>
+        <value>Number Of Cheques must be less then 3 for SPDC</value>
+    </labels>
+    <labels>
+        <fullName>Bureau_Report_Error_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Bureau Report Error Msg</shortDescription>
+        <value>Bureau Report is not available for this Loan Application</value>
+    </labels>
+    <labels>
+        <fullName>CHANGE_OF_BUSINESS_UNIT</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CHANGE_OF_BUSINESS_UNIT</shortDescription>
+        <value>Change of Business Unit</value>
+    </labels>
+    <labels>
+        <fullName>CH_Bucket</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CH_Bucket</shortDescription>
+        <value>6</value>
+    </labels>
+    <labels>
+        <fullName>CPC_Assignment_Rule_Module</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC Assignment Rule Module</shortDescription>
+        <value>Post Sanction Verification,Pre-DO Verification,SPDC Checker Activity</value>
+    </labels>
+    <labels>
+        <fullName>CPC_Dedupe_Selection_Contract_Types</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_Dedupe_Selection_Contract_Types</shortDescription>
+        <value>PQXPL,SALPL_Web,EPL</value>
+    </labels>
+    <labels>
+        <fullName>CPC_First_EMI_Invalid_Date</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_First_EMI_Invalid_Date</shortDescription>
+        <value>Repayment Schedule is invalid as First Instalment Date has passed</value>
+    </labels>
+    <labels>
+        <fullName>CPC_First_EMI_Invalid_Date_Code</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_First_EMI_Invalid_Date_Code</shortDescription>
+        <value>FIRST_EMI_INVALID_DATE</value>
+    </labels>
+    <labels>
+        <fullName>CPC_MSG_LoanApplicationProceed_Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_MSG_LoanApplicationProceed_Success</shortDescription>
+        <value>Loan Application processed further !</value>
+    </labels>
+    <labels>
+        <fullName>CPC_MSG_LoanApplicationSendBack_Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_MSG_LoanApplicationSendBack_Success</shortDescription>
+        <value>Loan Application Sent Back Successfully !</value>
+    </labels>
+    <labels>
+        <fullName>CPC_MSG_No_Activity_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC MSG No Activity Error Message</shortDescription>
+        <value>You don&apos;t have open case to perform this activity</value>
+    </labels>
+    <labels>
+        <fullName>CPC_MSG_No_Activity_FCU_SendBack_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_MSG_No_Activity_FCU_SendBack_Error_Message</shortDescription>
+        <value>You don&apos;t have open case to perform this activity or RCU User has done a Send Back.</value>
+    </labels>
+    <labels>
+        <fullName>CPC_MSG_No_Case_Or_Dedupe_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC MSG No Case Or Dedupe Error Message</shortDescription>
+        <value>You don&apos;t have open case to perform this activity !</value>
+    </labels>
+    <labels>
+        <fullName>CPC_MSG_Proceed_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_MSG_Proceed_Error</shortDescription>
+        <value>There is at least one field to be sent back and hence cannot Proceed.</value>
+    </labels>
+    <labels>
+        <fullName>CPC_MSG_SendBack_Comment_Field_Required</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_MSG_SendBack_Comment_Field_Required</shortDescription>
+        <value>Please fill the comments if any of the fields in the section to be sent back.</value>
+    </labels>
+    <labels>
+        <fullName>CPC_MSG_SendBack_NoOption_Selected_Err</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_MSG_SendBack_NoOption_Selected_Err</shortDescription>
+        <value>No option selected for this section</value>
+    </labels>
+    <labels>
+        <fullName>CPC_MSG_SendBack_No_Fields_Marked_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_MSG_SendBack_No_Fields_Marked_Error</shortDescription>
+        <value>No fields are marked as Send Back and hence cannot Send Back.</value>
+    </labels>
+    <labels>
+        <fullName>CPC_MSG_SendBack_Selected_With_Other_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC_MSG_SendBack__Selected_With_Other_Error</shortDescription>
+        <value>&quot;No Send Back&quot; option was selected along with other options. Please check and correct it</value>
+    </labels>
+    <labels>
+        <fullName>CPC_Module_Type</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC Module Type</shortDescription>
+        <value>Post Sanction Verification,Dedupe,Pre-DO Verification,TVR,Disbursement,SPDC Checker Activity</value>
+    </labels>
+    <labels>
+        <fullName>CPC_Proceed_Flow_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC Proceed Flow Error</shortDescription>
+        <value>Total amount from IHM receipts is not matching the actual IHM Amount</value>
+    </labels>
+    <labels>
+        <fullName>CPC_Users_Chatter_Post_for_Case_Assign_and_Reassign_notification</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC Users: Chatter Post for Case Assign and Reassign notification</shortDescription>
+        <value>Case owner is now change to</value>
+    </labels>
+    <labels>
+        <fullName>CPC_Users_Chatter_Post_for_Case_Creation_Assignment_notification</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC Users: Chatter Post for Case Creation Assignment notification</shortDescription>
+        <value>Case is assigned to you</value>
+    </labels>
+    <labels>
+        <fullName>CPC_Validation_Error_for_FCU_Send_Back</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPC Validation Error for RCU Send Back</shortDescription>
+        <value>This case has been sent back by RCU, please stop processing of this application.</value>
+    </labels>
+    <labels>
+        <fullName>CPV_Outcome_is_Blank</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPV Outcome is Blank</shortDescription>
+        <value>Can not Approve the record as CPV Outcome is Blank</value>
+    </labels>
+    <labels>
+        <fullName>CPV_Outcome_is_negative</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CPV Outcome is negative</shortDescription>
+        <value>Can not approve the record as CPV Outcome is Negative</value>
+    </labels>
+    <labels>
+        <fullName>Case_Completed_ChatterPost</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Case Completed ChatterPost</shortDescription>
+        <value>{1} CPC activities are completed for Loan Application - {0}</value>
+    </labels>
+    <labels>
+        <fullName>Case_OnHold_ChatterPost</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Case OnHold ChatterPost</shortDescription>
+        <value>TVR is on hold for Loan Application - {0}</value>
+    </labels>
+    <labels>
+        <fullName>Case_SendBack_ChatterPost</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Case SendBack ChatterPost</shortDescription>
+        <value>Loan Application - {0} is sent back on {1}</value>
+    </labels>
+    <labels>
+        <fullName>Case_Send_Back_Post</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Case Send Back Post</shortDescription>
+        <value>QC User has done Send Back on Case {2}</value>
+    </labels>
+    <labels>
+        <fullName>Case_TouchPoint1_Lv1_Post</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Case TouchPoint1 Lv1 Post</shortDescription>
+        <value>Level 1 Escalation for Creation to In Progress TAT breach on Case {2}</value>
+    </labels>
+    <labels>
+        <fullName>Case_TouchPoint1_Lv2_Post</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Case TouchPoint1 Lv2 Post</shortDescription>
+        <value>Level 2 Escalation for Creation to In Progress TAT breach on Case {2}</value>
+    </labels>
+    <labels>
+        <fullName>Case_TouchPoint2_Lv1_Post</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Case TouchPoint2 Lv1 Post</shortDescription>
+        <value>Level 1 Escalation for In Progress to Closure TAT breach on Case {2}</value>
+    </labels>
+    <labels>
+        <fullName>Case_TouchPoint2_Lv2_Post</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Case TouchPoint2 Lv2 Post</shortDescription>
+        <value>Level 2 Escalation for In Progress to Closure TAT breach on Case {2}</value>
+    </labels>
+    <labels>
+        <fullName>Contract_Status</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Contract_Status</shortDescription>
+        <value>U,L,R,C</value>
+    </labels>
+    <labels>
+        <fullName>Credit_Hirarchy_Roles</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit Hierarchy Roles</shortDescription>
+        <value>Apex Credit Committee,Head Underwriting – Core Business,Head Underwriting – Vehicle Loans,National Credit Manager,Regional Credit Manager,Area Credit Manager,Credit Manager,Credit Underwriter,FCU Regional Credit Manager</value>
+    </labels>
+    <labels>
+        <fullName>DDAS_Integration_ESBFinanciarName</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DDAS Integration ESBFinanciarName</shortDescription>
+        <value>Mahindra Finance</value>
+    </labels>
+    <labels>
+        <fullName>DM_Bucket</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DM_Bucket</shortDescription>
+        <value>6</value>
+    </labels>
+    <labels>
+        <fullName>DO_Issue_Notification</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DO Issue Notification</shortDescription>
+        <value>Dear [DEALER_NAME],
+
+DO is issued for [APPLICATION_ID]. DO document is attached.
+This is a system generated mail. Please do not respond to this mail.
+
+Regards,
+Team Mahindra Finance</value>
+    </labels>
+    <labels>
+        <fullName>DO_Issue_Notification_ABM</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DO Issue Notification ABM</shortDescription>
+        <value>DO is issued for</value>
+    </labels>
+    <labels>
+        <fullName>DO_Issue_Notification_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DO Issue Notification Subject</shortDescription>
+        <value>DO Issue Notification for [APPLICATION_ID]</value>
+    </labels>
+    <labels>
+        <fullName>Date_of_Birth_Incorporation_of_declarant</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Date of Birth/ Incorporation of declarant</shortDescription>
+        <value>Date of Birth/ Incorporation of declarant</value>
+    </labels>
+    <labels>
+        <fullName>Date_of_transaction</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Date of transaction</shortDescription>
+        <value>Date of transaction</value>
+    </labels>
+    <labels>
+        <fullName>Dealer_Already_Recommended_By_Another_User</fullName>
+        <categories>Dealer Green Channel</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Dealer Already Recommended By Another Credit User Warning</shortDescription>
+        <value>Dealer recommendation already applied to this Loan Application.</value>
+    </labels>
+    <labels>
+        <fullName>Dealer_Recommendation_Letter_File_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Dealer Recommendation Letter File Name</shortDescription>
+        <value>Dealer Recommendation letter</value>
+    </labels>
+    <labels>
+        <fullName>Dealer_Recommendation_Limit_Exceeded</fullName>
+        <categories>Dealer Green Channel</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Dealer Recommendation Limit Exceeded Error Message</shortDescription>
+        <value>Dealer recommended cases have reached the {0} limit for this dealer. Further tagging is not allowed for this {0}.</value>
+    </labels>
+    <labels>
+        <fullName>Dedupe_Button_Disable_Duration</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Dedupe_Button_Disable_Duration</shortDescription>
+        <value>5</value>
+    </labels>
+    <labels>
+        <fullName>Delay_Seconds_Before_LMS_Instrument_API</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Delay Seconds Before LMS Instrument  API</shortDescription>
+        <value>60</value>
+    </labels>
+    <labels>
+        <fullName>Delay_before_Disbursal_API</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Delay_before_Disbursal_API</shortDescription>
+        <value>60</value>
+    </labels>
+    <labels>
+        <fullName>Details_of_document_being_produced_in_support_of_address_in_Columns_4_to_13</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Details of document being produced in support of address in Columns 4 to 13</shortDescription>
+        <value>Details of document being produced in support of address in Columns 4 to 13 (Refer Instruction overleaf)</value>
+    </labels>
+    <labels>
+        <fullName>Details_of_document_being_produced_in_support_of_identity_in_Column_1</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Details of document being produced in support of identity in Column 1</shortDescription>
+        <value>Details of document being produced in support of identity in Column 1 (Refer Instruction overleaf)</value>
+    </labels>
+    <labels>
+        <fullName>Dialer_Form_Branch_Code</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Dialer Form Branch Code</shortDescription>
+        <value>IND</value>
+    </labels>
+    <labels>
+        <fullName>Dialer_Form_Didtype</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Dialer Form Didtype</shortDescription>
+        <value>1-PRIM</value>
+    </labels>
+    <labels>
+        <fullName>Dialer_Form_Module_Code</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Dialer Form Module Code</shortDescription>
+        <value>5</value>
+    </labels>
+    <labels>
+        <fullName>Dialer_Form_No_Type</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Dialer Form No Type</shortDescription>
+        <value>M</value>
+    </labels>
+    <labels>
+        <fullName>Dialer_Form_UserId</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Dialer Form UserId</shortDescription>
+        <value>MMFADMIN</value>
+    </labels>
+    <labels>
+        <fullName>Disbursement_Activity_Completed</fullName>
+        <categories>DisbursementScreen</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Disbursement activity is completed</shortDescription>
+        <value>Disbursement activity is completed</value>
+    </labels>
+    <labels>
+        <fullName>Disbursement_Bank_Account_Details</fullName>
+        <categories>DisbursementScreen</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Disbursement Bank Account Details</shortDescription>
+        <value>Asset Disbursement Banking Details</value>
+    </labels>
+    <labels>
+        <fullName>Disbursement_MSG_Proceed_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Disbursement_MSG_Proceed_Error</shortDescription>
+        <value>Only no send back should be selected to Proceed.</value>
+    </labels>
+    <labels>
+        <fullName>Disbursement_Parameters</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Disbursement Parameters</shortDescription>
+        <value>Disbursement Parameters</value>
+    </labels>
+    <labels>
+        <fullName>Disbursement_Values</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Disbursement Values</shortDescription>
+        <value>Disbursement Values</value>
+    </labels>
+    <labels>
+        <fullName>District</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>District</shortDescription>
+        <value>District</value>
+    </labels>
+    <labels>
+        <fullName>DocumentChecklistFields</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DocumentChecklistFields</shortDescription>
+        <value>Document_Checklist__c.Id,Document_Checklist__c.View_Document__c,Document_Checklist__c.Document_Name__c</value>
+    </labels>
+    <labels>
+        <fullName>Duplicate_Add_On_Product_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Duplicate Add-On Product Error Message</shortDescription>
+        <value>for Loan Application already exists !</value>
+    </labels>
+    <labels>
+        <fullName>EMPTY_FILE</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CSV file is empty.</shortDescription>
+        <value>CSV file is empty.</value>
+    </labels>
+    <labels>
+        <fullName>ERROR_JSON_BAD_FORMAT</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>The provided Json String was badly formatted.</shortDescription>
+        <value>The provided Json String was badly formatted.</value>
+    </labels>
+    <labels>
+        <fullName>ERROR_JSON_EMPTY</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No field values were found in the Json String.</shortDescription>
+        <value>No field values were found in the Json String.</value>
+    </labels>
+    <labels>
+        <fullName>ERROR_OP_FAILED</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Operation failed, please check messages!</shortDescription>
+        <value>Operation failed, please check messages!</value>
+    </labels>
+    <labels>
+        <fullName>ERROR_REQUEST_FAILED_NO_ERROR</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Request failed with no specified error.</shortDescription>
+        <value>Request failed with no specified error.</value>
+    </labels>
+    <labels>
+        <fullName>ERROR_UNAUTHORIZED_ENDPOINT</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Unauthorized endpoint, please check Setup</shortDescription>
+        <value>Unauthorized endpoint, please check Setup</value>
+    </labels>
+    <labels>
+        <fullName>Eligible_completed_contract_status</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Eligible completed contract status</shortDescription>
+        <value>C</value>
+    </labels>
+    <labels>
+        <fullName>Eligible_live_contract_status</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Eligible live contract status</shortDescription>
+        <value>L,6,7,B,U,R</value>
+    </labels>
+    <labels>
+        <fullName>Enable_Bell_Notification</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Enable_Bell_Notification</shortDescription>
+        <value>true</value>
+    </labels>
+    <labels>
+        <fullName>Enable_Email_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Enable_Email_Message</shortDescription>
+        <value>true</value>
+    </labels>
+    <labels>
+        <fullName>End_Use_of_Loan_Declaration</fullName>
+        <categories>Document Name</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>End Use of Loan Declaration</shortDescription>
+        <value>End Use of Loan Declaration</value>
+    </labels>
+    <labels>
+        <fullName>Error_message_for_FCU_submit_for_approval</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU error message on submit for approval</shortDescription>
+        <value>Loan Application is currently in Approval Process. Please try after sometime.</value>
+    </labels>
+    <labels>
+        <fullName>Escalation_Notification_Body</fullName>
+        <categories>Escalation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Escalation_Notification_Body</shortDescription>
+        <value>This is to notify you about escalation of applications</value>
+    </labels>
+    <labels>
+        <fullName>Escalation_Notification_Title</fullName>
+        <categories>Escalation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Escalation_Notification_Title</shortDescription>
+        <value>Escalation Notification</value>
+    </labels>
+    <labels>
+        <fullName>Escalation_Report_Name</fullName>
+        <categories>Escalation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Escalation_Report_Name</shortDescription>
+        <value>Discrepant_Pending_Document_List_FzK</value>
+    </labels>
+    <labels>
+        <fullName>Escalation_TAT</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Escalation TAT</shortDescription>
+        <value>5</value>
+    </labels>
+    <labels>
+        <fullName>Exclude_Deferred_Status</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Exclude Deferred Status</shortDescription>
+        <value>true</value>
+    </labels>
+    <labels>
+        <fullName>FCURejectedReasons</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCURejectedReasons</shortDescription>
+        <value>Suspicious Profile,Manipulated KYC documents,Manipulated Income documents,Manipulated property documents,Manipulated business documents,Manipulated Asset documents,Others</value>
+    </labels>
+    <labels>
+        <fullName>FCUUnderwriterRejectedReasons</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCUUnderwriterRejectedReasons</shortDescription>
+        <value>Asset norms not met,Banking norms not met,Age norms not met,Banking norms not met,Bureau norms not met,Customer not interested,Credit score norms not met,Fraud/fake Documents,Eligibility norm not met,Repayment norms not met,Third party usage confirmed in verification/TVR,TVR Negative,Stability norms not met,LTV norms not met,FI negative,Asset in Poor Condition,Negative Area,Internal Loan Written off / Settled,Dedupe match negative,Policy Norms not met,Others</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Application_Form_Sampled_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Application Form Sampled Error Message</shortDescription>
+        <value>Please mark &quot;Application form&quot; as Sampled</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Case_Sent_Back_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Case Sent Back Message</shortDescription>
+        <value>Cannot perform action on this Case as RCU User has done a Send Back.</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Confirmation_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Confirmation Message</shortDescription>
+        <value>Are you sure you want to proceed?</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Error_message_if_current_user_is_next_approver</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Error message if current user is next approver</shortDescription>
+        <value>Error submitting approval, cannot submit approval to current user.</value>
+    </labels>
+    <labels>
+        <fullName>FCU_File_Size_Limit</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU File Size Limit</shortDescription>
+        <value>Please split the file to make sure the file size is less than 3 MB</value>
+    </labels>
+    <labels>
+        <fullName>FCU_IMG_DOWNLOAD_ERROR_MSG</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU IMG DOWNLOAD ERROR MSG</shortDescription>
+        <value>There was a error while Downloading Document. Please try again later.</value>
+    </labels>
+    <labels>
+        <fullName>FCU_IMG_DOWNLOAD_SUCCESS_MSG</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU IMG DOWNLOAD SUCCESS MSG</shortDescription>
+        <value>Your document is downloaded. Please click the below button to close this tab. In case if it is cancelled, Please retry.</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Image_Download_Error_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Image Download Error Msg</shortDescription>
+        <value>Unsupported file format. Please contact admin!</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Initial_Screen_FCU_Status_Missing_Error_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Initial Screen RCU Status Missing Error Msg</shortDescription>
+        <value>Please select the RCU Status</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Initial_Screening_Flow_Error_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Initial Screening Flow Error Msg</shortDescription>
+        <value>Please select the State and corresponding Vendor</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Loan_Application_Recall</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Loan Application Recall</shortDescription>
+        <value>There is no pending/submitted Loan Application for Approval.</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Loan_Application_Recall_Successfully</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Loan Application Recall Successfully</shortDescription>
+        <value>Loan Application is Recalled successfully.</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Loan_Application_Revoked</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Loan Application Revoked</shortDescription>
+        <value>Loan Application is been revoked</value>
+    </labels>
+    <labels>
+        <fullName>FCU_No_Document_Checklist_Available</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU No Document Checklist Available</shortDescription>
+        <value>Currently there no documents in loan application for initial screening. The case will automatically be sent back to BE.</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Opportunity_OneApp_RT</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Opportunity OneApp RT</shortDescription>
+        <value>0129H000000BzRZQA0</value>
+    </labels>
+    <labels>
+        <fullName>FCU_PARAMETERS</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU_PARAMETERS</shortDescription>
+        <value>RCU Parameters</value>
+    </labels>
+    <labels>
+        <fullName>FCU_PDF_file_check</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU PDF file check</shortDescription>
+        <value>Only PDF files are allowed to be uploaded</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Sampler_Check</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Sampler Check</shortDescription>
+        <value>Only Sampler Is allowed to accept the RCU Loan Application.</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Sampler_Missing</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Sampler Missing</shortDescription>
+        <value>Please assign loan application to a Sampler and then click on proceed</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Send_Back_Remark</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Send Back Remark</shortDescription>
+        <value>No Documents Were present with the loan application hence RCU Send Back happened</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Sentback_Notification</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Sentback Notification</shortDescription>
+        <value>Loan Application - {0} status is now updated to {1}.</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Status_Incorrect_selection</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Status Incorrect selection</shortDescription>
+        <value>RCU Sampler can only update the RCU Status as &apos;RCU Sampled&apos; / &apos;RCU Screened&apos; / &apos;RCU Send Back&apos;</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Successfull_Send_Back</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Successfull Send Back</shortDescription>
+        <value>Loan Application Send Back to RCU Manager Successfully</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Tab_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Tab Name</shortDescription>
+        <value>RCU Details</value>
+    </labels>
+    <labels>
+        <fullName>FCU_User_Branch_Manager_Validation_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU User Branch Manager Validation Error Message</shortDescription>
+        <value>One branch can have only one active user mapped.</value>
+    </labels>
+    <labels>
+        <fullName>FCU_VALUES</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU_VALUES</shortDescription>
+        <value>RCU Values</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Vendor_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Vendor Error Message</shortDescription>
+        <value>Vendor Sampling is already Completed</value>
+    </labels>
+    <labels>
+        <fullName>FCU_Withdrawn_Rejected_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU error when application is Withdrawn or Rejected</shortDescription>
+        <value>RCU processing cannot be performed as the application status is Withdrawn or Rejected.</value>
+    </labels>
+    <labels>
+        <fullName>FILE_MISSING</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Please provide a comma separated file.</shortDescription>
+        <value>Please provide a comma separated file.</value>
+    </labels>
+    <labels>
+        <fullName>FI_Report_Applicant_Details_Error_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FI Report Applicant Details Error Msg</shortDescription>
+        <value>Applicant details are not available for this loan application</value>
+    </labels>
+    <labels>
+        <fullName>FI_Report_Query_Verification_Details_Error_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FI Report Query Verification Details Error Msg</shortDescription>
+        <value>CPV details are not available for this loan application</value>
+    </labels>
+    <labels>
+        <fullName>Father_s_Name_in_case_of_individual</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Father’s Name (in case of individual)</shortDescription>
+        <value>Father’s Name (in case of individual)</value>
+    </labels>
+    <labels>
+        <fullName>First_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>First Name</shortDescription>
+        <value>First Name</value>
+    </labels>
+    <labels>
+        <fullName>Flat_Room_No</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Flat/ Room No.</shortDescription>
+        <value>Flat/ Room No.</value>
+    </labels>
+    <labels>
+        <fullName>Floor_No</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Floor No.</shortDescription>
+        <value>Floor No.</value>
+    </labels>
+    <labels>
+        <fullName>Greater_than_2K_Stamp_Type</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Greater than 2K Stamp Type</shortDescription>
+        <value>preprocuredesd</value>
+    </labels>
+    <labels>
+        <fullName>Hirer</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Hirer</shortDescription>
+        <value>Hirer Is Existing Customer with ETR track 9 month seasoning</value>
+    </labels>
+    <labels>
+        <fullName>IHM_Breakup</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>IHM Break Up</shortDescription>
+        <value>IHM Amount Breakup</value>
+    </labels>
+    <labels>
+        <fullName>IHM_No_Receipt_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>IHM No Receipt Message</shortDescription>
+        <value>No receipt found for this loan application.</value>
+    </labels>
+    <labels>
+        <fullName>IHM_Receipt_Balance_Error_Flow_MSG_on_CPC_Proceed</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>IHM Receipt Balance Error Flow MSG on CPC Proceed</shortDescription>
+        <value>Balance Amount on last IHM receipt is not zero</value>
+    </labels>
+    <labels>
+        <fullName>IHM_Receipt_Success_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>IHM Receipt Success Message</shortDescription>
+        <value>IHM Receipt have successfully generated for this loan application.</value>
+    </labels>
+    <labels>
+        <fullName>INVALID_FILE_ROW_SIZE_DOESNT_MATCH</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>The number of field values does not match the number of header fields on line</shortDescription>
+        <value>The number of field values does not match the number of header fields on line</value>
+    </labels>
+    <labels>
+        <fullName>IRR_Deviation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>IRR Deviation</shortDescription>
+        <value>IRR Deviation 1.38%</value>
+    </labels>
+    <labels>
+        <fullName>Incomplete_Pre_DO_Cases_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Incomplete Pre DO Cases Error</shortDescription>
+        <value>Please Complete Pre-Do Verification and TVR Verification (if Applicable) before completing Disbursement Activity !</value>
+    </labels>
+    <labels>
+        <fullName>LA_Branch</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LA Branch</shortDescription>
+        <value>Branch:</value>
+    </labels>
+    <labels>
+        <fullName>LA_Customer_Name</fullName>
+        <categories>Loan Agreement</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LA Customer Name</shortDescription>
+        <value>Customer Name:</value>
+    </labels>
+    <labels>
+        <fullName>LA_Date</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LA Date</shortDescription>
+        <value>Date:</value>
+    </labels>
+    <labels>
+        <fullName>LA_Executive_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LA Executive Name</shortDescription>
+        <value>Executive Name:</value>
+    </labels>
+    <labels>
+        <fullName>LA_Loan_Account_No</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LA Loan Account No</shortDescription>
+        <value>Loan Account No.:</value>
+    </labels>
+    <labels>
+        <fullName>LA_Pincode</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LA Pincode</shortDescription>
+        <value>Pin code:</value>
+    </labels>
+    <labels>
+        <fullName>LMS_Update_FOS_Default_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LMS Update FOS Default Message</shortDescription>
+        <value>LMS Update API failed, please check integration checklist for more details</value>
+    </labels>
+    <labels>
+        <fullName>LTV_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LTV_Error</shortDescription>
+        <value>LTV value should be between 1 and 100</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Action</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Action</shortDescription>
+        <value>Action</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Btn_Add_Referral</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Btn_Add_Referral</shortDescription>
+        <value>Add Referral Comment</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Btn_Approve</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Btn_Approve</shortDescription>
+        <value>Approve</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Btn_Assign_To_me</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC Approval Btn Assign To me</shortDescription>
+        <value>Assign to me</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Btn_Reassign</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Btn_Reassign</shortDescription>
+        <value>Reassign</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Btn_Recall</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Btn_Recall</shortDescription>
+        <value>Recall</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Btn_Refer</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Btn_Refer</shortDescription>
+        <value>Refer</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Btn_Reject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Btn_Reject</shortDescription>
+        <value>Reject</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Btn_Save</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Btn_Save</shortDescription>
+        <value>Save</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Btn_SendBack</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Btn_SendBack</shortDescription>
+        <value>Send Back</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Btn_UploadFile</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Btn_UploadFile</shortDescription>
+        <value>Upload File</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_AssignedBy</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_AssignedBy</shortDescription>
+        <value>Assigned By</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_AssignedTo</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_AssignedTo</shortDescription>
+        <value>Assigned To</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_ChangeTo</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_ChangeTo</shortDescription>
+        <value>Change to</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_Comment</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_Comment</shortDescription>
+        <value>Comment:</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_Comments</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_Comments</shortDescription>
+        <value>Comments</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_Date</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_Date</shortDescription>
+        <value>Date</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_Offered</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_Offered</shortDescription>
+        <value>Offered</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_Parameters</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_Parameters</shortDescription>
+        <value>Parameters</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_Ratio_Parameters</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_Ratio_Parameters</shortDescription>
+        <value>Ratio Parameters</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_Ratio_Values</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_Ratio_Values</shortDescription>
+        <value>Ratio Values</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_Requested</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_Requested</shortDescription>
+        <value>Requested</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_Status</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_Status</shortDescription>
+        <value>Status</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Header_Type</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Approval_Header_Type</shortDescription>
+        <value>Type</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Reject_Active_IHM_Receipts</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC Approval Reject Active IHM Receipts</shortDescription>
+        <value>Please cancel all active receipts to reject the case.</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Approval_Sales_Charges_Validation_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC Approval Sales Charges Validation Error Message</shortDescription>
+        <value>Charges value(s) missing or not a valid number</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Asset_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Asset_Name</shortDescription>
+        <value>Asset Name</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Body_Condition</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Body_Condition</shortDescription>
+        <value>Body Condition</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Cancel_Button</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Cancel_Button</shortDescription>
+        <value>Cancel</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Chassis_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Chassis_Number</shortDescription>
+        <value>Chassis Number</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Click_Here</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Click_Here</shortDescription>
+        <value>Click Here</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Close_Button</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Close_Button</shortDescription>
+        <value>Close</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Colour</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Colour</shortDescription>
+        <value>Colour</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Deviation_Btn_Confirm</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Deviation_Btn_Confirm</shortDescription>
+        <value>Confirm</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Deviation_Header_ApprovedAmount</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Deviation_Header_ApprovedAmount</shortDescription>
+        <value>Approved Amount</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Deviation_Header_RequestedAIR</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Deviation_Header_RequestedAIR</shortDescription>
+        <value>Requested AIR</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Engine_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Engine_Number</shortDescription>
+        <value>Engine Number</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Inspection_Date</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Inspection_Date</shortDescription>
+        <value>Inspection Date</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Installation_Completed</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Installation_Completed</shortDescription>
+        <value>Installation Completed</value>
+    </labels>
+    <labels>
+        <fullName>LWC_MMFSL_Executive_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_MMFSL_Executive_Name</shortDescription>
+        <value>MMFSL Executive Name</value>
+    </labels>
+    <labels>
+        <fullName>LWC_MSG_File_Size_Limit</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_MSG_File_Size_Limit</shortDescription>
+        <value>File size should be within 3 MB</value>
+    </labels>
+    <labels>
+        <fullName>LWC_MSG_File_Upload_Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_MSG_File_Upload_Success</shortDescription>
+        <value>Successfully uploaded all the documents !</value>
+    </labels>
+    <labels>
+        <fullName>LWC_MSG_PENDING_DOCUMENTS</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_MSG_PENDING_DOCUMENTS</shortDescription>
+        <value>Please wait documents are uploading</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Meter_Reading</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Meter_Reading</shortDescription>
+        <value>Meter Reading (Hrs)</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Mfg_Year_Month</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Mfg_Year_Month</shortDescription>
+        <value>Mfg Year &amp; Month</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Modal_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Modal_Name</shortDescription>
+        <value>PDF Viewer</value>
+    </labels>
+    <labels>
+        <fullName>LWC_No_Deffered_Docment</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_No_Deffered_Docment</shortDescription>
+        <value>No Deffered Document Is Available To Upload For This Loan Application.</value>
+    </labels>
+    <labels>
+        <fullName>LWC_PENDING_DOCUMENTS_WARNING</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_PENDING_DOCUMENTS_WARNING</shortDescription>
+        <value>Upload the Pending Documents or Delete the unnecessary Row(s)</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Serial_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Serial_Number</shortDescription>
+        <value>Serial Number</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Submit_Button</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Submit_Button</shortDescription>
+        <value>Submit</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Tyre_Condition</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Tyre_Condition</shortDescription>
+        <value>Tyre Condition</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Upload_Document_Modal_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Upload_Document_Modal_Name</shortDescription>
+        <value>Upload Document</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Upload_File_Format</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC Upload File Format</shortDescription>
+        <value>.pdf, .jpeg, .png, .jpg, .eml, .xls, .xlsx, .msg</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Upload_File_Limit</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC Upload File Limit</shortDescription>
+        <value>10</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Upload_File_Modal_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Upload_File_Modal_Name</shortDescription>
+        <value>Upload Files</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Upload_File_Size_Limit</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC Upload File Size Limit</shortDescription>
+        <value>3145728</value>
+    </labels>
+    <labels>
+        <fullName>LWC_Vehicle_Registration_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LWC_Vehicle_Registration_Number</shortDescription>
+        <value>Vehicle Registration Number</value>
+    </labels>
+    <labels>
+        <fullName>Last_N_days</fullName>
+        <categories>This label is used to filter records which are created in last mentioned days</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Last N days</shortDescription>
+        <value>31</value>
+    </labels>
+    <labels>
+        <fullName>Loan_Asset_Fields</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Loan Asset Fields</shortDescription>
+        <value>Loan_Asset__c.Name,Loan_Asset__c.Engine_No__c,Loan_Asset__c.Id,Loan_Asset__c.Odometer_Reading_kms__c,Loan_Asset__c.Registration_No__c,Loan_Asset__c.Manufacturing_Month__c,Loan_Asset__c.Manufacturing_Year__c</value>
+    </labels>
+    <labels>
+        <fullName>Loan_Purge_Created_Before_Days</fullName>
+        <categories>LoanPurge</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Loan Purge Created Before Days</shortDescription>
+        <value>365</value>
+    </labels>
+    <labels>
+        <fullName>Loan_Purge_Not_Modified_Days</fullName>
+        <categories>LoanPurge</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Loan Purge Not Modified Days</shortDescription>
+        <value>90</value>
+    </labels>
+    <labels>
+        <fullName>Locked_Record_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Locked_Record_Error</shortDescription>
+        <value>Application record is locked.</value>
+    </labels>
+    <labels>
+        <fullName>MSG_CHECK_API_NAMES</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Please check the Api names!</shortDescription>
+        <value>Please check the Api names!</value>
+    </labels>
+    <labels>
+        <fullName>MSG_CS_MDT_EXISTS</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Make sure Custom Setting and Custom Metadata Types exists in the org!</shortDescription>
+        <value>Make sure Custom Setting and Custom Metadata Types exists in the org!</value>
+    </labels>
+    <labels>
+        <fullName>MSG_CS_MDT_FIELD_NAME_FORMAT</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Please check the format, Custom Setting.field and Custom Metadata Types.field</shortDescription>
+        <value>Please check the format, Custom Setting.field and Custom Metadata Types.field</value>
+    </labels>
+    <labels>
+        <fullName>MSG_CS_MDT_FIELD_NAME_REQ</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Custom Setting Name/Field Name and CMT/Field Name names are required!</shortDescription>
+        <value>Custom Setting Name/Field Name and CMT/Field Name names are required!</value>
+    </labels>
+    <labels>
+        <fullName>MSG_CS_MDT_MAPPING_REQ</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Custom Setting Name, Custom Metadata Types and Json Mapping names are required!</shortDescription>
+        <value>Custom Setting Name, Custom Metadata Types and Json Mapping names are required!</value>
+    </labels>
+    <labels>
+        <fullName>MSG_CS_MDT_REQ</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Custom Setting Api Name and Custom Metadata Types Api names are required!</shortDescription>
+        <value>Custom Setting Api Name and Custom Metadata Types Api names are required!</value>
+    </labels>
+    <labels>
+        <fullName>MSG_CUSTOM_SETTINGS_EXISTS</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Make sure Custom Setting exists in the org!</shortDescription>
+        <value>Make sure Custom Setting exists in the org!</value>
+    </labels>
+    <labels>
+        <fullName>MSG_JSON_API_NAMES</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Please check the Api names in Json!</shortDescription>
+        <value>Please check the Api names in Json!</value>
+    </labels>
+    <labels>
+        <fullName>MSG_JSON_FORMAT</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Please check the Json format!</shortDescription>
+        <value>Please check the Json format!</value>
+    </labels>
+    <labels>
+        <fullName>MSG_MDT_END</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Custom Metadata Types name should end with</shortDescription>
+        <value>Custom Metadata Types name should end with</value>
+    </labels>
+    <labels>
+        <fullName>MSG_MIGRATION_COMPLETED</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Migration Completed!</shortDescription>
+        <value>Migration Completed!</value>
+    </labels>
+    <labels>
+        <fullName>MSG_MIGRATION_IN_PROGRESS</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Migration In Progress, check status under Deploy -&gt; Deployment Status, Job Id:</shortDescription>
+        <value>Migration In Progress, check status under Deploy -&gt; Deployment Status, Job Id:</value>
+    </labels>
+    <labels>
+        <fullName>MSG_NOT_SUPPORTED</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Not Supported!!!</shortDescription>
+        <value>Not Supported!!!</value>
+    </labels>
+    <labels>
+        <fullName>Manufacturer_Code_for_NSM</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manufacturer Code for NSM</shortDescription>
+        <value>2</value>
+    </labels>
+    <labels>
+        <fullName>Maximum_Exposure_in_BAU</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Maximum Exposure in BAU</shortDescription>
+        <value>100000000</value>
+    </labels>
+    <labels>
+        <fullName>Maximum_Exposure_in_BLM</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Maximum Exposure in BLM</shortDescription>
+        <value>50000000</value>
+    </labels>
+    <labels>
+        <fullName>Mfg_Year_Month</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Mfg_Year_Month</shortDescription>
+        <value>Mfg Year_&amp; Month</value>
+    </labels>
+    <labels>
+        <fullName>Middle_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Middle Name</shortDescription>
+        <value>Middle Name</value>
+    </labels>
+    <labels>
+        <fullName>Mobile_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Mobile Number</shortDescription>
+        <value>Mobile Number</value>
+    </labels>
+    <labels>
+        <fullName>Mode_of_transaction_Online_transfer</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Mode of transaction: Online transfer</shortDescription>
+        <value>Mode of transaction:</value>
+    </labels>
+    <labels>
+        <fullName>NOC_API_Included_Contracts</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NOC_API_Included_Contracts</shortDescription>
+        <value>SuvidhaPQ</value>
+    </labels>
+    <labels>
+        <fullName>Name_of_premises</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Name of premises</shortDescription>
+        <value>Name of premises</value>
+    </labels>
+    <labels>
+        <fullName>No_Approver_mapped_on_the_approval_record</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Approver mapped on the approval record.</shortDescription>
+        <value>No Approver mapped on the approval record.</value>
+    </labels>
+    <labels>
+        <fullName>No_Data_to_Display</fullName>
+        <categories>Dedupe</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Data to Display</shortDescription>
+        <value>No Data to Display !</value>
+    </labels>
+    <labels>
+        <fullName>No_Dedupe_For_Applicant</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Dedupe for Applicant Error Msg</shortDescription>
+        <value>No dedupe records found for applicant :</value>
+    </labels>
+    <labels>
+        <fullName>No_Pending_Approval_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Pending Approval Message</shortDescription>
+        <value>No Pending approval exists to perform the action.</value>
+    </labels>
+    <labels>
+        <fullName>No_Reject_Review_approval_record_found</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Reject Review Approval not found</shortDescription>
+        <value>No approval record exists for Reject Review</value>
+    </labels>
+    <labels>
+        <fullName>Non_FCU_Loan_Application</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Non RCU Loan Application</shortDescription>
+        <value>The following Loan Application does not match the criteria for acceptance</value>
+    </labels>
+    <labels>
+        <fullName>Not_an_Credit_User_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Not an Credit User Message</shortDescription>
+        <value>Approval is not pending with Credit User.</value>
+    </labels>
+    <labels>
+        <fullName>Number_of_persons_involved_in_the_transaction</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Number of persons involved in the transaction</shortDescription>
+        <value>In case of transaction in joint names, number of persons involved in the transaction</value>
+    </labels>
+    <labels>
+        <fullName>OneApp_Failed_Report_EmailId</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>OneApp Failed Report EmailId</shortDescription>
+        <value>yashwanthg@techaim.in</value>
+    </labels>
+    <labels>
+        <fullName>One_App_Failed_Integrations_Email_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>One App Failed Integrations Email Subject</shortDescription>
+        <value>RCU to Webslate - Failed Integrations Report</value>
+    </labels>
+    <labels>
+        <fullName>Online_transfer</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Online transfer</shortDescription>
+        <value>Online transfer</value>
+    </labels>
+    <labels>
+        <fullName>Only_Manager_Allowed_Posidex_API</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Only Manager Allowed Posidex API</shortDescription>
+        <value>Error: Only RCU Manager can update Posidex API.</value>
+    </labels>
+    <labels>
+        <fullName>OpsUserChecklistEditableProfiles</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Ops User Checklist Editable Profiles</shortDescription>
+        <value>Operations</value>
+    </labels>
+    <labels>
+        <fullName>Org_Wide_Email_based_on_Display_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Org Wide Email-Display Name</shortDescription>
+        <value>Mahindra Finance</value>
+    </labels>
+    <labels>
+        <fullName>Other_than_agricultural_income_Rs</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Other than agricultural income (Rs.)</shortDescription>
+        <value>Other than agricultural income (Rs.)</value>
+    </labels>
+    <labels>
+        <fullName>PAN_Not_Applied</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PAN Not Applied</shortDescription>
+        <value>If PAN not applied, fill estimated total income (including income of spouse, minor child, etc. as per section 64 of Income-tax Act, 1961)
+for the financial year in which the above transaction is held</value>
+    </labels>
+    <labels>
+        <fullName>PH_Bucket</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PH_Bucket</shortDescription>
+        <value>7</value>
+    </labels>
+    <labels>
+        <fullName>Pan_Not_Generated</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PAN Not Generated</shortDescription>
+        <value>If applied for PAN and it is not yet generated, enter date of
+application and acknowledgement number (DD/MM/YYYY)</value>
+    </labels>
+    <labels>
+        <fullName>Photographed_by_Name</fullName>
+        <categories>Asset Inspection Report</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Photographed by Name</shortDescription>
+        <value>Photographed by Name</value>
+    </labels>
+    <labels>
+        <fullName>Pin_code</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Pin code</shortDescription>
+        <value>Pin code</value>
+    </labels>
+    <labels>
+        <fullName>Posidex_API_No_Application_Data</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Posidex API No Application Data</shortDescription>
+        <value>Error: No applicant data provided.</value>
+    </labels>
+    <labels>
+        <fullName>Posidex_API_Success_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Posidex API Success Msg</shortDescription>
+        <value>Success: All applicants updated successfully!</value>
+    </labels>
+    <labels>
+        <fullName>Posidex_API_Uncheck_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Posidex API Uncheck Error</shortDescription>
+        <value>Error: You cannot uncheck Risk Alert once it has been checked.</value>
+    </labels>
+    <labels>
+        <fullName>Posidex_API_already_Checked</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Posidex API already Checked</shortDescription>
+        <value>Error: Risk Alert has already been checked.</value>
+    </labels>
+    <labels>
+        <fullName>Posidex_API_failure_Error_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Posidex API failure Error Msg</shortDescription>
+        <value>Failed: Some applicants were not processed -</value>
+    </labels>
+    <labels>
+        <fullName>Post_Sanction_CPC_Verification_Notes</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Post Sanction CPC Verification Notes</shortDescription>
+        <value>Post Sanction CPC Verification Notes</value>
+    </labels>
+    <labels>
+        <fullName>Pre_Do_Error_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Pre-Do Error Label</shortDescription>
+        <value>Please complete all the notes under the loan application.</value>
+    </labels>
+    <labels>
+        <fullName>Proposal_Table_Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Proposal_Table_Success</shortDescription>
+        <value>The changes have been saved. Please click on the appropriate Approval actions to further process the Loan Application</value>
+    </labels>
+    <labels>
+        <fullName>Purchasing</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Purchasing</shortDescription>
+        <value>Purchasing vehicle for own trade Prospect have 1 SPDC now.</value>
+    </labels>
+    <labels>
+        <fullName>QC_Batch_Sampling_Reset_Days</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QC_Batch_Sampling_Reset_Days</shortDescription>
+        <value>2</value>
+    </labels>
+    <labels>
+        <fullName>QC_Fields_Missing</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QC Fields Missing</shortDescription>
+        <value>Select all the fields to be Sent Back as suggested by the QC Executive</value>
+    </labels>
+    <labels>
+        <fullName>QC_MSG_LoanApplicationProceed_Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QC_MSG_LoanApplicationProceed_Success</shortDescription>
+        <value>The loan application was processed further!</value>
+    </labels>
+    <labels>
+        <fullName>QC_MSG_No_Activity_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QC_MSG_No_Activity_Error_Message</shortDescription>
+        <value>You don&apos;t have an open case to perform this activity</value>
+    </labels>
+    <labels>
+        <fullName>QC_MSG_Proceed_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QC_MSG_Proceed_Error</shortDescription>
+        <value>There is at least one field to be sent back and hence cannot Proceed.</value>
+    </labels>
+    <labels>
+        <fullName>QC_MSG_SendBack_Comment_Field_Required</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QC_MSG_SendBack_Comment_Field_Required</shortDescription>
+        <value>Please fill the comments if any of the fields in the section to be sent back.</value>
+    </labels>
+    <labels>
+        <fullName>QC_MSG_SendBack_NoOption_Selected_Err</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QC_MSG_SendBack_NoOption_Selected_Err</shortDescription>
+        <value>No option selected for this section</value>
+    </labels>
+    <labels>
+        <fullName>QC_MSG_SendBack_No_Fields_Marked_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QC_MSG_SendBack_No_Fields_Marked_Error</shortDescription>
+        <value>No fields are marked as Send Back and hence cannot Send Back.</value>
+    </labels>
+    <labels>
+        <fullName>QC_MSG_SendBack_Selected_With_Other_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QC_MSG_SendBack__Selected_With_Other_Error</shortDescription>
+        <value>&quot;Agreed With CPC&quot; option was selected along with other options. Please check and correct it</value>
+    </labels>
+    <labels>
+        <fullName>QC_Module_Type</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QC_Module_Type</shortDescription>
+        <value>Quality_Control</value>
+    </labels>
+    <labels>
+        <fullName>Queue_ID</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Queue ID</shortDescription>
+        <value>00G9H000000Vu5xUAC</value>
+    </labels>
+    <labels>
+        <fullName>RCU_Continuation_Days</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Continuation Days</shortDescription>
+        <value>15</value>
+    </labels>
+    <labels>
+        <fullName>RCU_Referral_Details</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RCU Referral Details Tab Name</shortDescription>
+        <value>Referral Details (RCU)</value>
+    </labels>
+    <labels>
+        <fullName>RCU_Viewer_Allowed_Profiles</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Profiles allowed to view RCU verification data</shortDescription>
+        <value>CPC User,FCU OneApp Salesforce User,System Administrator,FCU Portal User,Underwriter,Sales User,Sales,Mahindra Read Only,FCU OneApp Salesforce API,FCU Portal User IP Restricted,Quality Control User,FCU PORTAL Profile,Read Only</value>
+    </labels>
+    <labels>
+        <fullName>RCU_Viewer_Portal_Profile</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Portal profile name for Sampler account type check</shortDescription>
+        <value>FCU OneApp Salesforce User,FCU Portal User,FCU OneApp Salesforce API,FCU Portal User IP Restricted,FCU PORTAL Profile</value>
+    </labels>
+    <labels>
+        <fullName>RC_Balance_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RC Balance Error</shortDescription>
+        <value>Balance RC limit is 0. Hence Pre-DO Verification cannot be Completed !</value>
+    </labels>
+    <labels>
+        <fullName>REJECT_REASON_LABEL</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>REJECT_REASON_LABEL</shortDescription>
+        <value>Select a reject reason</value>
+    </labels>
+    <labels>
+        <fullName>REJECT_REASON_SAVED</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>REJECT_REASON_SAVED</shortDescription>
+        <value>Reject Reason is saved successfully!</value>
+    </labels>
+    <labels>
+        <fullName>Reassign_Success_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Reassign Success Message</shortDescription>
+        <value>User assigned successfully!</value>
+    </labels>
+    <labels>
+        <fullName>Reject_Review_permission_error_msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Reject Review permission error msg</shortDescription>
+        <value>You don&apos;t have the permission to reopen the rejected application.</value>
+    </labels>
+    <labels>
+        <fullName>Reminder_Notification_Body</fullName>
+        <categories>Escalation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Reminder_Notification_Body</shortDescription>
+        <value>This is a reminder for completing the submitted physical files</value>
+    </labels>
+    <labels>
+        <fullName>Reminder_Notification_Title</fullName>
+        <categories>Escalation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Reminder_Notification_Title</shortDescription>
+        <value>Reminder Notification</value>
+    </labels>
+    <labels>
+        <fullName>Retry_Interval_in_Minutes</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Retry Interval in Minutes</shortDescription>
+        <value>1</value>
+    </labels>
+    <labels>
+        <fullName>Road_Street_Lane</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Road/Street/Lane</shortDescription>
+        <value>Road/Street/Lane</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_Access</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_Access</shortDescription>
+        <value>The application is unavailable or is outside the SALPL Web Personal Loan scope.</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_BRE_Failure</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_BRE_Failure</shortDescription>
+        <value>BRE returned an unsuccessful, pending or invalid response. Review the Integration Checklist.</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_Button</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_Button</shortDescription>
+        <value>Generate Offer</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_Completed</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_Completed</shortDescription>
+        <value>Offer generation completed.</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_Configuration</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_Configuration</shortDescription>
+        <value>Offer generation configuration is incomplete. Contact your administrator.</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_Dedupe</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_Dedupe</shortDescription>
+        <value>Complete all Dedupe cases before generating an offer.</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_Exposure_Failure</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_Exposure_Failure</shortDescription>
+        <value>Group Exposure returned an unsuccessful or invalid response. Review the Integration Checklist.</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_Exposure_Restricted</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_Exposure_Restricted</shortDescription>
+        <value>Group Exposure reported a delinquency or risk validation. Resolve the validation before generating an offer.</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_Failure</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_Failure</shortDescription>
+        <value>The integration could not complete. Review the Integration Checklist and retry the failed step.</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_In_Progress</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_In_Progress</shortDescription>
+        <value>In Progress</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_Income</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_Income</shortDescription>
+        <value>Complete and verify income assessment before generating an offer.</value>
+    </labels>
+    <labels>
+        <fullName>SALPL_Offer_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SALPL_Offer_Title</shortDescription>
+        <value>Offer generation</value>
+    </labels>
+    <labels>
+        <fullName>SENDBACK_REASON_LABEL</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SENDBACK_REASON_LABEL</shortDescription>
+        <value>Select a send back reason</value>
+    </labels>
+    <labels>
+        <fullName>SOA_FormActionUrl</fullName>
+        <categories>SOA</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SOA_FormActionUrl</shortDescription>
+        <value>https://vehicleloanuat.mahindrafs.com/Mobile_SOA_SUPERAPP/SOA_Mobile/GenSOA</value>
+    </labels>
+    <labels>
+        <fullName>SOA_report_Signature</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SOA report Signature</shortDescription>
+        <value>HRFhBomVNSPA1UNqB+d4LHSqyh8=</value>
+    </labels>
+    <labels>
+        <fullName>SPDC</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC</shortDescription>
+        <value>SPDC Deferral</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_Branch_Ops_Cannot_Submit</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC Branch Ops Cannot Submit</shortDescription>
+        <value>Only Branch Ops user can do the SPDC Entry !</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_Branch_Ops_Send_back_from_CPC_Checker</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC Branch Ops Send back from CPC Checker</shortDescription>
+        <value>SPDC Entry has been sent back by CPC</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_Branch_Ops_Successful_completion_at_CPC_Checker</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC Branch Ops Successful completion at CPC Checker</shortDescription>
+        <value>SPDC Entry has been verified by CPC</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_Cheque_Number_Validation_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC Cheque Number Validation Msg</shortDescription>
+        <value>Please enter cheque numbers to enter cheque details!!</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_Cheque_Numbers_Validation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC Cheque Numbers Validation</shortDescription>
+        <value>Cheque numbers can&apos;t be grater then 3 !!</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_Document_Updated_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC Document Updated Msg</shortDescription>
+        <value>SPDC Document Checklist Successfully Updated!!</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_Entry_Submitted_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC Entry Submitted Message</shortDescription>
+        <value>Entry already submitted for checker</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_No_Task_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC No Task Error Message</shortDescription>
+        <value>You don&apos;t have an open task to perform this activity !</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_Number_of_Cheques_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC Number of Cheques Msg</shortDescription>
+        <value>Number of Cheques Can&apos;t be greater than 3 !!</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_SendBack_Comments_Validation_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC SendBack Comments Validation Msg</shortDescription>
+        <value>Please provide the sendback comments !!</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_Sendback_Notification_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC Sendback Notification Body</shortDescription>
+        <value>SPDC Entry submitted by you is sent back. Please validate.</value>
+    </labels>
+    <labels>
+        <fullName>SPDC_Sendback_Notification_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SPDC Sendback Notification Title</shortDescription>
+        <value>SPDC Entry sent back to you</value>
+    </labels>
+    <labels>
+        <fullName>Sales_Hierarchy_Roles</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sales Hierarchy Roles</shortDescription>
+        <value>COO,Business Head,Process Head,Circle Head,Sales Underwriter,Divisional Manager,Division Manager,Area Business Manager,Smart Business Manager,Sales Underwriter</value>
+    </labels>
+    <labels>
+        <fullName>Sanction_Letter_Nodal_officer_EmailId</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sanction Letter Nodal officer EmailId</shortDescription>
+        <value>nodalofficer.ho_mmfsl@mahindra.com</value>
+    </labels>
+    <labels>
+        <fullName>Sanction_Letter_Nodal_officer_Toll_free</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sanction Letter Nodal officer Toll free</shortDescription>
+        <value>1800 233 1234 (Mon-Sat 8am-8pm)</value>
+    </labels>
+    <labels>
+        <fullName>Sanction_Letter_Nodal_officer_address</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sanction Letter Nodal officer address</shortDescription>
+        <value>Mahindra &amp; Mahindra Financial Services Ltd
+Mahindra Towers, 4th floor, P.K. Kurne Chowk, Worli, Mumbai - 400018</value>
+    </labels>
+    <labels>
+        <fullName>Sanction_Letter_Nodal_officer_designation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sanction Letter Nodal officer designation</shortDescription>
+        <value>DGM, PNO and GRO</value>
+    </labels>
+    <labels>
+        <fullName>Sanction_Letter_Nodal_officer_name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sanction Letter Nodal officer name</shortDescription>
+        <value>Ms. Sonali Deshpande</value>
+    </labels>
+    <labels>
+        <fullName>Sanction_Letter_Nodal_officer_number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sanction Letter Nodal officer number</shortDescription>
+        <value>022 6652 6006 (Mon-Fri 9am - 5pm)</value>
+    </labels>
+    <labels>
+        <fullName>Sanction_Letter_Vendor_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sanction_Letter_Vendor_Name</shortDescription>
+        <value>COMPUTER AGE MANAGEMENT SERVICES LIMITED</value>
+    </labels>
+    <labels>
+        <fullName>Sanctioned_Loan_Amount_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sanctioned_Loan_Amount_Error</shortDescription>
+        <value>Sanctioned Loan Amount should be between 0 and Loan Asset Cost</value>
+    </labels>
+    <labels>
+        <fullName>Send_Back_Completed</fullName>
+        <categories>DisbursementScreen</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Send Back Completed</shortDescription>
+        <value>Send Back Completed</value>
+    </labels>
+    <labels>
+        <fullName>Send_Back_Completed_Success_Msg</fullName>
+        <categories>DisbursementScreen</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Disbursement Send Back is Successful!</shortDescription>
+        <value>Disbursement Send Back is Successful!</value>
+    </labels>
+    <labels>
+        <fullName>Sendback_Additional_Validations_Warning</fullName>
+        <categories>Additional Valudation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sendback_Additional_Validations_Warning</shortDescription>
+        <value>Additional Validation Failure will also be sent along with below mentioned Sendback.</value>
+    </labels>
+    <labels>
+        <fullName>Sherlock_API_Reports</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sherlock API Reports</shortDescription>
+        <value>Sherlock API Reports</value>
+    </labels>
+    <labels>
+        <fullName>Sherlock_Excluded_Contracts</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sherlock_Excluded_Contracts</shortDescription>
+        <value>Suvidha PQ,PQXPL,SALPL</value>
+    </labels>
+    <labels>
+        <fullName>Sherlock_Excluded_Products</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sherlock_Excluded_Products</shortDescription>
+        <value>PAIBT,PAIBTWA</value>
+    </labels>
+    <labels>
+        <fullName>Sponsor_Bank</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sponsor Bank</shortDescription>
+        <value>HSBC02INDIA</value>
+    </labels>
+    <labels>
+        <fullName>State</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>State</shortDescription>
+        <value>State</value>
+    </labels>
+    <labels>
+        <fullName>Submission</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Submission</shortDescription>
+        <value>Rest 2 will be submitted within 20 days</value>
+    </labels>
+    <labels>
+        <fullName>Sum_of_Total_Current_Balance_Sanctioned_Amount_10Crore</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sum of Total Current Balance &amp; Sanctioned Amount&gt;=10Crore</shortDescription>
+        <value>100000000</value>
+    </labels>
+    <labels>
+        <fullName>Sum_of_Total_Current_Balance_Sanctioned_Amount_25_Crore</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sum of Total Current Balance &amp; Sanctioned Amount&gt; 25 Crore</shortDescription>
+        <value>250000000</value>
+    </labels>
+    <labels>
+        <fullName>Surname</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Surname</shortDescription>
+        <value>Surname</value>
+    </labels>
+    <labels>
+        <fullName>System_Validation_Send_Back_Comment_message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>System Validation Send Back Comment message</shortDescription>
+        <value>The application has been automatically sent back as per AI outcome.</value>
+    </labels>
+    <labels>
+        <fullName>TVR_Case_Hold_Reminder_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TVR Case Hold Reminder Message</shortDescription>
+        <value>Reminder to Unhold the TVR ticket for Loan Application</value>
+    </labels>
+    <labels>
+        <fullName>TVR_Hold_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TVR Hold Error</shortDescription>
+        <value>You cannot mark this application as &apos;TVR Hold&apos; as all the details are verified</value>
+    </labels>
+    <labels>
+        <fullName>TVR_Hold_Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TVR Hold Success</shortDescription>
+        <value>TVR Hold Successful</value>
+    </labels>
+    <labels>
+        <fullName>TVR_Send_Back_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TVR Send Back Error</shortDescription>
+        <value>You cannot mark this application as &apos;TVR Send Back&apos; as the all details are either verified or on hold</value>
+    </labels>
+    <labels>
+        <fullName>TVR_Send_Back_Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TVR Send Back Success</shortDescription>
+        <value>TVR Send Back Successful</value>
+    </labels>
+    <labels>
+        <fullName>TVR_Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TVR Success</shortDescription>
+        <value>TVR Successful</value>
+    </labels>
+    <labels>
+        <fullName>TVR_Success_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TVR Success Error</shortDescription>
+        <value>You cannot mark this application as &apos;TVR Success&apos;  as all the details are not verified</value>
+    </labels>
+    <labels>
+        <fullName>TYPE_OPTION_NOT_SELECTED</fullName>
+        <categories>CMT</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Please choose a valid custom metadata type.</shortDescription>
+        <value>Please choose a valid custom metadata type.</value>
+    </labels>
+    <labels>
+        <fullName>Task_Completed</fullName>
+        <categories>DisbursementScreen</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Task Completed</shortDescription>
+        <value>Task Completed</value>
+    </labels>
+    <labels>
+        <fullName>Task_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Task Subject</shortDescription>
+        <value>Post Sanction Verification Note</value>
+    </labels>
+    <labels>
+        <fullName>Telephone_Number_with_STD_code</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Telephone Number (with STD code)</shortDescription>
+        <value>Telephone Number (with STD code)</value>
+    </labels>
+    <labels>
+        <fullName>Tenure_Deviation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Tenure Deviation</shortDescription>
+        <value>Tenure Deviation 6 months</value>
+    </labels>
+    <labels>
+        <fullName>Tenure_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Tenure_Error</shortDescription>
+        <value>Tenure should be between 0 to 84</value>
+    </labels>
+    <labels>
+        <fullName>TestLanguage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TestLanguage</shortDescription>
+        <value>Test</value>
+    </labels>
+    <labels>
+        <fullName>Test_Button</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Test_Button</shortDescription>
+        <value>Test RCU</value>
+    </labels>
+    <labels>
+        <fullName>To_Authorize</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>To Authorize</shortDescription>
+        <value>Mahindra &amp; Mahindra Financial Services Ltd.</value>
+    </labels>
+    <labels>
+        <fullName>Toll_Free_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Toll Free Number</shortDescription>
+        <value>Toll Free Number: 1800 233 1234</value>
+    </labels>
+    <labels>
+        <fullName>Town_City</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Town/City</shortDescription>
+        <value>Town/City</value>
+    </labels>
+    <labels>
+        <fullName>Translation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Translation</shortDescription>
+        <value>English - This is a test</value>
+    </labels>
+    <labels>
+        <fullName>Utility_Code</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Utility Code</shortDescription>
+        <value>HSBC00427000012253</value>
+    </labels>
+    <labels>
+        <fullName>Website</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Website</shortDescription>
+        <value>www.mahindrafinance.com</value>
+    </labels>
+    <labels>
+        <fullName>loan_Substage_missing</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>loan Substage missing</shortDescription>
+        <value>Could not determine previous sub-stage from approval record.</value>
+    </labels>
+</CustomLabels>

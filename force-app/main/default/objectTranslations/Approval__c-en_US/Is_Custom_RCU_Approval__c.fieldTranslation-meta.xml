@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Checked when this RCU approval runs without the standard approval process (ProcessInstance). --></help>
+    <label><!-- Is Custom RCU Approval --></label>
+    <name>Is_Custom_RCU_Approval__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Date and time of the application sent to webslate --></help>
+    <label><!-- UW Notification to Webslate --></label>
+    <name>Underwriter_Application_sent_to_Webslate__c</name>
+</CustomFieldTranslation>

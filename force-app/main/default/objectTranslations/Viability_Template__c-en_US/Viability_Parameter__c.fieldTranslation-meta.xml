@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Viability Parameter --></label>
+    <name>Viability_Parameter__c</name>
+    <picklistValues>
+        <masterLabel>Acres</masterLabel>
+        <translation><!-- Acres --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hours</masterLabel>
+        <translation><!-- Hours --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KMS</masterLabel>
+        <translation><!-- KMS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trip</masterLabel>
+        <translation><!-- Trip --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,99 @@
+.outerDiv{
+  margin:10px;
+}
+.container{
+  width: 100%;
+}
+
+.innerTable{
+  margin:2%;
+  border-spacing: 0px 4px;
+}
+.innerDiv{
+  Font-weight:Bold; 
+  color:#0b0a0aa2; 
+  margin:1%;
+}
+.erroDiv{
+  Font-weight:Bold; 
+  color:#0b0a0aa2; 
+  margin:5%;
+  font-size:15px;
+}
+table {
+  border-collapse: collapse;
+  text-align: center;
+  width:90%;
+}
+
+table td {
+  
+  width: 27px;
+  height: 30px;
+  padding-left: 2%;
+  padding-top: 2%;
+  padding-Bottom: 2%;
+}
+
+table td:first-of-type{
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+table td:last-of-type{
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+.tdleft{
+  font-weight:bold;
+}
+tr{
+  margin:2%;
+  border: 1px  #ECECEC solid;
+}
+.lastDiv{
+  display: block;
+}
+
+.metrics-panel {
+  background: #f8f9fb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.metric-card {
+  background: #ffffff;
+  border: 1px solid #d8dde6;
+  border-left: 4px solid #0176d3;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+}
+
+.metric-card_delinquency {
+  border-left-color: #ba0517;
+}
+
+.metric-card_non-delinquency {
+  border-left-color: #2e844a;
+}
+
+.metric-label {
+  font-size: 0.75rem;
+  color: #5f6a7d;
+  margin-bottom: 0.15rem;
+}
+
+.metric-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #181818;
+  line-height: 1.2;
+}

@@ -1,0 +1,75 @@
+<template>
+    
+        <lightning-accordion onfocus={inFocus} class="example-accordion" active-section-name={activeSections} allow-multiple-sections-open>
+             
+            <lightning-accordion-section name={sectionLabel} label={sectionLabel} class=" accordian slds-accordion__summary-action slds-p-vertical_medium slds-p-horizontal_xxx-small slds-section has-header --slds-c-accordion-summary-color-background slds-align_absolute-center --slds-c-accordion-heading-text-color acc-font-bold">
+                 <!--this div is to deplay error message -->
+                 <div  data-id={childRec.record.Id}></div>
+            <!-- Display fields from field set  -->
+                <lightning-record-edit-form  data-form-id={childRec.record.Id}  record-id={childRec.record.Id} object-api-name={rec.Child_Object_Api_Name__c}>
+                    <div class="fieldSection slds-grid slds-wrap">
+                        <template for:each={childRec.fields} for:item="field">
+                            <div key={field.fieldName} class="slds-col slds-size_1-of-2">
+                             <template if:false={editable}>
+                                <div class="slds-grid slds-m-left_x-large slds-p-bottom_xxx-small slds-p-vertical_xxx-small slds-form-element slds-form-element_edit slds-form-element_readonly slds-hint-parent">
+                                    <div class=" slds-col slds-size_7-of-8 slds-text-body_regular slds-text-color_weak ">
+                                        <lightning-output-field  field-name={field.fieldName}></lightning-output-field>
+                                    </div>
+                                     <div class="slds-col slds-size_1-of-8 ">
+                                        <template if:true={rec.Is_Editable_Section_1__c}>
+                                            <template if:true={field.isEditable}>
+                                                <button class=" slds-float_right slds-button slds-button_icon-bare editIcon">
+                                                <lightning-icon class=" " size="xx-small" icon-name="utility:edit" alternative-text="Edit" onclick={handleEdit} data-field={fieldApiName}></lightning-icon>
+                                            </button>
+                                            </template>
+                                        </template>
+                                    </div> 
+                                </div>
+                            </template>
+                             <template if:true={editable}>
+                                <div class="slds-p-around_small">
+                                    <lightning-input-field onchange={handleChange} data-record-id={childRec.record.Id} data-form-id={childRec.record.Id} field-name={field.fieldName} data-object-api-name={rec.Child_Object_Api_Name__c}></lightning-input-field>
+                                </div>
+                            </template> 
+                            </div>
+                        </template>
+                        </div>
+                        <template if:true={rec.renderSection2}>
+     <!--Here 2nd field set will be renderd-->
+                        <lightning-accordion-section name={rec.Section_Label_2__c} label={rec.Section_Label_2__c} class=" slds-accordion__summary-action slds-p-vertical_medium slds-p-horizontal_xxx-small slds-section has-header --slds-c-accordion-summary-color-background  --slds-c-accordion-heading-text-color acc-font-bold">
+
+                        <div class=" fieldSection slds-grid slds-wrap">
+                        <template for:each={rec.fields2} for:item="field">
+                            <div key={field.fieldName} class="slds-col slds-size_1-of-2">
+                                <template if:false={editable}>
+                                    <div class="  slds-grid slds-m-left_x-large  slds-p-around_xxx-small slds-form-element slds-form-element_edit slds-form-element_readonly slds-hint-parent">
+                                        <div class=" slds-col slds-size_7-of-8 slds-text-body_regular slds-text-color_weak ">
+                                            <lightning-output-field  field-name={field.fieldName}></lightning-output-field>
+                                        </div>
+                                        <div class="slds-col slds-size_1-of-8 ">
+                                            <template if:true={rec.Is_Editable_Section_2__c}>
+                                                <template if:true={childRec.SendBackEditable}>
+                                                    <template if:true={field.isEditable}>
+                                                        <button aria-label="Edit" class=" slds-float_right slds-button slds-button_icon-bare editIcon slds-m-vertical_medium">
+                                                            <lightning-icon aria-label="Edit" size="xx-small" icon-name="utility:edit" alternative-text="Edit" onclick={handleEdit} data-field={fieldApiName}></lightning-icon>
+                                                        </button>
+                                                    </template>
+                                                </template>
+                                            </template>
+                                        </div>
+                                    </div>
+                                </template>
+                                <template if:true={editable}>
+                                    <div class="slds-p-around_small">
+                                        <lightning-input-field onchange={handleChange} data-record-id={childRec.record.Id} data-form-id={childRec.record.Id} field-name={field.fieldName} data-object-api-name={rec.Child_Object_Api_Name__c}></lightning-input-field>
+                                    </div>
+                                </template>
+                            </div>
+                        </template>
+                    </div>
+                </lightning-accordion-section>
+                </template>
+                </lightning-record-edit-form>
+            </lightning-accordion-section>
+        </lightning-accordion>
+</template>

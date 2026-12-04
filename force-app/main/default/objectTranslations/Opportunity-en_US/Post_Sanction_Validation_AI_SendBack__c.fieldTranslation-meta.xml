@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Post Sanction Validation AI Send Back --></label>
+    <name>Post_Sanction_Validation_AI_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>First EMI Invalid Date</masterLabel>
+        <translation><!-- First EMI Invalid Date --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Send Back</masterLabel>
+        <translation><!-- No Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOH Mismatch</masterLabel>
+        <translation><!-- SOH Mismatch --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

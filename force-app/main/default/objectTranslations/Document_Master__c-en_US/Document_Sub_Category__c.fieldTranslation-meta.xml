@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Document Sub-Category --></label>
+    <name>Document_Sub_Category__c</name>
+    <picklistValues>
+        <masterLabel>Aadhaar Card</masterLabel>
+        <translation><!-- Aadhaar Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Additional Address Proof</masterLabel>
+        <translation><!-- Additional Address Proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Additional Income Proof</masterLabel>
+        <translation><!-- Additional Income Proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Application Form</masterLabel>
+        <translation><!-- Application Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Attachment Letter</masterLabel>
+        <translation><!-- Attachment Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank Statement 1</masterLabel>
+        <translation><!-- Bank Statement 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank statement 2</masterLabel>
+        <translation><!-- Bank statement 2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bureau Report</masterLabel>
+        <translation><!-- Bureau Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CST/VAT/GST Certificate</masterLabel>
+        <translation><!-- CST/VAT/GST Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consent</masterLabel>
+        <translation><!-- Consent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Photo</masterLabel>
+        <translation><!-- Customer Photo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DOB Proof</masterLabel>
+        <translation><!-- DOB Proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DOGH</masterLabel>
+        <translation><!-- DOGH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Declaration Form(for FD Lien)</masterLabel>
+        <translation><!-- Declaration Form(for FD Lien) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Drivers License</masterLabel>
+        <translation><!-- Drivers License --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Driving License</masterLabel>
+        <translation><!-- Driving License --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EPFO Passbook</masterLabel>
+        <translation><!-- EPFO Passbook --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FD Lien Form</masterLabel>
+        <translation><!-- FD Lien Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FD Receipt</masterLabel>
+        <translation><!-- FD Receipt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FD lien Letter</masterLabel>
+        <translation><!-- FD lien Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Form 60</masterLabel>
+        <translation><!-- Form 60 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Funds transfer / cheque transfer confirmation receipt for FD</masterLabel>
+        <translation><!-- Funds transfer / cheque transfer confirmation receipt for FD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Proof-ITR</masterLabel>
+        <translation><!-- Income Proof-ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Proof-Salary slip</masterLabel>
+        <translation><!-- Income Proof-Salary slip --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Tax Return</masterLabel>
+        <translation><!-- Income Tax Return --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Land Document</masterLabel>
+        <translation><!-- Land Document --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Last 3 Months Salary Slips</masterLabel>
+        <translation><!-- Last 3 Months Salary Slips --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Last 6 Months Bank Statements</masterLabel>
+        <translation><!-- Last 6 Months Bank Statements --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Agreement</masterLabel>
+        <translation><!-- Loan Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAS Form</masterLabel>
+        <translation><!-- MAS Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MLS Form</masterLabel>
+        <translation><!-- MLS Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MMR</masterLabel>
+        <translation><!-- MMR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Motor Insurance</masterLabel>
+        <translation><!-- Motor Insurance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Name &amp; Address Undertaking</masterLabel>
+        <translation><!-- Name &amp; Address Undertaking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OHP</masterLabel>
+        <translation><!-- OHP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Old RC Copy</masterLabel>
+        <translation><!-- Old RC Copy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PAN Card</masterLabel>
+        <translation><!-- PAN Card --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POA</masterLabel>
+        <translation><!-- POA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POI</masterLabel>
+        <translation><!-- POI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passport</masterLabel>
+        <translation><!-- Passport --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Physical ACH Mandate</masterLabel>
+        <translation><!-- Physical ACH Mandate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Dated Cheque</masterLabel>
+        <translation><!-- Post Dated Cheque --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Proforma Invoice</masterLabel>
+        <translation><!-- Proforma Invoice --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC Copy</masterLabel>
+        <translation><!-- RC Copy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RTO Kit</masterLabel>
+        <translation><!-- RTO Kit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales and ITR</masterLabel>
+        <translation><!-- Sales and ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales/ Services/ Professional Tax Certificate</masterLabel>
+        <translation><!-- Sales/ Services/ Professional Tax Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanction Letter</masterLabel>
+        <translation><!-- Sanction Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Security Post Dated Cheque</masterLabel>
+        <translation><!-- Security Post Dated Cheque --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shop &amp; Establishment License</masterLabel>
+        <translation><!-- Shop &amp; Establishment License --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Signature Verification proof</masterLabel>
+        <translation><!-- Signature Verification proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Udyam Registration Certificate</masterLabel>
+        <translation><!-- Udyam Registration Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Utility Bills</masterLabel>
+        <translation><!-- Utility Bills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Voter Id</masterLabel>
+        <translation><!-- Voter Id --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

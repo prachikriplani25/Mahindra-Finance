@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Escalate_To__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field is used to capture to whom the Approval record is escalate to</description>
+    <label>Escalate To</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>EscalatedApprovals</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

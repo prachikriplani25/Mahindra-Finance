@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Industry Type --></label>
+    <name>Industry_Type__c</name>
+    <picklistValues>
+        <masterLabel>ACCOUNTING / FINANCE EXECUTIVE</masterLabel>
+        <translation><!-- ACCOUNTING / FINANCE EXECUTIVE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ADVERTISING / EVENT MANAGEMENT</masterLabel>
+        <translation><!-- ADVERTISING / EVENT MANAGEMENT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AGRICULTURE</masterLabel>
+        <translation><!-- AGRICULTURE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AIRLINES / AVIATION / AEROSPACE FIRMS</masterLabel>
+        <translation><!-- AIRLINES / AVIATION / AEROSPACE FIRMS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ANIMATION</masterLabel>
+        <translation><!-- ANIMATION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ARCHITECTURE / INTERIOR DESIGN</masterLabel>
+        <translation><!-- ARCHITECTURE / INTERIOR DESIGN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AUTO / AUTO EQUIPMENTS</masterLabel>
+        <translation><!-- AUTO / AUTO EQUIPMENTS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agriculture &amp; Allied activity</masterLabel>
+        <translation><!-- Agriculture &amp; Allied activity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Automobiles &amp; Auto Components</masterLabel>
+        <translation><!-- Automobiles &amp; Auto Components --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Automotive Industry</masterLabel>
+        <translation><!-- Automotive Industry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aviation &amp; Ports</masterLabel>
+        <translation><!-- Aviation &amp; Ports --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>B2B Service Providers</masterLabel>
+        <translation><!-- B2B Service Providers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BANKING / FINANCIAL SERVICES / BROKING</masterLabel>
+        <translation><!-- BANKING / FINANCIAL SERVICES / BROKING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BPO / KPO / RESEARCH / ANALYTICS</masterLabel>
+        <translation><!-- BPO / KPO / RESEARCH / ANALYTICS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banking &amp; Financial Services</masterLabel>
+        <translation><!-- Banking &amp; Financial Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CONSTRUCTION/ ENGINEERING/ CEMENT/METALS</masterLabel>
+        <translation><!-- CONSTRUCTION/ ENGINEERING/ CEMENT/METALS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COURIER / FREIGHT</masterLabel>
+        <translation><!-- COURIER / FREIGHT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cement, Metal, Steel etc.</masterLabel>
+        <translation><!-- Cement, Metal, Steel etc. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construction &amp; Engineering Firms</masterLabel>
+        <translation><!-- Construction &amp; Engineering Firms --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construction &amp; Hardware</masterLabel>
+        <translation><!-- Construction &amp; Hardware --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consumer Durables</masterLabel>
+        <translation><!-- Consumer Durables --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DOCTOR / HOSPITAL / WELLNESS / FITNESS</masterLabel>
+        <translation><!-- DOCTOR / HOSPITAL / WELLNESS / FITNESS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>E-commerce &amp; Courier</masterLabel>
+        <translation><!-- E-commerce &amp; Courier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EDUCATION / TEACHING</masterLabel>
+        <translation><!-- EDUCATION / TEACHING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EXPORT / IMPORT</masterLabel>
+        <translation><!-- EXPORT / IMPORT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Education - Colleges &amp; Schools</masterLabel>
+        <translation><!-- Education - Colleges &amp; Schools --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Energy &amp; Utilities</masterLabel>
+        <translation><!-- Energy &amp; Utilities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engineering and Capital Goods</masterLabel>
+        <translation><!-- Engineering and Capital Goods --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Event &amp; Catering</masterLabel>
+        <translation><!-- Event &amp; Catering --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FOOD PROCESSING INDUSTRY</masterLabel>
+        <translation><!-- FOOD PROCESSING INDUSTRY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Financial Institution &amp; Services</masterLabel>
+        <translation><!-- Financial Institution &amp; Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food &amp; Beverage</masterLabel>
+        <translation><!-- Food &amp; Beverage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food &amp; Beverages</masterLabel>
+        <translation><!-- Food &amp; Beverages --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food Services</masterLabel>
+        <translation><!-- Food Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GEMS &amp; JEWELLERY</masterLabel>
+        <translation><!-- GEMS &amp; JEWELLERY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GOVT EMPLOYEE</masterLabel>
+        <translation><!-- GOVT EMPLOYEE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRADE A TRANSPORTER - FLEET SIZE GREATER THAN EQUA</masterLabel>
+        <translation><!-- GRADE A TRANSPORTER - FLEET SIZE GREATER THAN EQUA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRADE B TRANSPORTER - FLEET SIZE 6 TO 11</masterLabel>
+        <translation><!-- GRADE B TRANSPORTER - FLEET SIZE 6 TO 11 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRADE C TRANSPORTER - FLEET SIZE 2 TO 5</masterLabel>
+        <translation><!-- GRADE C TRANSPORTER - FLEET SIZE 2 TO 5 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Government &amp; Public Sector</masterLabel>
+        <translation><!-- Government &amp; Public Sector --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Health Care Organization</masterLabel>
+        <translation><!-- Health Care Organization --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Healthcare &amp; Pharma</masterLabel>
+        <translation><!-- Healthcare &amp; Pharma --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hospitality &amp; Travel Business</masterLabel>
+        <translation><!-- Hospitality &amp; Travel Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT-HARDWARE &amp; NETWORKING</masterLabel>
+        <translation><!-- IT-HARDWARE &amp; NETWORKING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT-SOFTWARE / SOFTWARE SERVICES</masterLabel>
+        <translation><!-- IT-SOFTWARE / SOFTWARE SERVICES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT/BPO/KPO Service</masterLabel>
+        <translation><!-- IT/BPO/KPO Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Infrastructure &amp; Construction</masterLabel>
+        <translation><!-- Infrastructure &amp; Construction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Institutions/Organisation</masterLabel>
+        <translation><!-- Institutions/Organisation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance Provider Tele Communication companies</masterLabel>
+        <translation><!-- Insurance Provider Tele Communication companies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LARGE MANUFACTURING INDUSTRY</masterLabel>
+        <translation><!-- LARGE MANUFACTURING INDUSTRY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Large Enterprises</masterLabel>
+        <translation><!-- Large Enterprises --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Laundry &amp; Cleaning</masterLabel>
+        <translation><!-- Laundry &amp; Cleaning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Legal Services &amp; Law Firms</masterLabel>
+        <translation><!-- Legal Services &amp; Law Firms --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MEDIUM MANUFACTURING INDUSTRY</masterLabel>
+        <translation><!-- MEDIUM MANUFACTURING INDUSTRY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MICRO MANUFACTURING INDUSTRY</masterLabel>
+        <translation><!-- MICRO MANUFACTURING INDUSTRY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing &amp; Industrial Companies</masterLabel>
+        <translation><!-- Manufacturing &amp; Industrial Companies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing Supply</masterLabel>
+        <translation><!-- Manufacturing Supply --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Media &amp; Entertainment Business</masterLabel>
+        <translation><!-- Media &amp; Entertainment Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Medium Enterprises</masterLabel>
+        <translation><!-- Medium Enterprises --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mining</masterLabel>
+        <translation><!-- Mining --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Municipal &amp; Utility Services</masterLabel>
+        <translation><!-- Municipal &amp; Utility Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NGOs &amp; Trust</masterLabel>
+        <translation><!-- NGOs &amp; Trust --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oil and Gas</masterLabel>
+        <translation><!-- Oil and Gas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PHARMA / BIOTECH /CLINICAL RESEARCH</masterLabel>
+        <translation><!-- PHARMA / BIOTECH /CLINICAL RESEARCH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passenger Transportation</masterLabel>
+        <translation><!-- Passenger Transportation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Power</masterLabel>
+        <translation><!-- Power --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Professional &amp; Trade Associations</masterLabel>
+        <translation><!-- Professional &amp; Trade Associations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Railways</masterLabel>
+        <translation><!-- Railways --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Real estate Agencies</masterLabel>
+        <translation><!-- Real estate Agencies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Renewable Energy</masterLabel>
+        <translation><!-- Renewable Energy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Research Institution</masterLabel>
+        <translation><!-- Research Institution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail &amp; Distribution</masterLabel>
+        <translation><!-- Retail &amp; Distribution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail &amp; Ecommerce</masterLabel>
+        <translation><!-- Retail &amp; Ecommerce --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SALARIED - GOVERNMENT EMPLOYEE</masterLabel>
+        <translation><!-- SALARIED - GOVERNMENT EMPLOYEE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SHIPPING / MARINE / FISHING</masterLabel>
+        <translation><!-- SHIPPING / MARINE / FISHING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMALL MANUFACTURING INDUSTRY</masterLabel>
+        <translation><!-- SMALL MANUFACTURING INDUSTRY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMALL TRANSPORTER - FLEET SIZE 1 TO 2 VEHICLES</masterLabel>
+        <translation><!-- SMALL TRANSPORTER - FLEET SIZE 1 TO 2 VEHICLES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMEs</masterLabel>
+        <translation><!-- SMEs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Supply Chain &amp; Procurement Companies</masterLabel>
+        <translation><!-- Supply Chain &amp; Procurement Companies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TEACHER</masterLabel>
+        <translation><!-- TEACHER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TELECOMMUNICATION</masterLabel>
+        <translation><!-- TELECOMMUNICATION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TEXTILES / GARMENTS</masterLabel>
+        <translation><!-- TEXTILES / GARMENTS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TOURS AND TRAVEL</masterLabel>
+        <translation><!-- TOURS AND TRAVEL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRANSPORT</masterLabel>
+        <translation><!-- TRANSPORT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Technology &amp; software development firms</masterLabel>
+        <translation><!-- Technology &amp; software development firms --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Telecommunications</masterLabel>
+        <translation><!-- Telecommunications --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Textile</masterLabel>
+        <translation><!-- Textile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tourism and Hospitality</masterLabel>
+        <translation><!-- Tourism and Hospitality --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transportation &amp; Logistics</masterLabel>
+        <translation><!-- Transportation &amp; Logistics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warehousing</masterLabel>
+        <translation><!-- Warehousing --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

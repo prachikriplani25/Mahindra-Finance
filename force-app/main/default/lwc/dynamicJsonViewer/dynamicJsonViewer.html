@@ -1,0 +1,42 @@
+<template>
+    <lightning-card title={cardTitle}>
+        <div class="slds-p-around_medium">
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading JSON details" size="small"></lightning-spinner>
+            </template>
+
+            <template if:true={hasError}>
+                <div class="slds-text-color_error">{errorMessage}</div>
+            </template>
+
+            <template if:true={hasRows}>
+                <div class="slds-form slds-form_stacked slds-grid slds-wrap json-detail-form" role="list">
+                    <template for:each={displayRows} for:item="row">
+                        <div key={row.path} class={row.rowClass} role="listitem">
+                            <span class="slds-form-element__label">{row.label}</span>
+                            <div class="slds-form-element__control">
+                                <template if:true={row.isTable}>
+                                    <lightning-datatable
+                                        key-field="id"
+                                        data={row.tableRows}
+                                        columns={row.tableColumns}
+                                        hide-checkbox-column>
+                                    </lightning-datatable>
+                                </template>
+                                <template if:false={row.isTable}>
+                                    <div class={row.valueClass}>{row.value}</div>
+                                </template>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </template>
+
+            <template if:false={hasRows}>
+                <template if:false={hasError}>
+                    <div class="slds-text-color_weak">No configured JSON details to display.</div>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>

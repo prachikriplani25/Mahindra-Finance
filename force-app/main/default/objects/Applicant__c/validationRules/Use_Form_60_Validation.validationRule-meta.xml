@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Use_Form_60_Validation</fullName>
+    <active>true</active>
+    <description>If no PAN provided then the Use Form 60 field must be Yes.</description>
+    <errorConditionFormula>AND(
+NOT(ISPICKVAL( Entity_Type__c , &apos;Non-Individual&apos;)), 
+NOT(
+$Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+NOT(ISPICKVAL(Loan__r.StageName ,&apos;Login&apos;)),
+NOT(AND(Loan__r.IsWon=FALSE,Loan__r.IsClosed =TRUE)),
+ISBLANK(PAN_ID__c),
+Use_Form_60__c = false
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-20 : If PAN is not available then the Use Form 60 must be selected as Yes</errorMessage>
+</ValidationRule>

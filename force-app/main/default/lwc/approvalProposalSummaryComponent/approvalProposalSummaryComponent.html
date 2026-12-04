@@ -1,0 +1,168 @@
+<template>
+   <template if:true={showSpinner}>
+      <div class="spinner-overlay">
+         <lightning-spinner  variant="brand" alternative-text="Processing.."></lightning-spinner>
+      </div>
+   </template>
+   <template if:true={showmessage}>
+      <span class="slds-align_absolute-center" style="color: red;">
+          <b>{message}</b>
+      </span>
+  </template>
+  <br>
+   
+<template if:true={showProposalSummary}>
+         <template if:true={ratioTable}>
+            <div class=" slds-form-element ">
+               <div class="apptable">
+
+                  <div class="slds-col slds-size_1-of-1 slds" style="overflow-y: scroll;">
+                     <table class="slds-table slds-table--bordered slds-table_striped">
+                        <thead>
+                           <tr>
+                              <th>
+                                 <div class="slds-col"><span>{label.RATIO_PARAMETERS_HEADER}</span></div>
+                              </th>
+                              <th>
+                                 <div class="slds-col"><span>{label.RATIO_VALUES_HEADER}</span></div>
+                              </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <template if:true={ratioTableEditable}>
+                              <template for:each={data1} for:item="item1" for:index="index">
+                                 <tr key={item1.id}>
+                                    <td>{item1.parameter}</td>
+                                    <td>
+                                       <lightning-input type="text" label="" name={index} value={item1.Name}
+                                          onchange={onValueSelectionRatios}></lightning-input>
+                                    </td>
+                                 </tr>
+                              </template>
+                           </template>
+                           <template if:false={ratioTableEditable}>
+                              <template for:each={data1} for:item="item1" for:index="index">
+                                 <tr key={item1.id}>
+                                    <td>{item1.parameter}</td>
+                                    <td>{item1.Name}</td>
+                                 </tr>
+                              </template>
+                           </template>
+
+                        </tbody>
+                     </table>
+
+
+                  </div>
+                  <div class="slds-col slds-size_1-of-1">
+                     <template if:true={ratioTableEditable}>
+                        <lightning-button variant="Neutral" label="Save" title="Save" onclick={saveRatiosData}
+                           class="slds-align_absolute-center buttoncls">
+                        </lightning-button>
+                     </template>
+                  </div>
+               </div>
+            </div>
+         </template>
+  
+   
+       
+         <template if:true={blnShowTableSanction}>
+           <div class="apptable">
+              <div class=" slds-form-element ">
+                 <div class="slds-col slds-size_1-of-1" style="overflow-y: scroll;">
+                    <table class="slds-table slds-table--bordered" style="max-width: 90vw;overflow-y: scroll;">
+                       <thead>
+                          <tr>
+                             <th> <div class="slds-col"><span>{label.PARAMETERS_HEADER}</span></div></th>
+                             <th> <div class="slds-col"><span>{label.OFFERED_HEADER}</span></div></th>
+                             <th> <div class="slds-col"><span>{label.REQUESTED_HEADER}</span></div> </th>
+                             <th><div class="slds-col"><span>{label.CHANGE_TO_HEADER}</span></div> </th>
+                          </tr>
+                       </thead>
+                       <tbody>
+                          <template for:each={data} for:item="item" for:index="index">
+                             <tr key={item.id} class={item.totalRowStyle}>
+                                <td>{item.parameter}</td>
+                                <td>{item.offered}</td>
+                                <td class={item.styleColor}>{item.requested}</td>
+                                <!-- To show total charges incase of sales approval flow -->
+                                <template if:false={isReadonly}>
+                                <template lwc:if={item.isTotalRow}>
+                                   <td>{item.Name}</td>
+                                </template>
+                                <template lwc:elseif={isNotHighestApprovingAuthority}>
+                                   <td>{item.Name}</td>
+                                </template>
+                                <template lwc:else>
+                                   <td><lightning-input type="text" label="" name={index} value={item.Name}
+                                         onchange={onValueSelection}></lightning-input> </td>
+                                </template>
+                                </template>
+                                <template if:true={isReadonly}>
+                                    <td>{item.Name}</td>
+                                </template>
+
+                             </tr>
+                          </template>
+                       </tbody>
+                    </table>
+                 </div>
+              </div>
+           </div>
+           <br>
+           <!-- Additional parameters -->
+            <p class="additinalParameters"><b>Additional Parameters</b></p>
+            <br>
+                  <div class="datatable">
+                        <lightning-datatable
+                           key-field="id"
+                           data={tableData}
+                           columns={columns}
+                           hide-checkbox-column
+                        >
+                     </lightning-datatable>
+                  </div>
+         </template>
+         
+         <!--Save button for sales Proposal Summery-->
+         <template if:false={isReadonly}>
+         <template lwc:if={showSanctionSave}>
+            <div class="slds-align_absolute-center divClass">
+               <lightning-button variant="Neutral" label="Save" title="Save" onclick={saveData}
+               class=" buttoncls">
+               </lightning-button>
+            </div>
+         </template>
+      </template>
+
+      <template if:true={blnShowFCU}>
+            <div class=" slds-form-element ">
+               <div class="apptable">
+                  <div class="slds-col slds-size_1-of-1" style="overflow-y: scroll;">
+                     <table class="slds-table slds-table--bordered" width="100%">
+                        <thead>
+                           <tr>
+                              <th>
+                                 <div class="slds-col"><span>{label.FCU_PARAMETERS}</span></div>
+                              </th>
+                              <th>
+                                 <div class="slds-col"><span>{label.FCU_VALUES}</span></div>
+                              </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <template for:each={fcuData} for:item="item1" for:index="index">
+                              <tr key={item1.id}>
+                                 <td>{item1.parameter}</td>
+                                 <td>{item1.Name}</td>
+                              </tr>
+                           </template>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+      </template>
+   </template>
+</template>

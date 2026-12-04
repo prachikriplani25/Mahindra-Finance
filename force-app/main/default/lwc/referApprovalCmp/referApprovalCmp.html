@@ -1,0 +1,18 @@
+<template>
+    <div class="slds-card slds-p-around_medium">
+        <div class="slds-form-element" data-id="Combobox" >
+            <div class="slds-form-element__control">
+
+                 <c-searchable-dropdown
+                    options-map={referedUserList}
+                    label="Select User To Proceed"
+                    placeholder="Select a user..."
+                    search-placeholder="Search user..."
+                    onoptionselect={handleUserSelection}>
+                </c-searchable-dropdown>
+                
+                
+            </div>
+        </div>
+    </div>
+</template>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Z Proof Of Business 1 --></label>
+    <name>Proof_Of_Business_1__c</name>
+    <picklistValues>
+        <masterLabel>CST/VAT/GST Certificate</masterLabel>
+        <translation><!-- CST/VAT/GST Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Importer Exporter Code (IEC) issues by DGFT</masterLabel>
+        <translation><!-- Importer Exporter Code (IEC) issues by DGFT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Tax Return</masterLabel>
+        <translation><!-- Income Tax Return --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales and ITR</masterLabel>
+        <translation><!-- Sales and ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales/ Services/ Professional Tax Certificate</masterLabel>
+        <translation><!-- Sales/ Services/ Professional Tax Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shop &amp; Establishment license/ Trade license</masterLabel>
+        <translation><!-- Shop &amp; Establishment license/ Trade license --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Udyam Registration Certificate</masterLabel>
+        <translation><!-- Udyam Registration Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Utility Bills</masterLabel>
+        <translation><!-- Utility Bills --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

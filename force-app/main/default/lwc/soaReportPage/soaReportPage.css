@@ -1,0 +1,13 @@
+.Heading1{
+    font-size: 1rem;
+    margin-left: 1rem;
+    margin-bottom: 0.5rem;
+}
+.Names{
+    font-size: 1rem;
+    color: red; 
+}
+.mainDiv{
+    width: 70%;
+    margin-left: 15%;
+}

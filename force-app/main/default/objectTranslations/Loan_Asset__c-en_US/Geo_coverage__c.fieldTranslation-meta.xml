@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Geo coverage --></label>
+    <name>Geo_coverage__c</name>
+    <picklistValues>
+        <masterLabel>PAN India</masterLabel>
+        <translation><!-- PAN India --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Within City/Village</masterLabel>
+        <translation><!-- Within City/Village --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Within District</masterLabel>
+        <translation><!-- Within District --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Within State</masterLabel>
+        <translation><!-- Within State --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

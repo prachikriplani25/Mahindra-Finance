@@ -1,0 +1,31 @@
+{
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "71a5fbca-f149-409d-a78e-6cbb08746ebf",
+  "label" : "Dashboard List",
+  "regions" : [ {
+    "id" : "573c1c34-480d-49d4-9b2f-0f6703f848bd",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "forceCommunity:dashboardList",
+      "id" : "9a50c238-1372-4784-a0df-e024306e90da",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6df1a936-a2e9-4ea8-b328-fc162bb8c3b6",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "05882c4f-0cff-438d-b26d-a2dac2de0029",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-01Z"
+}

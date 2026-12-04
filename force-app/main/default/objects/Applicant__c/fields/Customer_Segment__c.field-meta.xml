@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Segment__c</fullName>
+    <description>This field signifies the customer segment.</description>
+    <label>Customer Segment</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Salaried</fullName>
+                <default>false</default>
+                <label>Salaried</label>
+            </value>
+            <value>
+                <fullName>Agriculture</fullName>
+                <default>false</default>
+                <label>Agriculture</label>
+            </value>
+            <value>
+                <fullName>Business</fullName>
+                <default>false</default>
+                <label>Business</label>
+            </value>
+            <value>
+                <fullName>Non Individual/Corporate</fullName>
+                <default>false</default>
+                <label>Non Individual/Corporate</label>
+            </value>
+            <value>
+                <fullName>Other Profile</fullName>
+                <default>false</default>
+                <label>Other Profile</label>
+            </value>
+            <value>
+                <fullName>SelfEmployedProfessional</fullName>
+                <default>false</default>
+                <label>Self Employed - Professional</label>
+            </value>
+            <value>
+                <fullName>SelfEmployedBusiness</fullName>
+                <default>false</default>
+                <label>Self Employed - Business</label>
+            </value>
+            <value>
+                <fullName>EarnAndPay</fullName>
+                <default>false</default>
+                <label>Earn &amp; Pay</label>
+            </value>
+            <value>
+                <fullName>Self Employed Professional</fullName>
+                <default>false</default>
+                <label>Self Employed Professional</label>
+            </value>
+            <value>
+                <fullName>Institution</fullName>
+                <default>false</default>
+                <label>Institution</label>
+            </value>
+            <value>
+                <fullName>Self-Employed Business</fullName>
+                <default>false</default>
+                <label>Self-Employed Business</label>
+            </value>
+            <value>
+                <fullName>AGRIAL</fullName>
+                <default>false</default>
+                <label>Agriculture &amp; Allied Activity</label>
+            </value>
+            <value>
+                <fullName>AVIPORT</fullName>
+                <default>false</default>
+                <label>Aviation &amp; Ports</label>
+            </value>
+            <value>
+                <fullName>CONSFIRM</fullName>
+                <default>false</default>
+                <label>Consultancy Firm</label>
+            </value>
+            <value>
+                <fullName>BANKFIN</fullName>
+                <default>false</default>
+                <label>Banking &amp; Financial Services (BFSI)</label>
+            </value>
+            <value>
+                <fullName>EDUCAT</fullName>
+                <default>false</default>
+                <label>Education</label>
+            </value>
+            <value>
+                <fullName>EVECAT</fullName>
+                <default>false</default>
+                <label>Event &amp; Catering</label>
+            </value>
+            <value>
+                <fullName>FOODBEV</fullName>
+                <default>false</default>
+                <label>Food &amp; Beverage – Services</label>
+            </value>
+            <value>
+                <fullName>HEALTHCAR</fullName>
+                <default>false</default>
+                <label>Healthcare</label>
+            </value>
+            <value>
+                <fullName>INFCON</fullName>
+                <default>false</default>
+                <label>Infrastructure &amp; Construction</label>
+            </value>
+            <value>
+                <fullName>ITITES</fullName>
+                <default>false</default>
+                <label>IT/ITES</label>
+            </value>
+            <value>
+                <fullName>LAUCLEAN</fullName>
+                <default>false</default>
+                <label>Laundry, Cleaning &amp; Facility Services</label>
+            </value>
+            <value>
+                <fullName>LOGDIST</fullName>
+                <default>false</default>
+                <label>Logistics &amp; Distribution</label>
+            </value>
+            <value>
+                <fullName>MEDENT</fullName>
+                <default>false</default>
+                <label>Media &amp; Entertainment</label>
+            </value>
+            <value>
+                <fullName>MINNAT</fullName>
+                <default>false</default>
+                <label>Mining &amp; Natural Resources</label>
+            </value>
+            <value>
+                <fullName>MUNIGOV</fullName>
+                <default>false</default>
+                <label>Municipality &amp; Govt. Services</label>
+            </value>
+            <value>
+                <fullName>OILGAS</fullName>
+                <default>false</default>
+                <label>Oil, Gas &amp; Fuels</label>
+            </value>
+            <value>
+                <fullName>POWUTI</fullName>
+                <default>false</default>
+                <label>Power &amp; Utilities</label>
+            </value>
+            <value>
+                <fullName>PRODMNU</fullName>
+                <default>false</default>
+                <label>Production (Manufacturing &amp; Processing)</label>
+            </value>
+            <value>
+                <fullName>REALEST</fullName>
+                <default>false</default>
+                <label>Real Estate</label>
+            </value>
+            <value>
+                <fullName>RETOUT</fullName>
+                <default>false</default>
+                <label>Retail Outlet</label>
+            </value>
+            <value>
+                <fullName>TELECOM</fullName>
+                <default>false</default>
+                <label>Telecommunications</label>
+            </value>
+            <value>
+                <fullName>PASSTRANS</fullName>
+                <default>false</default>
+                <label>Passenger Transportation</label>
+            </value>
+            <value>
+                <fullName>CONTSUBC</fullName>
+                <default>false</default>
+                <label>Contractors / sub-contractors</label>
+            </value>
+            <value>
+                <fullName>MARLOPS</fullName>
+                <default>false</default>
+                <label>Market Load operators,</label>
+            </value>
+            <value>
+                <fullName>RETCAP</fullName>
+                <default>false</default>
+                <label>Retail Captive Users</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

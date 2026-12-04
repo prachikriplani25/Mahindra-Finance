@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bank_Statement_DV_Edited__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is created as a part of PL-4 used to capture whether the digitally verified details are modified or not.</description>
+    <label>Bank Statement Digital Verified Edited</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

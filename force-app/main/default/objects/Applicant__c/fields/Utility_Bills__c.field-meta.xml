@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Utility_Bills__c</fullName>
+    <description>This field is used to store Utility Bills . Used for: Sole Proprietor.</description>
+    <label>Utility Bills</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Water Bill</fullName>
+                <default>false</default>
+                <label>Water Bill</label>
+            </value>
+            <value>
+                <fullName>Gas</fullName>
+                <default>false</default>
+                <label>Gas</label>
+            </value>
+            <value>
+                <fullName>Electricity</fullName>
+                <default>false</default>
+                <label>Electricity</label>
+            </value>
+            <value>
+                <fullName>Landline Bill</fullName>
+                <default>false</default>
+                <label>Landline Bill</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

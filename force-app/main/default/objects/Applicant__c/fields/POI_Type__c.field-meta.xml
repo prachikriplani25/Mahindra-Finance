@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>POI_Type__c</fullName>
+    <description>This field signifies the Identification type of the customer. The values can be like PAN, Aadhar etc.</description>
+    <label>Type of Identity Proof</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AAdhar_No</fullName>
+                <default>false</default>
+                <label>Aadhaar Card</label>
+            </value>
+            <value>
+                <fullName>Driving_Licence</fullName>
+                <default>false</default>
+                <label>DL</label>
+            </value>
+            <value>
+                <fullName>Voter_ID</fullName>
+                <default>false</default>
+                <label>Voter Id</label>
+            </value>
+            <value>
+                <fullName>PASSPORT_No</fullName>
+                <default>false</default>
+                <label>Passport</label>
+            </value>
+            <value>
+                <fullName>Nrega_JobCard</fullName>
+                <default>false</default>
+                <label>NREGA Card</label>
+            </value>
+            <value>
+                <fullName>NPR</fullName>
+                <default>false</default>
+                <label>NPR</label>
+            </value>
+            <value>
+                <fullName>PAN</fullName>
+                <default>false</default>
+                <label>PAN</label>
+            </value>
+            <value>
+                <fullName>Article of Association (AOA)</fullName>
+                <default>false</default>
+                <label>Article of Association (AOA)</label>
+            </value>
+            <value>
+                <fullName>Company Registration Certificate</fullName>
+                <default>false</default>
+                <label>Company Registration Certificate</label>
+            </value>
+            <value>
+                <fullName>Driving Licence</fullName>
+                <default>false</default>
+                <label>Driving Licence</label>
+            </value>
+            <value>
+                <fullName>Form 60</fullName>
+                <default>false</default>
+                <label>Form 60</label>
+            </value>
+            <value>
+                <fullName>Government Employee ID Card</fullName>
+                <default>false</default>
+                <label>Government Employee ID Card</label>
+            </value>
+            <value>
+                <fullName>GST Certificate</fullName>
+                <default>false</default>
+                <label>GST Certificate</label>
+            </value>
+            <value>
+                <fullName>HUF(Karta ITR)</fullName>
+                <default>false</default>
+                <label>HUF(Karta ITR)</label>
+            </value>
+            <value>
+                <fullName>Importer Exporter Code(Proprietorship)</fullName>
+                <default>false</default>
+                <label>Importer Exporter Code(Proprietorship)</label>
+            </value>
+            <value>
+                <fullName>Memorendum of Association (MOA)</fullName>
+                <default>false</default>
+                <label>Memorendum of Association (MOA)</label>
+            </value>
+            <value>
+                <fullName>NREGA Job Card</fullName>
+                <default>false</default>
+                <label>NREGA Job Card</label>
+            </value>
+            <value>
+                <fullName>PAN Card</fullName>
+                <default>false</default>
+                <label>PAN Card</label>
+            </value>
+            <value>
+                <fullName>Partnership Deed</fullName>
+                <default>false</default>
+                <label>Partnership Deed</label>
+            </value>
+            <value>
+                <fullName>Resolution from Board of Directors</fullName>
+                <default>false</default>
+                <label>Resolution from Board of Directors</label>
+            </value>
+            <value>
+                <fullName>Resolution from Partners (Partnership firm)</fullName>
+                <default>false</default>
+                <label>Resolution from Partners (Partnership firm)</label>
+            </value>
+            <value>
+                <fullName>Shop and Establishment Certificate</fullName>
+                <default>false</default>
+                <label>Shop and Establishment Certificate</label>
+            </value>
+            <value>
+                <fullName>Trade License</fullName>
+                <default>false</default>
+                <label>Trade License</label>
+            </value>
+            <value>
+                <fullName>Trust Deed</fullName>
+                <default>false</default>
+                <label>Trust Deed</label>
+            </value>
+            <value>
+                <fullName>Trust Registration Certificate</fullName>
+                <default>false</default>
+                <label>Trust Registration Certificate</label>
+            </value>
+            <value>
+                <fullName>Voter ID Card</fullName>
+                <default>false</default>
+                <label>Voter ID Card</label>
+            </value>
+            <value>
+                <fullName>Aadhar Card</fullName>
+                <default>false</default>
+                <label>Aadhaar Card OneApp</label>
+            </value>
+            <value>
+                <fullName>Aadhaar Card</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Aadhaar Card</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

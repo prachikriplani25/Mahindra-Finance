@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Relationship with Applicant --></label>
+    <name>Relationship_with_Applicant__c</name>
+    <picklistValues>
+        <masterLabel>Brother</masterLabel>
+        <translation><!-- Brother --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Associate</masterLabel>
+        <translation><!-- Business Associate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Daughter</masterLabel>
+        <translation><!-- Daughter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Director</masterLabel>
+        <translation><!-- Director --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employee</masterLabel>
+        <translation><!-- Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Father</masterLabel>
+        <translation><!-- Father --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mother</masterLabel>
+        <translation><!-- Mother --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partner</masterLabel>
+        <translation><!-- Partner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Proprietor</masterLabel>
+        <translation><!-- Proprietor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relative</masterLabel>
+        <translation><!-- Relative --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self</masterLabel>
+        <translation><!-- Self --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self Duplicate</masterLabel>
+        <translation><!-- Self Duplicate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sister</masterLabel>
+        <translation><!-- Sister --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Son</masterLabel>
+        <translation><!-- Son --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spouse</masterLabel>
+        <translation><!-- Spouse --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Third Party</masterLabel>
+        <translation><!-- Third Party --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Installment_Payment_Validation_Rules__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This setting is used to enable/disabled Installment Payment Structure validation rules.</description>
+    <inlineHelpText>This setting is used to enable/disabled Installment Payment Structure validation rules.</inlineHelpText>
+    <label>Installment Payment Validation Rules</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

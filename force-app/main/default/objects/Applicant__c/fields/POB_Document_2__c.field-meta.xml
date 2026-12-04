@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>POB_Document_2__c</fullName>
+    <description>This field is a part of User Story DN-265. This field stores the document type of the sole proprietor.</description>
+    <label>POB Document 2</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>UDYAM Registration Certificate</fullName>
+                <default>false</default>
+                <label>UDYAM Registration Certificate</label>
+            </value>
+            <value>
+                <fullName>Shop &amp; Establishment Certificate</fullName>
+                <default>false</default>
+                <label>Shop &amp; Establishment Certificate</label>
+            </value>
+            <value>
+                <fullName>Sales &amp; ITR</fullName>
+                <default>false</default>
+                <label>Sales &amp; ITR</label>
+            </value>
+            <value>
+                <fullName>GST / CST Certificate</fullName>
+                <default>false</default>
+                <label>GST / CST Certificate</label>
+            </value>
+            <value>
+                <fullName>Tax Registration Certificate (Sales Service Professional)</fullName>
+                <default>false</default>
+                <label>Tax Registration Certificate (Sales Service Professional)</label>
+            </value>
+            <value>
+                <fullName>Importer Exporter Code</fullName>
+                <default>false</default>
+                <label>Importer Exporter Code</label>
+            </value>
+            <value>
+                <fullName>Income-tax return</fullName>
+                <default>false</default>
+                <label>Income-tax return</label>
+            </value>
+            <value>
+                <fullName>Utility bills</fullName>
+                <default>false</default>
+                <label>Utility bills</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

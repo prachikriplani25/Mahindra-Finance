@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Call_Create_Instrument_API</name>
+        <label>Call Create Instrument API</label>
+        <locationX>484</locationX>
+        <locationY>984</locationY>
+        <actionName>LMSProcessInstrumentCreationHandler</actionName>
+        <actionType>apex</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>applicationsList</name>
+            <value>
+                <elementReference>$Record</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>LMSProcessInstrumentCreationHandler</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <description>Check the Status of Mandate</description>
+        <name>Check_for_Mode_of_Mandate</name>
+        <label>Check for Mode of Mandate</label>
+        <locationX>484</locationX>
+        <locationY>684</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Scanned_Nach</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_BankingDetails.Mode_for_ACH_Mandate__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Scanned NACH</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Call_Create_Instrument_API</targetReference>
+            </connector>
+            <label>Scanned Nach</label>
+        </rules>
+        <rules>
+            <name>ENACH_EMANDATE_UPI_Mode</name>
+            <conditionLogic>( 1 OR 5 OR 6 ) AND ( 2 OR 3 OR 4 )</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_BankingDetails.Mode_for_ACH_Mandate__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>E-NACH</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_BankingDetails.Mandate_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Active</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_BankingDetails.Mandate_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Requested</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_BankingDetails.Mandate_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Accepted</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_BankingDetails.Mode_for_ACH_Mandate__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>E-Mandate</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_BankingDetails.Mode_for_ACH_Mandate__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>UPI</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Call_Create_Instrument_API</targetReference>
+            </connector>
+            <label>ENACH/EMANDATE/UPI Mode</label>
+        </rules>
+        <rules>
+            <name>Post_Dated_Cheque</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Repayment_Mode__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>PDC</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Call_Create_Instrument_API</targetReference>
+            </connector>
+            <label>Post Dated Cheque</label>
+        </rules>
+        <rules>
+            <name>CASH_Mode</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Repayment_Mode__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Cash</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Call_Create_Instrument_API</targetReference>
+            </connector>
+            <label>CASH Mode</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Repayment_Account_From</name>
+        <label>Check Repayment Account From</label>
+        <locationX>484</locationX>
+        <locationY>276</locationY>
+        <defaultConnector>
+            <targetReference>Get_BankingDetails</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Repayment_Account_From_Not_Exists</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Repayment_Account_From__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>$GlobalConstant.True</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>GetApplicantRecords</targetReference>
+            </connector>
+            <label>Repayment Account From Not Exists</label>
+        </rules>
+    </decisions>
+    <description>This flow is used to trigger logic after disbursal successful. 
+(Modified as per MT-4111 : Removed Do Issued Notification Action &quot;Added as a new flow&quot;)</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>repaymentApplicant</name>
+        <dataType>String</dataType>
+        <expression>IF( ISNULL({!$Record.Repayment_Account_From__c}), {!GetApplicantRecords.Id}, {!$Record.Repayment_Account_From__c})</expression>
+    </formulas>
+    <interviewLabel>Loan Application After Disbursal {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Loan Application : After Disbursal</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <description>Fetch Applicant Banking Details</description>
+        <name>Get_BankingDetails</name>
+        <label>Get BankingDetails</label>
+        <locationX>484</locationX>
+        <locationY>576</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_for_Mode_of_Mandate</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Applicant__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>repaymentApplicant</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Banking_Detail__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>Fetching the Applicant Records.</description>
+        <name>GetApplicantRecords</name>
+        <label>GetApplicantRecords</label>
+        <locationX>352</locationX>
+        <locationY>384</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_BankingDetails</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Loan__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Applicant_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Applicant</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Applicant__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>LMS_Integration_Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Disbursal API Successful</stringValue>
+            </value>
+        </filters>
+        <object>Opportunity</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <scheduledPaths>
+            <name>Call_Instrument_API</name>
+            <connector>
+                <targetReference>Check_Repayment_Account_From</targetReference>
+            </connector>
+            <label>Call Instrument API</label>
+            <offsetNumber>1</offsetNumber>
+            <offsetUnit>Minutes</offsetUnit>
+            <timeSource>RecordTriggerEvent</timeSource>
+        </scheduledPaths>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Query Verification</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Query Verifications</value>
+    </caseValues>
+    <layouts>
+        <layout>Asset Inspection Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FI Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- FI Details --></label>
+            <section>FI Details</section>
+        </sections>
+        <sections>
+            <label><!-- Reference Details --></label>
+            <section>Reference Details</section>
+        </sections>
+        <sections>
+            <label><!-- Remarks Details --></label>
+            <section>Remarks Details</section>
+        </sections>
+        <sections>
+            <label><!-- Residence Details --></label>
+            <section>Residence Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>PL Asset Inspection Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- Asset_Inspection (Tractor) --></description>
+        <label><!-- Asset Inspection --></label>
+        <name>Asset_Inspection</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Document Verification Record Type --></description>
+        <label><!-- Document Verification --></label>
+        <name>Document_Verification</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- FI Record Type --></description>
+        <label><!-- FI --></label>
+        <name>FI</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This is added as a part of PL-98 --></description>
+        <label><!-- PL Asset Inspection --></label>
+        <name>PL_Asset_Inspection</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- TVR Record Type --></description>
+        <label><!-- TVR --></label>
+        <name>TVR</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- The following fields are required: Asset Name, Meter Reading (Hrs), Tyre Condition, Body Condition, Installation Completed, Inspection Date, Photographed by Name, MMFSL Executive Name, Residence Construction, Location Accessibility, Reference Feedback --></errorMessage>
+        <name>FES_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- QV-ERR-01 : FI Remarks field cannot be blank --></errorMessage>
+        <name>FI_Remarks_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This case has been sent back by RCU, please stop processing of this application --></errorMessage>
+        <name>Prevent_CPC_Activity_on_FCU_SendBack</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- QV-ERR-02 : Reference Mobile Number 1 should be 10 digit and can only starts with 6/7/8/9 --></errorMessage>
+        <name>ReferenceMobileNumber1_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- QV-ERR-03 : Reference Mobile Number 2 should be 10 digit and can only starts with 6/7/8/9 --></errorMessage>
+        <name>ReferenceMobileNumber2_Field_Validation</name>
+    </validationRules>
+</CustomObjectTranslation>

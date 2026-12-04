@@ -1,0 +1,49 @@
+/* .outerDiv{
+  padding:5%; 
+  padding-top:1%;
+  padding-Bottom:2%;
+} */
+
+.innerTable{
+  Border:1px #bdbdbd solid; 
+  width:50%;
+   border-collapse: collapse;
+}
+
+.innerTd{
+  border:1px #bdbdbd solid;
+}
+
+.verticalTop{
+  vertical-align:top;
+}
+
+
+td {
+  padding-top: 10px;
+  padding-bottom: 8px;
+  padding-left: 20px;
+  padding-right: 40px;
+  white-space: pre-wrap;
+}
+
+.dropdownWidth{
+  width:16%;
+}
+.sectiondropdownWidth{
+  width:15%;
+}
+
+.componentWidth{
+  width:80%;
+  padding-left: 10%;
+}
+.innerTable td{
+    padding: 3%;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}

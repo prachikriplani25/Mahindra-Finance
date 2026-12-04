@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Posidex/AML/Fraud Check CPC Remarks --></label>
+    <name>Posidex_AML_Fraud_Check_CPC_Remarks__c</name>
+</CustomFieldTranslation>

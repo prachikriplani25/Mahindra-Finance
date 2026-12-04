@@ -1,0 +1,33 @@
+.slds-text-color_error {
+    word-break: break-word;
+}
+
+.summary-table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+.summary-label,
+.summary-value {
+    padding: 0.4rem 0.6rem;
+    border: 1px solid #dddbda;
+}
+
+.summary-label {
+    width: 24%;
+    background-color: #f3f3f3;
+    font-weight: 600;
+}
+
+.summary-value {
+    width: 26%;
+}
+
+.datatable-scroll {
+    overflow-x: auto;
+    width: 100%;
+}
+
+.datatable-scroll lightning-datatable {
+    min-width: 1200px;
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pre_funding_Fleet_addition_in_12_month__c</fullName>
+    <description>This field is created to capture the data by Underwriter on Ratios screen. Formula : Existing Fleet added within last 12 months /Total Fleet size</description>
+    <label>Pre- funding Fleet addition in 12 month</label>
+    <precision>5</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

@@ -1,0 +1,76 @@
+/* ── Upload Drop Zone ────────────────────────────────────────────────────── */
+.upload-drop-zone {
+    display        : flex;
+    flex-direction : column;
+    align-items    : center;
+    justify-content: center;
+    min-height     : 120px;
+    padding        : 1.5rem;
+    border         : 2px dashed #c9c9c9;
+    border-radius  : 0.25rem;
+    background     : #f3f3f3;
+    cursor         : pointer;
+    transition     : border-color 0.2s, background 0.2s;
+    text-align     : center;
+}
+
+.upload-drop-zone:hover,
+.upload-drop-zone.dragover {
+    border-color: #0176d3;
+    background  : #e8f4ff;
+}
+
+/* When a file has been selected, switch to a success visual */
+.upload-drop-zone:has(lightning-icon[icon-name="utility:file"]) {
+    border-style: solid;
+    border-color: #2e844a;
+    background  : #f3fbf4;
+}
+
+/* ── File name text ─────────────────────────────────────────────────────── */
+.file-name-text {
+    color      : #2e844a;
+    font-weight: 500;
+    word-break : break-all;
+}
+
+/* ── Hidden native file input ───────────────────────────────────────────── */
+.hidden-input {
+    display: none;
+}
+
+/* ── Info note row ──────────────────────────────────────────────────────── */
+.info-note {
+    display    : flex;
+    align-items: center;
+    padding    : 0.5rem 0.75rem;
+    background : #f3f3f3;
+    border-left: 3px solid #c9c9c9;
+    border-radius: 0.125rem;
+}
+
+/* ── Success banner ─────────────────────────────────────────────────────── */
+.success-banner {
+    display     : flex;
+    align-items : center;
+    padding     : 0.75rem 1rem;
+    background  : #f3fbf4;
+    border      : 1px solid #91db8b;
+    border-radius: 0.25rem;
+    color       : #2e844a;
+}
+
+/* ── Not-applicable centred state ───────────────────────────────────────── */
+.not-applicable-state {
+    display        : flex;
+    flex-direction : column;
+    align-items    : center;
+    justify-content: center;
+    padding        : 2.5rem 1rem;
+    color          : #706e6b;
+}
+
+/* ── Spacing helpers that extend SLDS ───────────────────────────────────── */
+.slds-m-left_medium {
+    margin-left: 1rem;
+}

@@ -1,0 +1,66 @@
+/* Ensure dropdown appears above other elements */
+.slds-dropdown {
+    z-index: 9999;
+}
+
+/* Smooth transitions for better UX */
+.slds-combobox__input {
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* Enhanced focus states for accessibility */
+.slds-combobox__input:focus {
+    border-color: #1589ee;
+    box-shadow: 0 0 0 2px #1589ee;
+    outline: none;
+}
+
+/* Option hover states */
+.slds-listbox__option:hover,
+.slds-listbox__option.slds-has-focus {
+    background-color: #f3f3f3;
+    cursor: pointer;
+}
+
+/* Selected option styling */
+.slds-listbox__option.slds-is-selected {
+    background-color: #e8f4ff;
+    color: #014486;
+}
+
+/* Loading spinner positioning */
+.slds-input__icon .slds-spinner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Responsive behavior for mobile */
+@media screen and (max-width: 768px) {
+    .slds-dropdown {
+        max-height: 40vh;
+        overflow-y: auto;
+    }
+    
+    .slds-listbox__option {
+        padding: 0.75rem;
+        min-height: 3rem;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .slds-listbox__option.slds-has-focus {
+        border: 2px solid currentColor;
+        background-color: Highlight;
+        color: HighlightText;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .slds-combobox__input {
+        transition: none;
+    }
+}

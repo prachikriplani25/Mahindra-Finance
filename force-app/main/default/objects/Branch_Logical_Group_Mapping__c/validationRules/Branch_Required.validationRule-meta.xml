@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Branch_Required</fullName>
+    <active>true</active>
+    <description>This is to make branch activity and sector required when dealer is not populated.</description>
+    <errorConditionFormula>IF(ISBLANK(Dealer__c),  OR(ISBLANK(Branch__c), ISBLANK(TEXT(Activity_Type__c)), ISBLANK(TEXT(Sector__c))) , false)</errorConditionFormula>
+    <errorMessage>Branch . Activity Type and Sector is required</errorMessage>
+</ValidationRule>

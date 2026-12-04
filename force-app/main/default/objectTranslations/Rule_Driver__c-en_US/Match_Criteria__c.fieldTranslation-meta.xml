@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Match Criteria --></label>
+    <name>Match_Criteria__c</name>
+    <picklistValues>
+        <masterLabel>All Match</masterLabel>
+        <translation><!-- All Match --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>First Match</masterLabel>
+        <translation><!-- First Match --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

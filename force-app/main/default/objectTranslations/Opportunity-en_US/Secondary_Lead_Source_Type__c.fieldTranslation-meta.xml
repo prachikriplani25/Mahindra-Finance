@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Secondary Lead Source Type --></label>
+    <name>Secondary_Lead_Source_Type__c</name>
+    <picklistValues>
+        <masterLabel>ACTIVITY</masterLabel>
+        <translation><!-- ACTIVITY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ADVERTISEMENT</masterLabel>
+        <translation><!-- ADVERTISEMENT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ARJUNA</masterLabel>
+        <translation><!-- ARJUNA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AUTO SPARSH</masterLabel>
+        <translation><!-- AUTO SPARSH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aggregator Model</masterLabel>
+        <translation><!-- Aggregator Model --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BRANCH DISPLAY</masterLabel>
+        <translation><!-- BRANCH DISPLAY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BRANCH WALK-IN</masterLabel>
+        <translation><!-- BRANCH WALK-IN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BRANCH-DIRECT</masterLabel>
+        <translation><!-- BRANCH-DIRECT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BROKER</masterLabel>
+        <translation><!-- BROKER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CASHIER</masterLabel>
+        <translation><!-- CASHIER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COLLECTION EXECUTIVE</masterLabel>
+        <translation><!-- COLLECTION EXECUTIVE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CUSTDIY</masterLabel>
+        <translation><!-- CUSTDIY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CUSTOMER MEETS</masterLabel>
+        <translation><!-- CUSTOMER MEETS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DATABASE CALLING</masterLabel>
+        <translation><!-- DATABASE CALLING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DEALER</masterLabel>
+        <translation><!-- DEALER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DSA</masterLabel>
+        <translation><!-- DSA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DSMS</masterLabel>
+        <translation><!-- DSMS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dealer</masterLabel>
+        <translation><!-- Dealer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Marketing</masterLabel>
+        <translation><!-- Direct Marketing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EMD</masterLabel>
+        <translation><!-- EMD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EMP</masterLabel>
+        <translation><!-- EMP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EXISTING CUSTOMER</masterLabel>
+        <translation><!-- EXISTING CUSTOMER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EXISTING CUSTOMER/GUARANTOR</masterLabel>
+        <translation><!-- EXISTING CUSTOMER/GUARANTOR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employee Referral Program (ER2P)</masterLabel>
+        <translation><!-- Employee Referral Program (ER2P) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FRANCHISEE</masterLabel>
+        <translation><!-- FRANCHISEE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GARAGE OWN</masterLabel>
+        <translation><!-- GARAGE OWN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GO DIRECT</masterLabel>
+        <translation><!-- GO DIRECT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRAM SABHA</masterLabel>
+        <translation><!-- GRAM SABHA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GUARANTOR</masterLabel>
+        <translation><!-- GUARANTOR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gram Pravesh-Existing Village</masterLabel>
+        <translation><!-- Gram Pravesh-Existing Village --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gram Pravesh-New Village</masterLabel>
+        <translation><!-- Gram Pravesh-New Village --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INSTITUTIONAL PARTNER</masterLabel>
+        <translation><!-- INSTITUTIONAL PARTNER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ITC ACTIVITY</masterLabel>
+        <translation><!-- ITC ACTIVITY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>JEWELLER</masterLabel>
+        <translation><!-- JEWELLER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loan Mela</masterLabel>
+        <translation><!-- Loan Mela --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MANDI DIVAS</masterLabel>
+        <translation><!-- MANDI DIVAS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MF-SUTRADHAR</masterLabel>
+        <translation><!-- MF-SUTRADHAR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MFCWL</masterLabel>
+        <translation><!-- MFCWL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MTWL</masterLabel>
+        <translation><!-- MTWL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOC DAY</masterLabel>
+        <translation><!-- NOC DAY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OTHER DLR SALESMAN</masterLabel>
+        <translation><!-- OTHER DLR SALESMAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OTHERS</masterLabel>
+        <translation><!-- OTHERS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>REFINANCE EMPLOYEE</masterLabel>
+        <translation><!-- REFINANCE EMPLOYEE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>REGD SALESMAN</masterLabel>
+        <translation><!-- REGD SALESMAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RISHTA FIRST</masterLabel>
+        <translation><!-- RISHTA FIRST --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RTO MODULE</masterLabel>
+        <translation><!-- RTO MODULE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RTO Module</masterLabel>
+        <translation><!-- RTO Module --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Refer 2 Win</masterLabel>
+        <translation><!-- Refer 2 Win --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reference</masterLabel>
+        <translation><!-- Reference --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RoadShow</masterLabel>
+        <translation><!-- RoadShow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SATHIYA</masterLabel>
+        <translation><!-- SATHIYA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SELF SOURCING</masterLabel>
+        <translation><!-- SELF SOURCING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SIKHAR SAMELAN</masterLabel>
+        <translation><!-- SIKHAR SAMELAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMS</masterLabel>
+        <translation><!-- SMS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SPARSH</masterLabel>
+        <translation><!-- SPARSH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Smart Branch</masterLabel>
+        <translation><!-- Smart Branch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TWO TO TWENTY WHEELER</masterLabel>
+        <translation><!-- TWO TO TWENTY WHEELER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WALK IN</masterLabel>
+        <translation><!-- WALK IN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WEBSITE</masterLabel>
+        <translation><!-- WEBSITE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Walk In</masterLabel>
+        <translation><!-- Walk In --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>CPC User Allocation Mapping</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>CPC User Allocation Mappings</value>
+    </caseValues>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Please create new record if you want to update queue name or start date and mark current record as inactive --></errorMessage>
+        <name>VR1_Information_Update</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- End Date can&apos;t be less than or same as Start Date --></errorMessage>
+        <name>VR2_Start_Date_and_End_Date</name>
+    </validationRules>
+</CustomObjectTranslation>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bureau_Tool_Status__c</fullName>
+    <description>This field is created to capture whether a Bureau Response is needed for an applicant or not</description>
+    <label>Bureau Tool Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>INITIATED - SUCCESS</fullName>
+                <default>false</default>
+                <label>INITIATED - SUCCESS</label>
+            </value>
+            <value>
+                <fullName>INVALIDATED</fullName>
+                <default>false</default>
+                <label>INVALIDATED</label>
+            </value>
+            <value>
+                <fullName>NOT INITIATED</fullName>
+                <default>false</default>
+                <label>NOT INITIATED</label>
+            </value>
+            <value>
+                <fullName>INVALIDATED - VALIDATION</fullName>
+                <default>false</default>
+                <label>INVALIDATED - VALIDATION</label>
+            </value>
+            <value>
+                <fullName>INVALIDATED - DATA CHANGE</fullName>
+                <default>false</default>
+                <label>INVALIDATED - DATA CHANGE</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

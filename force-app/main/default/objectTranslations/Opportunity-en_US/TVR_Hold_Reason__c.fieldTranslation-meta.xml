@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- TVR Hold Reason --></label>
+    <name>TVR_Hold_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Applicant Not Reachable/Not Available</masterLabel>
+        <translation><!-- Applicant Not Reachable/Not Available --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Co-Applicant Not Reachable/Not Available</masterLabel>
+        <translation><!-- Co-Applicant Not Reachable/Not Available --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Guarantor Not Reachable/Not Available</masterLabel>
+        <translation><!-- Guarantor Not Reachable/Not Available --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

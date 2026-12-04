@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "8f09f989-be74-46d6-a41d-b5903ba3d38f",
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "configurationTags" : [ ],
+  "devName" : "Dashboard_Detail",
+  "id" : "0892f363-085e-4241-8d98-ad42b941ad3b",
+  "label" : "Dashboard Detail",
+  "routeType" : "detail-01Z",
+  "type" : "route",
+  "urlPrefix" : "dashboard"
+}

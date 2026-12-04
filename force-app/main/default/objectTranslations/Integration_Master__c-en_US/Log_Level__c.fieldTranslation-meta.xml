@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Log Level --></label>
+    <name>Log_Level__c</name>
+    <picklistValues>
+        <masterLabel>Log with Request</masterLabel>
+        <translation><!-- Log with Request --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Log with Request and Response</masterLabel>
+        <translation><!-- Log with Request and Response --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Log with Response</masterLabel>
+        <translation><!-- Log with Response --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Log without Request and Response</masterLabel>
+        <translation><!-- Log without Request and Response --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Logs</masterLabel>
+        <translation><!-- No Logs --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

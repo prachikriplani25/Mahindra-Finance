@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>POCL IBT BAU Product Code</label>
+    <protected>false</protected>
+    <values>
+        <field>Asset_Segment__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Asset_Vertical__c</field>
+        <value xsi:type="xsd:string">BAU</value>
+    </values>
+    <values>
+        <field>Contract_Type__c</field>
+        <value xsi:type="xsd:string">Internal_BT_Refinance</value>
+    </values>
+    <values>
+        <field>Description__c</field>
+        <value xsi:type="xsd:string">This metadata is used to hold the product code required for vertical and contract types</value>
+    </values>
+    <values>
+        <field>Field_Name__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>LMS_Contract_Type__c</field>
+        <value xsi:type="xsd:string">Internal Balance Transfer</value>
+    </values>
+    <values>
+        <field>LMS_Field__c</field>
+        <value xsi:type="xsd:string">productCode</value>
+    </values>
+    <values>
+        <field>Loan_Purpose__c</field>
+        <value xsi:type="xsd:string">CRP_5</value>
+    </values>
+    <values>
+        <field>Module__c</field>
+        <value xsi:type="xsd:string">BRE</value>
+    </values>
+    <values>
+        <field>Product_Type_Code__c</field>
+        <value xsi:type="xsd:string">CON_VEH</value>
+    </values>
+    <values>
+        <field>Scheme_Code__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Section__c</field>
+        <value xsi:type="xsd:string">updateLoanDetails</value>
+    </values>
+    <values>
+        <field>Type__c</field>
+        <value xsi:type="xsd:string">Constant</value>
+    </values>
+    <values>
+        <field>Value__c</field>
+        <value xsi:type="xsd:string">AUTO_TOPUP</value>
+    </values>
+</CustomMetadata>

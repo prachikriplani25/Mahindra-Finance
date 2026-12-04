@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <isExposed>true</isExposed>
+    <targets>
+        <target>lightning__AppPage</target>
+        <target>lightning__HomePage</target>
+        <target>lightning__RecordPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__AppPage,lightning__HomePage,lightning__RecordPage">
+            <property name="cardTitle" type="String" label="Card Title" default="JSON Details"/>
+            <property name="jsonData" type="String" label="JSON Data"/>
+            <property name="settingName" type="String" label="Setting Name" description="Value from Dynamic JSON Display Field custom metadata Config Name, for example PAN_Verification or Voter_ID_Verification."/>
+            <property name="fieldConfig" type="String" label="Field Config JSON" description="Optional fallback JSON config if Setting Name is blank."/>
+            <property name="showEmptyValues" type="Boolean" label="Show Empty Values" default="false"/>
+            <property name="displayColumns" type="String" label="Display Columns" default="1" description="Use 1 or 2. Tables always render full width."/>
+            <supportedFormFactors>
+                <supportedFormFactor type="Large"/>
+                <supportedFormFactor type="Small"/>
+            </supportedFormFactors>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

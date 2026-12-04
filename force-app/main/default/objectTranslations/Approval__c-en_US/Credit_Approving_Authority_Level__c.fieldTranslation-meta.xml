@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field holds the highest level of Credit Approving Authority as per the Deviations. --></help>
+    <label><!-- Credit Approving Authority Level --></label>
+    <name>Credit_Approving_Authority_Level__c</name>
+</CustomFieldTranslation>

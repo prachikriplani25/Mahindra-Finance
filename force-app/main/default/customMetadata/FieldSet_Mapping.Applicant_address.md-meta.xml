@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Applicant address</label>
+    <protected>false</protected>
+    <values>
+        <field>Field_Set_Name__c</field>
+        <value xsi:type="xsd:string">Address_Fields_to_show_on_Applicant_Deta</value>
+    </values>
+    <values>
+        <field>Object_Api_Name__c</field>
+        <value xsi:type="xsd:string">Address__c</value>
+    </values>
+    <values>
+        <field>Object_Detail_Section_setting__c</field>
+        <value xsi:type="xsd:string">Applicant_Address_Individual</value>
+    </values>
+    <values>
+        <field>RecordType_Name__c</field>
+        <value xsi:type="xsd:string">Master,V_Address,FCU_OneApp</value>
+    </values>
+</CustomMetadata>

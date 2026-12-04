@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>City/Village/Taluk</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Cities/Villages/Taluks</value>
+    </caseValues>
+    <layouts>
+        <layout>City/Village/Taluk Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- This signifies City record type --></description>
+        <label><!-- City --></label>
+        <name>City</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This signifies Taluk record type --></description>
+        <label><!-- Taluk --></label>
+        <name>Taluk</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This signifies Village record type --></description>
+        <label><!-- Village --></label>
+        <name>Village</name>
+    </recordTypes>
+    <startsWith>Vowel</startsWith>
+</CustomObjectTranslation>

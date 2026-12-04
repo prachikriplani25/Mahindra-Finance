@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Parameter Type --></label>
+    <name>Parameter_Type__c</name>
+    <picklistValues>
+        <masterLabel>AnnualIncome</masterLabel>
+        <translation><!-- AnnualIncome --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Country</masterLabel>
+        <translation><!-- Country --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CustomerType</masterLabel>
+        <translation><!-- CustomerType --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Entity Type</masterLabel>
+        <translation><!-- Entity Type --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOB</masterLabel>
+        <translation><!-- NOB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NonFaceToFaceCustomers</masterLabel>
+        <translation><!-- NonFaceToFaceCustomers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Occupation</masterLabel>
+        <translation><!-- Occupation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PepCustomer</masterLabel>
+        <translation><!-- PepCustomer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product</masterLabel>
+        <translation><!-- Product --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Source System</masterLabel>
+        <translation><!-- Source System --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

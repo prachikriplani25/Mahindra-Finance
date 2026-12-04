@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Crop Name --></label>
+    <name>Crop_Name__c</name>
+    <picklistValues>
+        <masterLabel>Bajra</masterLabel>
+        <translation><!-- Bajra --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bamboo</masterLabel>
+        <translation><!-- Bamboo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Barley</masterLabel>
+        <translation><!-- Barley --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bitter Gourd</masterLabel>
+        <translation><!-- Bitter Gourd --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Black daal</masterLabel>
+        <translation><!-- Black daal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Black pepper</masterLabel>
+        <translation><!-- Black pepper --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chilli</masterLabel>
+        <translation><!-- Chilli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cinnamon stick</masterLabel>
+        <translation><!-- Cinnamon stick --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coffee</masterLabel>
+        <translation><!-- Coffee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Copra</masterLabel>
+        <translation><!-- Copra --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coriander</masterLabel>
+        <translation><!-- Coriander --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cotton</masterLabel>
+        <translation><!-- Cotton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cucumber</masterLabel>
+        <translation><!-- Cucumber --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>De-Husked coconut</masterLabel>
+        <translation><!-- De-Husked coconut --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dragon fruit</masterLabel>
+        <translation><!-- Dragon fruit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Elaichi</masterLabel>
+        <translation><!-- Elaichi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Garlic</masterLabel>
+        <translation><!-- Garlic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ginger</masterLabel>
+        <translation><!-- Ginger --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gram</masterLabel>
+        <translation><!-- Gram --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Groundnut</masterLabel>
+        <translation><!-- Groundnut --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Groundnut (Peanut)</masterLabel>
+        <translation><!-- Groundnut (Peanut) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Guava</masterLabel>
+        <translation><!-- Guava --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jalbella</masterLabel>
+        <translation><!-- Jalbella --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jowar</masterLabel>
+        <translation><!-- Jowar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jujube</masterLabel>
+        <translation><!-- Jujube --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jute</masterLabel>
+        <translation><!-- Jute --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lemon</masterLabel>
+        <translation><!-- Lemon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Litchi</masterLabel>
+        <translation><!-- Litchi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maize</masterLabel>
+        <translation><!-- Maize --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mango</masterLabel>
+        <translation><!-- Mango --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marigold</masterLabel>
+        <translation><!-- Marigold --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Masur</masterLabel>
+        <translation><!-- Masur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Moong</masterLabel>
+        <translation><!-- Moong --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Muskmelon</masterLabel>
+        <translation><!-- Muskmelon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Niger seed</masterLabel>
+        <translation><!-- Niger seed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nut</masterLabel>
+        <translation><!-- Nut --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oat</masterLabel>
+        <translation><!-- Oat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Onion</masterLabel>
+        <translation><!-- Onion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Orange</masterLabel>
+        <translation><!-- Orange --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Orchid</masterLabel>
+        <translation><!-- Orchid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Paddy</masterLabel>
+        <translation><!-- Paddy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Papaya</masterLabel>
+        <translation><!-- Papaya --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pea</masterLabel>
+        <translation><!-- Pea --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pineapple</masterLabel>
+        <translation><!-- Pineapple --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pulses</masterLabel>
+        <translation><!-- Pulses --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pumpkin</masterLabel>
+        <translation><!-- Pumpkin --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ragi</masterLabel>
+        <translation><!-- Ragi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rapeseed &amp; Mustard</masterLabel>
+        <translation><!-- Rapeseed &amp; Mustard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rubber</masterLabel>
+        <translation><!-- Rubber --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sesame</masterLabel>
+        <translation><!-- Sesame --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Soyabean</masterLabel>
+        <translation><!-- Soyabean --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Strawberry</masterLabel>
+        <translation><!-- Strawberry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sugarcane</masterLabel>
+        <translation><!-- Sugarcane --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sunflower</masterLabel>
+        <translation><!-- Sunflower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sunflower Seed</masterLabel>
+        <translation><!-- Sunflower Seed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tea</masterLabel>
+        <translation><!-- Tea --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tomato</masterLabel>
+        <translation><!-- Tomato --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Toria</masterLabel>
+        <translation><!-- Toria --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tube Rose</masterLabel>
+        <translation><!-- Tube Rose --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tur (Arhar)</masterLabel>
+        <translation><!-- Tur (Arhar) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Turmeric</masterLabel>
+        <translation><!-- Turmeric --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Urad</masterLabel>
+        <translation><!-- Urad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Watermelon</masterLabel>
+        <translation><!-- Watermelon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wheat</masterLabel>
+        <translation><!-- Wheat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>others</masterLabel>
+        <translation><!-- others --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

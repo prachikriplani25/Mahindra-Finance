@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Stage --></label>
+    <name>Stage__c</name>
+    <picklistValues>
+        <masterLabel>Cancelled</masterLabel>
+        <translation><!-- Cancelled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disbursement</masterLabel>
+        <translation><!-- Disbursement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Assesment</masterLabel>
+        <translation><!-- Income Assesment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Verification</masterLabel>
+        <translation><!-- Income Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KYC</masterLabel>
+        <translation><!-- KYC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Login</masterLabel>
+        <translation><!-- Login --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Sanction</masterLabel>
+        <translation><!-- Post Sanction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quick Data entry 1</masterLabel>
+        <translation><!-- Quick Data entry 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rejected</masterLabel>
+        <translation><!-- Rejected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanction 1</masterLabel>
+        <translation><!-- Sanction 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanction 2</masterLabel>
+        <translation><!-- Sanction 2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanction 3</masterLabel>
+        <translation><!-- Sanction 3 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Underwriting</masterLabel>
+        <translation><!-- Underwriting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Withdrawn</masterLabel>
+        <translation><!-- Withdrawn --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

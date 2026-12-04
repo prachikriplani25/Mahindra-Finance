@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Deviated Reason --></label>
+    <name>Deviated_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Document Not Available</masterLabel>
+        <translation><!-- Document Not Available --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Document to be shared</masterLabel>
+        <translation><!-- Document to be shared --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pending at the origin</masterLabel>
+        <translation><!-- Pending at the origin --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

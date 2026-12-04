@@ -1,0 +1,29 @@
+/* table row alignment */
+.table-row {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+/* Left column (label) */
+.table-label {
+  display: table-cell;
+  width: 32%;
+  color: #444444;
+  font-weight: 700;
+  vertical-align: top;
+  padding-right: 8px;
+  padding-left: 4px;
+  white-space: normal;
+  font-size: 12px;
+}
+
+/* Right column (value) */
+.table-value {
+  display: table-cell;
+  width: 65%;
+  vertical-align: top;
+  word-break: break-word;
+  white-space: normal;
+  font-size: 14px;
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- CPC Send Back Remarks --></label>
+    <name>CPC_Send_Back_Remarks__c</name>
+</CustomFieldTranslation>

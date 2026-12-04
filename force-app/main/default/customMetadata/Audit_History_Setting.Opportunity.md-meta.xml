@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Opportunity</label>
+    <protected>false</protected>
+    <values>
+        <field>Field_List__c</field>
+        <value xsi:type="xsd:string">locked,unlocked,StageName,Sub_Stage__c,LMS_Integration_Status__c,Created,CPC_Dedupe_Tasks_Status__c,CPC_Post_Sanction_Task_Status__c,CPC_Disbursement_Task_Status__c,CPC_Pre_DO_Verification_Task_Status__c,CPC_TVR_Task_Status__c,Is_PostSanction_Resubmitted__c,Is_PreDO_Resubmitted__c,LMS_Integration_Status__c</value>
+    </values>
+    <values>
+        <field>Filter_Condition__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Identifier__c</field>
+        <value xsi:type="xsd:string">Name</value>
+    </values>
+    <values>
+        <field>Relationship_Field__c</field>
+        <value xsi:nil="true"/>
+    </values>
+</CustomMetadata>

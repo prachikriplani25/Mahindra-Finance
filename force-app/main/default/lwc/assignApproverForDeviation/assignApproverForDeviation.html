@@ -1,0 +1,91 @@
+<template>
+   <lightning-quick-action-panel >
+   
+      <template if:true={showSpinner}>
+         <div class="slds-is-initial">
+            <lightning-spinner variant="brand" alternative-text="Loading"></lightning-spinner>
+         </div>
+      </template>
+
+ 
+<br/>
+
+      
+   <br/>
+   <template if:true={boolDelegation}>
+      
+      <div style="float:left;    margin-bottom: 12px;">
+         <h2><b>Delegation Approval List for {strDelegationForName}</b></h2>
+      </div>
+     
+               <template if:true={boolShowAmount}>
+               <th scope="col">
+                  <div class="" title="User Name">{label.APPROVED_AMOUNT_HEADER}</div>
+               </th>
+               <th scope="col">
+                  <div class="" title="User Name">{label.REQUESTED_AIR_HEADER}</div>
+               </th>
+            </template>
+            </tr>
+         </thead>
+         
+            <tbody>
+               <template for:each={lstUserDelegation} for:item="objUser">
+                  <tr key={objUser.strId}  class="bcifDetailsRow">
+                     <td data-label={label.CONFIRM_BUTTON}>
+                        <div class="slds-truncate cls1" title={label.CONFIRM_BUTTON}>
+                           <lightning-button variant="brand-outline" label={label.CONFIRM_BUTTON} value={objUser.strId} title="Confirm"   onclick={handleButtonSelect} data-id={objUser.strId} >
+                           </lightning-button>
+                        </div>
+                     </td>
+                     <td data-label="SYS Name">
+                        <div class="slds-truncate" title="User Name">
+                           <div class="slds-truncate" title="User Name">{objUser.strName}</div>
+                        </div>
+                        
+                     </td>
+                     <td data-label="SYS Name">
+                     
+                        <div class="slds-truncate" title="User Level">
+                        <div class="slds-truncate" title="User Level">{objUser.strUserlevel}</div>
+                     </div>
+                     </td>
+                     <template if:true={boolShowAmount}>
+                     <td data-label="SYS Name">
+                     
+                        <div class="slds-truncate" title="Approved Amount">
+                        <div class="slds-truncate" title="Approved Amount">{objUser.strAmount}</div>
+                     </div>
+                     </td>
+                     <td data-label="SYS Name">
+                     
+                        <div class="slds-truncate" title="Requested AIR">
+                        <div class="slds-truncate" title="Requested AIR">{objUser.requestedAIR}</div>
+                     </div>
+                     </td>
+                     </template>
+                  </tr>
+               </template>
+            </tbody>
+         
+         
+      </table>
+
+      <div slot="footer">
+      <lightning-button variant="neutral" label="Back" onclick={onClickOfBack} >
+      </lightning-button>
+   </div>
+   </template>
+   <br/>
+      <template if:true={showError}>
+         <div style="text-align: center;margin-left:150px;">
+            <article class="slds-box slds-size_2-of-3 slds-timeline__item_details slds-theme_shade slds-m-top_x-small slds-m-horizontal_xx-small slds-p-around_medium headercls1" aria-hidden="false">
+               <div>
+                  <p style="font-weight: bold;">{errorMsgForUI}</p>
+               </div>
+            </article>
+         </div>
+      </template>
+    
+   </lightning-quick-action-panel>
+</template>

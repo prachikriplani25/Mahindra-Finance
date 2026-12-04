@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Max Loan AMT In PL Live Loan 12 MT --></label>
+    <name>Max_Loan_AMT_In_PL_Live_Loan_12_MT__c</name>
+</CustomFieldTranslation>

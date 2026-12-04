@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Note :- Do not Enter data if field set is from parent Object itself --></help>
+    <label><!-- Child Object Api Name --></label>
+    <name>Child_Object_Api_Name__c</name>
+</CustomFieldTranslation>

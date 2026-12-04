@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_OneApp</fullName>
+    <active>true</active>
+    <description>This record type is created for FCU One App</description>
+    <label>FCU OneApp</label>
+    <picklistValues>
+        <picklist>Address_Proof_Type__c</picklist>
+        <values>
+            <fullName>Aadhar Card</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Authorised Letter %28Sarpanch%2FBlock%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Company Registration Certificate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Driving Licence</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gas Bill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Letter of Allotment from Corp or Gover Body</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Letter of Allotment from Corporate or Government</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NREGA Job Card</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nationalized%2FPost office Bank statement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Passport Copy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Passport Number</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Piped Gas Bill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post office Bank statement with customer photo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Postpaid Mobile %2F Landline Bill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Property Tax Receipt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rent Agreement %28Notarised %2F Registered%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residence%2FOffice Electricity Bill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Title Deed %2F Purchase agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voter ID Card</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Bill</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Address_Type__c</picklist>
+        <values>
+            <fullName>Communication Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Current</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KYC Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Office Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Permanent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Permanent Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Principal Place of Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Registered Office Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Work</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CPV_Required__c</picklist>
+        <values>
+            <fullName>Mandatory</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Required</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Optional</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CPV__c</picklist>
+        <values>
+            <fullName>Negative</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Positive</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Communication_Address__c</picklist>
+        <values>
+            <fullName>Business Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Communication Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KYC Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Office Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Permanent Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Owned_by__c</picklist>
+        <values>
+            <fullName>Father</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mother</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Self</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spouse</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Ownership__c</picklist>
+        <values>
+            <fullName>Family Owned</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Own House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PARENTAL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RENTED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relatives or Friends</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SELF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Residence_Type__c</picklist>
+        <values>
+            <fullName>BANGALOW%2FROW HOUSE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bungalow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chawl</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HUTMENT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>INDEPENDENT HOUSE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MULTITENENT HOUSE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PART - INDEP HOUSE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Row House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TEMP SHED</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Residential_Status__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>RESIDENT AND ORDINARILY RESIDENT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RESIDENT BUT NOT ORDINARILY RESIDENT</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

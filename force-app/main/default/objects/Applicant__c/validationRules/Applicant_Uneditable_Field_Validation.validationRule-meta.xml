@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Applicant_Uneditable_Field_Validation</fullName>
+    <active>true</active>
+    <description>validations for required fields to make them uneditable</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c), Not(OR($Profile.Name = &apos;Salesforce API Only System Integrations&apos;,$Profile.Name = &apos;FCU OneApp Salesforce API&apos;)),
+OR(
+AND( ISCHANGED( Title__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( First_Name__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( Last_Name__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( Constitution__c ) == TRUE, ISNEW() == FALSE) ,
+AND( ISCHANGED( Marital_Status__c )== TRUE , ISNEW() == FALSE),
+AND( ISCHANGED( Category__c )== TRUE , ISNEW() == FALSE),
+AND( ISCHANGED( Applicant_Type__c )== TRUE , ISNEW() == FALSE),
+AND(
+OR($Profile.Name = &apos;CPC User&apos;,$Profile.Name = &apos;Sales&apos;, $Profile.Name = &apos;Quality Control User&apos;),
+OR(
+AND( ISCHANGED( Mode_of_Consent__c  ) == TRUE, ISNEW() == FALSE),
+AND( ISCHANGED( Consent_Language_Preference__c  ) == TRUE, ISNEW() == FALSE),
+AND( ISCHANGED( Mobile_Number__c   ) == TRUE, ISNEW() == FALSE)
+)
+)
+)
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-41 : These Fields are uneditable Title/Salutation,First Name,Last Name,Constitution,Marital Status,Category,Applicant Type 
+These fields are uneditable for CPC User and Sales - Mode Of Consent, Mobile Number and Consent Language Preference</errorMessage>
+</ValidationRule>

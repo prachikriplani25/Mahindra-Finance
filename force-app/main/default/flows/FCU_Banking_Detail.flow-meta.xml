@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <interviewLabel>FCU Banking Detail {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FCU Banking Detail</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Bank_Branch_Master</name>
+        <label>Get Bank Branch Master</label>
+        <locationX>176</locationX>
+        <locationY>287</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Update_Banking_Detail</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Branch_Name__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Oneapp Default Bank branch</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Bank_Branch_Master__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Banking_Detail</name>
+        <label>Update Banking Detail</label>
+        <locationX>176</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>Account_Holders_Name__c</field>
+            <value>
+                <stringValue>NO INFO FROM BE</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Account_Number__c</field>
+            <value>
+                <stringValue>111111111111</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Bank_Branch_Master__c</field>
+            <value>
+                <elementReference>Get_Bank_Branch_Master.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Bank_Name__c</field>
+            <value>
+                <stringValue>NO INFO FROM BE</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Bank_details_for__c</field>
+            <value>
+                <stringValue>Borrower</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>IFSC_Code__c</field>
+            <value>
+                <stringValue>XYZ00000</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Bank_Branch_Master</targetReference>
+        </connector>
+        <filterFormula>{!$Record.RecordType.DeveloperName} = &apos;FCU_Banking_Detail&apos;</filterFormula>
+        <object>Banking_Detail__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

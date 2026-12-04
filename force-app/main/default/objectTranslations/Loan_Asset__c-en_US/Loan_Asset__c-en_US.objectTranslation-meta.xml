@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Loan Asset</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Loan Assets</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Asset Details --></label>
+        <name>Asset_Details</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Disbursement Banking Fields --></label>
+        <name>Disbursement_Banking_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Disbursement Fields --></label>
+        <name>Disbursement_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Loan Asset Send Back fields --></label>
+        <name>Loan_Asset_Send_Back_fields</name>
+    </fieldSets>
+    <layouts>
+        <layout>CPC Loan Asset Layout</layout>
+        <sections>
+            <label><!-- Asset Details --></label>
+            <section>Asset Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FCU Loan Asset Layout</layout>
+        <sections>
+            <label><!-- AI Details --></label>
+            <section>AI Details</section>
+        </sections>
+        <sections>
+            <label><!-- CV Specific Fields --></label>
+            <section>CV Specific Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Loan Asset Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- This record type is created for FCU One App --></description>
+        <label><!-- FCU Loan Asset --></label>
+        <name>FCU_Loan_Asset</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is used for udaan application --></description>
+        <label><!-- Loan Asset --></label>
+        <name>V_Loan_Asset</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-02 : For BLM vertical only ex-showroom funding is allowed --></errorMessage>
+        <name>Add_on_Asset_Req_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-01 : Loan Asset Cost should be greater than 0 --></errorMessage>
+        <name>Asset_Cost_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: Loan Asset Name, Variant, Asset Cost(ex Showroom) and Loan Application fields are not allowed to be edited. --></errorMessage>
+        <name>FCU_Loan_Asset_Fields_Changes</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage>
+            <!-- You can not edit Registration No. until Asset Delivered is marked as &apos;Yes&apos;/
+You can not edit Tractor Registered until Tractor ownership is marked as &apos;Yes&apos; -->
+        </errorMessage>
+        <name>FES_Conditional_Edit</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The following fields are required: Asset Delivered, Subsidy Approved, Subsidy Eligible Amount, Subsidy Scheme Name, Add on Asset Requirement, Tractor ownership --></errorMessage>
+        <name>FES_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-3 : These Fields are uneditable Loan Asset Name, Loan Application, Variant, Asset Cost --></errorMessage>
+        <name>Loan_Asset_Uneditable_Fields_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This case has been sent back by RCU, please stop processing of this application --></errorMessage>
+        <name>Prevent_CPC_Activity_on_FCU_SendBack</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- LA-ERR-04 : Send Back and CPC Remarks Fields can only be edited in Post-Sanction Stage. --></errorMessage>
+        <name>Restrict_User_to_Edit_PostSanction_field</name>
+    </validationRules>
+</CustomObjectTranslation>

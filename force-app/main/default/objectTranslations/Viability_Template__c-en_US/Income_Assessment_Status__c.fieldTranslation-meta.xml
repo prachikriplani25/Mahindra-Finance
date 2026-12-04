@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Income Assessment Status --></label>
+    <name>Income_Assessment_Status__c</name>
+    <picklistValues>
+        <masterLabel>Customer Action Pending</masterLabel>
+        <translation><!-- Customer Action Pending --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Assessment Done</masterLabel>
+        <translation><!-- Income Assessment Done --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

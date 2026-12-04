@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Application__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Loan for Sendback Remarks applies</description>
+    <label>Loan Application</label>
+    <referenceTo>Opportunity</referenceTo>
+    <relationshipLabel>CPC Sendback Remarks Stagings</relationshipLabel>
+    <relationshipName>CPC_Sendback_Remarks_Stagings</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Minimum Tenor --></label>
+    <name>Minimum_Tenor__c</name>
+    <picklistValues>
+        <masterLabel>12 months</masterLabel>
+        <translation><!-- 12 months --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,49 @@
+<template>
+    <lightning-card>
+        <div if:true={spinnerFlag} class="slds-theme_default" style="position:relative;">
+            <lightning-spinner alternative-text="Loading" size="xx-medium" variant="base"></lightning-spinner>
+        </div>
+        <div if:true={successBlock} class="slds-m-around_small">
+            <lightning-card>
+                <div if:true={_newPage} slot="title">
+                    Audit History: <a href={_newPageParams.url}> {_newPageParams.objectName}</a>
+                </div>
+                <div style="padding: 10px 5px; width: 50%;">
+                    <template if:true={renderFilter}>
+                        <lightning-layout horizontal-align="space" vertical-align="center">
+                            <lightning-layout-item size="6" class="slds-p-horizontal_small">
+                                <lightning-combobox name="DocumentFilter" label="Document Filter"
+                                    value={selectedDocument} placeholder="Select Filter" options={documentFilterOptions}
+                                    onchange={handleDocumentFilterChange}>
+                                </lightning-combobox>
+                            </lightning-layout-item>
+                            <lightning-layout-item size="6" class="slds-p-horizontal_small">
+                                <lightning-combobox name="ApplicantFilter" label="Applicant Filter"
+                                    value={selectedApplicant} placeholder="Select Filter"
+                                    options={applicantFilterOptions} onchange={handleApplicantFilterChange}>
+                                </lightning-combobox>
+                            </lightning-layout-item>
+                        </lightning-layout>
+                    </template>
+                </div>
+                <div>
+                    <lightning-datatable key-field="id" data={recordsToDisplay} show-row-number-column row-number-offset
+                        hide-checkbox-column columns={baseColumns}>
+                    </lightning-datatable>
+                </div>
+                <div if:false={_newPage} slot="footer" class="slds-card__footer">
+                    <a onclick={handleNavigation}> View All </a>
+                </div>
+            </lightning-card>
+        </div>
+        <!-- Pagination Component-->
+        <div if:true={showChildComponent} slot="footer" class="slds-var-m-vertical_medium">
+            <c-pagination-component record-per-page={recordPerPage} records={documentHistory}
+                onpagination={paginationHandler}></c-pagination-component>
+        </div>
+        <!-- Error block in case any error is thrown from Apex-->
+        <div if:true={errorBlock}>
+            <c-error-panel-component message={constantMessage} errors={error}></c-error-panel-component>
+        </div>
+    </lightning-card>
+</template>

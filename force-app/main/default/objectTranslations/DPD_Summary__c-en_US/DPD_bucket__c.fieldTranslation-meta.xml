@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- DPD bucket --></label>
+    <name>DPD_bucket__c</name>
+    <picklistValues>
+        <masterLabel>1-30 days</masterLabel>
+        <translation><!-- 1-30 days --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>31-60 days</masterLabel>
+        <translation><!-- 31-60 days --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>61-90 days</masterLabel>
+        <translation><!-- 61-90 days --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>&gt;90 days</masterLabel>
+        <translation><!-- &gt;90 days --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

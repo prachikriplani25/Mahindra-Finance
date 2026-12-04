@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Documents QC Send Back --></label>
+    <name>Documents_QC_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>Additional Address Proof</masterLabel>
+        <translation><!-- Additional Address Proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Additional Income Proof</masterLabel>
+        <translation><!-- Additional Income Proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Affidavit</masterLabel>
+        <translation><!-- Affidavit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset ownership proof</masterLabel>
+        <translation><!-- Asset ownership proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Attachment Letter</masterLabel>
+        <translation><!-- Attachment Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank Statement1</masterLabel>
+        <translation><!-- Bank Statement1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank Statement2</masterLabel>
+        <translation><!-- Bank Statement2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bureau Report</masterLabel>
+        <translation><!-- Bureau Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAM</masterLabel>
+        <translation><!-- CAM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DOB Proof</masterLabel>
+        <translation><!-- DOB Proof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dealer Quotation / Proforma Invoice</masterLabel>
+        <translation><!-- Dealer Quotation / Proforma Invoice --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Driving License</masterLabel>
+        <translation><!-- Driving License --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FORM 60</masterLabel>
+        <translation><!-- FORM 60 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FORM 97</masterLabel>
+        <translation><!-- FORM 97 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fitness</masterLabel>
+        <translation><!-- Fitness --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fleet list</masterLabel>
+        <translation><!-- Fleet list --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Form 6B</masterLabel>
+        <translation><!-- Form 6B --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ITR/Salary Slip/Salary Certificate/Form 16</masterLabel>
+        <translation><!-- ITR/Salary Slip/Salary Certificate/Form 16 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Proof - Balance Sheet</masterLabel>
+        <translation><!-- Income Proof - Balance Sheet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Proof - Fleet Document</masterLabel>
+        <translation><!-- Income Proof - Fleet Document --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Proof - Profit and Loss Statement</masterLabel>
+        <translation><!-- Income Proof - Profit and Loss Statement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Proof-Form 16</masterLabel>
+        <translation><!-- Income Proof-Form 16 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Proof-ITR</masterLabel>
+        <translation><!-- Income Proof-ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Proof-Salary Certificate</masterLabel>
+        <translation><!-- Income Proof-Salary Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Proof-Salary slip</masterLabel>
+        <translation><!-- Income Proof-Salary slip --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Invoice copy</masterLabel>
+        <translation><!-- Invoice copy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Land Document</masterLabel>
+        <translation><!-- Land Document --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Latest Year ITR</masterLabel>
+        <translation><!-- Latest Year ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NOC</masterLabel>
+        <translation><!-- NOC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Name &amp; Address Undertaking</masterLabel>
+        <translation><!-- Name &amp; Address Undertaking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Resident - First Page</masterLabel>
+        <translation><!-- Non-Resident - First Page --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Resident - Last Page</masterLabel>
+        <translation><!-- Non-Resident - Last Page --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Resident - Latest Stamped</masterLabel>
+        <translation><!-- Non-Resident - Latest Stamped --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Old RC Copy</masterLabel>
+        <translation><!-- Old RC Copy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PAN</masterLabel>
+        <translation><!-- PAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POA</masterLabel>
+        <translation><!-- POA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POB</masterLabel>
+        <translation><!-- POB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POI</masterLabel>
+        <translation><!-- POI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSL Documents</masterLabel>
+        <translation><!-- PSL Documents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Permit</masterLabel>
+        <translation><!-- Permit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Photo</masterLabel>
+        <translation><!-- Photo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Physical consent</masterLabel>
+        <translation><!-- Physical consent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Previous Years ITR</masterLabel>
+        <translation><!-- Previous Years ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RC</masterLabel>
+        <translation><!-- RC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOA</masterLabel>
+        <translation><!-- SOA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shop &amp; Establishment License</masterLabel>
+        <translation><!-- Shop &amp; Establishment License --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subvention/ Credit Days Confirmation mail</masterLabel>
+        <translation><!-- Subvention/ Credit Days Confirmation mail --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TAX</masterLabel>
+        <translation><!-- TAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UBO Declaration</masterLabel>
+        <translation><!-- UBO Declaration --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Udyam Registration certificate</masterLabel>
+        <translation><!-- Udyam Registration certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Valuation Report</masterLabel>
+        <translation><!-- Valuation Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>mParivahan/ Vahan Report/Chassis Decoder List</masterLabel>
+        <translation><!-- mParivahan/ Vahan Report/Chassis Decoder List --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

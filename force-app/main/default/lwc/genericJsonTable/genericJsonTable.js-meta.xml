@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>61.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Generic JSON Table</masterLabel>
+    <targets>
+        <target>lightning__AppPage</target>
+        <target>lightning__HomePage</target>
+        <target>lightning__RecordPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__AppPage,lightning__HomePage,lightning__RecordPage">
+            <property name="title" type="String" label="Card Title"/>
+            <property name="mappingApiName" type="String" label="Mapping API Name" required="true"/>
+            <property name="jsonString" type="String" label="JSON String"/>
+            <property name="useApplicantPoc" type="Boolean" label="Use Applicant POC Apex Source"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

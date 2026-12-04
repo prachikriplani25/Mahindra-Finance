@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sales_UW_TAT_In_Mins_BH__c</fullName>
+    <description>Roll up of Sales underwriter tat considering business Hours</description>
+    <label>Sales UW TAT In Mins BH</label>
+    <summarizedField>Loan_Approval_Comments__c.Total_Time_Spent_In_Mins_BH__c</summarizedField>
+    <summaryFilterItems>
+        <field>Loan_Approval_Comments__c.From_User_Level__c</field>
+        <operation>contains</operation>
+        <value>L1, L2, L3, L4, L5, L0, L6, L7, L8</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Loan_Approval_Comments__c.Approval__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>SendFOSNotificationOnSendBack</name>
+        <label>SendFOSNotificationOnSendBack</label>
+        <locationX>314</locationX>
+        <locationY>1166</locationY>
+        <actionName>FOSNotificationOnDedupeSentBack</actionName>
+        <actionType>apex</actionType>
+        <connector>
+            <targetReference>END_ELEMENT_5</targetReference>
+        </connector>
+        <dataTypeMappings>
+            <typeName>T__newRecord</typeName>
+            <typeValue>Opportunity</typeValue>
+        </dataTypeMappings>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>newRecord</name>
+            <value>
+                <elementReference>loanApplicationRecord</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>FOSNotificationOnDedupeSentBack</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_Create_Dedupe_Case</name>
+        <label>Assign Create Dedupe Case</label>
+        <locationX>336</locationX>
+        <locationY>566</locationY>
+        <assignmentItems>
+            <assignToReference>createDedupeCase</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Iterate_Over_Applicant_Records</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_Applicant_list_is_Not_Null</name>
+        <label>Check Applicant list is Not Null</label>
+        <locationX>545</locationX>
+        <locationY>242</locationY>
+        <defaultConnector>
+            <targetReference>END_ELEMENT_6</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Applicant_list_Not_Null</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Applicant_Records</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Iterate_Over_Applicant_Records</targetReference>
+            </connector>
+            <label>Applicant list Not Null</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Applicant_Posidex_Output</name>
+        <label>Check Applicant Posidex Output</label>
+        <locationX>468</locationX>
+        <locationY>458</locationY>
+        <defaultConnector>
+            <targetReference>Iterate_Over_Applicant_Records</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Probable_Match_Exists</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>isProbableMatch</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Create_Dedupe_Case</targetReference>
+            </connector>
+            <label>Probable Match Exists</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Create_Dedupe_Case</name>
+        <label>Check Create Dedupe Case</label>
+        <locationX>248</locationX>
+        <locationY>842</locationY>
+        <defaultConnector>
+            <targetReference>Check_Dedupe_Case_Sent_Back</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Create_Dedupe_Case</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>createDedupeCase</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_CPC_Executives_Queue_Record</targetReference>
+            </connector>
+            <label>Create Dedupe Case</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Dedupe_Case_Sent_Back</name>
+        <label>Check Dedupe Case Sent Back</label>
+        <locationX>446</locationX>
+        <locationY>950</locationY>
+        <defaultConnector>
+            <targetReference>END_ELEMENT_7</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Dedupe_Case_Sent_Back</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>loanApplicationRecord.CPC_Dedupe_Tasks_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Send Back</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_CPC_Dedupe_Tasks_Status_to_Blank</targetReference>
+            </connector>
+            <label>Dedupe Case Sent Back</label>
+        </rules>
+    </decisions>
+    <description>To Create Dedupe cases for the Loan Application When Application Stage is Post Sanction
+
+In Past :
+To Create Dedupe Tasks for the Applicants When Application Stage is Post Sanction
+early the flow was use to create task for applicant its upgraded to Use for Case Creation
+Past Name :To Create Dedupe Cases for the Applicants</description>
+    <ends>
+        <name>END_ELEMENT_5</name>
+        <locationX>314</locationX>
+        <locationY>1274</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_6</name>
+        <locationX>842</locationX>
+        <locationY>350</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_7</name>
+        <locationX>578</locationX>
+        <locationY>1058</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_8</name>
+        <locationX>50</locationX>
+        <locationY>1382</locationY>
+    </ends>
+    <environments>Default</environments>
+    <formulas>
+        <description>Pre-DO stage uses Is_PreDO_Resubmitted__c, all other stages keep Is_PostSanction_Resubmitted__c</description>
+        <name>isCurrentStageResubmitted</name>
+        <dataType>Boolean</dataType>
+        <expression>IF(
+TEXT({!Iterate_Over_Applicant_Records.Loan__r.StageName}) = &apos;Pre-DO&apos;,
+{!Iterate_Over_Applicant_Records.Loan__r.Is_PreDO_Resubmitted__c},
+{!Iterate_Over_Applicant_Records.Loan__r.Is_PostSanction_Resubmitted__c}
+)</expression>
+    </formulas>
+    <formulas>
+        <name>isProbableMatch</name>
+        <dataType>Boolean</dataType>
+        <expression>AND
+(
+TEXT({!Iterate_Over_Applicant_Records.Posidex_Output__c}) = &apos;Probable Match&apos;, 
+OR( 
+{!Iterate_Over_Applicant_Records.Is_Dedupe_Rerun__c},
+ISBLANK(TEXT({!Iterate_Over_Applicant_Records.Loan__r.CPC_Dedupe_Tasks_Status__c})),
+AND(
+TEXT({!Iterate_Over_Applicant_Records.Loan__r.CPC_Dedupe_Tasks_Status__c}) = &apos;Send Back&apos;,
+{!isCurrentStageResubmitted}
+),
+AND(
+ISBLANK({!Iterate_Over_Applicant_Records.CIF_Number__c}),
+{!isCurrentStageResubmitted}
+)
+)
+)</expression>
+    </formulas>
+    <formulas>
+        <description>Subject for Case Creation</description>
+        <name>Subject</name>
+        <dataType>String</dataType>
+        <expression>{!loanApplicationRecord.Application_Id__c} &amp; &apos; - Dedupe&apos;</expression>
+    </formulas>
+    <interviewLabel>To Create Dedupe Tasks for the Applicants {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>To Create Dedupe Cases for the Loan Application</label>
+    <loops>
+        <name>Iterate_Over_Applicant_Records</name>
+        <label>Iterate Over Applicant Records</label>
+        <locationX>248</locationX>
+        <locationY>350</locationY>
+        <collectionReference>Get_Applicant_Records</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Check_Applicant_Posidex_Output</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Check_Create_Dedupe_Case</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <description>Create Case for Loan Application : UDBTEY-4571</description>
+        <name>Create_Case_Record</name>
+        <label>Create Case Record</label>
+        <locationX>50</locationX>
+        <locationY>1166</locationY>
+        <connector>
+            <targetReference>Update_CPC_Dedupe_Tasks_Status_On_Opportunity</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Is_Resubmitted__c</field>
+            <value>
+                <elementReference>isResubmitted</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Loan_Application__c</field>
+            <value>
+                <elementReference>loanApplicationRecord.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>Get_CPC_Executives_Queue_Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>RecordTypeId</field>
+            <value>
+                <elementReference>Get_Case_Record_Type.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>In Queue</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <elementReference>Subject</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Type</field>
+            <value>
+                <stringValue>Dedupe</stringValue>
+            </value>
+        </inputAssignments>
+        <object>Case</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordLookups>
+        <name>Get_Applicant_Records</name>
+        <label>Get Applicant Records</label>
+        <locationX>545</locationX>
+        <locationY>134</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_Applicant_list_is_Not_Null</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Loan__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>loanApplicationRecord.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>Applicant__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Case_Record_Type</name>
+        <label>Get Case Record Type</label>
+        <locationX>50</locationX>
+        <locationY>1058</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Create_Case_Record</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>SobjectType</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Case</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>CPC_Activity</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>RecordType</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>To get the CPC Executive queue record</description>
+        <name>Get_CPC_Executives_Queue_Record</name>
+        <label>Get CPC Executives Queue Record</label>
+        <locationX>50</locationX>
+        <locationY>950</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Case_Record_Type</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Type</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Queue</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>CPC_Executives</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Group</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <description>US 4571:
+Updating Opportunity&apos;s 	
+CPC Dedupe Tasks Status to open once case is created</description>
+        <name>Update_CPC_Dedupe_Tasks_Status_On_Opportunity</name>
+        <label>Update CPC Dedupe Tasks Status On Opportunity</label>
+        <locationX>50</locationX>
+        <locationY>1274</locationY>
+        <connector>
+            <targetReference>END_ELEMENT_8</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>loanApplicationRecord.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>CPC_Dedupe_Tasks_Status__c</field>
+            <value>
+                <stringValue>Open</stringValue>
+            </value>
+        </inputAssignments>
+        <object>Opportunity</object>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_CPC_Dedupe_Tasks_Status_to_Blank</name>
+        <label>Update CPC Dedupe Tasks Status to Blank</label>
+        <locationX>314</locationX>
+        <locationY>1058</locationY>
+        <connector>
+            <targetReference>SendFOSNotificationOnSendBack</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>loanApplicationRecord.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>CPC_Dedupe_Tasks_Status__c</field>
+        </inputAssignments>
+        <object>Opportunity</object>
+    </recordUpdates>
+    <start>
+        <locationX>419</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Applicant_Records</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>createDedupeCase</name>
+        <dataType>Boolean</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>isResubmitted</name>
+        <dataType>Boolean</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>loanApplicationRecord</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Opportunity</objectType>
+    </variables>
+</Flow>

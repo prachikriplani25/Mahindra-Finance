@@ -1,0 +1,131 @@
+{
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "bc94a908-a51f-4988-92da-9b0828bfe23c",
+  "label" : "Document Checklist Detail",
+  "regions" : [ {
+    "id" : "1ede853a-963e-4d32-817e-cf0e5ba040b2",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "81b32703-e90e-4ba6-98e7-8b15c9cb8f7d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "881ac6ec-f0fe-40b4-a582-26b28adbd243",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "927a9beb-b29b-4e59-819f-64454c347737",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Details"
+          }, {
+            "UUID" : "5f1a5940-afe2-4251-8c92-6225052b1ebf",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "RELATED"
+          }, {
+            "UUID" : "33546919-d7f8-4331-a6aa-e64fc9be974e",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "3",
+            "tabName" : "Verification Response"
+          } ],
+          "useOverflowMenu" : true
+        }
+      },
+      "componentName" : "forceCommunity:tabLayout",
+      "id" : "881ac6ec-f0fe-40b4-a582-26b28adbd243",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "b53db309-30f9-4e69-90a4-dc88982c483b",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "927a9beb-b29b-4e59-819f-64454c347737",
+        "regionLabel" : "Details",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}",
+            "width" : "MEDIUM"
+          },
+          "componentName" : "forceCommunity:relatedRecords",
+          "id" : "eacc6278-b60f-4ef7-a4c8-25cfcb2ee2a1",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "5f1a5940-afe2-4251-8c92-6225052b1ebf",
+        "regionLabel" : "RELATED",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:docChecklistResponseViewer",
+          "id" : "302c98da-254a-411c-8eb6-beaf10503a35",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "33546919-d7f8-4331-a6aa-e64fc9be974e",
+        "regionLabel" : "Verification Response",
+        "regionName" : "3",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6b597907-fe21-4ac2-9e34-f6f577c4e2bc",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "54d688d4-3c31-4e20-b0fd-175de7cd7e6c",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "2786bd6c-8621-4b56-9d42-acb0d2f2f8c6",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "cbcdf6e3-f50d-4fdd-9782-8079c98e7594",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-a0S"
+}

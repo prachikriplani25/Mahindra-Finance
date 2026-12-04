@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Documents_SendBack__c</fullName>
+    <description>This field is created as part of UDBTEY-2612. This field will hold Loan Application Related Document which CPC will verify and may send back</description>
+    <label>Documents Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>Physical consent</fullName>
+                <default>false</default>
+                <label>Physical consent</label>
+            </value>
+            <value>
+                <fullName>POI</fullName>
+                <default>false</default>
+                <label>POI</label>
+            </value>
+            <value>
+                <fullName>POA</fullName>
+                <default>false</default>
+                <label>POA</label>
+            </value>
+            <value>
+                <fullName>Photo</fullName>
+                <default>false</default>
+                <label>Photo</label>
+            </value>
+            <value>
+                <fullName>PAN</fullName>
+                <default>false</default>
+                <label>PAN</label>
+            </value>
+            <value>
+                <fullName>FORM 60</fullName>
+                <default>false</default>
+                <label>FORM 60</label>
+            </value>
+            <value>
+                <fullName>Additional Address Proof</fullName>
+                <default>false</default>
+                <label>Additional Address Proof</label>
+            </value>
+            <value>
+                <fullName>DOB Proof</fullName>
+                <default>false</default>
+                <label>DOB Proof</label>
+            </value>
+            <value>
+                <fullName>Name &amp; Address Undertaking</fullName>
+                <default>false</default>
+                <label>Name &amp; Address Undertaking</label>
+            </value>
+            <value>
+                <fullName>Income Proof-ITR</fullName>
+                <default>false</default>
+                <label>Income Proof-ITR</label>
+            </value>
+            <value>
+                <fullName>Income Proof-Salary slip</fullName>
+                <default>false</default>
+                <label>Income Proof-Salary slip</label>
+            </value>
+            <value>
+                <fullName>Income Proof - Balance Sheet</fullName>
+                <default>false</default>
+                <label>Income Proof - Balance Sheet</label>
+            </value>
+            <value>
+                <fullName>Income Proof - Profit and Loss Statement</fullName>
+                <default>false</default>
+                <label>Income Proof - Profit and Loss Statement</label>
+            </value>
+            <value>
+                <fullName>Income Proof - Fleet Document</fullName>
+                <default>false</default>
+                <label>Income Proof - Fleet Document</label>
+            </value>
+            <value>
+                <fullName>Income Proof-Salary Certificate</fullName>
+                <default>false</default>
+                <label>Income Proof-Salary Certificate</label>
+            </value>
+            <value>
+                <fullName>Income Proof-Form 16</fullName>
+                <default>false</default>
+                <label>Income Proof-Form 16</label>
+            </value>
+            <value>
+                <fullName>Additional Income Proof</fullName>
+                <default>false</default>
+                <label>Additional Income Proof</label>
+            </value>
+            <value>
+                <fullName>Land Document</fullName>
+                <default>false</default>
+                <label>Land Document</label>
+            </value>
+            <value>
+                <fullName>Shop &amp; Establishment License</fullName>
+                <default>false</default>
+                <label>Shop &amp; Establishment License</label>
+            </value>
+            <value>
+                <fullName>Driving License</fullName>
+                <default>false</default>
+                <label>Driving License</label>
+            </value>
+            <value>
+                <fullName>Old RC Copy</fullName>
+                <default>false</default>
+                <label>Old RC Copy</label>
+            </value>
+            <value>
+                <fullName>Attachment Letter</fullName>
+                <default>false</default>
+                <label>Attachment Letter</label>
+            </value>
+            <value>
+                <fullName>PSL Documents</fullName>
+                <default>false</default>
+                <label>PSL Documents</label>
+            </value>
+            <value>
+                <fullName>Bank Statement1</fullName>
+                <default>false</default>
+                <label>Bank Statement1</label>
+            </value>
+            <value>
+                <fullName>Bank Statement2</fullName>
+                <default>false</default>
+                <label>Bank Statement2</label>
+            </value>
+            <value>
+                <fullName>Bureau Report</fullName>
+                <default>false</default>
+                <label>Bureau Report</label>
+            </value>
+            <value>
+                <fullName>Non-Resident - First Page</fullName>
+                <default>false</default>
+                <label>Non-Resident - First Page</label>
+            </value>
+            <value>
+                <fullName>Non-Resident - Last Page</fullName>
+                <default>false</default>
+                <label>Non-Resident - Last Page</label>
+            </value>
+            <value>
+                <fullName>Non-Resident - Latest Stamped</fullName>
+                <default>false</default>
+                <label>Non-Resident - Latest Stamped</label>
+            </value>
+            <value>
+                <fullName>ITR/Salary Slip/Salary Certificate/Form 16</fullName>
+                <default>false</default>
+                <label>ITR/Salary Slip/Salary Certificate/Form 16</label>
+            </value>
+            <value>
+                <fullName>Latest Year ITR</fullName>
+                <default>false</default>
+                <label>Latest Year ITR</label>
+            </value>
+            <value>
+                <fullName>Previous Years ITR</fullName>
+                <default>false</default>
+                <label>Previous Years ITR</label>
+            </value>
+            <value>
+                <fullName>Udyam Registration certificate</fullName>
+                <default>false</default>
+                <label>Udyam Registration certificate</label>
+            </value>
+            <value>
+                <fullName>Fleet list</fullName>
+                <default>false</default>
+                <label>Fleet list</label>
+            </value>
+            <value>
+                <fullName>Invoice copy</fullName>
+                <default>false</default>
+                <label>Invoice copy</label>
+            </value>
+            <value>
+                <fullName>Dealer Quotation / Proforma Invoice</fullName>
+                <default>false</default>
+                <label>Dealer Quotation / Proforma Invoice</label>
+            </value>
+            <value>
+                <fullName>Asset ownership proof</fullName>
+                <default>false</default>
+                <label>Asset ownership proof</label>
+            </value>
+            <value>
+                <fullName>CAM</fullName>
+                <default>false</default>
+                <label>CAM</label>
+            </value>
+            <value>
+                <fullName>Subvention/ Credit Days Confirmation mail</fullName>
+                <default>false</default>
+                <label>Subvention/ Credit Days Confirmation mail</label>
+            </value>
+            <value>
+                <fullName>UBO Declaration</fullName>
+                <default>false</default>
+                <label>UBO Declaration</label>
+            </value>
+            <value>
+                <fullName>RC</fullName>
+                <default>false</default>
+                <label>RC</label>
+            </value>
+            <value>
+                <fullName>Form 6B</fullName>
+                <default>false</default>
+                <label>Form 6B</label>
+            </value>
+            <value>
+                <fullName>mParivahan/ Vahan Report/Chassis Decoder List</fullName>
+                <default>false</default>
+                <label>mParivahan/ Vahan Report/Chassis Decoder List</label>
+            </value>
+            <value>
+                <fullName>Valuation Report</fullName>
+                <default>false</default>
+                <label>Valuation Report</label>
+            </value>
+            <value>
+                <fullName>TAX</fullName>
+                <default>false</default>
+                <label>TAX</label>
+            </value>
+            <value>
+                <fullName>Permit</fullName>
+                <default>false</default>
+                <label>Permit</label>
+            </value>
+            <value>
+                <fullName>Fitness</fullName>
+                <default>false</default>
+                <label>Fitness</label>
+            </value>
+            <value>
+                <fullName>NOC</fullName>
+                <default>false</default>
+                <label>NOC</label>
+            </value>
+            <value>
+                <fullName>SOA</fullName>
+                <default>false</default>
+                <label>SOA</label>
+            </value>
+            <value>
+                <fullName>Affidavit</fullName>
+                <default>false</default>
+                <label>Affidavit</label>
+            </value>
+            <value>
+                <fullName>POB</fullName>
+                <default>false</default>
+                <label>POB</label>
+            </value>
+            <value>
+                <fullName>FORM 97</fullName>
+                <default>false</default>
+                <label>FORM 97</label>
+            </value>
+            <value>
+                <fullName>Affidavit Subvention/ Credit Days Confimation mail</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Affidavit Subvention/ Credit Days Confimation mail</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

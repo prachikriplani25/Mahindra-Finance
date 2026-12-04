@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This is sum of insurance add on where Add to Loan is Yes --></help>
+    <label><!-- Total Add-On Insurance Finance Amount --></label>
+    <name>Insurance_Premium__c</name>
+</CustomFieldTranslation>

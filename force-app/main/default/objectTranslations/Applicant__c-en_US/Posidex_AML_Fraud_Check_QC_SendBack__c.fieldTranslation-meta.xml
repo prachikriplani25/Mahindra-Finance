@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Posidex/AML/Fraud Check QC Send Back --></label>
+    <name>Posidex_AML_Fraud_Check_QC_SendBack__c</name>
+    <picklistValues>
+        <masterLabel>AML matched</masterLabel>
+        <translation><!-- AML matched --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agreed With CPC</masterLabel>
+        <translation><!-- Agreed With CPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>External Fraud check score</masterLabel>
+        <translation><!-- External Fraud check score --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Name Match Percentage</masterLabel>
+        <translation><!-- Name Match Percentage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Name match percentage face Auth</masterLabel>
+        <translation><!-- Name match percentage face Auth --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Name match threshold</masterLabel>
+        <translation><!-- Name match threshold --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Posidex Output</masterLabel>
+        <translation><!-- Posidex Output --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

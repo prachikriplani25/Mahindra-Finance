@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>DeleteQueryVerification</label>
+    <protected>false</protected>
+    <values>
+        <field>Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>BatchSize__c</field>
+        <value xsi:type="xsd:double">200.0</value>
+    </values>
+    <values>
+        <field>BypassTrigger__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Criteria__c</field>
+        <value xsi:type="xsd:string">select id from Query_Verification__c where  CreatedDate &lt;   Last_N_days:10</value>
+    </values>
+    <values>
+        <field>EmptyRecycleBin__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Object__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Query__c</field>
+        <value xsi:type="xsd:string">select id from Query_Verification__c where  CreatedDate &lt;   Last_N_days:10</value>
+    </values>
+    <values>
+        <field>SequenceNumber__c</field>
+        <value xsi:type="xsd:double">3.0</value>
+    </values>
+    <values>
+        <field>SubmittedById__c</field>
+        <value xsi:type="xsd:string">005C7000000IMLuIAO</value>
+    </values>
+    <values>
+        <field>SubmittedBy__c</field>
+        <value xsi:type="xsd:string">Swati Gour</value>
+    </values>
+    <values>
+        <field>Type__c</field>
+        <value xsi:type="xsd:string">Delete</value>
+    </values>
+</CustomMetadata>

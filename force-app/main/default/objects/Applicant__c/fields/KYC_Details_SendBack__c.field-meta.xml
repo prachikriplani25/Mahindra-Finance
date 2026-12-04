@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>KYC_Details_SendBack__c</fullName>
+    <description>This field is Created as part of UDBTEY-1874.This field will have send back picklist values for KYC Details Section.</description>
+    <label>KYC Details Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+            <value>
+                <fullName>POI_ID__c</fullName>
+                <default>false</default>
+                <label>POI ID</label>
+            </value>
+            <value>
+                <fullName>POA_ID__c</fullName>
+                <default>false</default>
+                <label>POA ID</label>
+            </value>
+            <value>
+                <fullName>PAN_ID__c</fullName>
+                <default>false</default>
+                <label>PAN ID</label>
+            </value>
+            <value>
+                <fullName>Use_Form_60__c</fullName>
+                <default>false</default>
+                <label>Use Form 97?</label>
+            </value>
+            <value>
+                <fullName>POI_Type__c</fullName>
+                <default>false</default>
+                <label>Type of Identity</label>
+            </value>
+            <value>
+                <fullName>POA_Type__c</fullName>
+                <default>false</default>
+                <label>Type of Address</label>
+            </value>
+            <value>
+                <fullName>KYC_Mode__c</fullName>
+                <default>false</default>
+                <label>KYC Mode</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

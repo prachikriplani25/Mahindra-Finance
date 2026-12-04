@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- (In Days) --></help>
+    <label><!-- Average Usage As Per Viability Parameter --></label>
+    <name>Average_Usage_as_per_viability_parameter__c</name>
+</CustomFieldTranslation>

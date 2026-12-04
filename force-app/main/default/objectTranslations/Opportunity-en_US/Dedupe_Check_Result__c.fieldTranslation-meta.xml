@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Dedupe Check Result --></label>
+    <name>Dedupe_Check_Result__c</name>
+    <picklistValues>
+        <masterLabel>Match</masterLabel>
+        <translation><!-- Match --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Match</masterLabel>
+        <translation><!-- No Match --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

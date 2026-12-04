@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Industry__c</fullName>
+    <description>This field is created as part of LMS Implementation and picklist values are as per LMS Master table</description>
+    <label>Industry</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>IND00001</fullName>
+                <default>false</default>
+                <label>Reliance Industries</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Paper</fullName>
+                <default>false</default>
+                <label>Paper</label>
+            </value>
+            <value>
+                <fullName>Apparels</fullName>
+                <default>false</default>
+                <label>Apparels</label>
+            </value>
+            <value>
+                <fullName>Entert12</fullName>
+                <default>false</default>
+                <label>Entertainment &amp; Leisure</label>
+            </value>
+            <value>
+                <fullName>FMCG</fullName>
+                <default>false</default>
+                <label>FMCG</label>
+            </value>
+            <value>
+                <fullName>GenIn11</fullName>
+                <default>false</default>
+                <label>Gen Indl Services</label>
+            </value>
+            <value>
+                <fullName>Insura14</fullName>
+                <default>false</default>
+                <label>Insurance</label>
+            </value>
+            <value>
+                <fullName>Transp15</fullName>
+                <default>false</default>
+                <label>Transport</label>
+            </value>
+            <value>
+                <fullName>Transp16</fullName>
+                <default>false</default>
+                <label>Transportation Logistics</label>
+            </value>
+            <value>
+                <fullName>Broadl17</fullName>
+                <default>false</default>
+                <label>Broadline/ Multiline</label>
+            </value>
+            <value>
+                <fullName>Constr18</fullName>
+                <default>false</default>
+                <label>Infrastructure &amp; Construction</label>
+            </value>
+            <value>
+                <fullName>Contai19</fullName>
+                <default>false</default>
+                <label>Containers &amp; Packaging</label>
+            </value>
+            <value>
+                <fullName>NonSt20</fullName>
+                <default>false</default>
+                <label>Non Store Retail</label>
+            </value>
+            <value>
+                <fullName>Profes21</fullName>
+                <default>false</default>
+                <label>Professional Services</label>
+            </value>
+            <value>
+                <fullName>Agricu22</fullName>
+                <default>false</default>
+                <label>Agriculture &amp; Allied activity</label>
+            </value>
+            <value>
+                <fullName>Chemic23</fullName>
+                <default>false</default>
+                <label>Chemicals</label>
+            </value>
+            <value>
+                <fullName>Durables</fullName>
+                <default>false</default>
+                <label>Consumer Durables</label>
+            </value>
+            <value>
+                <fullName>Hardwa24</fullName>
+                <default>false</default>
+                <label>Hardware Equipment</label>
+            </value>
+            <value>
+                <fullName>Plastics</fullName>
+                <default>false</default>
+                <label>Plastics</label>
+            </value>
+            <value>
+                <fullName>Specia25</fullName>
+                <default>false</default>
+                <label>Speciality</label>
+            </value>
+            <value>
+                <fullName>Food26</fullName>
+                <default>false</default>
+                <label>Food &amp; Beverage</label>
+            </value>
+            <value>
+                <fullName>Media</fullName>
+                <default>false</default>
+                <label>Media</label>
+            </value>
+            <value>
+                <fullName>Metals</fullName>
+                <default>false</default>
+                <label>Metals</label>
+            </value>
+            <value>
+                <fullName>NonDu27</fullName>
+                <default>false</default>
+                <label>Non Durables</label>
+            </value>
+            <value>
+                <fullName>Petrol28</fullName>
+                <default>false</default>
+                <label>Petroleum Products</label>
+            </value>
+            <value>
+                <fullName>Software</fullName>
+                <default>false</default>
+                <label>Software</label>
+            </value>
+            <value>
+                <fullName>Electr29</fullName>
+                <default>false</default>
+                <label>Electronics</label>
+            </value>
+            <value>
+                <fullName>FoodP30</fullName>
+                <default>false</default>
+                <label>Food Products</label>
+            </value>
+            <value>
+                <fullName>Paints</fullName>
+                <default>false</default>
+                <label>Paints</label>
+            </value>
+            <value>
+                <fullName>Automo32</fullName>
+                <default>false</default>
+                <label>Automobiles &amp; Auto Components</label>
+            </value>
+            <value>
+                <fullName>Cement</fullName>
+                <default>false</default>
+                <label>Cement, Metal, Steel etc.</label>
+            </value>
+            <value>
+                <fullName>FoodP33</fullName>
+                <default>false</default>
+                <label>Food Processing</label>
+            </value>
+            <value>
+                <fullName>Health34</fullName>
+                <default>false</default>
+                <label>Healthcare</label>
+            </value>
+            <value>
+                <fullName>Indust31</fullName>
+                <default>false</default>
+                <label>Industrial equipment</label>
+            </value>
+            <value>
+                <fullName>Photog35</fullName>
+                <default>false</default>
+                <label>Photographic &amp; Allied Products</label>
+            </value>
+            <value>
+                <fullName>Rubber</fullName>
+                <default>false</default>
+                <label>Rubber</label>
+            </value>
+            <value>
+                <fullName>Comput38</fullName>
+                <default>false</default>
+                <label>Computers</label>
+            </value>
+            <value>
+                <fullName>Health39</fullName>
+                <default>false</default>
+                <label>Healthcare Providers</label>
+            </value>
+            <value>
+                <fullName>Househ37</fullName>
+                <default>false</default>
+                <label>Household Products</label>
+            </value>
+            <value>
+                <fullName>Jewell36</fullName>
+                <default>false</default>
+                <label>Jewellery</label>
+            </value>
+            <value>
+                <fullName>Textiles</fullName>
+                <default>false</default>
+                <label>Textiles</label>
+            </value>
+            <value>
+                <fullName>Bevera40</fullName>
+                <default>false</default>
+                <label>Beverages</label>
+            </value>
+            <value>
+                <fullName>Financ41</fullName>
+                <default>false</default>
+                <label>Financial Institution &amp; Services</label>
+            </value>
+            <value>
+                <fullName>Instit42</fullName>
+                <default>false</default>
+                <label>Institutions &amp; Trusts</label>
+            </value>
+            <value>
+                <fullName>EduInst</fullName>
+                <default>false</default>
+                <label>Educational Institution</label>
+            </value>
+            <value>
+                <fullName>Ser1</fullName>
+                <default>false</default>
+                <label>Tailors</label>
+            </value>
+            <value>
+                <fullName>Ser3</fullName>
+                <default>false</default>
+                <label>Equipment servicing</label>
+            </value>
+            <value>
+                <fullName>Ser5</fullName>
+                <default>false</default>
+                <label>Transports</label>
+            </value>
+            <value>
+                <fullName>Ser6</fullName>
+                <default>false</default>
+                <label>Marriage Halls</label>
+            </value>
+            <value>
+                <fullName>Ser7</fullName>
+                <default>false</default>
+                <label>Light and sound Renting</label>
+            </value>
+            <value>
+                <fullName>Ser8</fullName>
+                <default>false</default>
+                <label>Rental of Cooking Vessels Shamiyanas and Related items</label>
+            </value>
+            <value>
+                <fullName>Ser9</fullName>
+                <default>false</default>
+                <label>Rentals</label>
+            </value>
+            <value>
+                <fullName>Ser9a</fullName>
+                <default>false</default>
+                <label>From existing building</label>
+            </value>
+            <value>
+                <fullName>Ser9b</fullName>
+                <default>false</default>
+                <label>From proposed property</label>
+            </value>
+            <value>
+                <fullName>Ser10</fullName>
+                <default>false</default>
+                <label>Hostels</label>
+            </value>
+            <value>
+                <fullName>Ser11</fullName>
+                <default>false</default>
+                <label>Dry cleaning</label>
+            </value>
+            <value>
+                <fullName>Ser12</fullName>
+                <default>false</default>
+                <label>Garments Ironing</label>
+            </value>
+            <value>
+                <fullName>Ser13</fullName>
+                <default>false</default>
+                <label>Saloon</label>
+            </value>
+            <value>
+                <fullName>Ser14</fullName>
+                <default>false</default>
+                <label>Beauty Parlour - ladies</label>
+            </value>
+            <value>
+                <fullName>Ser15</fullName>
+                <default>false</default>
+                <label>Iron Fabrication Work -Welding</label>
+            </value>
+            <value>
+                <fullName>Ser16</fullName>
+                <default>false</default>
+                <label>Water Proofing Work</label>
+            </value>
+            <value>
+                <fullName>Ser17</fullName>
+                <default>false</default>
+                <label>Printing</label>
+            </value>
+            <value>
+                <fullName>Ser18</fullName>
+                <default>false</default>
+                <label>Waste Paper</label>
+            </value>
+            <value>
+                <fullName>Ser19</fullName>
+                <default>false</default>
+                <label>Flour Mill</label>
+            </value>
+            <value>
+                <fullName>Ser20</fullName>
+                <default>false</default>
+                <label>Packaged water supply</label>
+            </value>
+            <value>
+                <fullName>Ser21</fullName>
+                <default>false</default>
+                <label>Watch Repair</label>
+            </value>
+            <value>
+                <fullName>Ser22</fullName>
+                <default>false</default>
+                <label>Embroidery</label>
+            </value>
+            <value>
+                <fullName>Ser23</fullName>
+                <default>false</default>
+                <label>Lab - Medical</label>
+            </value>
+            <value>
+                <fullName>Ser24</fullName>
+                <default>false</default>
+                <label>Photo studio</label>
+            </value>
+            <value>
+                <fullName>Ser25</fullName>
+                <default>false</default>
+                <label>Pawn broking  20kept on reserved for uncollected dues</label>
+            </value>
+            <value>
+                <fullName>Ser26</fullName>
+                <default>false</default>
+                <label>Scrap</label>
+            </value>
+            <value>
+                <fullName>Ser26a</fullName>
+                <default>false</default>
+                <label>Iron and other metals</label>
+            </value>
+            <value>
+                <fullName>Ser26b</fullName>
+                <default>false</default>
+                <label>Paper and plastic</label>
+            </value>
+            <value>
+                <fullName>Ser27</fullName>
+                <default>false</default>
+                <label>Gold purification</label>
+            </value>
+            <value>
+                <fullName>Manf1</fullName>
+                <default>false</default>
+                <label>Jewellery - gold</label>
+            </value>
+            <value>
+                <fullName>Ser2</fullName>
+                <default>false</default>
+                <label>Work shops</label>
+            </value>
+            <value>
+                <fullName>Ser4</fullName>
+                <default>false</default>
+                <label>Travels</label>
+            </value>
+            <value>
+                <fullName>Govsec</fullName>
+                <default>false</default>
+                <label>GOVT SECTOR</label>
+            </value>
+            <value>
+                <fullName>Hosp</fullName>
+                <default>false</default>
+                <label>Hospitality &amp; Travel Business</label>
+            </value>
+            <value>
+                <fullName>Serbus</fullName>
+                <default>false</default>
+                <label>SERVICES BUSINESS</label>
+            </value>
+            <value>
+                <fullName>sertrns</fullName>
+                <default>false</default>
+                <label>SERVICES TRANSPORT SERVICES</label>
+            </value>
+            <value>
+                <fullName>Ship</fullName>
+                <default>false</default>
+                <label>SHIPPING</label>
+            </value>
+            <value>
+                <fullName>filmtele</fullName>
+                <default>false</default>
+                <label>FILMANDTELEVISIONINDUSTRY</label>
+            </value>
+            <value>
+                <fullName>Serind</fullName>
+                <default>false</default>
+                <label>SERVICE INDUSTRY</label>
+            </value>
+            <value>
+                <fullName>Sercomm</fullName>
+                <default>false</default>
+                <label>SERVICE COMMUNICATION</label>
+            </value>
+            <value>
+                <fullName>Trdind</fullName>
+                <default>false</default>
+                <label>TRADING INDUNTRY</label>
+            </value>
+            <value>
+                <fullName>Bank</fullName>
+                <default>false</default>
+                <label>Banking &amp; Financial Services</label>
+            </value>
+            <value>
+                <fullName>IT</fullName>
+                <default>false</default>
+                <label>IT/BPO/KPO Service</label>
+            </value>
+            <value>
+                <fullName>SME</fullName>
+                <default>false</default>
+                <label>SMEs</label>
+            </value>
+            <value>
+                <fullName>LARENT</fullName>
+                <default>false</default>
+                <label>Large Enterprises</label>
+            </value>
+            <value>
+                <fullName>GOVPUB</fullName>
+                <default>false</default>
+                <label>Government &amp; Public Sector</label>
+            </value>
+            <value>
+                <fullName>NGOTRUST</fullName>
+                <default>false</default>
+                <label>NGOs &amp; Trust</label>
+            </value>
+            <value>
+                <fullName>HEALTHOR</fullName>
+                <default>false</default>
+                <label>Health Care Organization</label>
+            </value>
+            <value>
+                <fullName>MANUIND</fullName>
+                <default>false</default>
+                <label>Manufacturing &amp; Industrial Companies</label>
+            </value>
+            <value>
+                <fullName>FOODSERV</fullName>
+                <default>false</default>
+                <label>Food Services</label>
+            </value>
+            <value>
+                <fullName>B2BSP</fullName>
+                <default>false</default>
+                <label>B2B Service Providers</label>
+            </value>
+            <value>
+                <fullName>MEDENTB</fullName>
+                <default>false</default>
+                <label>Media &amp; Entertainment Business</label>
+            </value>
+            <value>
+                <fullName>RETECO</fullName>
+                <default>false</default>
+                <label>Retail &amp; Ecommerce</label>
+            </value>
+            <value>
+                <fullName>ENERUTI</fullName>
+                <default>false</default>
+                <label>Energy &amp; Utilities</label>
+            </value>
+            <value>
+                <fullName>TRANSLOG</fullName>
+                <default>false</default>
+                <label>Transportation &amp; Logistics</label>
+            </value>
+            <value>
+                <fullName>REALEST</fullName>
+                <default>false</default>
+                <label>Real estate Agencies</label>
+            </value>
+            <value>
+                <fullName>INSPROV</fullName>
+                <default>false</default>
+                <label>Insurance Provider Tele Communication companies</label>
+            </value>
+            <value>
+                <fullName>PROFTR</fullName>
+                <default>false</default>
+                <label>Professional &amp; Trade Associations</label>
+            </value>
+            <value>
+                <fullName>TECHSOF</fullName>
+                <default>false</default>
+                <label>Technology &amp; software development firms</label>
+            </value>
+            <value>
+                <fullName>SUPCHAIN</fullName>
+                <default>false</default>
+                <label>Supply Chain &amp; Procurement Companies</label>
+            </value>
+            <value>
+                <fullName>LOGSERV</fullName>
+                <default>false</default>
+                <label>Legal Services &amp; Law Firms</label>
+            </value>
+            <value>
+                <fullName>CONSTENG</fullName>
+                <default>false</default>
+                <label>Construction &amp; Engineering Firms</label>
+            </value>
+            <value>
+                <fullName>AUTOMOTV</fullName>
+                <default>false</default>
+                <label>Automotive Industry</label>
+            </value>
+            <value>
+                <fullName>RESINST</fullName>
+                <default>false</default>
+                <label>Research Institution</label>
+            </value>
+            <value>
+                <fullName>MEDENT</fullName>
+                <default>false</default>
+                <label>Medium Enterprises</label>
+            </value>
+            <value>
+                <fullName>WAREHOU</fullName>
+                <default>false</default>
+                <label>Warehousing</label>
+            </value>
+            <value>
+                <fullName>INSTORG</fullName>
+                <default>false</default>
+                <label>Institutions/Organisation</label>
+            </value>
+            <value>
+                <fullName>AVIPORT</fullName>
+                <default>false</default>
+                <label>Aviation &amp; Ports</label>
+            </value>
+            <value>
+                <fullName>ENGCAP</fullName>
+                <default>false</default>
+                <label>Engineering and Capital Goods</label>
+            </value>
+            <value>
+                <fullName>MUNUTILITY</fullName>
+                <default>false</default>
+                <label>Municipal &amp; Utility Services</label>
+            </value>
+            <value>
+                <fullName>MINING</fullName>
+                <default>false</default>
+                <label>Mining</label>
+            </value>
+            <value>
+                <fullName>OILGA</fullName>
+                <default>false</default>
+                <label>Oil and Gas</label>
+            </value>
+            <value>
+                <fullName>ECOMCOU</fullName>
+                <default>false</default>
+                <label>E-commerce &amp; Courier</label>
+            </value>
+            <value>
+                <fullName>HEALTHPH</fullName>
+                <default>false</default>
+                <label>Healthcare &amp; Pharma</label>
+            </value>
+            <value>
+                <fullName>CONSHARD</fullName>
+                <default>false</default>
+                <label>Construction &amp; Hardware</label>
+            </value>
+            <value>
+                <fullName>MANUSUP</fullName>
+                <default>false</default>
+                <label>Manufacturing Supply</label>
+            </value>
+            <value>
+                <fullName>POWER</fullName>
+                <default>false</default>
+                <label>Power</label>
+            </value>
+            <value>
+                <fullName>RAILWAYS</fullName>
+                <default>false</default>
+                <label>Railways</label>
+            </value>
+            <value>
+                <fullName>Textile</fullName>
+                <default>false</default>
+                <label>Textile</label>
+            </value>
+            <value>
+                <fullName>RENEENEN</fullName>
+                <default>false</default>
+                <label>Renewable Energy</label>
+            </value>
+            <value>
+                <fullName>RETDIST</fullName>
+                <default>false</default>
+                <label>Retail &amp; Distribution</label>
+            </value>
+            <value>
+                <fullName>TELECOMM</fullName>
+                <default>false</default>
+                <label>Telecommunications</label>
+            </value>
+            <value>
+                <fullName>EVNCAT</fullName>
+                <default>false</default>
+                <label>Event &amp; Catering</label>
+            </value>
+            <value>
+                <fullName>LAUCLEAN</fullName>
+                <default>false</default>
+                <label>Laundry &amp; Cleaning</label>
+            </value>
+            <value>
+                <fullName>PASSTRAS</fullName>
+                <default>false</default>
+                <label>Passenger Transportation</label>
+            </value>
+            <value>
+                <fullName>TOUHOS</fullName>
+                <default>false</default>
+                <label>Tourism and Hospitality</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

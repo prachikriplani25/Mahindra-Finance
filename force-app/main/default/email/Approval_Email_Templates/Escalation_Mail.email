@@ -1,0 +1,5 @@
+<messaging:emailTemplate subject="Loan Application Approval Escalation - {!relatedTo.Loan__r.Application_Id__c}" recipientType="User" relatedToType="Approval__c">
+<messaging:plainTextEmailBody >
+Escalation on Loan Application {!relatedTo.Loan__r.Application_Id__c} as it is pending approval from {!relatedTo.Loan__r.Credit_Approver__r.Name}
+</messaging:plainTextEmailBody>
+</messaging:emailTemplate>

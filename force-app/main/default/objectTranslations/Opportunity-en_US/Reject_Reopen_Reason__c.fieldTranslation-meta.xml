@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Reject Reopen Reason --></label>
+    <name>Reject_Reopen_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Addition of Co Borrower</masterLabel>
+        <translation><!-- Addition of Co Borrower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Additional Banking provided</masterLabel>
+        <translation><!-- Additional Banking provided --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Additional income proof provided</masterLabel>
+        <translation><!-- Additional income proof provided --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Changes in Asset , Loan or Tenure details</masterLabel>
+        <translation><!-- Changes in Asset , Loan or Tenure details --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Justification / documentation provided for Bureau match</masterLabel>
+        <translation><!-- Justification / documentation provided for Bureau match --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recommendation by Business</masterLabel>
+        <translation><!-- Recommendation by Business --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- POB Document 1 --></label>
+    <name>POB_Document_1__c</name>
+    <picklistValues>
+        <masterLabel>GST / CST Certificate</masterLabel>
+        <translation><!-- GST / CST Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Importer Exporter Code</masterLabel>
+        <translation><!-- Importer Exporter Code --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income-tax return</masterLabel>
+        <translation><!-- Income-tax return --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales &amp; ITR</masterLabel>
+        <translation><!-- Sales &amp; ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shop &amp; Establishment Certificate</masterLabel>
+        <translation><!-- Shop &amp; Establishment Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tax Registration Certificate (Sales Service Professional)</masterLabel>
+        <translation><!-- Tax Registration Certificate (Sales Service Professional) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UDYAM Registration Certificate</masterLabel>
+        <translation><!-- UDYAM Registration Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Utility bills</masterLabel>
+        <translation><!-- Utility bills --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

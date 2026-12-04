@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Income Proof Mode of Verification --></label>
+    <name>Income_Proof_Mode__c</name>
+    <picklistValues>
+        <masterLabel>Digital Verification</masterLabel>
+        <translation><!-- Digital Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Upload Image</masterLabel>
+        <translation><!-- Upload Image --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ePDF</masterLabel>
+        <translation><!-- ePDF --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

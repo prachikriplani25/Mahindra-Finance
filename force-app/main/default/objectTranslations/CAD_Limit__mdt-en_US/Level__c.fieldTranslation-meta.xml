@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Level --></label>
+    <name>Level__c</name>
+    <picklistValues>
+        <masterLabel>C1</masterLabel>
+        <translation><!-- C1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C2</masterLabel>
+        <translation><!-- C2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C3</masterLabel>
+        <translation><!-- C3 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C4</masterLabel>
+        <translation><!-- C4 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C5</masterLabel>
+        <translation><!-- C5 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C6</masterLabel>
+        <translation><!-- C6 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C7</masterLabel>
+        <translation><!-- C7 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C8</masterLabel>
+        <translation><!-- C8 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>L1</masterLabel>
+        <translation><!-- L1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>L2</masterLabel>
+        <translation><!-- L2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>L3</masterLabel>
+        <translation><!-- L3 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>L4</masterLabel>
+        <translation><!-- L4 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>L5</masterLabel>
+        <translation><!-- L5 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>L6</masterLabel>
+        <translation><!-- L6 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>L7</masterLabel>
+        <translation><!-- L7 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>L8</masterLabel>
+        <translation><!-- L8 --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

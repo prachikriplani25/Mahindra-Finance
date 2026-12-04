@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Product --></label>
+    <name>Product__c</name>
+    <picklistValues>
+        <masterLabel>Accessories/Implements</masterLabel>
+        <translation><!-- Accessories/Implements --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Additional Battery</masterLabel>
+        <translation><!-- Additional Battery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Annual Maintenance</masterLabel>
+        <translation><!-- Annual Maintenance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Body Funding</masterLabel>
+        <translation><!-- Body Funding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CNG Kit</masterLabel>
+        <translation><!-- CNG Kit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Extended Warranty (M-Kavach)</masterLabel>
+        <translation><!-- Extended Warranty (M-Kavach) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance Premium to Dealer</masterLabel>
+        <translation><!-- Insurance Premium to Dealer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meter Reading Cost</masterLabel>
+        <translation><!-- Meter Reading Cost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Permit Cost</masterLabel>
+        <translation><!-- Permit Cost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registration Charges</masterLabel>
+        <translation><!-- Registration Charges --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Road Tax</masterLabel>
+        <translation><!-- Road Tax --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tyre Funding</masterLabel>
+        <translation><!-- Tyre Funding --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

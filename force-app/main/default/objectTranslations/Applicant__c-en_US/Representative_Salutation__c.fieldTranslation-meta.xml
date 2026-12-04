@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field is a part of User Story DN-57. This field will store the representative&apos;s salutation. --></help>
+    <label><!-- Representative Salutation --></label>
+    <name>Representative_Salutation__c</name>
+    <picklistValues>
+        <masterLabel>Miss</masterLabel>
+        <translation><!-- Miss --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mr.</masterLabel>
+        <translation><!-- Mr. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mrs.</masterLabel>
+        <translation><!-- Mrs. --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Residence Stability Months --></label>
+    <name>Residence_Stability_Months__c</name>
+</CustomFieldTranslation>

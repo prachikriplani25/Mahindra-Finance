@@ -1,0 +1,108 @@
+<template>
+    <template if:true={hasHeaderSummary}>
+        <div class="slds-text-title_bold slds-p-around_small">
+            {labels.coLendingFlag}: {coLendingFlag} | {labels.coLendingPartner}: {coLendingPartner} | {labels.coLenderStatus}: {coLenderStatus}
+        </div>
+    </template>
+
+    <lightning-accordion
+        allow-multiple-sections-open
+        active-section-name={activeSections}
+        class="slds-text-color_default slds-border_top slds-border_bottom slds-border_left slds-border_right">
+
+        <!-- Section 1: Co-Lending Details (Application Level) -->
+        <lightning-accordion-section
+            name={sectionNames.detail}
+            icon-name={icons.detail}
+            label={labels.detailSectionTitle}>
+
+            <template if:true={hasDetailRows}>
+                <div class="slds-table_container">
+                    <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered">
+                        <thead>
+                            <tr class="slds-line-height_reset">
+                                <th scope="col" class="slds-text-title_bold">
+                                    <div class="slds-truncate" title={labels.fieldColumnHeader}>{labels.fieldColumnHeader}</div>
+                                </th>
+                                <th scope="col" class="slds-text-title_bold">
+                                    <div class="slds-truncate" title={labels.valueColumnHeader}>{labels.valueColumnHeader}</div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <template for:each={detailRows} for:item="row">
+                                <tr key={row.id} class="slds-hint-parent">
+                                    <td data-label={labels.fieldColumnHeader} class="slds-text-title_bold">
+                                        <div class="slds-truncate" title={row.label}>{row.label}</div>
+                                    </td>
+                                    <td data-label={labels.valueColumnHeader}>
+                                        <div class="slds-truncate" title={row.value}>{row.value}</div>
+                                    </td>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </div>
+            </template>
+
+            <template if:true={error}>
+                <div class="slds-text-color_error">{errorMessage}</div>
+            </template>
+            <template if:false={hasDetailRows}>
+                <template if:false={error}>
+                    <div class="slds-text-body_regular slds-p-vertical_small">{labels.noDetailMessage}</div>
+                </template>
+            </template>
+        </lightning-accordion-section>
+
+        <!-- Section 2: Co-Lending Applicant Summary (Applicant Level) -->
+        <lightning-accordion-section
+            name={sectionNames.applicant}
+            icon-name={icons.applicant}
+            label={labels.applicantSectionTitle}>
+
+            <template if:true={hasApplicantRows}>
+                <div class="slds-table_container">
+                    <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered">
+                        <thead>
+                            <tr class="slds-line-height_reset">
+                                <th scope="col" class="slds-text-title_bold">
+                                    <div class="slds-truncate" title={labels.fieldColumnHeader}></div>
+                                </th>
+                                <template for:each={applicantColumns} for:item="col">
+                                    <th key={col.id} scope="col" class="slds-text-title_bold">
+                                        <div class="slds-truncate" title={col.name}>{col.name}</div>
+                                    </th>
+                                </template>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <template for:each={applicantTableRows} for:item="row">
+                                <tr key={row.id} class="slds-hint-parent">
+                                    <td data-label={labels.fieldColumnHeader} class="slds-text-title_bold">
+                                        <div class="slds-truncate" title={row.label}>{row.label}</div>
+                                    </td>
+                                    <template for:each={row.values} for:item="val">
+                                        <td key={val.index} data-label={val.type}>
+                                            <div class="slds-truncate" title={val.value}>{val.value}</div>
+                                        </td>
+                                    </template>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </div>
+            </template>
+
+            <template if:true={error}>
+                <div class="slds-text-color_error">{errorMessage}</div>
+            </template>
+            <template if:false={hasApplicantRows}>
+                <template if:false={error}>
+                    <div class="slds-text-body_regular slds-p-vertical_small">{labels.noApplicantMessage}</div>
+                </template>
+            </template>
+        </lightning-accordion-section>
+
+    </lightning-accordion>
+</template>

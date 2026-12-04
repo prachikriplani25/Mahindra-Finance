@@ -1,0 +1,109 @@
+<template>
+        <lightning-quick-action-panel header={label.LWC_Modal_Name} onclose={handleCloseAction}>
+            <template if:true={showSpinner}>
+                <lightning-spinner
+                    alternative-text="Loading..." variant="brand" size="medium">
+                </lightning-spinner>
+            </template>
+             <div if:false={isPendingApprovalExists}>
+                <div class="slds-notify slds-notify_alert slds-alert_error" role="alert">
+                    <p class="slds-text-align_center">No pending approval exists to upload the files.</p>
+                </div>
+            </div>
+            <template if:true={isHavingData}>
+                <div >
+                    <div if:true={disableActions}>
+                        <div class="slds-notify slds-notify_alert slds-alert_warning" role="alert">
+                            <p class="slds-text-align_center">{message}</p>
+                        </div>
+                    </div>
+                <div class="table-container">
+                    <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped">
+                        <thead>
+                            <tr class="slds-line-height_reset">
+                                <th class="sticky-header" scope="col">SNo.</th>
+                                <th class="sticky-header" scope="col">
+                                    <div class="slds-truncate" title={Document_Name_Label}>{Document_Name_Label}</div>
+                                </th>
+                                <th class="sticky-header" scope="col">
+                                    <div class="slds-truncate" title={label.LWC_Action}>{label.LWC_Action}</div>
+                                </th>
+                                <th class="sticky-header" scope="col"></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <template for:each={documentChecklists} for:item="checklist" for:index="index">
+                                <tr key={checklist.rownumber} class="slds-hint-parent">
+                                    <td style="width:2%">
+                                    {checklist.rownumber}
+                                    </td>
+                                    <td data-label={Document_Name_Label}>
+                                        <div class="slds-truncate">
+                                            <template if:true={checklist.filename}>
+                                                {checklist.filename}
+                                            </template>
+                                        </div>
+                                    </td>
+                                    <td class="" data-label={label.LWC_Action}>
+                                        <template lwc:if={checklist.isInitialStage}>
+                                            <div class="slds-cell-wrap"><lightning-input type="file" data-id={index}
+                                                accept={label.UPLOAD_FILE_FORMAT}
+                                                multiple="false" variant = "label-hidden"
+                                                onchange={openfileUpload}
+                                                disabled={disableUpload}></lightning-input>
+                                            </div>
+                                        
+                                        </template>
+                                        <template lwc:elseif={checklist.isCompleted}>
+                                            <lightning-icon variant="brand" icon-name="action:check" alternative-text="Approved" title="Approved" size="x-small"></lightning-icon>
+                                        </template>
+                                        <template lwc:else>
+                                            <lightning-spinner
+                                                alternative-text="Loading..." variant="brand" size="x-small">
+                                            </lightning-spinner>
+                                        </template>
+                                    </td>
+                                    <td>
+                                        <div>
+                                            <template lwc:if={checklist.showPreview}>
+                                                    <lightning-button-icon icon-name="utility:preview"
+                                                                            data-id={index}      
+                                                                            alternative-text="Preview File"     
+                                                                            class="slds-m-left_xx-small"
+                                                                            onclick={handlePreviewDocument} 
+                                                                            title="Preview File">
+                                                    </lightning-button-icon>
+                                                </template>
+                                            <template if:false={checklist.Id}>
+                                                    <lightning-button-icon icon-name="utility:delete"
+                                                                            data-id={index}      
+                                                                            alternative-text="Delete File"     
+                                                                            class="slds-m-left_xx-small"
+                                                                            onclick={removeRow} 
+                                                                            title="Delete File">
+                                                    </lightning-button-icon>
+                                            </template>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </div>
+                </div>
+                </template>
+            <div slot="footer">
+                <template if:false={disableUpload}>
+                    <lightning-button  label="Add More Files"
+                                        data-id={index}      
+                                        onclick={handleAddRow} 
+                                        title="Add More Files"
+                                        >     
+                    </lightning-button>
+                    <lightning-button variant="brand" label={label.LWC_Submit} title="Submit" onclick={handleClick} class="slds-m-left_x-small" disabled={disableButton}></lightning-button>
+                </template>
+                <lightning-button variant="brand-outline" label={label.LWC_Close_Button} onclick={closeQuickAction} class="slds-m-left_x-small" disabled={disableActions}></lightning-button>
+
+            </div>
+        </lightning-quick-action-panel> 
+</template>

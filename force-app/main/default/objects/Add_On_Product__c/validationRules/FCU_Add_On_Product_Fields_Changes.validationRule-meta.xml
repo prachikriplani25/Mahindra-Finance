@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Add_On_Product_Fields_Changes</fullName>
+    <active>true</active>
+    <description>This Validation rule is to block Update in required fields in FCU.</description>
+    <errorConditionFormula>IF( AND(RecordType.DeveloperName==&apos;FCU_OneApp&apos;, NOT( $Setup.Bypass_Validation_Rules__c.FCU_Add_On_Product_Validation_Rules__c ),OR($Profile.Name ==&apos;FCU OneApp Salesforce User&apos;, $Profile.Name ==&apos;FCU Portal User&apos;)), OR( ISCHANGED( Name ), ISCHANGED( Loan__c ), ISCHANGED( Add_On_Product_Type__c)), false)</errorConditionFormula>
+    <errorMessage>APP-ERR01-FCU: Name, Loan Application, and Add-On Product Type fields are not allowed to be edited.</errorMessage>
+</ValidationRule>

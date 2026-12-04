@@ -1,0 +1,346 @@
+<template>
+    <div class="pd-container">
+        <template if:true={isLoading}>
+            <lightning-spinner alternative-text="Loading..." size="medium"></lightning-spinner>
+        </template>
+
+        <template if:false={isLoading}>
+            <template if:true={hasError}>
+                <div class="slds-notify slds-notify_alert slds-alert_error" role="alert">
+                    <span class="slds-assistive-text">error</span>
+                    <p>{errorMessage}</p>
+                </div>
+            </template>
+
+            <template if:false={hasError}>
+                <template if:true={hasApplicants}>
+                    <lightning-accordion allow-multiple-sections-open active-section-name={activeSections}>
+                        <template for:each={sections} for:item="section">
+                            <lightning-accordion-section key={section.applicantId} name={section.applicantId} label={section.label}>
+
+                                <!-- C1 USER: EDIT FORM -->
+                                <template if:true={isC1User}>
+                                    <lightning-record-edit-form
+                                        record-id={section.pdId}
+                                        object-api-name="Personal_Discussion__c"
+                                        onsuccess={handleSuccess}
+                                        onerror={handleError}
+                                        data-applicant-id={section.applicantId}>
+
+                                        <lightning-messages></lightning-messages>
+
+                                        <!-- Hidden Applicant__c for new records -->
+                                        <template if:false={section.pdId}>
+                                            <lightning-input-field
+                                                field-name="Applicant__c"
+                                                value={section.applicantId}
+                                                class="slds-hide">
+                                            </lightning-input-field>
+                                        </template>
+
+                                        <!-- Employment Details -->
+                                        <div class="slds-card slds-m-bottom_small">
+                                            <div class="pd-section-title slds-p-around_small">Employment Details</div>
+                                            <div class="slds-card__body slds-card__body_inner">
+                                                <div class="slds-grid slds-wrap">
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Group_Company_Name__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Designation__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Grade_And_Employee_ID__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Employment_Type__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Joining_Date__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Previous_Org_Name_And_Designation__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Total_Work_Experience__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Notice_Period_Served__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Payslip_Collected_from_Customer__c"></lightning-input-field>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Business Details -->
+                                        <div class="slds-card slds-m-bottom_small">
+                                            <div class="pd-section-title slds-p-around_small">Business Details</div>
+                                            <div class="slds-card__body slds-card__body_inner">
+                                                <div class="slds-grid slds-wrap">
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Business_Name__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Nature_of_Business__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Type_of_Business__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Industry__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Industry_Sub_Type__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Business_Start_Date__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Business_Turnover__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Business_Vintage__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Current_Business_Address__c"></lightning-input-field>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Education & Residence -->
+                                        <div class="slds-card slds-m-bottom_small">
+                                            <div class="pd-section-title slds-p-around_small">Education &amp; Residence Details</div>
+                                            <div class="slds-card__body slds-card__body_inner">
+                                                <div class="slds-grid slds-wrap">
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Highest_Qualification_Passing_Year__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Current_Residence__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Staying_Since__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Ownership_of_Permanent_Address__c"></lightning-input-field>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Family & Loan Details -->
+                                        <div class="slds-card slds-m-bottom_small">
+                                            <div class="pd-section-title slds-p-around_small">Family &amp; Loan Details</div>
+                                            <div class="slds-card__body slds-card__body_inner">
+                                                <div class="slds-grid slds-wrap">
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Family_Members__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Earning_Members__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Loan_Amount_And_Tenure__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Address_Proof_Documents__c"></lightning-input-field>
+                                                    </div>
+                                                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="End_Use_of_Loan__c"></lightning-input-field>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Credit Assessment -->
+                                        <div class="slds-card slds-m-bottom_small">
+                                            <div class="pd-section-title slds-p-around_small">Credit Assessment</div>
+                                            <div class="slds-card__body slds-card__body_inner">
+                                                <div class="slds-grid slds-wrap">
+                                                    <div class="slds-col slds-size_1-of-1 slds-p-horizontal_small">
+                                                        <lightning-input-field field-name="Observations_in_CIBIL_Banking__c"></lightning-input-field>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="slds-m-top_medium slds-m-bottom_small">
+                                            <lightning-button
+                                                type="submit"
+                                                label="Save"
+                                                variant="brand"
+                                                class="slds-m-right_small">
+                                            </lightning-button>
+                                            <template if:true={section.saveSuccess}>
+                                                <span class="slds-text-color_success slds-m-left_small">
+                                                    <lightning-icon icon-name="utility:success" size="x-small" class="slds-m-right_xx-small"></lightning-icon>
+                                                    Saved successfully
+                                                </span>
+                                            </template>
+                                        </div>
+                                    </lightning-record-edit-form>
+                                </template>
+
+                                <!-- NON-C1 USER: VIEW FORM -->
+                                <template if:false={isC1User}>
+                                    <template if:true={section.pdId}>
+                                        <lightning-record-view-form
+                                            record-id={section.pdId}
+                                            object-api-name="Personal_Discussion__c">
+
+                                            <div class="slds-card slds-m-bottom_small">
+                                                <div class="pd-section-title slds-p-around_small">Employment Details</div>
+                                                <div class="slds-card__body slds-card__body_inner">
+                                                    <div class="slds-grid slds-wrap">
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Group_Company_Name__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Designation__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Grade_And_Employee_ID__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Employment_Type__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Joining_Date__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Previous_Org_Name_And_Designation__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Total_Work_Experience__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Notice_Period_Served__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Payslip_Collected_from_Customer__c"></lightning-output-field>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="slds-card slds-m-bottom_small">
+                                                <div class="pd-section-title slds-p-around_small">Business Details</div>
+                                                <div class="slds-card__body slds-card__body_inner">
+                                                    <div class="slds-grid slds-wrap">
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Business_Name__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Nature_of_Business__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Type_of_Business__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Industry__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Industry_Sub_Type__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Business_Start_Date__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Business_Turnover__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Business_Vintage__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Current_Business_Address__c"></lightning-output-field>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="slds-card slds-m-bottom_small">
+                                                <div class="pd-section-title slds-p-around_small">Education &amp; Residence Details</div>
+                                                <div class="slds-card__body slds-card__body_inner">
+                                                    <div class="slds-grid slds-wrap">
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Highest_Qualification_Passing_Year__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Current_Residence__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Staying_Since__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Ownership_of_Permanent_Address__c"></lightning-output-field>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="slds-card slds-m-bottom_small">
+                                                <div class="pd-section-title slds-p-around_small">Family &amp; Loan Details</div>
+                                                <div class="slds-card__body slds-card__body_inner">
+                                                    <div class="slds-grid slds-wrap">
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Family_Members__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Earning_Members__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Loan_Amount_And_Tenure__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Address_Proof_Documents__c"></lightning-output-field>
+                                                        </div>
+                                                        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="End_Use_of_Loan__c"></lightning-output-field>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="slds-card slds-m-bottom_small">
+                                                <div class="pd-section-title slds-p-around_small">Credit Assessment</div>
+                                                <div class="slds-card__body slds-card__body_inner">
+                                                    <div class="slds-grid slds-wrap">
+                                                        <div class="slds-col slds-size_1-of-1 slds-p-horizontal_small">
+                                                            <lightning-output-field field-name="Observations_in_CIBIL_Banking__c"></lightning-output-field>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </lightning-record-view-form>
+                                    </template>
+
+                                    <template if:false={section.pdId}>
+                                        <div class="slds-illustration slds-illustration_small slds-p-around_large">
+                                            <div class="slds-text-longform">
+                                                <p class="slds-text-body_regular slds-text-color_weak">
+                                                    No Personal Discussion recorded for this applicant.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </template>
+                                </template>
+
+                            </lightning-accordion-section>
+                        </template>
+                    </lightning-accordion>
+                </template>
+
+                <template if:false={hasApplicants}>
+                    <div class="slds-illustration slds-illustration_small slds-p-around_large">
+                        <div class="slds-text-longform">
+                            <p class="slds-text-body_regular slds-text-color_weak">No applicants found for this loan application.</p>
+                        </div>
+                    </div>
+                </template>
+            </template>
+        </template>
+    </div>
+</template>

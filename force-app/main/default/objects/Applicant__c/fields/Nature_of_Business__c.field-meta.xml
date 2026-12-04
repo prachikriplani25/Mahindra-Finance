@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Nature_of_Business__c</fullName>
+    <description>This field is created as part of MT-1813.
+This field is visible only for Segment &quot;Self Employed Business&quot;</description>
+    <label>Nature of Business</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Manufacturer</fullName>
+                <default>false</default>
+                <label>Manufacturer</label>
+            </value>
+            <value>
+                <fullName>Retailer/Shop Owner</fullName>
+                <default>false</default>
+                <label>Retailer/Shop Owner</label>
+            </value>
+            <value>
+                <fullName>Wholeseller</fullName>
+                <default>false</default>
+                <label>Wholeseller</label>
+            </value>
+            <value>
+                <fullName>Trader/Distributor</fullName>
+                <default>false</default>
+                <label>Trader/Distributor</label>
+            </value>
+            <value>
+                <fullName>Commission Agent</fullName>
+                <default>false</default>
+                <label>Commission Agent</label>
+            </value>
+            <value>
+                <fullName>Government Contractor</fullName>
+                <default>false</default>
+                <label>Government Contractor</label>
+            </value>
+            <value>
+                <fullName>Local Contractor</fullName>
+                <default>false</default>
+                <label>Local Contractor</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Builder/Developer</fullName>
+                <default>false</default>
+                <label>Builder/Developer</label>
+            </value>
+            <value>
+                <fullName>Real Estate agent</fullName>
+                <default>false</default>
+                <label>Real Estate agent</label>
+            </value>
+            <value>
+                <fullName>Building/Construction Material Supplier</fullName>
+                <default>false</default>
+                <label>Building/Construction Material Supplier</label>
+            </value>
+            <value>
+                <fullName>Tours and travel operator</fullName>
+                <default>false</default>
+                <label>Tours and travel operator</label>
+            </value>
+            <value>
+                <fullName>Money Lender</fullName>
+                <default>false</default>
+                <label>Money Lender</label>
+            </value>
+            <value>
+                <fullName>Stock Broker</fullName>
+                <default>false</default>
+                <label>Stock Broker</label>
+            </value>
+            <value>
+                <fullName>Transporter</fullName>
+                <default>false</default>
+                <label>Transporter</label>
+            </value>
+            <value>
+                <fullName>Mining</fullName>
+                <default>false</default>
+                <label>Mining</label>
+            </value>
+            <value>
+                <fullName>Minning</fullName>
+                <default>false</default>
+                <label>Minning</label>
+            </value>
+            <value>
+                <fullName>Jeweller</fullName>
+                <default>false</default>
+                <label>Jeweller</label>
+            </value>
+            <value>
+                <fullName>Educational Institute</fullName>
+                <default>false</default>
+                <label>Educational Institute</label>
+            </value>
+            <value>
+                <fullName>School bus operator</fullName>
+                <default>false</default>
+                <label>School bus operator</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

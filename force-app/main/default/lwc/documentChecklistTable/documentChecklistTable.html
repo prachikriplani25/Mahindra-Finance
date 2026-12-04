@@ -1,0 +1,42 @@
+<template>
+    <template if:true={state.showRelatedList}>
+        <lightning-layout class="slds-m-top_x-small">
+            <article class="slds-card lightning-card">
+                <div if:false={dontShowHeader} class="slds-card__header slds-grid slds-theme_shade"> <!-- MT-2582 : Hide the header -->
+                  <header class="slds-media slds-media_center slds-has-flexi-truncate ">
+                    <div class="slds-media__figure">
+                        <lightning-icon icon-name={state.iconName} size="small"></lightning-icon>
+                    </div>
+                    <div class="slds-media__body">
+                      <h2 class="slds-card__header-title">
+                        <a class="slds-card__header-link" onclick={handleGotoRelatedList}>{state.title}</a>
+                      </h2>
+                    </div>
+                  </header>
+                </div>
+                
+                    <div class="datatable">
+                        <lightning-datatable class="related-list"
+                                            onrowaction={handleRowAction}
+                                            columns={state.columns}
+                                            data={state.records}
+                                            key-field="Id"
+                                            hide-checkbox-column="true"
+                                            resize-column-disabled="true">
+                        </lightning-datatable>   
+                    </div>
+              
+              <template lwc:if={hasNoRecords}>
+                <div class="slds-theme_shade">
+                  <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small">No data to display !s</div> 
+              </div>
+              </template>
+              <!--  <footer class="slds-card__footer">
+                        <a onclick={handleGotoRelatedList}>View All</a>
+                    </footer>  -->                          
+                              </article>                       
+        </lightning-layout>
+    </template>
+   
+                                    
+</template>

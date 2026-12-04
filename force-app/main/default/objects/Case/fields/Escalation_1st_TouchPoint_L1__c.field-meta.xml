@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Escalation_1st_TouchPoint_L1__c</fullName>
+    <formula>IF(TEXT(Status) ==&quot;In Progress&quot; ,null, 
+IF(TEXT(Type) ==&quot;Post Sanction Verification&quot;, CreatedDate + ($CustomMetadata.Case_Escalation_Matrix__mdt.Post_Sanction_Verification.First_TouchPoint_L1__c /1440),
+IF(TEXT(Type) ==&quot;Pre-DO Verification&quot;, CreatedDate + ( $CustomMetadata.Case_Escalation_Matrix__mdt.Pre_DO_Verification.First_TouchPoint_L1__c /1440),
+IF(TEXT(Type) ==&quot;Dedupe&quot;, CreatedDate + ( $CustomMetadata.Case_Escalation_Matrix__mdt.Dedupe.First_TouchPoint_L1__c /1440),
+IF(TEXT(Type) ==&quot;Disbursement&quot;, CreatedDate + ( $CustomMetadata.Case_Escalation_Matrix__mdt.Disbursement.First_TouchPoint_L1__c /1440),
+IF(TEXT(Type) ==&quot;TVR&quot;, CreatedDate + ( $CustomMetadata.Case_Escalation_Matrix__mdt.TVR.First_TouchPoint_L1__c /1440),null))))))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>First Escalation Point L1</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

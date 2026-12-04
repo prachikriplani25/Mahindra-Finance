@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This setting will be used to enable/disable Applicant Financials Object validation rules. --></help>
+    <label><!-- Applicant Financials Validation Rules --></label>
+    <name>Applicant_Financials_Validation_Rules__c</name>
+</CustomFieldTranslation>

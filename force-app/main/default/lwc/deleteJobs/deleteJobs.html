@@ -1,0 +1,84 @@
+<template>
+        <lightning-card variant="Narrow"  title="Delete Jobs" icon-name="">
+
+            <lightning-layout>
+                <lightning-layout-item padding="around-small" >
+                    <div class="page-section page-right">
+                        <!-- Input fields for Job-->
+                        <lightning-input type="text" name="JobName" label="Name" value={JobName} onchange={handleChange} required readonly={updateJob}> </lightning-input>
+                        <template if:true={nameRequired}>
+                            <span style="color: brown">{requiredMessage}</span>
+                        </template>
+                        <template if:true={jobNameUnique}>
+                            <span style="color: brown">{jobNameUnique}</span>
+                        </template>
+                        <lightning-input type="checkbox" label="Active" name="Active" onchange={handleChange} checked={Active} ></lightning-input>
+                        <lightning-input type="checkbox" label="By Pass Trigger" name="ByPassTrigger" checked={ByPassTrigger} onchange={handleChange} ></lightning-input>  
+                        <template if:true={showEmptyRecycleBin}>
+                            <lightning-input type="checkbox" label="Empty Recycle Bin" name="EmptyRecycleBin" checked={EmptyRecycleBin} onchange={handleChange} ></lightning-input>
+                        </template>
+                    </div>
+                </lightning-layout-item>
+                <lightning-layout-item padding="around-small" >
+                    <div class="page-section page-right"> 
+                        <lightning-input type="Number" name="BatchSize" label="Batch Size" value={BatchSize} onchange={handleChange} required ></lightning-input>       
+                        <template if:true={batchSizeError}>
+                            <span style="color: brown">Batch Size needs to be less than 2000</span>
+                        </template>
+                        <lightning-layout>
+                            <lightning-combobox
+                                        name="Type"
+                                        label="Type"
+                                        value={Type}
+                                        options={typeOptions}
+                                        onchange={handleChange} required>
+                            </lightning-combobox>
+                        </lightning-layout>
+                    </div>
+                </lightning-layout-item>
+            </lightning-layout>
+                
+            <lightning-layout>
+                <lightning-layout-item padding="around-small" size="9">
+                    <table>
+                        <tr>
+                        <td><lightning-textarea type="text" name="Query" label="Query" value={query} onchange={handleChange} required readonly></lightning-textarea> 
+                            <template if:true={queryRequired}>
+                                <span style="color: brown">{requiredMessage}</span>
+                            </template>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="vertical-align: bottom"> 
+                            <!--Query Builder Modal Box-->
+                            <c-modal-box-query-builder onupdatequery={handleQueryUpdate} query={query} object-name={objectName}></c-modal-box-query-builder> 
+                        </td>
+                    </tr>
+                </table>
+                </lightning-layout-item>
+            </lightning-layout>
+            <lightning-layout>
+            <lightning-layout-item padding="around-small" >
+            </lightning-layout-item>
+            </lightning-layout>
+            <!-- Show Different button based on properties values for creation/Updation-->
+        <lightning-layout horizontal-align='center'>
+                    <template if:false={updateJob}>
+                        <lightning-button
+                            class="slds-m-top_small"
+                            type="submit"
+                            label="Create New Job" onclick={handleClick}>
+                        </lightning-button>
+                    </template>
+                        <template if:true={updateJob}>
+                        <lightning-button
+                            class="slds-m-top_small"
+                            type="submit"
+                            label="Update Job" onclick={handleClick}>
+                        </lightning-button>
+                    </template>
+                        <div></div>
+        </lightning-layout>
+        
+        </lightning-card>
+    </template>

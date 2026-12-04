@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Repayment Detail</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Repayment Details</value>
+    </caseValues>
+    <layouts>
+        <layout>FCU Repayment Detail Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Repayment Detail Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- This record type is created for FCU One App --></description>
+        <label><!-- FCU Repayment Detail --></label>
+        <name>FCU_Repayment_Detail</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This record type is used for udaan application --></description>
+        <label><!-- Repayment Detail --></label>
+        <name>V_Repayment_Detail</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- RD-ERR-05 : The Due Day on Repayment Detail should be between 1 to 31 --></errorMessage>
+        <name>Due_Day_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- APP-ERR01-FCU: Loan Application, Finance Amount, Repayment Frequency, Tenure(in months), Rate %, Installment Mode, Broken Period Adjustment, Moratorium, First Installment Month, Finance Charges, and Installment Type fields are not allowed to be edited. --></errorMessage>
+        <name>FCU_Repayment_Detail_Fields_Changes</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- RD-ERR-01 : Installment Based On should be blank if Instalment Type is Balloon/Bullet/Graded --></errorMessage>
+        <name>Instalment_Based_On_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- RD-ERR-04 : Installment Based On cannot be blank --></errorMessage>
+        <name>Instalment_Based_On_Required_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- RD-ERR-02 : Interest Charge Type should be Charge separately if Installment Mode is Advance or Interest Charge Type should be Adjust in first installment/rental if Installment Mode is Arrear --></errorMessage>
+        <name>Instalment_Charge_Type_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- RD-ERR-03 : If Installment Type is Balloon/Bullet then, Installment Mode should be Arrear. --></errorMessage>
+        <name>Instalment_Mode_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- RD-ERR-06 : If Instalment Type is Balloon on Repayment Detail, then either of Balloon Percentage or Balloon Amount should be mandatory --></errorMessage>
+        <name>Instalment_Type_Balloon_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- RD-ERR-06 : Interest Charge Type required when Broken Period Adjustment is Yes --></errorMessage>
+        <name>Required_Interest_Charge_Type</name>
+    </validationRules>
+</CustomObjectTranslation>

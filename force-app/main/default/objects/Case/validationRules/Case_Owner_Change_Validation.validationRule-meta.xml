@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_Owner_Change_Validation</fullName>
+    <active>true</active>
+    <description>To restrict the case owner change by the CPC user</description>
+    <errorConditionFormula>AND(
+NOT($Setup.Bypass_Validation_Rules__c.Case_Validation_Rules__c),
+ RecordType.Name = &apos;CPC Activity&apos;,
+  $UserRole.Name = &apos;CPC Executive&apos;,
+  Owner:User.Profile.Name !=&apos;Branch Ops User&apos;, 
+    TEXT(Type) != &apos;TVR&apos;,
+  ISCHANGED(OwnerId)
+)</errorConditionFormula>
+    <errorMessage>You cannot change the Case Owner</errorMessage>
+</ValidationRule>

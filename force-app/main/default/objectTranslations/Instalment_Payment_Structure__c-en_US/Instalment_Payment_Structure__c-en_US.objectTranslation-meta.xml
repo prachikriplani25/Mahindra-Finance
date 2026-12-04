@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Instalment Payment Structure</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Instalment Payment Structures</value>
+    </caseValues>
+    <layouts>
+        <layout>Instalment Payment Structure Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- IPS-ERR-03 : To/From Installment and Amount are required when Installment Type is Graded installment/Rental and Graded Based On is Installment Amount --></errorMessage>
+        <name>Amount_To_From_Date_are_required</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- IPS-ERR-02 : To/From Installment and Amount are required when Installment Type is Equated installment/Rentals --></errorMessage>
+        <name>From_To_Date_and_Amount_are_mandatory</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- IPS-ERR-04 : From/To Installment and Percentage are required when Installment Type is Graded installment/Rental and Graded Based On is Step-up/Step-down percentage based or Principal percentage recovery --></errorMessage>
+        <name>From_To_Date_and_percentage_are_required</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- IPS-ERR-01 : To Installment should always be less then From Installment --></errorMessage>
+        <name>From_date_to_be_less_than_To_date</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- either percentage or amount should be present --></errorMessage>
+        <name>Percentage_Or_Amount</name>
+    </validationRules>
+</CustomObjectTranslation>

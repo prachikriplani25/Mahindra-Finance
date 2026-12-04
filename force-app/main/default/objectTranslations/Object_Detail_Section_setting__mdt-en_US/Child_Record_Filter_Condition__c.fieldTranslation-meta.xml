@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>
+        <!-- Provide the filter condition like the same way we used to filter the records in SOQL query
+Currently supports only =, !=, In, Not In, &gt; , &lt; , &gt;= , &lt;=. For each operator and condition provide the space
+Ex : Applicant_Type__c != &apos;Applicant&apos; -->
+    </help>
+    <label><!-- Child Record Filter Condition --></label>
+    <name>Child_Record_Filter_Condition__c</name>
+</CustomFieldTranslation>

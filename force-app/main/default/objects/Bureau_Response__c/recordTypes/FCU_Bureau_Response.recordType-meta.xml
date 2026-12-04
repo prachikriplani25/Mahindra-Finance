@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCU_Bureau_Response</fullName>
+    <active>true</active>
+    <description>This record type is created for FCU One App</description>
+    <label>FCU Bureau Response</label>
+    <picklistValues>
+        <picklist>Bureau_Report_Available__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Bureau_Tool_Status__c</picklist>
+        <values>
+            <fullName>INITIATED - SUCCESS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>INVALIDATED</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>INVALIDATED - DATA CHANGE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>INVALIDATED - VALIDATION</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOT INITIATED</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Current_DPD__c</picklist>
+        <values>
+            <fullName>N</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Y</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>FTU__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

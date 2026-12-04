@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PD_Mitigants__c</fullName>
+    <description>This field is created as a part of MT-144.</description>
+    <label>PD Mitigants</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Business</fullName>
+                <default>false</default>
+                <label>Business</label>
+            </value>
+            <value>
+                <fullName>Agri Allied Activities</fullName>
+                <default>false</default>
+                <label>Agri Allied Activities</label>
+            </value>
+            <value>
+                <fullName>Salary Income &gt; 15000 pm</fullName>
+                <default>false</default>
+                <label>Salary Income &gt; 15000 pm</label>
+            </value>
+            <value>
+                <fullName>RC- Previous Vehicle Owned</fullName>
+                <default>false</default>
+                <label>RC- Previous Vehicle Owned</label>
+            </value>
+            <value>
+                <fullName>Bureau &gt; 730</fullName>
+                <default>false</default>
+                <label>Bureau &gt; 730</label>
+            </value>
+            <value>
+                <fullName>Farming (Cereal Crops)</fullName>
+                <default>false</default>
+                <label>Farming (Cereal Crops)</label>
+            </value>
+            <value>
+                <fullName>Farming (Horticulture Crops &amp; Cash Crops)</fullName>
+                <default>false</default>
+                <label>Farming (Horticulture Crops &amp; Cash Crops)</label>
+            </value>
+            <value>
+                <fullName>SENP - Business</fullName>
+                <default>false</default>
+                <label>SENP - Business</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

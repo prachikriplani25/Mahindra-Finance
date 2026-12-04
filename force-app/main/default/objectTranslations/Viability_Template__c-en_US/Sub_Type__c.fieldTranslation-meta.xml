@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Customer Sub-Segment --></label>
+    <name>Sub_Type__c</name>
+    <picklistValues>
+        <masterLabel>Advocate</masterLabel>
+        <translation><!-- Advocate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advocate (Salaried)</masterLabel>
+        <translation><!-- Advocate (Salaried) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advocate except High/Supremen court</masterLabel>
+        <translation><!-- Advocate except High/Supremen court --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advocate except High/Supremen court (SEB)</masterLabel>
+        <translation><!-- Advocate except High/Supremen court (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agency</masterLabel>
+        <translation><!-- Agency --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Allied Agriculturist</masterLabel>
+        <translation><!-- Allied Agriculturist --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Allied services</masterLabel>
+        <translation><!-- Allied services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Architect</masterLabel>
+        <translation><!-- Architect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Architect (Salaried)</masterLabel>
+        <translation><!-- Architect (Salaried) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Arms Dealer</masterLabel>
+        <translation><!-- Arms Dealer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Arms Dealer (SEB)</masterLabel>
+        <translation><!-- Arms Dealer (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bar/Liquor shop owner</masterLabel>
+        <translation><!-- Bar/Liquor shop owner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bar/Liquor shop owner (SEB)</masterLabel>
+        <translation><!-- Bar/Liquor shop owner (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Building/Construction Material Supplier</masterLabel>
+        <translation><!-- Building/Construction Material Supplier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bullion/Gold Jewellery</masterLabel>
+        <translation><!-- Bullion/Gold Jewellery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CA/CS/ICWA</masterLabel>
+        <translation><!-- CA/CS/ICWA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CA/CS/ICWA (Salaried)</masterLabel>
+        <translation><!-- CA/CS/ICWA (Salaried) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cable TV Operator</masterLabel>
+        <translation><!-- Cable TV Operator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cable TV Operator (SEB)</masterLabel>
+        <translation><!-- Cable TV Operator (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash Salaried</masterLabel>
+        <translation><!-- Cash Salaried --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chartered Accountant</masterLabel>
+        <translation><!-- Chartered Accountant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collection Agency</masterLabel>
+        <translation><!-- Collection Agency --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collection Agency (SEB)</masterLabel>
+        <translation><!-- Collection Agency (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commission agent</masterLabel>
+        <translation><!-- Commission agent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commission agent (SEB)</masterLabel>
+        <translation><!-- Commission agent (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Company Secretary</masterLabel>
+        <translation><!-- Company Secretary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contractor</masterLabel>
+        <translation><!-- Contractor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Corporate/Private Employee</masterLabel>
+        <translation><!-- Corporate/Private Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DCO</masterLabel>
+        <translation><!-- DCO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dairy</masterLabel>
+        <translation><!-- Dairy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dealer Employee</masterLabel>
+        <translation><!-- Dealer Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Doctor</masterLabel>
+        <translation><!-- Doctor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Doctor (Salaried)</masterLabel>
+        <translation><!-- Doctor (Salaried) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Driver Cum Owner</masterLabel>
+        <translation><!-- Driver Cum Owner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employee of DSA/Dealer</masterLabel>
+        <translation><!-- Employee of DSA/Dealer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employee of DSA/Dealer (SEB)</masterLabel>
+        <translation><!-- Employee of DSA/Dealer (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employee of Partnership/LLP firm</masterLabel>
+        <translation><!-- Employee of Partnership/LLP firm --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employee of Partnership/LLP firm (SEB)</masterLabel>
+        <translation><!-- Employee of Partnership/LLP firm (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employee of Proprietorship</masterLabel>
+        <translation><!-- Employee of Proprietorship --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Employee of Proprietorship (SEB)</masterLabel>
+        <translation><!-- Employee of Proprietorship (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engineer</masterLabel>
+        <translation><!-- Engineer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engineer (Salaried)</masterLabel>
+        <translation><!-- Engineer (Salaried) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FTB</masterLabel>
+        <translation><!-- FTB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FTU</masterLabel>
+        <translation><!-- FTU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Farmer</masterLabel>
+        <translation><!-- Farmer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Farmer(Land Owner)</masterLabel>
+        <translation><!-- Farmer(Land Owner) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Farmer(Rented Land)</masterLabel>
+        <translation><!-- Farmer(Rented Land) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fishery</masterLabel>
+        <translation><!-- Fishery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fleet Operator</masterLabel>
+        <translation><!-- Fleet Operator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fleet Operator - Large</masterLabel>
+        <translation><!-- Fleet Operator - Large --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fleet Operator - Medium</masterLabel>
+        <translation><!-- Fleet Operator - Medium --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fleet Operator - Small</masterLabel>
+        <translation><!-- Fleet Operator - Small --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Forester</masterLabel>
+        <translation><!-- Forester --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Forester (SEB)</masterLabel>
+        <translation><!-- Forester (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Freash insurance agent of Private insurance co</masterLabel>
+        <translation><!-- Freash insurance agent of Private insurance co --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Freash insurance agent of Private insurance co (SEB)</masterLabel>
+        <translation><!-- Freash insurance agent of Private insurance co (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Govt Employee</masterLabel>
+        <translation><!-- Govt Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Home Guard</masterLabel>
+        <translation><!-- Home Guard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Home Guard (SEB)</masterLabel>
+        <translation><!-- Home Guard (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Housewife</masterLabel>
+        <translation><!-- Housewife --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Investor</masterLabel>
+        <translation><!-- Investor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ladies beauty parlor</masterLabel>
+        <translation><!-- Ladies beauty parlor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ladies beauty parlor (SEB)</masterLabel>
+        <translation><!-- Ladies beauty parlor (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Live Stock (Animal) Farmer</masterLabel>
+        <translation><!-- Live Stock (Animal) Farmer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local mobile phone vendor</masterLabel>
+        <translation><!-- Local mobile phone vendor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local mobile phone vendor (SEB)</masterLabel>
+        <translation><!-- Local mobile phone vendor (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local private financier</masterLabel>
+        <translation><!-- Local private financier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local private financier (SEB)</masterLabel>
+        <translation><!-- Local private financier (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lottery seller</masterLabel>
+        <translation><!-- Lottery seller --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lottery seller (SEB)</masterLabel>
+        <translation><!-- Lottery seller (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>M&amp;M Group Employee</masterLabel>
+        <translation><!-- M&amp;M Group Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MMFSL Employee</masterLabel>
+        <translation><!-- MMFSL Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturer</masterLabel>
+        <translation><!-- Manufacturer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Media journalist/Reporter/Editor</masterLabel>
+        <translation><!-- Media journalist/Reporter/Editor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Media journalist/Reporter/Editor (SEB)</masterLabel>
+        <translation><!-- Media journalist/Reporter/Editor (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Minning</masterLabel>
+        <translation><!-- Minning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Money Lender</masterLabel>
+        <translation><!-- Money Lender --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi level Marketing</masterLabel>
+        <translation><!-- Multi level Marketing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi level Marketing (SEB)</masterLabel>
+        <translation><!-- Multi level Marketing (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NIP</masterLabel>
+        <translation><!-- NIP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>None</masterLabel>
+        <translation><!-- None --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>None (SEB)</masterLabel>
+        <translation><!-- None (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Agri Profile</masterLabel>
+        <translation><!-- Other Agri Profile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Allied Agri Profile</masterLabel>
+        <translation><!-- Other Allied Agri Profile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others Business</masterLabel>
+        <translation><!-- Others Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others Earn And Pay</masterLabel>
+        <translation><!-- Others Earn And Pay --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others Professional</masterLabel>
+        <translation><!-- Others Professional --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others Professional (Salaried)</masterLabel>
+        <translation><!-- Others Professional (Salaried) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pensioner</masterLabel>
+        <translation><!-- Pensioner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pensioner (SEB)</masterLabel>
+        <translation><!-- Pensioner (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Police</masterLabel>
+        <translation><!-- Police --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Police - Non IPS</masterLabel>
+        <translation><!-- Police - Non IPS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Police - Non IPS (SEB)</masterLabel>
+        <translation><!-- Police - Non IPS (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Politician</masterLabel>
+        <translation><!-- Politician --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Politician (SEB)</masterLabel>
+        <translation><!-- Politician (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Office Employee</masterLabel>
+        <translation><!-- Post Office Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poultry</masterLabel>
+        <translation><!-- Poultry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RTO Agent</masterLabel>
+        <translation><!-- RTO Agent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RTO Agent (SEB)</masterLabel>
+        <translation><!-- RTO Agent (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Real Estate Builder/Agent</masterLabel>
+        <translation><!-- Real Estate Builder/Agent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rent Owner</masterLabel>
+        <translation><!-- Rent Owner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail</masterLabel>
+        <translation><!-- Retail --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rubber Farming</masterLabel>
+        <translation><!-- Rubber Farming --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary Certificate</masterLabel>
+        <translation><!-- Salary Certificate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary proof not available but salary credits in bank statement</masterLabel>
+        <translation><!-- Salary proof not available but salary credits in bank statement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sericulture</masterLabel>
+        <translation><!-- Sericulture --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Servant/cook/sweeper, etc</masterLabel>
+        <translation><!-- Servant/cook/sweeper, etc --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Servant/cook/sweeper, etc (SEB)</masterLabel>
+        <translation><!-- Servant/cook/sweeper, etc (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service Provider</masterLabel>
+        <translation><!-- Service Provider --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shop Owner</masterLabel>
+        <translation><!-- Shop Owner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Small non-branded courier agency</masterLabel>
+        <translation><!-- Small non-branded courier agency --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Small non-branded courier agency (SEB)</masterLabel>
+        <translation><!-- Small non-branded courier agency (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Small time private security agency</masterLabel>
+        <translation><!-- Small time private security agency --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Small time private security agency (SEB)</masterLabel>
+        <translation><!-- Small time private security agency (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Standalone STD/PCO/Xerox booth</masterLabel>
+        <translation><!-- Standalone STD/PCO/Xerox booth --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Standalone STD/PCO/Xerox booth (SEB)</masterLabel>
+        <translation><!-- Standalone STD/PCO/Xerox booth (SEB) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stock Broker</masterLabel>
+        <translation><!-- Stock Broker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Strategic</masterLabel>
+        <translation><!-- Strategic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Student</masterLabel>
+        <translation><!-- Student --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tours and travel operator</masterLabel>
+        <translation><!-- Tours and travel operator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trader</masterLabel>
+        <translation><!-- Trader --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transporter</masterLabel>
+        <translation><!-- Transporter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trust/NGO Employee</masterLabel>
+        <translation><!-- Trust/NGO Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unorganised Sector Employee</masterLabel>
+        <translation><!-- Unorganised Sector Employee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unregistered Security Agencies</masterLabel>
+        <translation><!-- Unregistered Security Agencies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unregistered Security Agencies (SEB)</masterLabel>
+        <translation><!-- Unregistered Security Agencies (SEB) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

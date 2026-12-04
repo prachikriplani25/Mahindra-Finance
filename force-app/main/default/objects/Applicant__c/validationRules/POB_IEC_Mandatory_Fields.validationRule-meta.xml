@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>POB_IEC_Mandatory_Fields</fullName>
+    <active>false</active>
+    <description>To validate proof of business fields.</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+OR(
+ISPICKVAL(Proof_Of_Business_1__c,&apos;Importer Exporter Code (IEC) issues by DGFT&apos;),
+ISPICKVAL(Proof_Of_Business_2__c,&apos;Importer Exporter Code (IEC) issues by DGFT&apos;)
+),
+ISBLANK( IE_Code__c ) 
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-37 : IE Code is mandatory if  Importer Exporter Code (IEC) issued by DGFT is selected in any proof of business.</errorMessage>
+</ValidationRule>

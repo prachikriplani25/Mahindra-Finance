@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "a326d964-9e45-4d7d-9995-7291ed8fc005",
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "configurationTags" : [ ],
+  "devName" : "Applicant_Related_List__c",
+  "id" : "a7b62e59-bef6-4e8b-918b-a1f1249b8a2e",
+  "label" : "Applicant Related List",
+  "objectApiName" : "Applicant__c",
+  "routeType" : "relatedlist-a04",
+  "type" : "route",
+  "urlPrefix" : "applicant"
+}

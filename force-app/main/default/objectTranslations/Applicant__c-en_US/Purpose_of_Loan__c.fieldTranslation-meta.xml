@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Purpose of Loan --></label>
+    <name>Purpose_of_Loan__c</name>
+    <picklistValues>
+        <masterLabel>Agri Allied Activities</masterLabel>
+        <translation><!-- Agri Allied Activities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agri Transportation</masterLabel>
+        <translation><!-- Agri Transportation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agriculture Activities</masterLabel>
+        <translation><!-- Agriculture Activities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PL to Farmer to repay Distress loan</masterLabel>
+        <translation><!-- PL to Farmer to repay Distress loan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PL to distress person to repay debt to non-institutional lender</masterLabel>
+        <translation><!-- PL to distress person to repay debt to non-institutional lender --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

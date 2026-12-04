@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Mode of Consent --></label>
+    <name>Mode_of_Consent__c</name>
+    <picklistValues>
+        <masterLabel>Entity Approval</masterLabel>
+        <translation><!-- Entity Approval --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Form</masterLabel>
+        <translation><!-- Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Link</masterLabel>
+        <translation><!-- Link --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OTR</masterLabel>
+        <translation><!-- OTR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Super App</masterLabel>
+        <translation><!-- Super App --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

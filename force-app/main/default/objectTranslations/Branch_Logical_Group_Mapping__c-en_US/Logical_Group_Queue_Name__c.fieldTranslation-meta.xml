@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Logical Group Queue API Name --></help>
+    <label><!-- Logical Group Queue Name --></label>
+    <name>Logical_Group_Queue_Name__c</name>
+</CustomFieldTranslation>

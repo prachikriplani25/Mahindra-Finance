@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "406aa39f-0041-44d4-b2fe-3f63b8d12bd9",
+  "appPageId" : "a76bbc21-da69-4cd8-92c5-84e8fc8b48c7",
+  "configurationTags" : [ ],
+  "devName" : "Loan_Application_List__c",
+  "id" : "f68e2bd3-4293-4486-8fac-8645833eea73",
+  "label" : "Loan Application List",
+  "routeType" : "list-006",
+  "type" : "route",
+  "urlPrefix" : "opportunity"
+}

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Send Back Reason --></label>
+    <name>Send_Back_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Addition of Co borrower / Guarantor required</masterLabel>
+        <translation><!-- Addition of Co borrower / Guarantor required --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Inspection report not filled</masterLabel>
+        <translation><!-- Asset Inspection report not filled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank statement</masterLabel>
+        <translation><!-- Bank statement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CIBIL related Clarification /Documentation required</masterLabel>
+        <translation><!-- CIBIL related Clarification /Documentation required --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Change in Tenure, LTV or IRR</masterLabel>
+        <translation><!-- Change in Tenure, LTV or IRR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Change in address</masterLabel>
+        <translation><!-- Change in address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Changes in Loan, Asset Details or Scheme code</masterLabel>
+        <translation><!-- Changes in Loan, Asset Details or Scheme code --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Credit Reject</masterLabel>
+        <translation><!-- Credit Reject --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Current salary statement</masterLabel>
+        <translation><!-- Current salary statement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer not available for tele PD</masterLabel>
+        <translation><!-- Customer not available for tele PD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Data entry change</masterLabel>
+        <translation><!-- Data entry change --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FI Report / FI Photos not available</masterLabel>
+        <translation><!-- FI Report / FI Photos not available --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income / Viability sheet not present</masterLabel>
+        <translation><!-- Income / Viability sheet not present --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OAS or mailer approval is pending</masterLabel>
+        <translation><!-- OAS or mailer approval is pending --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Permanent address verification pending</masterLabel>
+        <translation><!-- Permanent address verification pending --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Personal Discussion pending – customer is not contactable</masterLabel>
+        <translation><!-- Personal Discussion pending – customer is not contactable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales -Others Send back</masterLabel>
+        <translation><!-- Sales -Others Send back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales- PF changes</masterLabel>
+        <translation><!-- Sales- PF changes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales- ROI changes</masterLabel>
+        <translation><!-- Sales- ROI changes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales-Cross sell Changes</masterLabel>
+        <translation><!-- Sales-Cross sell Changes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales-Payout Changes</masterLabel>
+        <translation><!-- Sales-Payout Changes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vehicle Quotation / Valuation not available</masterLabel>
+        <translation><!-- Vehicle Quotation / Valuation not available --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

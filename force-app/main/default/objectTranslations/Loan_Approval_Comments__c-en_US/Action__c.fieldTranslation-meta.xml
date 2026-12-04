@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Action --></label>
+    <name>Action__c</name>
+    <picklistValues>
+        <masterLabel>Approve</masterLabel>
+        <translation><!-- Approve --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Approved</masterLabel>
+        <translation><!-- Approved --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Forward</masterLabel>
+        <translation><!-- Forward --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Forwarded For Delegation</masterLabel>
+        <translation><!-- Forwarded For Delegation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reassigned</masterLabel>
+        <translation><!-- Reassigned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recall</masterLabel>
+        <translation><!-- Recall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Refer</masterLabel>
+        <translation><!-- Refer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Referred Comments</masterLabel>
+        <translation><!-- Referred Comments --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Referred to Credit</masterLabel>
+        <translation><!-- Referred to Credit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Referred to Sales</masterLabel>
+        <translation><!-- Referred to Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reject</masterLabel>
+        <translation><!-- Reject --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rejected</masterLabel>
+        <translation><!-- Rejected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Return</masterLabel>
+        <translation><!-- Return --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Returned to Original Approver</masterLabel>
+        <translation><!-- Returned to Original Approver --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Send Back</masterLabel>
+        <translation><!-- Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Submitted</masterLabel>
+        <translation><!-- Submitted --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

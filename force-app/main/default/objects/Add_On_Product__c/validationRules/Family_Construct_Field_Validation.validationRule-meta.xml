@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Family_Construct_Field_Validation</fullName>
+    <active>true</active>
+    <description>This validation rule is created to make sure user also populated family construct if plan option is Family Floater</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Add_On_Product_Validation_Rules__c),
+TEXT(Plan_Option__c) = &apos;Family Floater&apos;,
+				ISBLANK(TEXT(Pick_Family_Construct__c)),
+				 RecordType.DeveloperName=&apos;Insurance&apos;
+	
+				
+)</errorConditionFormula>
+    <errorMessage>PR-ERR-03 : Pick Family construct can&apos;t be blank for Family Float plan option</errorMessage>
+</ValidationRule>

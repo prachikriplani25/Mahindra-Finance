@@ -1,0 +1,39 @@
+<template>
+    <template if:true={isError}>
+        <div class="slds-theme_shade slds-theme_alert-texture">
+            <div class="slds-text-heading_large slds-text-align_center slds-text-color_error">Something went wrong. Please refresh the browser.</div> 
+            <div class="slds-align_absolute-center">Error Description: {error}</div> 
+        </div>
+    </template>
+    <div class=" slds-form-element ">
+        <article class="slds-card__tile">
+            <lightning-card  title={title} icon-name={icon} variant="Narrow">
+                <template if:true={columns}>
+                    <template if:false={isError}>
+                        <template if:false={isEmpty}>   
+                            <div class="slds-col slds-size_1-of-1 slds-p-horizontal_medium" style="overflow-y: scroll;">
+                                <template for:each={recordsToDisplay} for:item="record">
+                                    <div key={record} class = "slds-border_top">
+                                            <h3 class="slds-tile__title slds-truncate slds-text-heading_small" data-id={record.Id} onclick={navigateToRecord}>
+                                                <span class="slds-text-color_destructive">{record.Name}</span>
+                                            </h3>
+                                        <template for:each={columns} for:item="item" for:index="index">
+                                            <div key={item}>
+                                                <c-record-item-lwc label={item.label} field-name ={item.fieldName} record ={record} s-object-name={sobjectApiName}></c-record-item-lwc>
+                                            </div>
+                                        </template>
+                                    </div>
+                                </template>
+                            </div>
+                        </template>
+                        <template if:true={isEmpty}>
+                            <div class="slds-theme_shade slds-theme_alert-texture">
+                                <div class="slds-align_absolute-center slds-p-bottom_x-small slds-p-top_x-small">No data to display !</div> 
+                            </div>
+                        </template> 
+                    </template>
+                </template>
+            </lightning-card>
+        </article>
+    </div>
+</template>

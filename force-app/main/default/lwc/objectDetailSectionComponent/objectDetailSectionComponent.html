@@ -1,0 +1,36 @@
+<!-- sldsValidatorIgnore -->
+<template>
+    
+    <div class="container" onclick={handleFormClick}>
+    <lightning-card>
+        <template if:true={showSpinner}>
+            <div class="spinner">
+                <lightning-spinner  alternative-text="Loading" size="large"></lightning-spinner>
+            </div>
+        </template>
+        <div data-id="mainDiv">
+        <template for:each={metadataRecords} for:item="rec">
+                    <div  key={rec.Id} class="slds-section slds-is-open Margin" data-id={rec.Id}>
+                        <div key={rec.Id} class="slds-section__content">
+                            <template if:true={rec.hasChildRecords}>
+                                <template for:each={rec.childRecords} for:item="chldRec">
+                                    <c-object-detail-sub-section-cmp key={chldRec.record.Id} rec={rec} child-rec={chldRec} editable={editable} display-field={rec.Display_field__c} onselecteddata={handleChange} oneditclick={handleEdit} errormessage={errorMessage}></c-object-detail-sub-section-cmp>
+                                </template>
+                            </template>
+                        </div>
+                    </div>
+        </template>
+    </div>
+    </lightning-card>
+    <template if:true={displayErrorMessage}>
+            <footer class=" footer slds-docked-form-footer slds-p-around_medium slds-m-top_medium slds-text-align_center">
+            <div class=" slds-grid slds-grid_vertical">
+                <template  if:true={displayErrorMessage}>
+                    <div class="slds-notify slds-notify_alert slds-alert_error">{displayErrorMessage}</div>
+                </template>
+            </div>
+            </footer> 
+            
+    </template>
+</div>
+</template>

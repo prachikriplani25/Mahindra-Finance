@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>GSTIN_Additional_Place_Of_Business_Add__c</fullName>
+    <description>This field is created to store the Addition Place of Business Address for GST.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>GSTIN Additional Place Of Business Add</label>
+    <length>131072</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

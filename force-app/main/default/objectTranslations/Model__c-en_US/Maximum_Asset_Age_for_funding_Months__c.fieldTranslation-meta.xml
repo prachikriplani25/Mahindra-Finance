@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Maximum Asset Age for funding (Months) --></label>
+    <name>Maximum_Asset_Age_for_funding_Months__c</name>
+</CustomFieldTranslation>

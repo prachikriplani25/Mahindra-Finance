@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- RCU Status --></label>
+    <name>FCU_Status__c</name>
+    <picklistValues>
+        <masterLabel>RCU Approval In Progress</masterLabel>
+        <translation><!-- RCU Approval In Progress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU Approved</masterLabel>
+        <translation><!-- RCU Approved --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU Positive</masterLabel>
+        <translation><!-- RCU Positive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU Rejected</masterLabel>
+        <translation><!-- RCU Rejected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU Sampled</masterLabel>
+        <translation><!-- RCU Sampled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU Screened</masterLabel>
+        <translation><!-- RCU Screened --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU Send Back</masterLabel>
+        <translation><!-- RCU Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU Send Back by Approver</masterLabel>
+        <translation><!-- RCU Send Back by Approver --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU Sent Back to Vendor</masterLabel>
+        <translation><!-- RCU Sent Back to Vendor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Withdraw by BE</masterLabel>
+        <translation><!-- Withdraw by BE --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

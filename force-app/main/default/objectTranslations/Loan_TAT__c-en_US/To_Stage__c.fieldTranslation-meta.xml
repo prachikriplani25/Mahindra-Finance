@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- To Stage --></label>
+    <name>To_Stage__c</name>
+    <picklistValues>
+        <masterLabel>Cancelled</masterLabel>
+        <translation><!-- Cancelled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO Issuance</masterLabel>
+        <translation><!-- DO Issuance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disbursement</masterLabel>
+        <translation><!-- Disbursement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Approval In Progress</masterLabel>
+        <translation><!-- FCU Approval In Progress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Approved</masterLabel>
+        <translation><!-- FCU Approved --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Positive</masterLabel>
+        <translation><!-- FCU Positive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Rejected</masterLabel>
+        <translation><!-- FCU Rejected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Sampled</masterLabel>
+        <translation><!-- FCU Sampled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Screened</masterLabel>
+        <translation><!-- FCU Screened --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Send Back</masterLabel>
+        <translation><!-- FCU Send Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FCU Send Back by Approver</masterLabel>
+        <translation><!-- FCU Send Back by Approver --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Assessment</masterLabel>
+        <translation><!-- Income Assessment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Verification</masterLabel>
+        <translation><!-- Income Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KYC</masterLabel>
+        <translation><!-- KYC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Login</masterLabel>
+        <translation><!-- Login --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Sanction</masterLabel>
+        <translation><!-- Post Sanction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pre-DO</masterLabel>
+        <translation><!-- Pre-DO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Queue</masterLabel>
+        <translation><!-- Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quick Data entry 1</masterLabel>
+        <translation><!-- Quick Data entry 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rejected</masterLabel>
+        <translation><!-- Rejected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sampler Assignment</masterLabel>
+        <translation><!-- Sampler Assignment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanction</masterLabel>
+        <translation><!-- Sanction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Underwriting</masterLabel>
+        <translation><!-- Underwriting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Withdrawn</masterLabel>
+        <translation><!-- Withdrawn --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

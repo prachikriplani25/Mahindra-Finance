@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BREOutput_Details_SendBack__c</fullName>
+    <description>This field is Created as part of UDBTEY-1874.This field will have send back picklist values for BRE Output Details Section.</description>
+    <label>BRE Output Details Send Back</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Processing_Fee__c</fullName>
+                <default>false</default>
+                <label>Processing Fee</label>
+            </value>
+            <value>
+                <fullName>Documentation_Charge__c</fullName>
+                <default>false</default>
+                <label>Documentation Charge</label>
+            </value>
+            <value>
+                <fullName>Stamp_Duty__c</fullName>
+                <default>false</default>
+                <label>Stamp Duty</label>
+            </value>
+            <value>
+                <fullName>No Send Back</fullName>
+                <default>false</default>
+                <label>No Send Back</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

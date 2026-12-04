@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Check this to insert a record in Log object from debug method --></help>
+    <label><!-- Insert Debug Records? --></label>
+    <name>Insert_Debug_Records__c</name>
+</CustomFieldTranslation>

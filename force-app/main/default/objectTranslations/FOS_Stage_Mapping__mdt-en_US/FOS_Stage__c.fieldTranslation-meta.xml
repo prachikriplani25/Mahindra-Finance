@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- FOS Stage --></label>
+    <name>FOS_Stage__c</name>
+    <picklistValues>
+        <masterLabel>Consent</masterLabel>
+        <translation><!-- Consent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO Issuance</masterLabel>
+        <translation><!-- DO Issuance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KYC</masterLabel>
+        <translation><!-- KYC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Sanction</masterLabel>
+        <translation><!-- Post Sanction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pre-DO</masterLabel>
+        <translation><!-- Pre-DO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanction</masterLabel>
+        <translation><!-- Sanction --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

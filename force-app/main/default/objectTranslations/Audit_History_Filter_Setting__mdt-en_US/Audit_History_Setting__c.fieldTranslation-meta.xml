@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This links the Setting to Appropriate Audit History Settings for the object --></help>
+    <label><!-- Audit History Setting --></label>
+    <name>Audit_History_Setting__c</name>
+    <relationshipLabel><!-- Audit History Filter Settings --></relationshipLabel>
+</CustomFieldTranslation>

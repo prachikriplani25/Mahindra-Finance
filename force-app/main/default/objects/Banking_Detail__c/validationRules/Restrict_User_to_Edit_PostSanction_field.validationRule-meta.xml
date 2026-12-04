@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_User_to_Edit_PostSanction_field</fullName>
+    <active>true</active>
+    <description>Created as part of UDBTEY-3225. In any Stage other than Post Sanction, restricting User to update Send Back and CPC Remarks fields supposed to be updated in Post Sanction Stage.</description>
+    <errorConditionFormula>AND( NOT( $Setup.Bypass_Validation_Rules__c.Banking_Detail_Validation_Rules__c ), TEXT( Applicant__r.Loan__r.StageName ) != &apos;Post Sanction&apos;, OR( ISCHANGED(Banking_Details_SendBack__c), ISCHANGED(Banking_Details_CPCRemarks__c)))</errorConditionFormula>
+    <errorMessage>BD-ERR-2 :  Send Back and CPC Remarks Fields can only be edited in Post-Sanction Stage</errorMessage>
+</ValidationRule>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- RCU Vendor TAT --></label>
+    <name>FCU_Vendor_TAT__c</name>
+    <picklistValues>
+        <masterLabel>Beyond T+2</masterLabel>
+        <translation><!-- Beyond T+2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>T+0</masterLabel>
+        <translation><!-- T+0 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>T+1</masterLabel>
+        <translation><!-- T+1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>T+2</masterLabel>
+        <translation><!-- T+2 --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

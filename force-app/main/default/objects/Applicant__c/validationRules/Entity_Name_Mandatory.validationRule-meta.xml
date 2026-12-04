@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Entity_Name_Mandatory</fullName>
+    <active>true</active>
+    <errorConditionFormula>ISPICKVAL( Constitution__c, &apos;Sole Proprietor&apos; )  &amp;&amp;  
+ISBLANK( Entity_Name__c )</errorConditionFormula>
+    <errorMessage>AP-ERR-29 : Entity Name is mandatory if Constitution is Sole Proprietor</errorMessage>
+</ValidationRule>

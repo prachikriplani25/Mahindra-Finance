@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Digital_API__c</fullName>
+    <description>This field signifies Digital API.</description>
+    <label>Digital API</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Form 16</fullName>
+                <default>false</default>
+                <label>Form 16</label>
+            </value>
+            <value>
+                <fullName>ITR</fullName>
+                <default>false</default>
+                <label>ITR</label>
+            </value>
+            <value>
+                <fullName>Net Banking API</fullName>
+                <default>false</default>
+                <label>Net Banking API</label>
+            </value>
+            <value>
+                <fullName>EPFO</fullName>
+                <default>false</default>
+                <label>EPFO</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

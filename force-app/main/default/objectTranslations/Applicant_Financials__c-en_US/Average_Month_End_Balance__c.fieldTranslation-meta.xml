@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Average Month End Balance --></label>
+    <name>Average_Month_End_Balance__c</name>
+</CustomFieldTranslation>

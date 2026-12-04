@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Form 60 Applicant</label>
+    <protected>false</protected>
+    <values>
+        <field>API_Name__c</field>
+        <value xsi:type="xsd:string">Form60</value>
+    </values>
+    <values>
+        <field>Field_List_API_Name__c</field>
+        <value xsi:type="xsd:string">Id, Loan__c , First_Name__c, Last_Name__c, Alternate_Mobile_Number__c ,Middle_Name__c, Applicant_Full_Name__c, Date_of_Incorporation__c, POI_ID__c, POA_ID__c, Mobile_Number__c, POI_Type__c, POA_Type__c, Father_Name__c, Declared_Annual_Gross_Income__c,Date_of_Birth__c</value>
+    </values>
+    <values>
+        <field>Filter_Condition__c</field>
+        <value xsi:type="xsd:string">Id=</value>
+    </values>
+    <values>
+        <field>Object_API_Name__c</field>
+        <value xsi:type="xsd:string">Applicant__c</value>
+    </values>
+</CustomMetadata>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <description>This will trigger custom logic to retrigger DO Generation</description>
+        <name>Trigger_DO_Generation</name>
+        <label>Trigger DO Generation</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>DOGenerationInvocable</actionName>
+        <actionType>apex</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>applicationId</name>
+            <value>
+                <elementReference>$Record.Loan__c</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>DOGenerationInvocable</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Check_For_Max_Retry</name>
+        <label>Check For Max Retry</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Is_Retry_Available</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Retry_Count__c</leftValueReference>
+                <operator>LessThan</operator>
+                <rightValue>
+                    <elementReference>Retry_Count_Numeric</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Trigger_DO_Generation</targetReference>
+            </connector>
+            <label>Is  Retry Available</label>
+        </rules>
+    </decisions>
+    <description>This Flow will be used to do the DO document generation when it is failed.</description>
+    <environments>Default</environments>
+    <formulas>
+        <description>This store Numeric Value of Retry Count</description>
+        <name>Retry_Count_Numeric</name>
+        <dataType>Number</dataType>
+        <expression>VALUE({!LMS_Mapping_Retry_Count.Value__c})</expression>
+        <scale>0</scale>
+    </formulas>
+    <interviewLabel>DO Generation : Retry {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>DO Generation : Retry Document Generation</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <description>Get the LMS Mapping Retry Count Metadata</description>
+        <name>LMS_Mapping_Retry_Count</name>
+        <label>LMS Mapping : Retry Count</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_For_Max_Retry</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Retry_Limit</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>LMS_Mappings__mdt</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <filterLogic>1 and (2 or 3 or 4)</filterLogic>
+        <filters>
+            <field>Document_Name__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Delivery Order</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Document_Generation_Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Document Generation - Failed</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Document_Generation_Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>DMS - Failed</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Document_Generation_Status__c</field>
+            <operator>EqualTo</operator>
+        </filters>
+        <object>Document_Checklist__c</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <scheduledPaths>
+            <name>TriggerDOGeneration</name>
+            <connector>
+                <targetReference>LMS_Mapping_Retry_Count</targetReference>
+            </connector>
+            <label>TriggerDOGeneration</label>
+            <offsetNumber>2</offsetNumber>
+            <offsetUnit>Minutes</offsetUnit>
+            <recordField>LastModifiedDate</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

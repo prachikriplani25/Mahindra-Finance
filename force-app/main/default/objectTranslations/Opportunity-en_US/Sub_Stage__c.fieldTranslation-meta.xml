@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sub Stage --></label>
+    <name>Sub_Stage__c</name>
+    <picklistValues>
+        <masterLabel>App to App dedupe</masterLabel>
+        <translation><!-- App to App dedupe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Application Generation</masterLabel>
+        <translation><!-- Application Generation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Auto-Cancelled</masterLabel>
+        <translation><!-- Auto-Cancelled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banking details</masterLabel>
+        <translation><!-- Banking details --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bureau</masterLabel>
+        <translation><!-- Bureau --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CPC Authorization</masterLabel>
+        <translation><!-- CPC Authorization --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CPC Data entry</masterLabel>
+        <translation><!-- CPC Data entry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CPC Verification</masterLabel>
+        <translation><!-- CPC Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Change Request</masterLabel>
+        <translation><!-- Change Request --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consent Received</masterLabel>
+        <translation><!-- Consent Received --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consent Triggered</masterLabel>
+        <translation><!-- Consent Triggered --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Credit approval</masterLabel>
+        <translation><!-- Credit approval --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Credit decision</masterLabel>
+        <translation><!-- Credit decision --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DDE</masterLabel>
+        <translation><!-- DDE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO Generation</masterLabel>
+        <translation><!-- DO Generation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO Issued</masterLabel>
+        <translation><!-- DO Issued --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Data Entry</masterLabel>
+        <translation><!-- Data Entry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dedupe</masterLabel>
+        <translation><!-- Dedupe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deviation</masterLabel>
+        <translation><!-- Deviation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disbursement Done</masterLabel>
+        <translation><!-- Disbursement Done --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disbursement In Progress</masterLabel>
+        <translation><!-- Disbursement In Progress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disbursement Initiation</masterLabel>
+        <translation><!-- Disbursement Initiation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Document Generation</masterLabel>
+        <translation><!-- Document Generation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>E-sign/stamping</masterLabel>
+        <translation><!-- E-sign/stamping --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Exposure check</masterLabel>
+        <translation><!-- Exposure check --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fraud check</masterLabel>
+        <translation><!-- Fraud check --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IBT Processing</masterLabel>
+        <translation><!-- IBT Processing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Income Details - ITR</masterLabel>
+        <translation><!-- Income Details - ITR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mandate registration</masterLabel>
+        <translation><!-- Mandate registration --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manual KYC</masterLabel>
+        <translation><!-- Manual KYC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Offer generation</masterLabel>
+        <translation><!-- Offer generation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>QC Audit</masterLabel>
+        <translation><!-- QC Audit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCU and CPV</masterLabel>
+        <translation><!-- RCU and CPV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reject Review</masterLabel>
+        <translation><!-- Reject Review --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rejected by Underwriter</masterLabel>
+        <translation><!-- Rejected by Underwriter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scorecard</masterLabel>
+        <translation><!-- Scorecard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>System Verification 1</masterLabel>
+        <translation><!-- System Verification 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Triangulation check</masterLabel>
+        <translation><!-- Triangulation check --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Validation</masterLabel>
+        <translation><!-- Validation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Withdrawn Applications</masterLabel>
+        <translation><!-- Withdrawn Applications --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>cKYC</masterLabel>
+        <translation><!-- cKYC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eKYC</masterLabel>
+        <translation><!-- eKYC --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

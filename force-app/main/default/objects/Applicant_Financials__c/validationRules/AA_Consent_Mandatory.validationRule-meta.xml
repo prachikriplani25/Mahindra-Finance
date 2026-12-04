@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AA_Consent_Mandatory</fullName>
+    <active>true</active>
+    <description>If Type of Income Proof = Account Aggregator then AA Consent on Applicant Financials cannot be No</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Applicant_Financials_Validation_Rules__c),
+ISPICKVAL(Type_of_Income_Proof__c,&apos;Account aggregator&apos;),
+AA_consent__c = &apos;No&apos;
+)</errorConditionFormula>
+    <errorMessage>APF-ERR-01 : If Type of Income Proof = Account Aggregator then AA Consent on Applicant Financials cannot be No</errorMessage>
+</ValidationRule>

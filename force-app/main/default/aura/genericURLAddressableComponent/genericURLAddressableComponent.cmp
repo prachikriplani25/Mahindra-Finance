@@ -1,0 +1,20 @@
+<!--
+  @description       : This component is created as LWC are not currently URL addressable hence using AURA component help to open LWC component.
+  @author            : Rohit Goel
+  @group             : 
+  @last modified on  : 12-10-2023
+  @last modified by  : Rohit Goel
+  /lightning/cmp/c__DisplayConductTVR?c__lwc=tvrQuestionair&c__recordId={!Opportunity.Id}
+  /lightning/cmp/c__genericURLAddressableComponent?c__lwc=tvrQuestionair&c__recordId={!Opportunity.Id}
+-->
+<aura:component implements="lightning:isUrlAddressable" description="Generic URL Addressable component to be used for LWC as mediator" access="global">
+	<aura:handler name="init" value="{!this}" action="{!c.init}"/>
+	<!-- Add a "change" handler to handle all changes to the "v.pageReference" value -->
+    <aura:handler name="change" value="{!v.pageReference}" action="{!c.init}"></aura:handler >
+	<lightning:navigation aura:id="navService" />
+<lightning:workspaceAPI aura:id="workspace" />
+<aura:attribute type="boolean" name="showComponent"/>
+<aura:if isTrue="{!v.showComponent}">
+  {!v.body}
+</aura:if> 
+</aura:component>

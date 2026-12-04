@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Stage --></label>
+    <name>Stage__c</name>
+    <picklistValues>
+        <masterLabel>Add eStamp to DMS</masterLabel>
+        <translation><!-- Add eStamp to DMS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Applicants eSign Completed</masterLabel>
+        <translation><!-- Applicants eSign Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Applicants eSign InProgress</masterLabel>
+        <translation><!-- Applicants eSign InProgress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Applicants eSign Initiated</masterLabel>
+        <translation><!-- Applicants eSign Initiated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Document Generated</masterLabel>
+        <translation><!-- Document Generated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Document Generation Failed</masterLabel>
+        <translation><!-- Document Generation Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initiated Document Generation</masterLabel>
+        <translation><!-- Initiated Document Generation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initiated Mahindra Representative eSign</masterLabel>
+        <translation><!-- Initiated Mahindra Representative eSign --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mahindra Representative eSign Completed</masterLabel>
+        <translation><!-- Mahindra Representative eSign Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mahindra Representative eSign InProgress</masterLabel>
+        <translation><!-- Mahindra Representative eSign InProgress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eSign Failed</masterLabel>
+        <translation><!-- eSign Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eSign to DMS Completed</masterLabel>
+        <translation><!-- eSign to DMS Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eStamp Completed</masterLabel>
+        <translation><!-- eStamp Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eStamp Failed</masterLabel>
+        <translation><!-- eStamp Failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>eStamp Initiated</masterLabel>
+        <translation><!-- eStamp Initiated --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

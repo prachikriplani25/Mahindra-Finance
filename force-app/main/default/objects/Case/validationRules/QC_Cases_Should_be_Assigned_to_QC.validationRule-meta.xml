@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>QC_Cases_Should_be_Assigned_to_QC</fullName>
+    <active>true</active>
+    <description>This validation rules fires when the User trying to assign a QC Case to a non QC user</description>
+    <errorConditionFormula>AND(NOT( $Setup.Bypass_Validation_Rules__c.Case_Validation_Rules__c),
+ISCHANGED(OwnerId),
+RecordType.Name = &apos;QC Activity&apos;,
+Owner:User.Profile.Name !=&apos;Quality Control User&apos;,
+TEXT(Type) = &apos;Quality_Control&apos;)</errorConditionFormula>
+    <errorDisplayField>OwnerId</errorDisplayField>
+    <errorMessage>Assignment failed. QC cases can only be assigned to QC users.</errorMessage>
+</ValidationRule>

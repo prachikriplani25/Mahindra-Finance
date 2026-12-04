@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConnectedApp xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>Deepesh.Bansal@salesforce.com</contactEmail>
+    <label>AI CPC Integration Fesqa</label>
+    <oauthConfig>
+        <callbackUrl>https://test.salesforce.com</callbackUrl>
+        <certificate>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</certificate>
+        <consumerKey>3MVG9gwxgOelbpo_wfPCjg42K7iCnzVHkHZ_3sZhLhZzkqQZos0B_pdq7QK.K9_9Bbu8LA_TzHNw6lB_yXgbl</consumerKey>
+        <isAdminApproved>false</isAdminApproved>
+        <isClientCredentialEnabled>false</isClientCredentialEnabled>
+        <isCodeCredentialEnabled>false</isCodeCredentialEnabled>
+        <isCodeCredentialPostOnly>false</isCodeCredentialPostOnly>
+        <isConsumerSecretOptional>false</isConsumerSecretOptional>
+        <isDPopEnabled>false</isDPopEnabled>
+        <isDeviceFlowEnabled>false</isDeviceFlowEnabled>
+        <isEnforceRefreshTokenTTL>false</isEnforceRefreshTokenTTL>
+        <isIntrospectAllTokens>false</isIntrospectAllTokens>
+        <isIpBindingEnabled>false</isIpBindingEnabled>
+        <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+        <isPKImTLSEnabled>false</isPKImTLSEnabled>
+        <isPkceRequired>false</isPkceRequired>
+        <isRefreshTokenRotationEnabled>false</isRefreshTokenRotationEnabled>
+        <isSecretRequiredForRefreshToken>false</isSecretRequiredForRefreshToken>
+        <isSecretRequiredForTokenExchange>false</isSecretRequiredForTokenExchange>
+        <isTokenExchangeEnabled>false</isTokenExchangeEnabled>
+        <scopes>Api</scopes>
+        <scopes>Full</scopes>
+        <scopes>RefreshToken</scopes>
+    </oauthConfig>
+    <oauthPolicy>
+        <ipRelaxation>ENFORCE</ipRelaxation>
+        <isTokenExchangeFlowEnabled>false</isTokenExchangeFlowEnabled>
+        <refreshTokenPolicy>infinite</refreshTokenPolicy>
+    </oauthPolicy>
+</ConnectedApp>

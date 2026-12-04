@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type of Organisation --></label>
+    <name>Type_of_Organisation__c</name>
+    <picklistValues>
+        <masterLabel>Government Sector</masterLabel>
+        <translation><!-- Government Sector --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MNC</masterLabel>
+        <translation><!-- MNC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSU</masterLabel>
+        <translation><!-- PSU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partnership Firm</masterLabel>
+        <translation><!-- Partnership Firm --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Private Ltd.</masterLabel>
+        <translation><!-- Private Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Proprietorship</masterLabel>
+        <translation><!-- Proprietorship --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Public Ltd.</masterLabel>
+        <translation><!-- Public Ltd. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trust/NGO</masterLabel>
+        <translation><!-- Trust/NGO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trust/Society</masterLabel>
+        <translation><!-- Trust/Society --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

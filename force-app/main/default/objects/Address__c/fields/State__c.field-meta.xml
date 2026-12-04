@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>State__c</fullName>
+    <description>This field signifies the state of the address.</description>
+    <externalId>false</externalId>
+    <formula>if( Not(ISNull(Related_City__c)),TEXT(Related_City__r.District__r.State__c), if(Not(ISNull(Related_Taluk__c)),TEXT(Related_Taluk__r.District__r.State__c), null))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>State</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

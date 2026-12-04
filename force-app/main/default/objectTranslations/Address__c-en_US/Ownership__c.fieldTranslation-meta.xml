@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Ownership --></label>
+    <name>Ownership__c</name>
+    <picklistValues>
+        <masterLabel>Family Owned OneApp</masterLabel>
+        <translation><!-- Family Owned OneApp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Family owned</masterLabel>
+        <translation><!-- Family owned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Own House</masterLabel>
+        <translation><!-- Own House --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relatives or Friends</masterLabel>
+        <translation><!-- Relatives or Friends --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rented</masterLabel>
+        <translation><!-- Rented --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self-Owned</masterLabel>
+        <translation><!-- Self-Owned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tenant</masterLabel>
+        <translation><!-- Tenant --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

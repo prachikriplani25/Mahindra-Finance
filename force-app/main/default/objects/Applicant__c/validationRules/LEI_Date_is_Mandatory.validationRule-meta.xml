@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LEI_Date_is_Mandatory</fullName>
+    <active>false</active>
+    <description>If sum of total current balance and sanction amount &gt; 25 Crore and Opportunity Stage is Post Sanction and sub stage as  DDE then LEI Date will be marked mandatory</description>
+    <errorConditionFormula>AND( 
+ISPICKVAL( Loan__r.StageName, &apos;Post Sanction&apos;),
+ISPICKVAL( Loan__r.Sub_Stage__c , &apos;DDE&apos;),
+ISPICKVAL( Constitution__c , &apos;Sole Proprietor&apos;),
+OR(RecordType.DeveloperName = &apos;Applicant&apos; , RecordType.DeveloperName = &apos;Co-Applicant&apos; ,
+RecordType.DeveloperName = &apos;Guarantor&apos;),
+(Total_current_balance__c +  Loan__r.Sanctioned_Loan_Amount__c &gt;  VALUE(
+$Label.Sum_of_Total_Current_Balance_Sanctioned_Amount_25_Crore ) ),
+ISBLANK( LEI_Expiry_Date__c ) 
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-40: LEI Date is mandatory if sum of total current balance and Sanction amount &gt; 25 crores in Post Sanction DDE stage.</errorMessage>
+</ValidationRule>

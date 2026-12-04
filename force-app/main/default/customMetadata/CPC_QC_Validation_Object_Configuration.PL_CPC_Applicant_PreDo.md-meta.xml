@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>PL CPC Applicant PreDo</label>
+    <protected>false</protected>
+    <values>
+        <field>Application_Relationship_Field_API_Name__c</field>
+        <value xsi:type="xsd:string">Loan__c</value>
+    </values>
+    <values>
+        <field>Business_Unit__c</field>
+        <value xsi:type="xsd:string">Personal_Loan</value>
+    </values>
+    <values>
+        <field>External_Id_Field__c</field>
+        <value xsi:type="xsd:string">External_Customer_Id__c</value>
+    </values>
+    <values>
+        <field>Field_To_Display_In_Error_Message__c</field>
+        <value xsi:type="xsd:string">Applicant_Full_Name__c</value>
+    </values>
+    <values>
+        <field>Filter_Condition__c</field>
+        <value xsi:type="xsd:string">Is_Active__c = true and Loan__r.RecordType.DeveloperName=&apos;Personal_Loan&apos;</value>
+    </values>
+    <values>
+        <field>IsActive__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Object_API_Name__c</field>
+        <value xsi:type="xsd:string">Applicant__c</value>
+    </values>
+    <values>
+        <field>Object_Label_Name__c</field>
+        <value xsi:type="xsd:string">Applicant</value>
+    </values>
+    <values>
+        <field>Stage__c</field>
+        <value xsi:type="xsd:string">Pre-DO</value>
+    </values>
+    <values>
+        <field>Sub_Stage__c</field>
+        <value xsi:type="xsd:string">CPC Verification</value>
+    </values>
+</CustomMetadata>

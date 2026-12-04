@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Record_Page_Flag__c</fullName>
+    <description>This field is used to determine if the related list should be displayed on the record page.</description>
+    <formula>OR($RecordType.Name = &quot;Insurance&quot;, AND($RecordType.Name &lt;&gt; &quot;Insurance&quot;, ISPICKVAL(Add_to_Loan__c,&apos;Yes&apos;) ))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Record Page Flag</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

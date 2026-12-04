@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Utility Bills --></label>
+    <name>Utility_Bills__c</name>
+    <picklistValues>
+        <masterLabel>Electricity</masterLabel>
+        <translation><!-- Electricity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gas</masterLabel>
+        <translation><!-- Gas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Landline Bill</masterLabel>
+        <translation><!-- Landline Bill --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Water Bill</masterLabel>
+        <translation><!-- Water Bill --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

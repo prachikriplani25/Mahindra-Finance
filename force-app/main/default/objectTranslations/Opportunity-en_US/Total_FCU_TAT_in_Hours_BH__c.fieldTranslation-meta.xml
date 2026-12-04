@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Total RCU Screened TAT in Hours BH --></label>
+    <name>Total_FCU_TAT_in_Hours_BH__c</name>
+</CustomFieldTranslation>

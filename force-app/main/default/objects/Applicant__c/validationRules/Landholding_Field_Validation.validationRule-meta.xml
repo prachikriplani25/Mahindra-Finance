@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Landholding_Field_Validation</fullName>
+    <active>true</active>
+    <description>To validate Landholding field</description>
+    <errorConditionFormula>AND(
+NOT( $Setup.Bypass_Validation_Rules__c.Applicant_Validation_Rules__c),
+ISPICKVAL(PSL_Category__c,&apos;Agriculture - With Land Holding&apos;),
+ISBLANK(TEXT(Landholding__c))
+)</errorConditionFormula>
+    <errorMessage>AP-ERR-18 : Landholding cannot be blank if the PSL category is Agriculture - With Land Holding</errorMessage>
+</ValidationRule>

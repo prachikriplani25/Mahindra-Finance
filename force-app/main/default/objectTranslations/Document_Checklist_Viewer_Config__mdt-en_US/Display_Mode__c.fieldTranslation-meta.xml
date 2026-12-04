@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Display Mode --></label>
+    <name>Display_Mode__c</name>
+    <picklistValues>
+        <masterLabel>Card (Accordion)</masterLabel>
+        <translation><!-- Card (Accordion) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Table (Comparison)</masterLabel>
+        <translation><!-- Table (Comparison) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

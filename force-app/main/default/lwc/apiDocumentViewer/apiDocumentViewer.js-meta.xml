@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <isExposed>true</isExposed>
+    <targets>
+        <target>lightning__RecordPage</target>
+        <target>lightning__AppPage</target>
+        <target>lightning__FlowScreen</target>
+        <target>lightning__HomePage</target>
+        <target>lightning__RecordAction</target>
+    </targets>
+    <targetConfigs>
+        <!--
+            lightning__RecordPage: recordId is auto-injected.
+            All properties below are optional — if left blank the component
+            falls back to App_Constants__mdt settings automatically.
+        -->
+        <targetConfig targets="lightning__RecordPage">
+            <property name="cardTitle"
+                      type="String"
+                      label="Card Title (optional)"
+                      description="Override the card header. Leave blank to auto-generate from loaded document types." />
+            <property name="fileNames"
+                      type="String"
+                      label="File Names (optional, comma-separated)"
+                      description="Override the document types to load. Leave blank to use the API_Document_File_Names App Constant. Example: AML,KYC Verification,Udyam Verification" />
+            <property name="fileName"
+                      type="String"
+                      label="File Name (single — legacy)"
+                      description="Single file title. Use File Names for multi-document support. Kept for backward compatibility." />
+            <property name="configNameOverrides"
+                      type="String"
+                      label="Config Name Overrides (optional)"
+                      description="Per-type metadata config name override. Format: Type:ConfigName. Leave blank to auto-derive." />
+            <property name="configNameOverride"
+                      type="String"
+                      label="Config Name Override — global legacy"
+                      description="Global override for all types. Kept for backward compatibility." />
+            <property name="showEmptyValues"
+                      type="Boolean"
+                      label="Show Empty Values"
+                      default="false"
+                      description="When enabled, fields with null or empty values are also displayed." />
+            <property name="displayColumns"
+                      type="String"
+                      label="Display Columns"
+                      datasource="1,2"
+                      default="2"
+                      description="Number of columns in the response detail grid." />
+        </targetConfig>
+        <targetConfig targets="lightning__AppPage,lightning__HomePage">
+            <property name="cardTitle"           type="String"  label="Card Title (optional)" />
+            <property name="fileNames"           type="String"  label="File Names (optional, comma-separated)"
+                      description="Leave blank to use the API_Document_File_Names App Constant." />
+            <property name="fileName"            type="String"  label="File Name (single — legacy)" />
+            <property name="configNameOverrides" type="String"  label="Config Name Overrides (optional)" />
+            <property name="configNameOverride"  type="String"  label="Config Name Override — global legacy" />
+            <property name="showEmptyValues"     type="Boolean" label="Show Empty Values"    default="false" />
+            <property name="displayColumns"      type="String"  label="Display Columns"      datasource="1,2" default="2" />
+        </targetConfig>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="cardTitle"           type="String"  label="Card Title (optional)"               role="inputOnly" />
+            <property name="recordId"            type="String"  label="Record Id"                            role="inputOnly"
+                      description="Id of the record the JSON files are attached to." />
+            <property name="fileNames"           type="String"  label="File Names (optional, comma-separated)" role="inputOnly"
+                      description="Leave blank to use the API_Document_File_Names App Constant." />
+            <property name="fileName"            type="String"  label="File Name (single — legacy)"         role="inputOnly" />
+            <property name="configNameOverrides" type="String"  label="Config Name Overrides (optional)"    role="inputOnly" />
+            <property name="configNameOverride"  type="String"  label="Config Name Override — global legacy" role="inputOnly" />
+            <property name="showEmptyValues"     type="Boolean" label="Show Empty Values"                    default="false" role="inputOnly" />
+            <property name="displayColumns"      type="String"  label="Display Columns"                      datasource="1,2" default="2" role="inputOnly" />
+        </targetConfig>
+        <targetConfig targets="lightning__RecordAction">
+            <actionType>ScreenAction</actionType>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>
