@@ -12,7 +12,7 @@
 ** Pratik Patil         05/10/2026         MT-18973         Parivatan Changes
 
  **/
-
+ 
  public without sharing class LMSService {
 	Id loanApplicationId; // Stores the loan application Id
     Double marginAmount;//Stores the margin amount value
@@ -32,6 +32,10 @@
     Id relatedLoanApplicationId;
     private static Boolean skipValidationCharges = false;
     public Boolean isPersonalLoanApplication = false;
+     
+   	/* MT-19515 starts */
+    public Boolean isPersonalLoan = false;
+    /* MT-19515 ends */
     private static Boolean skipMASMLSCharges = false; //MT-19360
     @TestVisible private static Set<Integer> cpcDeferredChargeIds; // MT-19360 Charge Ids held back until CPC Post Sanction is Completed
 
@@ -83,6 +87,9 @@
         this.relatedLoanApplicationList = relatedLoanApplicationList;
         this.isInternalBTApplicationFlow = getOpportunityInfo().Contract_Type__c == GlobalConstants.LOAN_CONTRACT_TYPE_INTERNAL_BT_REFINANCE && getOpportunityInfo().Parent_Contract_Total_Closure_Value__c > 0;
         this.isPersonalLoanApplication = getOpportunityInfo().Sector__c == GlobalConstants.BPL_SECTOR ? True : False;
+		/* MT-19515 starts */
+        this.isPersonalLoan = getOpportunityInfo()?.RecordType?.Name != null ? getOpportunityInfo()?.RecordType?.Name == 'Personal Loan'  : false;
+		/* MT-19515 ends */
     }
 
     /**
@@ -1518,7 +1525,7 @@
                      SELECT Id,Is_Finnone_Contract__c,Contract_Number__c,Loan_Application__c,Is_Child__c,
                      NOC_Hold_API_Integration_Status__c,Closure_API_Integration_Status__c,Closure_Value__c,
                      Is_Active__c,Sanctioned_Loan_Amount__c,Instalment_Amount__c,Frequency__c,Asset_Finance_Amount__c,
-                     Contract_Status__c,RJV_API_Integration_Status__c
+                     Contract_Status__c,RJV_API_Integration_Status__c, /*MT-19515 starts*/ EMI__c, SOH_Balance__c /*MT-19515 ends*/
                      FROM Parent_Child_Contract_Detail__c
                      WHERE Loan_Application__c =:loanApplicationId AND Is_Active__c = TRUE
                      ORDER BY Is_Child__c DESC
@@ -1631,6 +1638,25 @@
         return result;
     }
 
+     /* MT-19515 Start */
+     /**
+     * @description This method is used to check if the Loan Application vertical (Sector__c) is applicable for
+     *              Parent / Child liability details i.e. FES, BCV, PL (Personal Loan) or POCL (Pre-Owned Car Loans).
+     * @author 
+     * @return Boolean
+     **/
+     public Boolean isParentChildLiabilityVertical() {
+         Set<String> applicableVerticals = new Set<String>{
+             GlobalConstants.VERTICAL_FES,
+             GlobalConstants.VERTICAL_BCV,
+             GlobalConstants.VERTICAL_PL,
+             GlobalConstants.VERTICAL_POCL
+         };
+         String sector = getOpportunityInfo()?.Sector__c;
+         return String.isNotBlank(sector) && applicableVerticals.contains(sector);
+     }
+     /* MT-19515 End */
+     
     /**
      * @description Wrapper class to hold payout details for Dealer and Broker based on Finnone mapping
      * @author Deepesh Bansal | 17-11-2025

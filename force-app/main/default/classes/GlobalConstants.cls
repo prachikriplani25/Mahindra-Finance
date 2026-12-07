@@ -1,16 +1,16 @@
 /**
-** @author        
-** @date          
+** @author
+** @date
 ** @description   This class contains constanst used across the org
-** Test class : 
+** Test class :
 ** --------------------------------------------------------------------------------------------
 ** Developer               Date            Story          Description
 ** --------------------------------------------------------------------------------------------
-** 
+**
 **
 */
 public class GlobalConstants {
-    
+
     public static final String LOAN_APPLICATION_RECORD_TYPE_LABEL = 'Vehicle Loan';
     public static final String LOAN_APPLICATION_RECORD_TYPE_API_NAME = 'Vehicle_Loan';//PV
     public static final String LOAN_APPLICATION_PL_RECORD_TYPE_API_NAME = 'Personal_Loan';//PL
@@ -39,8 +39,14 @@ public class GlobalConstants {
     public static final String  VERTICAL_BFE = 'BFE';
     public static final String  VERTICAL_BRE = 'BRE';
     public static final String  VERTICAL_BCV = 'BCV';
+    
+    /* MT-19515 starts */
+    public static final String VERTICAL_PL   = 'Personal Loan';
+    public static final String VERTICAL_FES   = 'FES';
+    public static final String  VERTICAL_POCL = 'Pre-Owned Car Loans';
+     /* MT-19515 ends */
 
-    //Encryption Password 
+    //Encryption Password
     public static final String DOCUMENT_PASSWORD_ENCRYPTION_NAME = 'DOCUMENT_PASSWORD_ENCRYPTION';
 
     public static final String NOT_APPLICABLE = 'Not Applicable';
@@ -52,11 +58,11 @@ public class GlobalConstants {
     public static final String GUARANTOR = 'Guarantor';
     public static final String REFERENCE = 'Reference';
     public static final String OTHER_AT = 'Other';
-    
+
     // API Names
     public static final String GROUP_EXPOSURE_API = 'GroupExposure';
     public static final String FOS_BUREAU_RESPONSE = 'FOSBureauResponse';
-    public static final String ESTAMP_INTEGRATION_MASTER = 'eStamp';    
+    public static final String ESTAMP_INTEGRATION_MASTER = 'eStamp';
     public static final String ESIGN_INTEGRATION_MASTER = 'Esign';
     public static final String LEEGALITY_VENDOR = 'leegality';
     public static final String ESIGN_LEEGALITY_INTEGRATION_MASTER = 'EsignLeegality';
@@ -75,8 +81,8 @@ public class GlobalConstants {
     public static final String PENNYDROP_STATUS_CHECK_INTEGRATION_MASTER = 'PennyDropAPIStatusCheck';
     public static final String ENACH_INTEGRATION_MASTER = 'eNach';
     public static final String ENACH_STATUS_CHECK_INTEGRATION_MASTER = 'eNachAPIStatusCheck'; //added as part of UDBTEY-1531 by Pragya Awasthi
-    public static final String LMS_MASTER = 'LMS'; // Rohit Goel : Added as part of UDBTEY 1297, this is part of Create Application API 
-    public static final String FOSNOTIFICATIONMASTER = 'FOSNotification'; 
+    public static final String LMS_MASTER = 'LMS'; // Rohit Goel : Added as part of UDBTEY 1297, this is part of Create Application API
+    public static final String FOSNOTIFICATIONMASTER = 'FOSNotification';
     public static final String DMS_ADD_INTEGRATION_MASTER = 'AddDMSDocuments';
     public static final String DMS_GET_INTEGRATION_MASTER = 'GetDMSDocument';
     public static final String IHM_RECEIPT_MASTER = 'GetIHMReceipt';
@@ -95,7 +101,7 @@ public class GlobalConstants {
     public static final String POSIDEX_ACCEPTANCE_STATUS_API = 'Posidex_Acceptance_Status_API';
     public static final String GST_API = 'GSTAPI';
     public static final String GST_CHARGEMETADATA_ALL = 'ALL';
-    public static final String LOAN_ASSET_DEMO_VEHICLE = 'Demo Vehicle'; 
+    public static final String LOAN_ASSET_DEMO_VEHICLE = 'Demo Vehicle';
     public static final String TA_VALIDATION_MISMATCH_FOS_MESSAGE = 'Dealer is not a TA dealer. Re-select disbursement type';
     public static final String TA_ENQUIRY_API = 'TAEnquiryAPI';
     public static final String TA_DEALER_VALIDATE = 'TA_Dealer_Validate_API'; // Rohit Goel : Added as part of UDBTEY 2801.
@@ -141,9 +147,6 @@ public class GlobalConstants {
     public static final String EMAIL_API = 'Email_API'; //MT-16723
 
     public static final String FCU_NOTIFICATION_FOR_PV = 'FCUNotificationForPV';
-        // SN-12738 - SALPL Web notification redirect
-    public static final String SALPL_WEB_NOTIFICATION_MASTER = 'SALPLWebNotification';// SN-12738 - SALPL Web notification redirect
-    public static final String SALPL_WEB_FCU_NOTIFICATION_MASTER = 'SALPLWebFCUNotification';// SN-12738 - SALPL Web notification redirect
     //DO Issued Notification
     public static final String LMS_INTEGRATION_STATUS_DISBURSAL_API_ERROR = 'Disbursal API Error';
     public static final String LMS_INTEGRATION_STATUS_DISBURSAL_API_SUCCESSFUL = 'Disbursal API Successful';
@@ -170,7 +173,7 @@ public class GlobalConstants {
 
     // callback types
     public static final String CALLBACK_VALIDATE_BANK_ACCOUNT = 'validate_bank_account';
-    
+
     //General Contants
     public static final String CALLBACK = 'Callback';
     public static final String ACTION = 'Action';
@@ -179,7 +182,7 @@ public class GlobalConstants {
     public static final String ENACH_MODE_AADHAAR = 'A';
     public static final String CASE_REMINDER_TIME_UPDATE_ACTION= 'Case Reminder Time Update Action';
     public static final String ECM_MANDATORY = 'Mandatory';
-    
+
     // Status
     public static final String COMPLETED = 'Completed';
     public static final String CLOSED = 'Closed';
@@ -210,7 +213,7 @@ public class GlobalConstants {
     public static final String SKIPPED = 'Skipped';
     public static final String IN_QUEUE = 'In Queue';
     public static final String HOLD_DUE_TO_FCU = 'Hold due to FCU';
-    
+
     // Action Names
     public static final String ACTION_GET_LOAN_CURRENT_STATE = 'getloancurrentstate';
     public static final String ACTION_GENERATE_DOCUMENTS = 'generatedocuments';
@@ -225,15 +228,15 @@ public class GlobalConstants {
     public static final String ESIGN_STATUS_NOT_COMPLETED = 'Not Completed';
     public static final String ESTAMP_STATUS_CHECK= 'estampstatuscheck';
     public static final String GET_ESIGNED_DOCUMENT= 'getesigneddocument';
-    public static final String ACTION_APPROVAL_UPDATE = 'underwriter'; 
+    public static final String ACTION_APPROVAL_UPDATE = 'underwriter';
     public static final String ACTION_APPROVAL_CREATE = 'createapproval';
     public static final String EMANDATE_GET_LOANDETAILS = 'getLoanDetails';
-    public static final String DEFERRAL_APPROVAL_UPDATE = 'deferralapprovalupdate'; 
+    public static final String DEFERRAL_APPROVAL_UPDATE = 'deferralapprovalupdate';
     public static final String ACTION_UPDATE_CASE_STATUS = 'UpdateCaseStatus';
     public static final String DOCUMENT_GENERATION_QR_FAILURE_STATUS = 'DO QR Failed';
     public static final String DOCUMENT_GENERATION_QR_CONTENT_TYPE = 'data:image/jpeg;base64,';
 
-    
+
     // LMS Constants/Messages
     public static final String ADDRESS_ERROR = 'Please check your access to Address object and its fields.';
     public static final String UPDATE_ERROR = 'Opportunity / Applicants records not updated';
@@ -257,7 +260,7 @@ public class GlobalConstants {
     public static final String PAN_NAME_DECLARATION ='PAN Name Declaration';
     public static final String FORM_60 = 'Form 60';// RG Added 18/09 UDBTEY 2860
     public static final String ACH_FORM = 'ACH Form';
-    public static final String REPAYMENT_MODE_ACH = 'ACH';	
+    public static final String REPAYMENT_MODE_ACH = 'ACH';
     public static final String SCANNED_NACH = 'Scanned NACH';
     public static final String SOLE_PROPRIETOR='PROPFERM';
     public static final String INDIVIDUAL='Indiv';
@@ -268,7 +271,7 @@ public class GlobalConstants {
     public static final String BRE_3 ='BRE-3';
     public static final String YES = 'Yes';
     public static final String NO = 'No';
-    public static final String INTRST_CHARG_SEPARATELY = 'Charge separately';	
+    public static final String INTRST_CHARG_SEPARATELY = 'Charge separately';
     public static final String INTRST_ADJUST_IN_FIRST_INSTALLMENT = 'Adjust in first installment/rental';
     public static final String INTRST_ADJUST_IN_SCHEDULE = 'Adjust in schedule';
     public static final String EXCLUSIVE = 'Exclusive';
@@ -280,7 +283,7 @@ public class GlobalConstants {
                                                                     'Half-yearly' => 6,
                                                                     'Half Yearly' => 6,
                                                                     'Yearly' => 12};
-    public static final String PRODUCT_CODE_FIELD_NAME = 'productCode';	
+    public static final String PRODUCT_CODE_FIELD_NAME = 'productCode';
 	public static final String FINNONE_HOST_SYSTEM = 'NeoLMS';
     public static final String AUTOFINN_HOST_SYSTEM = 'CoreBanking';
     public static final String LOAN_TYPE ='Automobile Loan';
@@ -311,7 +314,7 @@ public class GlobalConstants {
     public static final String SMALL_CAPS_ERROR = 'error';
     public static final String FAILURE = 'Failure';
     public static final String ERROR = 'Error';
-    
+
     //API Response Message
     public static final String REQUEST_SUCCESS_MSG = 'Processed the request successfully !';
     public static final String ALL_COMPLETED = 'All Completed';
@@ -320,9 +323,9 @@ public class GlobalConstants {
     public static final String ALL_INITIATED = 'Initiated Sucessfully';
     public static final String PARTIALLY_INITIATED = 'Partially Initiated';
     public static final String ALL_FAILED_TO_INITIATED = 'All failed to Initiate';
-    
-    
-    // CPC Constants 
+
+
+    // CPC Constants
     public static final String POSIDEX_TASK_CREATION = 'createposidextask';
     public static final String POSIDEX_TASK_UPDATE = 'updateposidextask';
     public static final String POSIDEX_TASK_STATUS_OPEN = 'Open';
@@ -382,9 +385,9 @@ public class GlobalConstants {
     public static final String L4 = 'L4';
     public static final String L5 = 'L5';
     public static final String L6 = 'L6';
-    
+
     //Manual Underwriting Constants for Ratio screen
-    
+
     public static final String FREE_FLEET = 'Free to Fleet Ratio (FFR) %';
     public static final String PRE_FUNDING = 'Pre- funding Fleet addition in 12 months';
     public static final String MAX_VEHICLES = 'Maximum Vehicles Funded';
@@ -403,9 +406,9 @@ public class GlobalConstants {
     public static final String LEVERAGE = 'Leverage';
     public static final String DEBTOR_TURNOVER = 'Debtor Turnover Days';
     public static final String CREDITOR_TURNOVER = 'Creditor Turnover Days';
-    
+
     //Constants for Proposal Summary Table
-    
+
     public static final String TENURE = 'Tenure';
     public static final String LTV = 'LTV';
     public static final String AIR = 'AIR';
@@ -463,7 +466,7 @@ public class GlobalConstants {
     public static final String CIRCLE = 'Circle';
     public static final String MANUFACTURER_CODE = 'Manufacturer Code';
     public static final String PROCESS_TYPE = 'Process Type';
-    
+
     public static final String BAU_SECTOR = 'BAU';
     public static final String BLM_SECTOR = 'BLM';
     public static final String BSO_SECTOR = 'BSO';
@@ -484,14 +487,14 @@ public class GlobalConstants {
     public static final String LOAN = 'Loan';
     public static final String CREDIT = 'Credit';
     public static final String PL_PRODUCT_TYPE_SUVIDHAPQ = 'SUVIDHA_PQ';
-    
+
      // Profile name constants
      public static final String CPC_USER = 'CPC User';
      public static final String BRANCH_OPS_USER = 'Branch Ops User';
     public static final String QC_USER = 'Quality Control User';
-    
-    // Opportunity Stages : 
-    
+
+    // Opportunity Stages :
+
     public static final String CANCELLED = 'Cancelled';
     public static final String WITHDRAWN = 'Withdrawn';
     public static final String WITHDRAWN_APPLICATIONS = 'Withdrawn Applications';
@@ -515,7 +518,7 @@ public class GlobalConstants {
     //Added opportunity for WL Product Type
     public static final String WL_PRODUCT_TYPE_PAIBT = 'PAIBT';
     public static final String WL_PRODUCT_TYPE_PAIBTWA = 'PAIBTWA';
-    
+
     //document checklist content types
     public static final String APPLICATION_PDF = 'application/pdf';
     public static final String IMAGE_JPEG = 'image/jpeg';
@@ -536,16 +539,16 @@ public class GlobalConstants {
                                                                             'message/rfc822' => 'eml',
                                                                             'application/vnd.ms-outlook' => 'msg'
                                                                             };
-    
-    // QC Sampling Type 
+
+    // QC Sampling Type
     public static final String Sampling_Type_QC =  'QC';
     public static final String Sampling_Type_CPC = 'CPC';
-    
-    // Mandate Status 
+
+    // Mandate Status
     public static final String FAILED =  'Failed';
     public static final String ACCEPTED = 'Accepted';
     public static final String ACTIVE = 'Active';
-    
+
     // Form60
     public static final String TODAY_DATE =  'TodayDate';
     public static final String AADHAR_CARD =  'AAdhar_No';
@@ -559,11 +562,11 @@ public class GlobalConstants {
     public static final String GOI =  'Government of India';
     public static final String ECI =  'Election Commission of  India';
     public static final String MHA =  'Ministry of Home Affairs';
-    
+
     //Queue Names
     public static final String CPC_EXECUTIVES = 'CPC_Executives';
     public static final String CPC_AI_QUEUE = 'CPC_AI_Queue';
-    
+
     //Task Constants
     public static final String TASK_TYPE = 'TVR Review';
     public static final String TVR_TASK_TYPE = 'TVR Review';
@@ -585,7 +588,7 @@ public class GlobalConstants {
     public static final String EMI_DUE_DATE = 'EMI_Dues_Date__c';// RG UDBTEY-3819 Replacement of EMI_Due_Date
     public static final String INSURANCE = 'Insurance';
     public static final String ASSETLOANDETAILS = 'Asset & Loan Details';
-    
+
     //Cam Constants
     public static final String MAS = 'MAS';
     public static final String MLS = 'MLS';
@@ -593,30 +596,30 @@ public class GlobalConstants {
     public static final String MAHINDRA_LOAN_SURAKSHA = 'Mahindra Loan Suraksha';
     public static final String ADVANCE_EMI = 'ADVANCE EMI';
     public static final String CURRENT = 'Current';
-    
+
     //Disbursement
     public static final String DISBURSEMENT = 'Disbursement';
     public static final String SANCTION = 'Sanction';
-    
+
 	//Mode of ACH
     public static final String EMANDATE = 'E-Mandate';
-    public static final String ENACH = 'E-NACH';    
-    public static final String UPI = 'UPI';  
+    public static final String ENACH = 'E-NACH';
+    public static final String UPI = 'UPI';
     public static final String REPAYMENT_MODE_PDC = 'PDC';
     public static final String REPAYMENT_MODE_CASH = 'CASH';
     public static final String REPAYMENT_MODE_NACH = 'NACH';
     public static final String UPI_AUTHENTICATION_MODE = 'U';
-    
+
     //Pre do issuance error
     public static final String GROUP_EXPOSURE_API_ERROR = 'Group Exposure API Error';
     // Send Back picklist value for a Group Exposure failure.
     public static final String GROUP_EXPOSURE_VALIDATION_ERROR = 'Group Exposure Validation Error';
-    
+
     // DO API
     public static final String BUSINESS_DIRECT = 'Business Direct';
     public static final String DIRECT_MARKETING = 'Direct Marketing';
     public static final String DOCUMENT_GENERATION_DOAPI_EXCEPTION = 'There is some issue with Document Master Configuration.';
-    
+
     //Combined Document Generation
     public static final String PSL_CATEGORY_AGRICULTURE_WITH_LANDHOLDING = 'Agriculture - With Land Holding';
     public static final String PSL_CATEGORY_AGRICULTURE_WITHOUT_LANDHOLDING = 'Agriculture - With No Land Holding';
@@ -629,22 +632,22 @@ public class GlobalConstants {
     public static final String OEM = 'OEM';
     public static final String OTHERS = 'Other';
     public static final String FINANCIER = 'Financier';
-    
+
     //DDAS Integration Constants
     public static final String DDAS_API_KEY = '3iBjsuV4Y8eHFATaexw1mOhfCC8WKBAcAfmJ7OdesfcWi06e';
 	public static final String DDAS_CONTENT_TYPE = 'application/json';
     public static final String DDAS_Cookies = 'ac5f5=1696407758006-686604384; TS01f1837b=01d07c9bce6259a5b4ea30834282c8f123e69089f14ff39118906ad50864765ac379b0d00ac02aecd9ce7b7d3ba6ae9aa581502d35';
     public static final String DDAS_INTEGRATION_MASTER = 'DDAS Integration';
 
-    // User Allocation Mapping 
+    // User Allocation Mapping
     public static final String INACTIVE='In-Active';
-    
+
     // FCU document upload
     public static final String DOWNLOAD_URL='/sfc/servlet.shepherd/document/download/';
     public static final String USER_TYPE='Standard';
     public static final String ONE_APP_NOTIFICATION = 'OneAppNotification';
     public static final String JWT_TOKEN = 'JwtToken';
-    
+
     // MF AI
     public static final String MF_AI_NOTIFICATION = 'MFAINotification';
     public static final String MF_AI_PS_NOTIFICATION = 'MFAIPostSanctionNotification';
@@ -658,29 +661,29 @@ public class GlobalConstants {
     public static final String AI_OUTCOME_RED = 'Red';
     public static final String AI_OUTCOME_AMBER = 'Amber';
     public static final String AI_OUTCOME_WHITE = 'White';
-    
+
     // TIMBLE
     public static final String TIMBLE_NOTIFICATION = 'TIMBLENotification';
     public static final String TIMBLE_DOCUMENT = 'Timble Document';
-    
+
     // TIMBLE
     public static final String GCP_GET_DOCMENT_LINK_IM = 'GCP Get Document Link';
     public static final String GCP_DOCUMENT_IM = 'GCP Document';
 
     // Custom Metadata
     public static final String  ELIGIBLE_TRACTOR_VERTICAL = 'Eligible_Tractor_Vertical_Sector';
-    
+
     // Case Type
     public static final String DEDUPE_CASE_TYPE = 'Dedupe';
     public static final String DISBURSEMENT_CASE_TYPE  = 'Disbursement';
     public static final String POST_SANCTION_VERIFICATION_CASE_TYPE = 'Post Sanction Verification';
     public static final String PRE_DO_VERIFICATION_CASE_TYPE = 'Pre-DO Verification';
     public static final String TVR_CASE_TYPE  = 'TVR';
-    
+
     //QR-UDO API
-    public static final String QR_UDO_API = 'QR UDO API'; 
+    public static final String QR_UDO_API = 'QR UDO API';
     public static final String QR_UDO_API_KEY = '3iBjsuV4Y8eHFATaexw1mOhfCC8WKBAcAfmJ7OdesfcWi06e';
-    public static final String POST_SANCTION_FOS_INTEGRATION = 'postsanction'; 
+    public static final String POST_SANCTION_FOS_INTEGRATION = 'postsanction';
 
     // Reminder Escalation Batch
     public static final String COMPLETED_DEFERRED  ='Completed with Deferred';
@@ -689,19 +692,19 @@ public class GlobalConstants {
 
     //FES Record Type
     public static final String FES_RECORD_TYPE  ='FES';
-    
+
     //ESTAMP TYPE
     public static final String ESTAMP_TYPE_SHCIL        = 'SHCIL';
     public static final String ESTAMP_TYPE_TRADITIONAL  = 'traditional';
     public static final String ESTAMP_TYPE_PREPROCURED  = 'preprocured_estamp';
-    
+
     //Flow error variable
     public static final String FLOW_ERROR_START = 'This error occurred:';
     public static final String FLOW_ERROR_END = 'You can look up ExceptionCode values';
-    
+
     //RC Limit Constants
 	public static final String RC_LIMIT_AVAILABLE = 'Available';
-    public static final String RC_LIMIT_NOT_AVAILABLE = 'Not Available'; 
+    public static final String RC_LIMIT_NOT_AVAILABLE = 'Not Available';
     public static final String VEHICLE_TYPE_PERSONAL_VEHICLE = 'PV';
     public static final String VEHICLE_TYPE_TRACTOR = 'FES';
     public static final String VEHICLE_TYPE_POCL = 'POCL';
@@ -736,7 +739,7 @@ public class GlobalConstants {
     public static final String LOAN_CONTRACT_TYPE_SALE_PURCHASE_LBL = 'Sale Purchase';
     public static final String LOAN_CONTRACT_TYPE_EXTERNAL_REFINANCE_LBL = 'External Refinance';
     public static final String LOAN_CONTRACT_TYPE_INTERNAL_BT_REFINANCE_LBL = 'Internal Balance Transfer / Refinance';
-    
+
     //Loan Parent Contract Status
     public static final String CONTRACT_STATUS_LIVE = 'Live';
     public static final String CONTRACT_STATUS_CLOSED = 'Closed';
@@ -747,7 +750,7 @@ public class GlobalConstants {
 
     //POLICY EXPIRING RENEWEL OPTION
     public static final String POLICY_WITH_MIBL_INSURANCE = 'Proceed with MIBL Insurance';
-    
+
     public static final String ADDITIONAL_VALIDATION_SECTION_NAME = 'Post Sanction Additional Validations';
 	public static final String LOAN_ASSET = 'Loan_Asset__c';
     //Approval Action
@@ -762,23 +765,23 @@ public class GlobalConstants {
     public static final String PURPOSE = 'AI-TVRQA';
     public static final String MODULE_CODE = '5';
     public static final String PERMANENT = 'Permanent';
-    
-    //DELETE Dedupe Match Results 
+
+    //DELETE Dedupe Match Results
 	public static final Boolean TO_DELETE = false;
-    
+
     public static final String LMS_API_FAILURE_MESSAGE = 'LMS Update API Failed!';
     public static final String REPAYMENT_API_FAILURE_MESSAGE = 'Repayment API Failed!';
-    
+
     public static final String  PROCESS_OF_APPLICATION_CAT_C ='CAT C';
     public static final String  PROCESS_OF_APPLICATION_CAT_A ='CAT A';
     public static final String  PROCESS_OF_APPLICATION_CAT_B ='CAT B';
-    
+
     public static final String CASH_HANDLING = 'CASH HANDLING CHARGES';
-    
-    public static final String POST_SANCTION_STAGE = 'Post Sanction'; 
+
+    public static final String POST_SANCTION_STAGE = 'Post Sanction';
     public static final String SV1_STAGE = 'System Verification 1';
-    
-    //FCU Status 
+
+    //FCU Status
     public static final String FCU_STATUS_SCREENED = 'FCU Screened';
     public static final String FCU_STATUS_SAMPLED = 'FCU Sampled';
     public static final String FCU_STATUS_APPROVAL_IN_PROGRESS = 'FCU Approval In Progress';
@@ -789,7 +792,7 @@ public class GlobalConstants {
     public static final String FCU_STATUS_POSITIVE = 'FCU Positive';
     public static final String OPP_SUB_STAGE_DEVIATION = 'Deviation';
     public static final String FOS_NOTIFICATION_NOT_TRIGGERED = 'Not Triggered';
-    
+
     public static final String FCU_SENDBACK_NOTIFICATION_SUCCESS = 'RCU sent back the application and notification triggered to FOS successfully. Please check in FOS app.';
     public static final String FCU_SENDBACK_NOTIFICATION_FAILURE = 'RCU sent back the application and notification to FOS failed. Please have support team to retry';
     public static final String FCU_REJECTED_NOTIFICATION_SUCCESS = 'RCU rejected the application and notification triggered to FOS successfully. Please check in FOS app.';
@@ -797,17 +800,17 @@ public class GlobalConstants {
     public static final String FCU_REJECTED_NOTIFICATION_NOT_TRIGGERED = 'RCU rejected the application. FOS notification is not yet triggered.';
     public static final String UNDERWRITER_APPROVAL_NOTIFICATION_SUCCESS = 'Underwriter approved the application and notification triggered to FOS successfully. Please check in FOS app.';
     public static final String UNDERWRITER_APPROVAL_NOTIFICATION_FAILURE ='Underwriter approved the application and notification to FOS failed. Please have support team to retry.';
+    //Added by Yash for colending cases MT-19288
+    public static final String SV1_APPROVAL_NOTIFICATION_SUCCESS = 'SV1 approved the application and notification triggered to SuperApp successfully. Please check in SuperApp.';
+    public static final String SV1_APPROVAL_NOTIFICATION_FAILURE = 'SV1 approved the application and notification to SuperApp failed. Please have support team to retry.';
     public static final String UNDERWRITER_SENDBACK_NOTIFICATION_SUCCESS = 'Underwriter sent back the application and notification triggered to FOS successfully. Please check in FOS app.';
     public static final String UNDERWRITER_SENDBACK_NOTIFICATION_FAILURE = 'Underwriter sent back the application and notification to FOS failed. Please have support team to retry.';
-    //Added by Yash for colending cases MT-19288
-    public static final String SV1_APPROVAL_NOTIFICATION_SUCCESS = 'SV1 approved the application and notification triggered to FOS successfully. Please check in FOS app.';
-    public static final String SV1_APPROVAL_NOTIFICATION_FAILURE = 'SV1 approved the application and notification to FOS failed. Please have support team to retry.';
-    public static final String APPLICATION_PENDING_FOR_APPROVAL = 'Application is in Underwriter approval and pending with '; 
+    public static final String APPLICATION_PENDING_FOR_APPROVAL = 'Application is in Underwriter approval and pending with ';
     public static final String NO_UNDERWRITER_APPROVAL ='No Underwriter Approval for this Application.';
-    public static final String APPLICATION_PENDING_FOR_CPC_APPROVAL = 'Application is in CPC review pending with '; 
+    public static final String APPLICATION_PENDING_FOR_CPC_APPROVAL = 'Application is in CPC review pending with ';
     public static final String APPLICATION_PENDING_FOR_QC_APPROVAL = 'Application is in QC review pending with';
     public static final String CPC_SENDBACK_NOTIFICATION_SUCCESS = 'CPC sent back the application and notification triggered to FOS successfully. Please check in FOS app.';
-    public static final String CPC_SENDBACK_NOTIFICATION_FAILURE = 'CPC sent back the application and notification to FOS failed. Please have support team to retry';    
+    public static final String CPC_SENDBACK_NOTIFICATION_FAILURE = 'CPC sent back the application and notification to FOS failed. Please have support team to retry';
     public static final String FOS_NOTIFICATION_NOT_YET_TRIGGERED = 'FOS Notification is not yet triggered.';
     public static final String CPC_APPROVAL_FOS_NOTIFICATION_SUCCESS = 'CPC approved the application and notification triggered to FOS successfully. Please check in FOS app.';
     public static final String CPC_APPROVAL_FOS_NOTIFICATION_FAILURE = 'CPC approved the application and notification to FOS failed. Please have support team to retry.';
@@ -823,38 +826,38 @@ public class GlobalConstants {
     public static final String NO_ACTION_PENDING_FROM_SFDC ='No action Pending from SFDC.';
     public static final String FCU_SKIPPED_MANAGER_NOT_AVAILABLE = 'RCU Manager not available for current Branch. Hence RCU is Skipped.';
     public static final String HOLD_DISBURSEMENT_VALIDATION_ERROR = 'Hold Disbursement Validation Error';
-    
-    
+
+
     public static final String QC_SKIPPED = 'QC Skipped';
     public static final String FORCED_LOGOUT = 'Forced Logout';
-    
+
     public static final String LOAN_APPLICATION_CURRENT_STATE_SUCCESS = 'Loan Application Current State fetched Successfully.';
     public static final String LOAN_APPLICATION_FAILURE_APP_ID_BLANK = 'Please enter Valid Loan Application Id';
     public static final String LOAN_APPLICATION_FAILURE_APP_NOT_AVAIL = 'Loan Application is not available.';
-    
+
     public static final String SALE_PURCHASE_CONTRACT_TYPE_NUMBER = '4';
     public static final String EXTERNAL_REFINANCE_CONTRACT_TYPE_NUMBER = '2';
     public static final String INTERNAL_BT_REFINANCE_CONTRACT_TYPE_NUMBER = '3';
     public static final String NEW_CONTRACT_TYPE_NUMBER = '1';
     public static final String UNDERWRITER_UPLOADED_DOCUMENT_NAME = 'Underwriter Uploaded Document';
     public static final String  DEALER_RECOMMENDATION_LETTER = 'Dealer Recommendation letter';
-    
+
     // Dealer Recommendation Frequency Constants
     public static final String FREQUENCY_MONTHLY = 'Monthly';
     public static final String FREQUENCY_QUARTERLY = 'Quarterly';
     public static final String FREQUENCY_ANNUALLY = 'Annually';
-    
+
     public static final String CHILD_MINIMUM_INSTALMENT = 'CHILD_MINIMUM_INSTALMENT';
     public static final String CHILD_LOAN_FIN_AMOUNT = 'CHILD_LOAN_FIN_AMOUNT';
     public static final String Minimum_Instalment = 'Minimum_Instalment';
     public static final String FIN_AMOUNT = 'FIN_AMOUNT';
     public static final String SIGNED = 'signed';
-    
+
     //NOC Status
     public static final String NOC_PRINT = 'Noc-Print';
     public static final String NOC_ENTRY = 'Noc-Entry';
     public static final String GOOD_ERROR_CODE = 'NOC031';
-    
+
     //PAYOUT Types
     public static final String PAYOUT_TYPE_DEALER = 'Dealer';
     public static final String PAYOUT_TYPE_BROKER = 'Broker';
@@ -879,7 +882,7 @@ public class GlobalConstants {
     public static final String DO_NUMBER_GENERATION_FAILED = 'Do Number Generation Failed';
     public static final String DO_DOCUMENT_GENERATION_FAILED = 'Do Document Generation Failed';
     public static final String DO_COMPLETED = 'Completed';
-    
+
     public static final String ESIGN_ERROR_MSG_NON_INDIVIDUAL = 'Esign failed as customer is non-individual.';
     //Generic Values
     public static final String DEFAULT_VALUE = 'Default';
@@ -903,8 +906,8 @@ public class GlobalConstants {
     public static final String LOAN_DISCOVERY_DEVIATION_TYPE = 'LOAN_DISCOVERY';
     public static final String LOAN_DISCOVERY_DECISION_BLOCKED = 'BLOCKED';
     public static final String LOAN_DISCOVERY_DECISION_WARNING = 'WARNING';
-    public static final String LOAN_DISCOVERY_DECISION_ALLOWED = 'ALLOWED';  
-    public static final String LOAN_DISCOVERY_FAILED = 'FAILED';   
+    public static final String LOAN_DISCOVERY_DECISION_ALLOWED = 'ALLOWED';
+    public static final String LOAN_DISCOVERY_FAILED = 'FAILED';
     public static final String LOAN_DISCOVERY_SUCCESS = 'SUCCESS';
     public static final String LOAN_DISCOVERY_LDD = 'LDD';
     public static final String LOAN_DISCOVERY_DEVIATION_DETAILS = 'LDD ';
@@ -923,9 +926,15 @@ public class GlobalConstants {
     public static final String PUSH_PDD_API_NOT_STARTED = 'Not Started';
     //MT-18388
     public static final String FCU_SHERLOCK_API = 'FCU_Sherlock_API';
-
-    
     public static final String UDYAM = 'UDYAM'; //MT-18885 MT-19149
+    public static final String SUB_STAGE_CPV_VALIDATION = 'CPV Validation'; // MT-19643
+    
+    public static final String SALPL_WEB_NOTIFICATION_MASTER = 'SALPLWebNotification'; //SN-12738
+    public static final String SALPL_WEB_FCU_NOTIFICATION_MASTER = 'SALPLWebFCUNotification'; //SN-12738
+    public static final String PL_PRODUCT_TYPE_EPL = 'EPL_Web'; // SN-12722
+    public static final String PL_PRODUCT_TYPE_SALPL_WEB = 'SALPL_Web'; // SN-12722
+    public static final String PL_CONTRACT_TYPE_EPL = 'EPL_Web'; // SN-12722
+    public static final String PL_CONTRACT_TYPE_SALPL_WEB = 'SALPL_Web'; // SN-12722
     /********************************************************
 * @description method for code coverage
 * @return String

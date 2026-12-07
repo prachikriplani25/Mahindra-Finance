@@ -2154,7 +2154,7 @@ static void testInstrumentError(){
      **/
     @isTest
     static void testGetParentRepaymentFrequency(){
-        User u = [SELECT ID from user where firstName like 'test%' Order by CreatedDate Desc Limit 1];
+        User u = [SELECT ID from user where firstName like 'test%' Order by CreatedDate Desc Limit 1]; 
         System.runAs(u){
             Test.startTest();
             Opportunity loanApplication = [SELECT Id From Opportunity WHERE Sector__c = 'BFE' Limit 1];

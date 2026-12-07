@@ -570,11 +570,31 @@ public class LMSUpdateWrapper {
 		public Integer percentage;
 		public Integer sharingPercentage;
 	}
+    
+    // MT-19515 -- Start
+    /**
+	 * @description : Inner class for financial details (Individual Liability details).
+	**/
+    public class LiabilityDetail {
+        public String liabilityType;
+        public String loanType;
+        public String loanCategory;
+        public String institutionName;
+        public String accountNumber;
+        public String installmentFrequency;
+        public AmountValue installmentAmount;
+        public String comments;
+        public AmountValue currentBalance;
+    }
+    // MT-19515 -- End
 	/**
 	 * @description : Inner class for financial details (Individual Annual Income).
 	**/
 	public class FinancialDetails {
 		public List<IncomeDetail> incomeDetails;
+    // MT-19515 -- Start
+        public List<LiabilityDetail> liabilityDetail;
+    // MT-19515 -- End
 	}
 	/**
 	 * @description : Inner class to construct JSON object.

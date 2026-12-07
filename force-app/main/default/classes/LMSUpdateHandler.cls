@@ -60,6 +60,10 @@ public without sharing class LMSUpdateHandler extends IntegrationHandler {
 	Map<Id, List<Party_Relationship__c>> otherApplicantPartyRelationshipMap = new Map<Id, List<Party_Relationship__c>>();
     Map<Id, Party_Relationship__c> applicantPrimaryPartyRelationshipRecordMap = new Map<Id, Party_Relationship__c>();
     Boolean isPersonalLoanApplication = false;
+    
+    /* MT-19515 */
+    Boolean isPersonalLoan = false;
+    /* MT-19515 */
     // MT-19682: Holds the LMS Update error so callers (LMS queueables) can send it to FOS
     public String lmsErrorMessage { get; private set; }
 
@@ -135,6 +139,10 @@ public without sharing class LMSUpdateHandler extends IntegrationHandler {
         lmsWrapper.executeChecklist = true;
         service =new LMSService(loanApplicationId,True, relatedLoanApplicationList);
         isPersonalLoanApplication = service.isPersonalLoanApplication;
+        
+        /* MT-19515 */
+        isPersonalLoan = service.isPersonalLoan;
+        /* MT-19515 */
          // To get the calculated repayment detail fields withtout performing DML
         updatedRepaymentDetail = service.validateAndUpdateRepaymentScheduleFields(false);
 
@@ -609,13 +617,13 @@ public without sharing class LMSUpdateHandler extends IntegrationHandler {
      * @return LMSUpdateWrapper.FinancialDetails
      **/
     private LMSUpdateWrapper.FinancialDetails getFinancialDetails(Applicant__c app) {
-
+        
         String incomeExpenseDefault = getMetadataValue('Income_Expense_Default');
         String incomeFrequencyDefault = getMetadataValue('Income_Frequency_Default');
         String incomeSourceDefault = getMetadataValue('Income_Source_Default');
         String incomePercentageDefault = getMetadataValue('Income_Percentage_Default');
         String currencyCode = getMetadataValue('Currency_Code');
-		String sharingPercentageDefault = getMetadataValue('Sharing_Percentage_Default');
+		String sharingPercentageDefault = getMetadataValue('Sharing_Percentage_Default');        
 
         LMSUpdateWrapper.FinancialDetails fd = new LMSUpdateWrapper.FinancialDetails();
         LMSUpdateWrapper.IncomeDetail incomeDetail = new LMSUpdateWrapper.IncomeDetail();
@@ -638,11 +646,12 @@ public without sharing class LMSUpdateHandler extends IntegrationHandler {
         else {
             amount.value = app.Declared_Annual_Gross_Income__c;
         }
-
+        
         incomeDetail.amount = amount;
         fd.incomeDetails = app.Declared_Annual_Gross_Income__c == null && app.Loan__r.PL_Product_Type__c == GlobalConstants.PL_PRODUCT_TYPE_PQXPL ? null : new List<LMSUpdateWrapper.IncomeDetail>{ incomeDetail };
         return fd;
     }
+    
     /**
      * @description Further divided the getOccupationInfo function to generate portion of Salaried individual to resolve Cognitive Complexity
      * @author Rohit Goel | 14-09-2023
@@ -913,7 +922,7 @@ public without sharing class LMSUpdateHandler extends IntegrationHandler {
                             Application_Id__c,Disbursement_To__c,Repayment_Account_from__c,Contract_Type__c,Parent_Contract_Number__c,
                        		ECC_Parent_Sanction_Amount__c,ECC_Parent_Instalment_Frequency__c,ECC_Parent_Instalment_Amount__c,
                        		Loan_Account_Number__c,Parent_Closure_Value__c, BE_Disbursement_Remarks__c, Credit_Days__c,
-                            PL_Product_Type__c
+                            PL_Product_Type__c /* MT-19515 start */ , RecordType.Name /* MT-19515 end */ 
                        		from Opportunity where Id =: loanApplicationId WITH SYSTEM_MODE];
             } catch (QueryException e) {
                 throw new GenericException('ER0018', true); // throwing generic exception with error code.
@@ -978,6 +987,7 @@ public without sharing class LMSUpdateHandler extends IntegrationHandler {
                 } else{
                     primaryLMSNumber = app.LMS_Customer_Number__c;
                 }
+                
             }
             System.debug(LoggingLevel.INFO,'@@@  primary applicant name' + primaryApplicantName);
             LMSUpdateWrapper.CustomerDet cd = new LMSUpdateWrapper.CustomerDet();
@@ -985,6 +995,7 @@ public without sharing class LMSUpdateHandler extends IntegrationHandler {
             cd.customerParameter = getCustomerParameter(app);
             cd.communicationDetails = getCommunicationDetails(app);
             cd.updateAddressDetails = getTotalAddress(app);
+           
             // MT-14377 LMS Integration Changes for mapping Non-Individual, AS & BO
             if (app.Entity_Type__c == GlobalConstants.NON_INDIVIDUAL) {
                 cd.updNonIndvCust = getNonIndividualCutomerDetails(app);
@@ -997,6 +1008,20 @@ public without sharing class LMSUpdateHandler extends IntegrationHandler {
                 cd.updateOccupationInfo = getOccupationInfo(app);
                 cd.financialDetails = getFinancialDetails(app);
             }
+            
+            /* MT-19515 start */
+            // Parent / Child loan contracts sent as liabilityDetail of the primary applicant (Refinance IBT only)
+            if (service.isInternalBTApplicationFlow && service.isParentChildLiabilityVertical() && app.Applicant_Type__c == GlobalConstants.APPLICANT) {
+                List<LMSUpdateWrapper.LiabilityDetail> liabilityDetails = getLiabilityDetails();
+                if (!liabilityDetails.isEmpty()) {
+                    if (cd.financialDetails == null) {
+                        cd.financialDetails = new LMSUpdateWrapper.FinancialDetails();
+                    }
+                    cd.financialDetails.liabilityDetail = liabilityDetails;
+                }
+            }
+            /* MT-19515 end */
+            
             cd.updateIdentificationDetails = getUpdateIdentificationDetails(app);
             LMSUpdateWrapper.BankDetails bankDetail =  getBankDetails(app);
             cd.bankDetails = bankDetail !=null ? new List<LMSUpdateWrapper.BankDetails>{bankDetail} : null;
@@ -2726,6 +2751,80 @@ public without sharing class LMSUpdateHandler extends IntegrationHandler {
 
         return btDetails;
     }
+    
+    /* MT-19515 Start */
+    /**
+    * @description MT-19515 Builds financialDetails.liabilityDetail: one node per Parent / Child contract.
+    * The parent node(s) are sent first, then the child node(s), so that FinnOne can link a child to an existing parent
+    * (LMSService queries them ORDER BY Is_Child__c DESC, i.e. children first, so the order is set here).
+    * @return List<LMSUpdateWrapper.LiabilityDetail>
+    **/
+    private List<LMSUpdateWrapper.LiabilityDetail> getLiabilityDetails(){
+        List<LMSUpdateWrapper.LiabilityDetail> parentNodes = new List<LMSUpdateWrapper.LiabilityDetail>();
+        List<LMSUpdateWrapper.LiabilityDetail> childNodes = new List<LMSUpdateWrapper.LiabilityDetail>();
+        List<Parent_Child_Contract_Detail__c> contracts = service.getRelatedParentChildContracts();
+        if(contracts == null || contracts.isEmpty()){
+            return parentNodes;
+        }
+        // Values common to every node, read once
+        String liabilityType = getMetadataValue('Liability_Type');
+        String loanCategory = getMetadataValue('Liability_Loan_Category');
+        String institutionName = getMetadataValue('Short_institutionName');
+        String loanType = isPersonalLoan ? getMetadataValue('LoanType_Personal_Loan') : getMetadataValue('LoanType_Automobile_Loan');
+        String parentComment = getMetadataValue('Liability_Parent_Comment');
+        String childComment = getMetadataValue('Liability_Child_Comment');
+        String currencyCode = getMetadataValue('Currency_Code');
+
+        for(Parent_Child_Contract_Detail__c contractRecord : contracts){
+            Boolean isChild = contractRecord.Is_Child__c == true;
+            LMSUpdateWrapper.LiabilityDetail liability = new LMSUpdateWrapper.LiabilityDetail();
+            liability.liabilityType = liabilityType != null ? liabilityType : 'Loans';
+            liability.loanType = loanType != null ? loanType : (isPersonalLoan ? 'PERSONAL LOAN' : 'AUTO LOAN');
+            liability.loanCategory = loanCategory != null ? loanCategory : 'Investment';
+            liability.institutionName = institutionName != null ? institutionName : 'MMFSL';
+            liability.accountNumber = contractRecord.Contract_Number__c;
+            liability.installmentFrequency = getLiabilityInstallmentFrequency(contractRecord.Frequency__c);
+
+            LMSUpdateWrapper.AmountValue installmentAmount = new LMSUpdateWrapper.AmountValue();
+            installmentAmount.currencyCode = currencyCode;
+            installmentAmount.value = contractRecord.EMI__c != null ? contractRecord.EMI__c : 0;
+            liability.installmentAmount = installmentAmount;
+
+            liability.comments = isChild ? (childComment != null ? childComment : 'CHILD_LOAN')
+                                         : (parentComment != null ? parentComment : 'PARENT_LOAN');
+
+            LMSUpdateWrapper.AmountValue currentBalance = new LMSUpdateWrapper.AmountValue();
+            currentBalance.currencyCode = currencyCode;
+            currentBalance.value = contractRecord.SOH_Balance__c != null ? contractRecord.SOH_Balance__c : 0;
+            liability.currentBalance = currentBalance;
+
+            if(isChild){
+                childNodes.add(liability);
+            } else {
+                parentNodes.add(liability);
+            }
+        }
+        parentNodes.addAll(childNodes);
+        return parentNodes;
+    }
+
+    /**
+    * @description MT-19515 Maps the contract frequency (M/Q/H/Y) to the LMS installmentFrequency.
+    * Y -> 1, Q -> 4, H -> 5, anything else (blank too) -> 2 (Monthly)
+    * @param frequency
+    * @return String
+    **/
+    private String getLiabilityInstallmentFrequency(String frequency){
+        String metadataKey = String.isBlank(frequency) ? null : getParentRepaymentFrequency(frequency);
+        String value = metadataKey != null ? getMetadataValue(metadataKey) : null;
+        if(value == null){
+            value = getMetadataValue('Monthly_paymentFrequency');
+        }
+        return value != null ? value : '2';
+    }
+    /* MT-19515 End */
+    
+    
     /**
     * @description This method used to get the repayment frequency value
     * @author Krishna Chandra Talluri | 22-11-2024
