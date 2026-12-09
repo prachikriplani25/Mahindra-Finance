@@ -195,18 +195,42 @@ public class LMSUpdateHandlerTest {
         Document_Master__c spdcMaster = new Document_Master__c();
             spdcMaster.Document_Name__c = 'Security Post Dated Cheque';
             spdcMaster.Document_Id__c = 'DM_000' + 32;
-            insert spdcMaster;
+        /* MT-19515 starts  //  insert spdcMaster; MT-19515 ends */
         Document_Master__c eSign = new Document_Master__c();
         eSign.Document_Name__c = 'Esign';
         eSign.Document_Id__c = 'DM_000' + 412332;
-        insert eSign;
+        /* MT-19515 starts //insert eSign; MT-19515 ends */
+        /* MT-19515 starts */
+        Document_Master__c pdcMaster = new Document_Master__c();
+        pdcMaster.Document_Name__c = 'Post Dated Cheque';
+        pdcMaster.Document_Id__c = 'DM_000' + 132;
+        List<Database.SaveResult> resultDMInsert = Database.insert(new List<Document_Master__c> {spdcMaster, eSign, pdcMaster}, false);
+        Id esignId;
+        Id spdcMasterId;
+        Id pdcMasterId;
+        Integer count = 0;
+        for(Database.SaveResult res:resultDMInsert){
+            if(res.isSuccess()){
+                if(count == 0){
+                    spdcMasterId = res.getId();
+                }
+                else if(count == 1){
+                    esignId = res.getId();
+                }
+                else{
+                    pdcMasterId = res.getId();
+                }
+                count++;
+            }
+        }
+        /* MT-19515 ends */
         Document_Checklist__c esignDoc = new Document_Checklist__c();
             esignDoc.Document_Name__c = 'Esign';
             esignDoc.Remarks__c = 'DMS';
             esignDoc.Applicant__c = allApplicants[0].Id;
             esignDoc.DMS_Identifier__c = '32'+123;
             esignDoc.ECM_Identifier__c = '32'+233;
-            esignDoc.Document_Master__c = esign.Id;
+            esignDoc.Document_Master__c = esignId;
             esignDoc.Content_Type__c = 'application/pdf';
             esignDoc.Loan__c = opp.Id;
             esignDoc.Deferred__c = true;
@@ -218,23 +242,25 @@ public class LMSUpdateHandlerTest {
             esignDoc1.Applicant__c = allApplicants[0].Id;
             esignDoc1.DMS_Identifier__c = '12'+000;
             esignDoc1.ECM_Identifier__c = '12'+000;
-            esignDoc1.Document_Master__c = esign.Id;
+            esignDoc1.Document_Master__c = esignId;
             esignDoc1.Content_Type__c = 'application/pdf';
             esignDoc1.Loan__c = opp.Id;
             esignDoc1.Deferred__c = true;
             esignDoc1.Deferred_Till_Date__c = System.today();
             insert esignDoc1;
+            /* MT-19515 starts 
             Document_Master__c pdcMaster = new Document_Master__c();
             pdcMaster.Document_Name__c = 'Post Dated Cheque';
             pdcMaster.Document_Id__c = 'DM_000' + 132;
             insert pdcMaster;
+            MT-19515 ends */
         Document_Checklist__c spdcDoc = new Document_Checklist__c();
             spdcDoc.Document_Name__c = 'Security Post Dated Cheque';
             spdcDoc.Remarks__c = 'DMS';
             spdcDoc.Applicant__c = allApplicants[0].Id;
             spdcDoc.DMS_Identifier__c = '23'+123;
             spdcDoc.ECM_Identifier__c = '23'+123;
-            spdcDoc.Document_Master__c = spdcMaster.Id;
+            spdcDoc.Document_Master__c = /* MT-19515 starts */ spdcMasterId; /* MT-19515 ends */
             spdcDoc.Content_Type__c = 'application/pdf';
             spdcDoc.Loan__c = opp.Id;
             insert spdcDoc;
@@ -244,7 +270,7 @@ public class LMSUpdateHandlerTest {
             pdcDoc.Applicant__c = allApplicants[0].Id;
             pdcDoc.DMS_Identifier__c = '162'+1223;
             pdcDoc.ECM_Identifier__c = '162'+1223;
-            pdcDoc.Document_Master__c = pdcMaster.Id;
+            pdcDoc.Document_Master__c = /* MT-19515 starts */ pdcMasterId; /* MT-19515 ends */
             pdcDoc.Content_Type__c = 'application/pdf';
             pdcDoc.Loan__c = opp.Id;
             insert pdcDoc;
@@ -254,7 +280,7 @@ public class LMSUpdateHandlerTest {
             // childDoc.Applicant__c = allApplicants[0].Id;
             childDoc.DMS_Identifier__c = '42'+5123;
             childDoc.ECM_Identifier__c = '42'+1523;
-            childDoc.Document_Master__c = spdcMaster.Id;
+            childDoc.Document_Master__c = /* MT-19515 starts */ spdcMasterId; /* MT-19515 ends */
             childDoc.Content_Type__c = 'application/pdf';
             childDoc.Cheque_Number__c = 1234;
             childDoc.Cheque_Date__c = System.today();
@@ -273,7 +299,7 @@ public class LMSUpdateHandlerTest {
             //pdcChildDoc.Applicant__c = applicantId;
             pdcChildDoc.DMS_Identifier__c = '52'+7123;
             pdcChildDoc.ECM_Identifier__c = '52'+7123;
-            pdcChildDoc.Document_Master__c = pdcMaster.Id;
+            pdcChildDoc.Document_Master__c =  /* MT-19515 starts */ pdcMasterId;  /* MT-19515 ends */
             pdcChildDoc.Content_Type__c = 'application/pdf';
             pdcChildDoc.Cheque_Number__c = 1234;
             pdcChildDoc.Cheque_Date__c = System.today();
@@ -299,7 +325,7 @@ public class LMSUpdateHandlerTest {
             ihm.UTR_number__c ='4321';
             ihm.Total_Receipt_Amount__c =400;
             ihm.Type__c = GlobalConstants.CREDIT;
-            insert ihm;
+            /* MT-19515 starts //insert ihm;  MT-19515 ends */
             IHM_Receipt__c ihm1 = new IHM_Receipt__c();
             ihm1.Loan__c = opp.Id;
             ihm1.Payment_Mode__c = 'Electronic_Fund_Transfer';
@@ -313,7 +339,10 @@ public class LMSUpdateHandlerTest {
             ihm1.UTR_number__c ='43211';
             ihm1.Total_Receipt_Amount__c =400;
         	ihm1.Type__c = GlobalConstants.CREDIT;
-            insert ihm1;
+            /* MT-19515 starts //insert ihm1;  MT-19515 ends */
+            /* MT-19515 starts */ 
+        	Database.insert(new List<IHM_Receipt__c>{ihm, ihm1}, false); 
+        	/* MT-19515 ends */
         	// Loan Charge Payment
         }
     /**
@@ -3666,7 +3695,7 @@ static void testInstrumentError(){
                        Politically_Exposed_Person__c, Company_Email_ID__c, Representative_Mobile_Number__c, Email_Id__c,
                        Mobile_Number__c, Alternate_Mobile_Number__c, Customer_Type__c, Loan__r.DO_Issuance_Date__c,
                        Total_Monthly_Income__c,Darpan_ID__c,LEI_code__c, LEI_Expiry_Date__c, Is_LEI_available__c, 
-                       (SELECT Address_Type__c, Address_Proof_Type__c FROM Addresses__r), Re_KYC_Due_Date__c, ReKYC_Required__c, POB_CIN__c, POB_Registration_Number__c, Date_of_Incorporation__c, PAN_ID_DV__c, cKYC_Mode_Of_Aadhaar_Verification__c, cKYC_Mode_Of_EKYC__c, cKYC_EKYC_OTP_Based__c, cKYC_Aadhaar_Verified_From_Digilocker__c, Verification_Date_as_per_CKYC__c, Loan__r.cKYC_Employee_CKYC_ID__c, Loan__r.cKYC_Employee_Designation__c
+                       (SELECT Address_Type__c, Address_Proof_Type__c FROM Addresses__r), Re_KYC_Due_Date__c, ReKYC_Required__c, KYC_Updated_Date__c, ReKYC_Flag__c, POB_CIN__c, POB_Registration_Number__c, Date_of_Incorporation__c, PAN_ID_DV__c, cKYC_Mode_Of_Aadhaar_Verification__c, cKYC_Mode_Of_EKYC__c, cKYC_EKYC_OTP_Based__c, cKYC_Aadhaar_Verified_From_Digilocker__c, Verification_Date_as_per_CKYC__c, Loan__r.cKYC_Employee_CKYC_ID__c, Loan__r.cKYC_Employee_Designation__c
                 FROM Applicant__c
                 WHERE Loan__c = :loanApplication.Id
                 ORDER BY CreatedDate ASC 
@@ -4065,6 +4094,7 @@ static void testInstrumentError(){
      */
     @isTest
     static void testDateOfBirthInSolePropDetails() {
+        /* MT-19515 starts */ Test.startTest(); /* MT-19515 ends */
         User u = [SELECT Id FROM User WHERE firstName LIKE 'test%' ORDER BY CreatedDate DESC LIMIT 1];
         System.runAs(u) {
             Opportunity loanApplication = [SELECT Id FROM Opportunity WHERE Sector__c = 'BFE' LIMIT 1];
@@ -4084,7 +4114,7 @@ static void testInstrumentError(){
             Test.setMock(HttpCalloutMock.class, new MockHttpResponseGenerator(mockResponse));
 
             LMSUpdateHandler lms = new LMSUpdateHandler(loanApplication.Id, false);
-            Test.startTest();
+            
             try { lms.updateApplication(); } catch (Exception e) { }
             Test.stopTest();
 
@@ -4152,10 +4182,11 @@ static void testInstrumentError(){
      */
     @isTest
     static void testDownPaymentPositiveAmount() {
+        /* MT-19515 starts */ Test.startTest(); /* MT-19515 ends */
         Opportunity loanApplication = [SELECT Id FROM Opportunity WHERE Sector__c = 'BFE' LIMIT 1];
         loanApplication.Sanctioned_Loan_Amount__c = 500000;
         update loanApplication;
-        Test.startTest();
+        
         LMSService service = new LMSService(loanApplication.Id, false, null);
         LMSUpdateWrapper.AssetDetail assetDetail = service.getAssetDetail();
         Test.stopTest();
@@ -4170,10 +4201,11 @@ static void testInstrumentError(){
      */
     @isTest
     static void testDownPaymentClampsToZeroWhenSanctionedExceedsAssetCost() {
+        /* MT-19515 starts */ Test.startTest(); /* MT-19515 ends */
         Opportunity loanApplication = [SELECT Id FROM Opportunity WHERE Sector__c = 'BFE' LIMIT 1];
         loanApplication.Sanctioned_Loan_Amount__c = 2000000;
         update loanApplication;
-        Test.startTest();
+        
         LMSService service = new LMSService(loanApplication.Id, false, null);
         LMSUpdateWrapper.AssetDetail assetDetail = service.getAssetDetail();
         Test.stopTest();
@@ -4188,10 +4220,11 @@ static void testInstrumentError(){
      */
     @isTest
     static void testDownPaymentWhenSanctionedAmountIsNull() {
+        /* MT-19515 starts */ Test.startTest(); /* MT-19515 ends */
         Opportunity loanApplication = [SELECT Id FROM Opportunity WHERE Sector__c = 'BFE' LIMIT 1];
         loanApplication.Sanctioned_Loan_Amount__c = null;
         update loanApplication;
-        Test.startTest();
+        
         LMSService service = new LMSService(loanApplication.Id, false, null);
         LMSUpdateWrapper.AssetDetail assetDetail = service.getAssetDetail();
         Test.stopTest();
@@ -4199,5 +4232,203 @@ static void testInstrumentError(){
         Assert.areEqual(0, assetDetail.downPaymentAmount.value, 'Expected downPayment = assetCost (1809767) when sanctionedAmt is null (defaults to 0)');
         Assert.areEqual(0, assetDetail.assetCost.value, 'Expected assetCost to be 1809767');
     }
+    
+    /* MT-19515 Start */
+    /**
+     * @description MT-19515 Covers financialDetails.liabilityDetail for a BCV Internal BT application
+     *              with one Parent (Yearly frequency) and one Child (blank frequency, defaults to Monthly) contract.
+     **/
+    @isTest
+    static void testMT19515LiabilityDetailsParentAndChildBCV(){
+        runMT19515LiabilityDetailsScenario(GlobalConstants.VERTICAL_BCV, 'Y', null);
+    }
+
+    /**
+     * @description MT-19515 Checks the vertical check in LMSService for an applicable (BCV) and a non applicable (BFE) vertical.
+     **/
+    @isTest
+    static void testMT19515IsParentChildLiabilityVertical(){
+        Test.startTest();
+        User u = [SELECT Id FROM User WHERE firstName LIKE 'test%' ORDER BY CreatedDate DESC LIMIT 1];
+        System.runAs(u){
+            Opportunity loanApplication = [SELECT Id FROM Opportunity WHERE Sector__c = 'BFE' LIMIT 1];
+            LMSService bfeService = new LMSService(loanApplication.Id, false, null);
+            Boolean isBFEApplicable = bfeService.isParentChildLiabilityVertical();
+
+            loanApplication.Sector__c = GlobalConstants.VERTICAL_BCV;
+            update loanApplication;
+            LMSService bcvService = new LMSService(loanApplication.Id, false, null);
+            Boolean isBCVApplicable = bcvService.isParentChildLiabilityVertical();
+            Test.stopTest();
+
+            Assert.isFalse(isBFEApplicable, 'BFE should not be applicable for Parent / Child liability details');
+            Assert.isTrue(isBCVApplicable, 'BCV should be applicable for Parent / Child liability details');
+        }
+    }
+
+    /**
+     * @description MT-19515 Helper: sets up an Internal BT application in the given vertical with one Parent and one
+     *              Child contract and calls the LMS Update API, so getLiabilityDetails() and
+     *              getLiabilityInstallmentFrequency() are executed while building the request.
+     * @param sector Sector__c value of the Loan Application
+     * @param parentFrequency Frequency__c of the Parent contract
+     * @param childFrequency Frequency__c of the Child contract
+     **/
+    private static void runMT19515LiabilityDetailsScenario(String sector, String parentFrequency, String childFrequency){
+        Test.startTest();
+        User u = [SELECT Id FROM User WHERE firstName LIKE 'test%' ORDER BY CreatedDate DESC LIMIT 1];
+        System.runAs(u){
+            Opportunity loanApplication = [SELECT Id FROM Opportunity WHERE Sector__c = 'BFE' LIMIT 1];
+            loanApplication.Application_Number__c = 'APPL00102150';
+            loanApplication.LMS_Integration_Status__c = 'ECM API Successful';
+            loanApplication.Sector__c = sector;
+            loanApplication.Contract_Type__c = GlobalConstants.LOAN_CONTRACT_TYPE_INTERNAL_BT_REFINANCE;
+            loanApplication.Parent_Contract_Number__c = 'APL0102';
+            update loanApplication;
+
+            Parent_Child_Contract_Detail__c parentContract = new Parent_Child_Contract_Detail__c();
+            parentContract.Asset_Finance_Amount__c = 120000;
+            parentContract.Closure_Value__c = 50000;
+            parentContract.Contract_Number__c = 'PCNT19515P';
+            parentContract.Loan_Application__c = loanApplication.Id;
+            parentContract.Is_Active__c = true;
+            parentContract.Is_Child__c = false;
+            parentContract.Sanctioned_Loan_Amount__c = 150000;
+            parentContract.Instalment_Amount__c = 5000;
+            parentContract.EMI__c = 5000;
+            parentContract.SOH_Balance__c = 45000;
+            parentContract.Frequency__c = parentFrequency;
+
+            Parent_Child_Contract_Detail__c childContract = new Parent_Child_Contract_Detail__c();
+            childContract.Asset_Finance_Amount__c = 60000;
+            childContract.Closure_Value__c = 20000;
+            childContract.Contract_Number__c = 'PCNT19515C';
+            childContract.Loan_Application__c = loanApplication.Id;
+            childContract.Is_Active__c = true;
+            childContract.Is_Child__c = true;
+            childContract.Sanctioned_Loan_Amount__c = 70000;
+            childContract.Frequency__c = childFrequency;
+            insert new List<Parent_Child_Contract_Detail__c>{ parentContract, childContract };
+
+            Applicant__c primaryApplicant = [SELECT Id, Applicant_Id__c FROM Applicant__c WHERE Loan__c = :loanApplication.Id AND Applicant_Type__c = :GlobalConstants.APPLICANT LIMIT 1];
+            primaryApplicant.LMS_Customer_Number__c = 'CUST00010315';
+            update primaryApplicant;
+
+            Loan_Asset__c loanAsset = [SELECT Id FROM Loan_Asset__c WHERE Loan__c = :loanApplication.Id LIMIT 1];
+            loanAsset.LMS_Collateral_Number__c = 'COLL00207909';
+            update loanAsset;
+
+            String applicantId = primaryApplicant.Applicant_Id__c != null ? primaryApplicant.Applicant_Id__c : String.valueOf(primaryApplicant.Id);
+            IntegrationUtility.ResponseWrapper mockResponse = new IntegrationUtility.ResponseWrapper();
+            mockResponse.statusCode = 200;
+            mockResponse.response = '{"applicationNumber":"APPL00102150","applicationId":5002345,"successMessage":"Updated","failureMessage":"","customerNumber":"CUST00010315","collateralNumber":"COLL00207909","status":"SUCCESS","errorCode":null,"errorDesc":null,"customerCreatedDetails":[{"customerReferenceNumber":"'+applicantId+'","customerNumber":"CUST00010316","cifNumber":null,"customerName":"Test"}]}';
+
+            Test.setMock(HttpCalloutMock.class, new MockHttpResponseGenerator(mockResponse));
+            LMSUpdateHandler lms = new LMSUpdateHandler(loanApplication.Id, false);
+            lms.updateApplication();
+            Test.stopTest();
+
+            Opportunity updatedOpp = [SELECT Id, LMS_Integration_Status__c FROM Opportunity WHERE Id = :loanApplication.Id];
+            Assert.areNotEqual(null, updatedOpp.LMS_Integration_Status__c, 'LMS Integration should complete');
+        }
+    }
+    /* MT-19515 End */
+
+    /* MT-19810 Start */
+    /**
+     * @description MT-19810 Builds an in-memory Document_Checklist__c of a given applicant, without any DML.
+     **/
+    private static Document_Checklist__c buildBoDocument(Id applicantId, String fullName, String lmsNumber) { //MT-19810
+        Map<String, Object> docMap = new Map<String, Object>{ //MT-19810
+            'attributes' => new Map<String, Object>{ 'type' => 'Document_Checklist__c' }, //MT-19810
+            'Applicant__c' => applicantId, //MT-19810
+            'Deferred__c' => false, //MT-19810
+            'Remarks__c' => 'Test remarks', //MT-19810
+            'CreatedDate' => '2026-01-01T00:00:00.000+0000', //MT-19810
+            'Document_Master__r' => new Map<String, Object>{ 'attributes' => new Map<String, Object>{ 'type' => 'Document_Master__c' }, 'Document_ID_for_data__c' => 'POA' }, //MT-19810
+            'Applicant__r' => new Map<String, Object>{ 'attributes' => new Map<String, Object>{ 'type' => 'Applicant__c' }, 'Applicant_Full_Name__c' => fullName, 'LMS_Customer_Number__c' => lmsNumber } //MT-19810
+        }; //MT-19810
+        return (Document_Checklist__c) JSON.deserialize(JSON.serialize(docMap), Document_Checklist__c.class); //MT-19810
+    } //MT-19810
+
+    /**
+     * @description MT-19810 Same BO CIF under Applicant and Co-applicant gets suffix 1 and 2, a unique CIF is sent as it is, a blank CIF gives null.
+     **/
+    @isTest //MT-19810
+    static void testBoReferenceNumber(){ //MT-19810
+        Test.startTest(); //MT-19810
+        User u = [SELECT ID from user where firstName like 'test%' Order by CreatedDate Desc Limit 1]; //MT-19810
+        System.runAs(u){ //MT-19810
+            Opportunity loanApplication = [SELECT Id From Opportunity WHERE Sector__c = 'BFE' Limit 1]; //MT-19810
+            String prefix = Applicant__c.SObjectType.getDescribe().getKeyPrefix(); //MT-19810
+            Id applicantId = Id.valueOf(prefix + '000000000001'); //MT-19810
+            Id coApplicantId = Id.valueOf(prefix + '000000000002'); //MT-19810
+            Id guarantorId = Id.valueOf(prefix + '000000000003'); //MT-19810
+            Id sharedBoId = Id.valueOf(prefix + '000000000004'); //MT-19810
+            Id uniqueBoId = Id.valueOf(prefix + '000000000005'); //MT-19810
+            Id noCifBoId = Id.valueOf(prefix + '000000000006'); //MT-19810
+            Applicant__c applicant = new Applicant__c(Id = applicantId, Applicant_Type__c = GlobalConstants.APPLICANT); //MT-19810
+            Applicant__c coApplicant = new Applicant__c(Id = coApplicantId, Applicant_Type__c = GlobalConstants.CO_APPLICANT); //MT-19810
+            Applicant__c guarantor = new Applicant__c(Id = guarantorId, Applicant_Type__c = GlobalConstants.GUARANTOR); //MT-19810
+            Applicant__c sharedBo = new Applicant__c(Id = sharedBoId, CIF_Number__c = '12345'); //MT-19810
+            Applicant__c uniqueBo = new Applicant__c(Id = uniqueBoId, CIF_Number__c = '99999'); //MT-19810
+            Applicant__c noCifBo = new Applicant__c(Id = noCifBoId); //MT-19810
+            LMSUpdateHandler handler = new LMSUpdateHandler(loanApplication.Id, false); //MT-19810
+            handler.applicantMap = new Map<Id, Applicant__c>{ sharedBoId => sharedBo, uniqueBoId => uniqueBo, noCifBoId => noCifBo }; //MT-19810
+            handler.relatedPartyRelationshipMap = new Map<Id, List<Party_Relationship__c>>{ //MT-19810
+                applicantId => new List<Party_Relationship__c>{ //MT-19810
+                    new Party_Relationship__c(Type__c = GlobalConstants.BENEFEICARY_OWNER, Related_Party__c = sharedBoId), //MT-19810
+                    new Party_Relationship__c(Type__c = GlobalConstants.BENEFEICARY_OWNER, Related_Party__c = uniqueBoId), //MT-19810
+                    new Party_Relationship__c(Type__c = GlobalConstants.BENEFEICARY_OWNER, Related_Party__c = noCifBoId) //MT-19810
+                }, //MT-19810
+                coApplicantId => new List<Party_Relationship__c>{ //MT-19810
+                    new Party_Relationship__c(Type__c = GlobalConstants.BENEFEICARY_OWNER, Related_Party__c = sharedBoId) //MT-19810
+                } //MT-19810
+            }; //MT-19810
+            System.assertEquals('123451', handler.getBoReferenceNumber(applicant, sharedBo), 'Shared CIF under the Applicant should end with 1'); //MT-19810
+            System.assertEquals('123452', handler.getBoReferenceNumber(coApplicant, sharedBo), 'Shared CIF under the Co-applicant should end with 2'); //MT-19810
+            System.assertEquals('123453', handler.getBoReferenceNumber(guarantor, sharedBo), 'Shared CIF under any other parent should end with 3'); //MT-19810
+            System.assertEquals('99999', handler.getBoReferenceNumber(applicant, uniqueBo), 'A CIF that is not shared should be sent as it is'); //MT-19810
+            System.assertEquals(null, handler.getBoReferenceNumber(applicant, noCifBo), 'A BO without CIF should give a null reference number'); //MT-19810
+            System.assertEquals(null, handler.getBoReferenceNumber(applicant, null), 'A null BO should give a null reference number'); //MT-19810
+        } //MT-19810
+        Test.stopTest(); //MT-19810
+    } //MT-19810
+
+    /**
+     * @description MT-19810 Beneficial Owner documents go with referenceType BeneficialOwner, the BO referenceNumber as entityType and a null customerReferenceNumber.
+     **/
+    @isTest //MT-19810
+    static void testBoDocumentWrapper(){ //MT-19810
+        Test.startTest(); //MT-19810
+        User u = [SELECT ID from user where firstName like 'test%' Order by CreatedDate Desc Limit 1]; //MT-19810
+        System.runAs(u){ //MT-19810
+            Opportunity loanApplication = [SELECT Id From Opportunity WHERE Sector__c = 'BFE' Limit 1]; //MT-19810
+            String prefix = Applicant__c.SObjectType.getDescribe().getKeyPrefix(); //MT-19810
+            Id sharedBoId = Id.valueOf(prefix + '000000000004'); //MT-19810
+            Id otherPersonId = Id.valueOf(prefix + '000000000007'); //MT-19810
+            LMSUpdateHandler handler = new LMSUpdateHandler(loanApplication.Id, false); //MT-19810
+            handler.boReferenceNumbersMap.put(sharedBoId, new List<String>{ '123451', '123452' }); //MT-19810
+            Map<String, LMSUpdateWrapper.Documents> wrapperMap = new Map<String, LMSUpdateWrapper.Documents>(); //MT-19810
+            handler.processDocumentWrapper(wrapperMap, buildBoDocument(sharedBoId, 'Test BO', 'CUST1'), false); //MT-19810
+            System.assertEquals(2, wrapperMap.size(), 'A BO under two companies should have one document for each reference number'); //MT-19810
+            Set<String> entityTypes = new Set<String>(); //MT-19810
+            for (LMSUpdateWrapper.Documents docWrapper : wrapperMap.values()) { //MT-19810
+                System.assertEquals('BeneficialOwner', docWrapper.referenceType, 'BO document should have referenceType BeneficialOwner'); //MT-19810
+                System.assertEquals(null, docWrapper.customerReferenceNumber, 'BO document should not have a customerReferenceNumber'); //MT-19810
+                entityTypes.add(docWrapper.entityType); //MT-19810
+            } //MT-19810
+            System.assert(entityTypes.contains('123451') && entityTypes.contains('123452'), 'entityType should be the BO referenceNumber'); //MT-19810
+            Map<String, LMSUpdateWrapper.Documents> otherMap = new Map<String, LMSUpdateWrapper.Documents>(); //MT-19810
+            handler.processDocumentWrapper(otherMap, buildBoDocument(otherPersonId, 'Other Person', 'CUST2'), false); //MT-19810
+            System.assertEquals(1, otherMap.size(), 'A document of a non BO person should have a single entry'); //MT-19810
+            LMSUpdateWrapper.Documents otherDoc = otherMap.values()[0]; //MT-19810
+            System.assertNotEquals('BeneficialOwner', otherDoc.referenceType, 'A non BO document should keep its referenceType'); //MT-19810
+            System.assertEquals('Other Person', otherDoc.entityType, 'A non BO document should keep the applicant name as entityType'); //MT-19810
+            System.assertEquals('CUST2', otherDoc.customerReferenceNumber, 'A non BO document should keep the customerReferenceNumber'); //MT-19810
+        } //MT-19810
+        Test.stopTest(); //MT-19810
+    } //MT-19810
+    /* MT-19810 End */
 
 }

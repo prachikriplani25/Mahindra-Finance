@@ -733,7 +733,7 @@
                             Application_Id__c,Disbursement_To__c,Repayment_Account_from__c,Contract_Type__c,Parent_Contract_Number__c,
                        		ECC_Parent_Sanction_Amount__c,ECC_Parent_Instalment_Frequency__c,ECC_Parent_Instalment_Amount__c,
                        		Loan_Account_Number__c,Parent_Contract_Total_Closure_Value__c, Lead_Source_Type__c, Vertical__c,
-                       		PL_Product_Type__c,Service_Branch__r.Branch_Code__c, WL_Product_Type__c, Pre_DO_CPC_Verification_Required__c, CPC_Post_Sanction_Task_Status__c
+                       		PL_Product_Type__c,Service_Branch__r.Branch_Code__c, WL_Product_Type__c, Pre_DO_CPC_Verification_Required__c, CPC_Post_Sanction_Task_Status__c, RecordType.Name
                        		from Opportunity where Id =: loanApplicationId WITH SYSTEM_MODE];
             } catch (QueryException e) {
                 throw new GenericException('ER0018', true); // throwing generic exception with error code. 
